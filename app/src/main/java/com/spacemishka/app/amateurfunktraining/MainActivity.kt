@@ -47,6 +47,7 @@ import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsScreen
 import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsViewModel
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicDetailScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconScreen
+import com.spacemishka.app.amateurfunktraining.feature.morse.MorseContainerScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconViewModel
 import com.spacemishka.app.amateurfunktraining.ui.theme.AmateurfunkTrainingTheme
 
@@ -62,6 +63,7 @@ sealed interface Screen {
     data object PhoneticQuiz : Screen
     data object Calculator : Screen
     data object Settings : Screen
+    data object Morse : Screen
 }
 
 class MainActivity : ComponentActivity() {
@@ -225,6 +227,9 @@ fun AmateurfunkApp(
                 },
                 onOpenSettings = {
                     currentScreen = Screen.Settings
+                },
+                onOpenMorse = {
+                    currentScreen = Screen.Morse
                 },
                 onOpenOnboarding = {
                     showOnboardingDialog = true
@@ -421,6 +426,15 @@ fun AmateurfunkApp(
                     )
                     practiceViewModel.startPractice(mode)
                     currentScreen = Screen.Practice(mode)
+                }
+            )
+        }
+
+        is Screen.Morse -> {
+            MorseContainerScreen(
+                onNavigateBackToApp = {
+                    currentScreen = Screen.Home
+                    homeViewModel.loadData()
                 }
             )
         }

@@ -98,6 +98,7 @@ fun HomeScreen(
     onOpenPhoneticQuiz: () -> Unit,
     onOpenCalculator: () -> Unit,
     onOpenSettings: () -> Unit,
+    onOpenMorse: () -> Unit = {},
     onOpenOnboarding: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
     modifier: Modifier = Modifier
@@ -320,6 +321,10 @@ fun HomeScreen(
                             }
 
                             item {
+                                MorseHubCard(onOpenMorse = onOpenMorse)
+                            }
+
+                            item {
                                 ToolsRow(
                                     onOpenPhoneticQuiz = onOpenPhoneticQuiz,
                                     onOpenCalculator = onOpenCalculator
@@ -389,6 +394,11 @@ fun HomeScreen(
                         ReferenceHubCard(onOpenReferenceHub = onOpenReferenceHub)
                     }
 
+                    // CW / Morse-Trainer (Koch-Methode & Spiele)
+                    item {
+                        MorseHubCard(onOpenMorse = onOpenMorse)
+                    }
+
                     // Prüfungswerkzeuge: ITU-Buchstabier-Trainer & Formel-Rechner (MVP 5)
                     item {
                         ToolsRow(
@@ -431,6 +441,90 @@ fun HomeScreen(
                     }
                 }
             }
+        }
+    }
+}
+
+@Composable
+fun MorseHubCard(
+    onOpenMorse: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpenMorse)
+            .semantics {
+                contentDescription = "Morse-Trainer: Koch-Methode, Gehörlesen, Freitext und Minispiele öffnen"
+            },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = Color(0xFF1E293B) // Dark Slate from MorseTrainer
+        ),
+        border = BorderStroke(1.dp, Color(0xFFF59E0B).copy(alpha = 0.6f))
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(48.dp)
+                    .clip(CircleShape)
+                    .background(Color(0xFFF59E0B).copy(alpha = 0.2f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = "CW",
+                    fontWeight = FontWeight.Black,
+                    fontSize = 18.sp,
+                    color = Color(0xFFF59E0B)
+                )
+            }
+
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(3.dp)
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = "Morse-Trainer",
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = Color.White
+                    )
+                    Surface(
+                        shape = RoundedCornerShape(6.dp),
+                        color = Color(0xFFF59E0B).copy(alpha = 0.2f)
+                    ) {
+                        Text(
+                            text = "Koch-Methode",
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                            color = Color(0xFFF59E0B)
+                        )
+                    }
+                }
+
+                Text(
+                    text = "Gehörlesetraining, WPM-Tempo, Freitext, QSO-Simulator & Minispiele.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Color.LightGray,
+                    lineHeight = 16.sp
+                )
+            }
+
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                contentDescription = null,
+                tint = Color(0xFFF59E0B),
+                modifier = Modifier.size(20.dp)
+            )
         }
     }
 }
