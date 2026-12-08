@@ -77,7 +77,9 @@ data class CountryPrefix(
     @SerialName("land") val land: String,
     @SerialName("kontinent") val kontinent: String,
     @SerialName("itu_zone") val ituZone: Int,
-    @SerialName("cq_zone") val cqZone: Int
+    @SerialName("cq_zone") val cqZone: Int,
+    @SerialName("pruefungsrelevant") val pruefungsrelevant: Boolean = false,
+    @SerialName("nachbarland") val nachbarland: Boolean = false
 )
 
 @Serializable

@@ -30,6 +30,7 @@ import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Phone
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Warning
@@ -101,6 +102,7 @@ fun HomeScreen(
     onOpenMorse: () -> Unit = {},
     onOpenOnboarding: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
+    onOpenPrefixQuiz: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
@@ -322,6 +324,10 @@ fun HomeScreen(
                             }
 
                             item {
+                                PrefixTrainerCard(onOpenPrefixQuiz = onOpenPrefixQuiz)
+                            }
+
+                            item {
                                 Spacer(modifier = Modifier.height(16.dp))
                             }
                         }
@@ -397,6 +403,11 @@ fun HomeScreen(
                             onOpenPhoneticQuiz = onOpenPhoneticQuiz,
                             onOpenCalculator = onOpenCalculator
                         )
+                    }
+
+                    // Prüfungsrelevante Länderkenner als Lernelement
+                    item {
+                        PrefixTrainerCard(onOpenPrefixQuiz = onOpenPrefixQuiz)
                     }
 
                     item {
@@ -1371,6 +1382,89 @@ private fun ToolsRow(
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun PrefixTrainerCard(
+    onOpenPrefixQuiz: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpenPrefixQuiz)
+            .semantics {
+                contentDescription = "Länderkenner-Trainer: Prüfungsrelevante Rufzeichenpräfixe üben"
+            },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f)
+        )
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(48.dp)
+                    .clip(CircleShape)
+                    .background(Color(0xFF8B5CF6).copy(alpha = 0.15f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Public,
+                    contentDescription = null,
+                    tint = Color(0xFF7C3AED),
+                    modifier = Modifier.size(24.dp)
+                )
+            }
+
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(3.dp)
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = "Länderkenner-Trainer",
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Surface(
+                        shape = RoundedCornerShape(6.dp),
+                        color = Color(0xFF8B5CF6).copy(alpha = 0.15f)
+                    ) {
+                        Text(
+                            text = "Prüfungsrelevant",
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                            color = Color(0xFF7C3AED)
+                        )
+                    }
+                }
+
+                Text(
+                    text = "Präfixe, Länder & Kontinente (DL, OE, HB9, VK, PY …) interaktiv trainieren.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    lineHeight = 16.sp
+                )
+            }
+
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(20.dp)
+            )
         }
     }
 }

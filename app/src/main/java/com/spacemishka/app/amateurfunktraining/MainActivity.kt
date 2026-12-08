@@ -35,6 +35,8 @@ import com.spacemishka.app.amateurfunktraining.feature.home.HomeViewModel
 import com.spacemishka.app.amateurfunktraining.feature.onboarding.OnboardingDialog
 import com.spacemishka.app.amateurfunktraining.feature.phonetic.PhoneticQuizScreen
 import com.spacemishka.app.amateurfunktraining.feature.phonetic.PhoneticQuizViewModel
+import com.spacemishka.app.amateurfunktraining.feature.prefix.PrefixQuizScreen
+import com.spacemishka.app.amateurfunktraining.feature.prefix.PrefixQuizViewModel
 import com.spacemishka.app.amateurfunktraining.feature.practice.PracticeMode
 import com.spacemishka.app.amateurfunktraining.feature.practice.PracticeScreen
 import com.spacemishka.app.amateurfunktraining.feature.practice.PracticeViewModel
@@ -61,6 +63,7 @@ sealed interface Screen {
     data class TopicDetail(val topicId: String) : Screen
     data class ReferenceHub(val initialTab: ReferenceTab = ReferenceTab.FORMULAS) : Screen
     data object PhoneticQuiz : Screen
+    data object PrefixQuiz : Screen
     data object Calculator : Screen
     data object Settings : Screen
     data object Morse : Screen
@@ -180,6 +183,12 @@ fun AmateurfunkApp(
         PhoneticQuizViewModel()
     }
 
+    val prefixQuizViewModel = viewModel {
+        PrefixQuizViewModel(
+            referenceRepository = referenceRepository
+        )
+    }
+
     val calculatorViewModel = viewModel {
         CalculatorViewModel()
     }
@@ -221,6 +230,10 @@ fun AmateurfunkApp(
                 onOpenPhoneticQuiz = {
                     phoneticQuizViewModel.startQuiz()
                     currentScreen = Screen.PhoneticQuiz
+                },
+                onOpenPrefixQuiz = {
+                    prefixQuizViewModel.startQuiz()
+                    currentScreen = Screen.PrefixQuiz
                 },
                 onOpenCalculator = {
                     currentScreen = Screen.Calculator
@@ -354,6 +367,29 @@ fun AmateurfunkApp(
                 onOpenPhoneticQuiz = {
                     phoneticQuizViewModel.startQuiz()
                     currentScreen = Screen.PhoneticQuiz
+                },
+                onOpenPrefixQuiz = {
+                    prefixQuizViewModel.startQuiz()
+                    currentScreen = Screen.PrefixQuiz
+                }
+            )
+        }
+
+        is Screen.PrefixQuiz -> {
+            BackHandler {
+                currentScreen = Screen.Home
+                homeViewModel.loadData()
+            }
+
+            PrefixQuizScreen(
+                viewModel = prefixQuizViewModel,
+                onNavigateBack = {
+                    currentScreen = Screen.Home
+                    homeViewModel.loadData()
+                },
+                onOpenReferenceTable = {
+                    referenceHubViewModel.setTab(ReferenceTab.PREFIXES)
+                    currentScreen = Screen.ReferenceHub(ReferenceTab.PREFIXES)
                 }
             )
         }

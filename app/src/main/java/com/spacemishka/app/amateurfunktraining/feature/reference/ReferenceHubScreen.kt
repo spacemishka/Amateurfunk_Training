@@ -80,6 +80,7 @@ fun ReferenceHubScreen(
     onNavigateBack: () -> Unit,
     onOpenCalculator: () -> Unit,
     onOpenPhoneticQuiz: () -> Unit,
+    onOpenPrefixQuiz: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsState()
@@ -366,6 +367,43 @@ fun ReferenceHubScreen(
                         }
 
                         ReferenceTab.PREFIXES -> {
+                            item {
+                                Card(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .clickable(onClick = onOpenPrefixQuiz),
+                                    shape = RoundedCornerShape(14.dp),
+                                    colors = CardDefaults.cardColors(
+                                        containerColor = Color(0xFF8B5CF6).copy(alpha = 0.12f)
+                                    )
+                                ) {
+                                    Row(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .padding(14.dp),
+                                        horizontalArrangement = Arrangement.SpaceBetween,
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Column(modifier = Modifier.weight(1f)) {
+                                            Text(
+                                                text = "Länderkenner-Trainer starten",
+                                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                                color = Color(0xFF7C3AED)
+                                            )
+                                            Text(
+                                                text = "Prüfungsrelevante Präfixe (BD302–BD318) im Quiz üben",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        Icon(
+                                            imageVector = Icons.Default.Quiz,
+                                            contentDescription = null,
+                                            tint = Color(0xFF7C3AED)
+                                        )
+                                    }
+                                }
+                            }
                             if (state.prefixes.isEmpty()) {
                                 item { EmptyResultItem("Keine Landeskenner gefunden.") }
                             } else {
