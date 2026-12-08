@@ -91,8 +91,9 @@ build-release-apk:
       ./gradlew assembleRelease --no-daemon \
         -PversionName="$VERSION_NAME" \
         -PversionCode="$VERSION_CODE"
-    # APK signieren (mit Keystore-Secret oder automatisch generiertem CI-Schlüssel)
+    # APKs signieren (standard + full, mit Keystore-Secret oder CI-Schlüssel)
     - |
+      mkdir -p app/build/outputs/apk/release
       if [ -n "$KEYSTORE_BASE64" ]; then
         echo "$KEYSTORE_BASE64" | base64 --decode > release.keystore
         KS_PASS="${KEYSTORE_PASSWORD}"
@@ -114,20 +115,27 @@ build-release-apk:
         KEY_PASS="android"
       fi
       BUILD_TOOLS_VERSION=$(ls "${ANDROID_HOME}/build-tools/" | tail -1)
-      TARGET_APK="app/build/outputs/apk/release/AmateurfunkTraining-${VERSION_NAME}.apk"
-      "${ANDROID_HOME}/build-tools/${BUILD_TOOLS_VERSION}/apksigner" sign \
-        --ks release.keystore \
-        --ks-pass "pass:${KS_PASS}" \
-        --ks-key-alias "${KS_ALIAS}" \
-        --key-pass "pass:${KEY_PASS}" \
-        --v1-signing-enabled true \
-        --v2-signing-enabled true \
-        --v3-signing-enabled true \
-        --out "$TARGET_APK" \
-        app/build/outputs/apk/release/app-release-unsigned.apk
+      for FLAVOR in standard full; do
+        SRC_APK=$(find "app/build/outputs/apk/${FLAVOR}/release" -maxdepth 1 -name "*.apk" | head -n 1)
+        if [ -z "$SRC_APK" ]; then
+          echo "Fehler: Keine APK-Datei für Flavour ${FLAVOR} gefunden!"
+          exit 1
+        fi
+        TARGET_APK="app/build/outputs/apk/release/AmateurfunkTraining-${VERSION_NAME}-${FLAVOR}.apk"
+        "${ANDROID_HOME}/build-tools/${BUILD_TOOLS_VERSION}/apksigner" sign \
+          --ks release.keystore \
+          --ks-pass "pass:${KS_PASS}" \
+          --ks-key-alias "${KS_ALIAS}" \
+          --key-pass "pass:${KEY_PASS}" \
+          --v1-signing-enabled true \
+          --v2-signing-enabled true \
+          --v3-signing-enabled true \
+          --out "$TARGET_APK" \
+          "$SRC_APK"
+        echo "APK signiert und verifiziert: $TARGET_APK"
+        "${ANDROID_HOME}/build-tools/${BUILD_TOOLS_VERSION}/apksigner" verify --verbose "$TARGET_APK"
+      done
       rm -f release.keystore
-      echo "APK signiert und verifiziert: $TARGET_APK"
-      "${ANDROID_HOME}/build-tools/${BUILD_TOOLS_VERSION}/apksigner" verify --verbose "$TARGET_APK"
   artifacts:
     paths:
       - app/build/outputs/apk/release/*.apk
@@ -162,5 +170,7 @@ create-gitlab-release:
       > **Hinweis**: Die APK muss eventuell manuell signiert werden, wenn kein Keystore konfiguriert ist.
     assets:
       links:
-        - name: "AmateurfunkTraining-${VERSION_NAME}.apk"
-          url: "${CI_PROJECT_URL}/-/jobs/artifacts/${CI_COMMIT_TAG}/raw/app/build/outputs/apk/release/AmateurfunkTraining-${VERSION_NAME}.apk?job=build-release-apk"
+        - name: "AmateurfunkTraining-${VERSION_NAME}-standard.apk"
+          url: "${CI_PROJECT_URL}/-/jobs/artifacts/${CI_COMMIT_TAG}/raw/app/build/outputs/apk/release/AmateurfunkTraining-${VERSION_NAME}-standard.apk?job=build-release-apk"
+        - name: "AmateurfunkTraining-${VERSION_NAME}-full.apk"
+          url: "${CI_PROJECT_URL}/-/jobs/artifacts/${CI_COMMIT_TAG}/raw/app/build/outputs/apk/release/AmateurfunkTraining-${VERSION_NAME}-full.apk?job=build-release-apk"
