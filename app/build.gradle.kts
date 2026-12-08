@@ -15,12 +15,28 @@ android {
         applicationId = "com.spacemishka.app.amateurfunktraining"
         minSdk = 31
         targetSdk = 37
+        manifestPlaceholders["app_name_flavor"] = "Amateurfunk Training"
         // versionCode und versionName werden im CI durch `-PversionCode` / `-PversionName` überschrieben.
         // Lokal wird ein sicherer Standardwert verwendet.
         versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 20
         versionName = (project.findProperty("versionName") as String?) ?: "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    flavorDimensions += "edition"
+    productFlavors {
+        create("standard") {
+            dimension = "edition"
+            buildConfigField("boolean", "FEATURE_MORSE", "false")
+        }
+        create("full") {
+            dimension = "edition"
+            applicationIdSuffix = ".full"
+            manifestPlaceholders["app_name_flavor"] = "Amateurfunk (CW)"
+            buildConfigField("boolean", "FEATURE_MORSE", "true")
+            versionNameSuffix = "-full"
+        }
     }
 
     buildTypes {
@@ -36,6 +52,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 

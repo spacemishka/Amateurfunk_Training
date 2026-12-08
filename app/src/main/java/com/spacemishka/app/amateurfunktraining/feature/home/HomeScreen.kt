@@ -125,7 +125,8 @@ fun HomeScreen(
                         )
                         Text(
                             text = "Amateurfunk Training",
-                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold)
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                            maxLines = 1
                         )
                     }
                 },
@@ -156,7 +157,7 @@ fun HomeScreen(
                     IconButton(
                         onClick = onOpenSearch,
                         modifier = Modifier
-                            .size(48.dp)
+                            .size(44.dp)
                             .semantics { contentDescription = "Fragen suchen" }
                     ) {
                         Icon(
@@ -167,22 +168,9 @@ fun HomeScreen(
                     }
 
                     IconButton(
-                        onClick = onOpenOnboarding,
-                        modifier = Modifier
-                            .size(48.dp)
-                            .semantics { contentDescription = "Einführung & Hilfe anzeigen" }
-                    ) {
-                        Icon(
-                            imageVector = Icons.Default.Info,
-                            contentDescription = null,
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-
-                    IconButton(
                         onClick = onOpenSettings,
                         modifier = Modifier
-                            .size(48.dp)
+                            .size(44.dp)
                             .semantics { contentDescription = "Einstellungen öffnen" }
                     ) {
                         Icon(
@@ -320,8 +308,10 @@ fun HomeScreen(
                                 ReferenceHubCard(onOpenReferenceHub = onOpenReferenceHub)
                             }
 
-                            item {
-                                MorseHubCard(onOpenMorse = onOpenMorse)
+                            if (com.spacemishka.app.amateurfunktraining.BuildConfig.FEATURE_MORSE) {
+                                item {
+                                    MorseHubCard(onOpenMorse = onOpenMorse)
+                                }
                             }
 
                             item {
@@ -394,9 +384,11 @@ fun HomeScreen(
                         ReferenceHubCard(onOpenReferenceHub = onOpenReferenceHub)
                     }
 
-                    // CW / Morse-Trainer (Koch-Methode & Spiele)
-                    item {
-                        MorseHubCard(onOpenMorse = onOpenMorse)
+                    // CW / Morse-Trainer (Koch-Methode & Spiele) - nur wenn FEATURE_MORSE aktiv
+                    if (com.spacemishka.app.amateurfunktraining.BuildConfig.FEATURE_MORSE) {
+                        item {
+                            MorseHubCard(onOpenMorse = onOpenMorse)
+                        }
                     }
 
                     // Prüfungswerkzeuge: ITU-Buchstabier-Trainer & Formel-Rechner (MVP 5)
@@ -1210,26 +1202,21 @@ private fun ReferenceHubCard(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(3.dp)
             ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                Text(
+                    text = "Formelsammlung & Tabellen",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+                Surface(
+                    shape = RoundedCornerShape(6.dp),
+                    color = Color(0xFF10B981).copy(alpha = 0.15f)
                 ) {
                     Text(
-                        text = "Formelsammlung & Tabellen",
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                        color = MaterialTheme.colorScheme.onSurface
+                        text = "Klasse E",
+                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                        color = Color(0xFF059669)
                     )
-                    Surface(
-                        shape = RoundedCornerShape(6.dp),
-                        color = Color(0xFF10B981).copy(alpha = 0.15f)
-                    ) {
-                        Text(
-                            text = "Klasse E",
-                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
-                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                            color = Color(0xFF059669)
-                        )
-                    }
                 }
 
                 Text(
