@@ -1,4 +1,4 @@
-﻿# Amateurfunk Training – Klasse E
+# Amateurfunk Training – Klasse E
 
 > **Die kostenlose, werbefreie Lern-App für die deutsche Amateurfunk-Prüfung Klasse E.**  
 > Entwickelt mit Kotlin & Jetpack Compose. Vollständig Open Source.
@@ -9,15 +9,25 @@
 
 | Feature | Beschreibung |
 |---|---|
-| 📚 **Fragenkatalog** | Alle offiziellen BNetzA-Prüfungsfragen für Klasse E |
-| 🃏 **Leitner-System** | Intelligentes Karteikarten-Lernen mit 5 Boxen (Spaced Repetition) |
-| 🎯 **Prüfungssimulation** | Realistische Prüfung mit Timer, Auswertung und Bestanden/Nicht-Bestanden |
-| 📖 **Themenlexikon** | Alle Themengebiete als strukturierte Kurzartikel zum Nachlesen |
-| 📐 **Formelsammlung** | Wichtige Formeln und Einheitenrechner für Technik-Fragen |
-| 🔤 **Phonetisches Alphabet** | Interaktive Übersicht des ICAO-Alphabets |
-| 📊 **Lernstatistik** | Fortschrittsübersicht, Lernstreak und Fehleranalyse |
+| 📚 **Fragenkatalog** | Alle 839 offiziellen BNetzA-Prüfungsfragen für Klasse E inkl. Schaltbildern & Diagrammen |
+| 🔍 **Fragensuche** | Schnelle Suche nach Frage-ID (z. B. `EI502`) oder Stichworten mit direktem Übungsstart |
+| 🃏 **Leitner-System** | Intelligentes Karteikarten-Lernen mit 5 Boxen (Spaced Repetition), Lesezeichen & Problemfragen |
+| 🎯 **Prüfungssimulation** | Realistische BNetzA-Prüfung mit Timer, Prüfungsreife-Indikator, Auswertung & Fehlertraining |
+| 📖 **Themenlexikon** | Alle Themengebiete als strukturierte Kurzartikel mit direkter Verknüpfung zu passenden Fragen |
+| 📐 **Formelsammlung & Tabellen** | Nachschlagewerk für Formeln, Q-Schlüssel, Landeskenner, Klasse-E-Bandplan & Vorschriften |
+| 🧮 **Formel-Rechner** | Interaktiver Rechner mit Prüfungs-Presets (Ohmsches Gesetz, dB, Wellenlänge $\lambda$, Dipol) |
+| 🔤 **ITU-Buchstabier-Trainer** | Interaktives Quiz zum ICAO/ITU-Alphabet (Einzelbuchstaben & Rufzeichen buchstabieren) |
+| 🌍 **Länderkenner-Trainer** | Interaktives Quiz für prüfungsrelevante ITU-Präfixe (`BD302–BD318`) in 3 Modi (*Präfix ➔ Land*, *Land ➔ Präfix*, *Kontinent-Check*) |
+| 📡 **Morse-Trainer (CW)** | *(Nur Flavour `full`)* Koch-Methode, Gehörlesetraining, WPM-Tempo, Freitext, QSO-Simulator & Minispiele |
+| 📊 **Lernstatistik** | Fortschrittsübersicht pro Fachgebiet, Lernstreak und Prüfungshistorie |
 | 💾 **Backup & Restore** | Export/Import des kompletten Lernstands als JSON (SAF, kein Cloud-Zwang) |
-| ♿ **Barrierefreiheit** | Große Touch-Targets, dynamische Schriftgrößen, Kontrast-optimiertes UI |
+| ♿ **Barrierefreiheit & Tablet** | Große Touch-Targets, dynamische Schriftgrößen, Kontrast-optimiertes UI & adaptives Zweispalten-Layout |
+
+### Product Flavors (Editionen)
+
+Die App wird in zwei Editionen gebaut:
+- **`standard`** (`com.spacemishka.app.amateurfunktraining`): Kompakte Prüfungsvorbereitung für Klasse E.
+- **`full`** (`com.spacemishka.app.amateurfunktraining.full`): Enthält zusätzlich den vollständigen CW-/Morse-Trainer (`FEATURE_MORSE = true`).
 
 ---
 
@@ -31,7 +41,7 @@
 
 - **Sprache:** Kotlin
 - **UI:** Jetpack Compose + Material 3
-- **Persistenz:** SQLite (via `AmateurfunkDbHelper`)
+- **Persistenz:** SQLite (via `AmateurfunkDbHelper`) sowie Room (für den Morse-Trainer im `full`-Flavour)
 - **Serialisierung:** `kotlinx.serialization`
 - **Architektur:** MVVM mit Repository-Pattern
 - **Minimum Android:** API 31 (Android 12)
@@ -52,18 +62,20 @@
 ```bash
 git clone https://github.com/spacemishka/amateurfunk-training.git
 cd amateurfunk-training
-./gradlew assembleDebug
+./gradlew assembleStandardDebug assembleFullDebug
 ```
 
-Die APK liegt nach dem Build unter:
+Die APKs liegen nach dem Build unter:
 ```
-app/build/outputs/apk/debug/app-debug.apk
+app/build/outputs/apk/standard/debug/app-standard-debug.apk
+app/build/outputs/apk/full/debug/app-full-debug.apk
 ```
 
 ### Auf Gerät/Emulator installieren
 
 ```bash
-./gradlew installDebug
+# Beide Flavors installieren
+./gradlew installStandardDebug installFullDebug
 ```
 
 ---
@@ -92,10 +104,10 @@ git push origin v1.6.0
 ```
 
 Die Pipeline führt automatisch durch:
-1. Unit-Tests
-2. `assembleRelease` mit versioniertem APK-Namen
-3. Optionale APK-Signierung (wenn Keystore-Secrets gesetzt)
-4. Release-Asset-Upload
+1. Unit-Tests (`./gradlew test`)
+2. `assembleRelease` für beide Flavors (`standard` & `full`) mit versioniertem APK-Namen
+3. Optionale APK-Signierung (mit Keystore-Secrets oder automatischem CI-Schlüssel)
+4. Release-Asset-Upload (`AmateurfunkTraining-<version>-standard.apk` & `AmateurfunkTraining-<version>-full.apk`)
 
 Details: [`.github/workflows/release.yml`](.github/workflows/release.yml) &
 [`.gitlab-ci.yml`](.gitlab-ci.yml)
@@ -131,16 +143,22 @@ app/src/main/java/…/amateurfunktraining/
 │   ├── calculator/    # Formelrechner-Logik
 │   ├── data/          # Repositories (SQLite, Assets, InMemory)
 │   ├── exam/          # Prüfungssimulations-Engine
+│   ├── leitner/       # Leitner-Berechnung & Lernstreak
 │   └── model/         # Domänenmodelle & DTOs
-└── feature/
-    ├── home/          # Startseite & Lernfortschritt
-    ├── practice/      # Leitner-Karteikarten-Training
-    ├── exam/          # Prüfungssimulation
-    ├── topic/         # Themenlexikon
-    ├── reference/     # Formelsammlung
-    ├── calculator/    # Einheitenrechner
-    ├── phonetic/      # Phonetisches Alphabet
-    └── settings/      # Einstellungen & Backup
+├── feature/
+│   ├── home/          # Startseite & Lernfortschritt
+│   ├── practice/      # Leitner-Karteikarten- & Fehlertraining
+│   ├── exam/          # Prüfungssimulation
+│   ├── search/        # Fragen- & ID-Suche
+│   ├── topic/         # Themenlexikon
+│   ├── reference/     # Formelsammlung, Q-Codes, Landeskenner, Bandplan & Vorschriften
+│   ├── calculator/    # Formel- & Einheitenrechner
+│   ├── phonetic/      # ITU-Buchstabier-Trainer
+│   ├── prefix/        # Länderkenner-Trainer
+│   ├── morse/         # CW-/Morse-Trainer (Flavour `full`)
+│   ├── onboarding/    # Einführungsdialog
+│   └── settings/      # Einstellungen & Backup
+└── ui/                # Theme & adaptives Tablet-/Smartphone-Layout
 ```
 
 ---
