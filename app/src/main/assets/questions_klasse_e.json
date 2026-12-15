@@ -12583,5 +12583,2930 @@
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK211). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wenn eine Blitzschutz-Fachkraft die Verbindung des Standrohres der Amateurfunkantenne mit dem Blitzschutzsystem im Blitzschutzkonzept vorsieht.“.",
     "bild_svg": null
+  },
+  {
+    "id": "NA101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Ein 20 m langer Draht wird bei 2/3 seiner Länge zertrennt. Wie lang sind die resultierenden Stücke in etwa?",
+    "antworten": [
+      "11,11 m und 8,89 m",
+      "12,22 m und 7,78 m",
+      "14,44 m und 5,56 m",
+      "13,33 m und 6,67 m"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA101). Die als fachlich korrekt festgelegte Musterlösung lautet: „13,33 m und 6,67 m“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Aus 250 m Draht sollen Antennen hergestellt werden. Pro Antenne werden 18,5 m benötigt. Wie viele Antennen können maximal aus dem vorhandenen Draht hergestellt werden?",
+    "antworten": [
+      "15",
+      "12",
+      "13",
+      "14"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA102). Die als fachlich korrekt festgelegte Musterlösung lautet: „13“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Laut Datenblatt wiegen 100 m eines bestimmten Drahtes 210 g. Ein vorliegendes Drahtstück desselben Materials wiegt 55 g. Wie lang ist das Drahtstück in etwa?",
+    "antworten": [
+      "382 m",
+      "38,2 m",
+      "115 m",
+      "26,2 m"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA103). Die als fachlich korrekt festgelegte Musterlösung lautet: „26,2 m“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für die elektrische Spannung verwendet?",
+    "antworten": [
+      "Ampere (A)",
+      "Ohm (Ω)",
+      "Volt (V)",
+      "Amperestunden (Ah)"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Volt (V)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für die elektrische Stromstärke verwendet?",
+    "antworten": [
+      "Volt (V)",
+      "Ohm (Ω)",
+      "Amperestunden (Ah)",
+      "Ampere (A)"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ampere (A)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA203",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für den elektrische Widerstand verwendet?",
+    "antworten": [
+      "Volt (V)",
+      "Watt (W)",
+      "Ampere (A)",
+      "Ohm (Ω)"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA203). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ohm (Ω)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA204",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für die elektrische Leistung verwendet?",
+    "antworten": [
+      "Joule (J)",
+      "Kilowattstunden (kWh)",
+      "Watt (W)",
+      "Amperestunden (Ah)"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA204). Die als fachlich korrekt festgelegte Musterlösung lautet: „Watt (W)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA205",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für die Wellenlänge verwendet?",
+    "antworten": [
+      "Meter pro Sekunde (m/s)",
+      "Sekunde pro Meter (s/m)",
+      "Meter (m)",
+      "Hertz (Hz)"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA205). Die als fachlich korrekt festgelegte Musterlösung lautet: „Meter (m)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA206",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Einheit wird üblicherweise für die Frequenz einer elektrischen Schwingung verwendet?",
+    "antworten": [
+      "Hertz (Hz)",
+      "Meter pro Sekunde (m/s)",
+      "Meter (m)",
+      "Sekunde pro Meter (s/m)"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hertz (Hz)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA207",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Wenn s für Sekunde steht, gilt für die Einheit der Frequenz ...",
+    "antworten": [
+      "Hz = s2",
+      "Hz = 1",
+      "Hz = 1",
+      "Hz = s"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hz = 1“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA208",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "4,2 V entspricht ...",
+    "antworten": [
+      "4200 kV",
+      "4,200 µV",
+      "4200 MV",
+      "4200 mV"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA208). Die als fachlich korrekt festgelegte Musterlösung lautet: „4200 mV“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA209",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "42 mA entspricht ...",
+    "antworten": [
+      "0,42 A.",
+      "4,2 A.",
+      "0,0042 A.",
+      "0,042 A."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA209). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,042 A.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA210",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "1 W entspricht ...",
+    "antworten": [
+      "1000 pW",
+      "1000 µW",
+      "1000 mW",
+      "1000 nW"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA210). Die als fachlich korrekt festgelegte Musterlösung lautet: „1000 mW“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA211",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "0,010 W entspricht ...",
+    "antworten": [
+      "100 nW",
+      "100 pW",
+      "10 µW",
+      "10 mW"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA211). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 mW“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA212",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "144 000 000 Hz entspricht ...",
+    "antworten": [
+      "144 MHz",
+      "144 kHz",
+      "1,44 kHz",
+      "1,44 GHz"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA212). Die als fachlich korrekt festgelegte Musterlösung lautet: „144 MHz“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NA213",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ea1",
+    "frage_text": "Welche Aussage ist für eine Schwingung von 145 000 000 Perioden pro Sekunde richtig?",
+    "antworten": [
+      "Ihre Ausbreitungsgeschwindigkeit beträgt",
+      "Ihre Frequenz beträgt 145 MHz.",
+      "Ihre Amplitude beträgt 145 pps.",
+      "Ihre Periodendauer beträgt 145 µs."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA213). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ihre Frequenz beträgt 145 MHz.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "145 km/s. Welches der genannten Metalle hat bei Raumtemperatur die höchste elektrische Leitfähigkeit?",
+    "antworten": [
+      "Aluminium",
+      "Zink",
+      "Wolfram",
+      "Kupfer"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Kupfer“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welches der genannten Metalle hat bei Raumtemperatur die höchste elektrische Leitfähigkeit?",
+    "antworten": [
+      "Kupfer",
+      "Zinn",
+      "Silber",
+      "Gold"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Silber“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welches der genannten Metalle hat bei Raumtemperatur die schlechteste elektrische Leitfähigkeit?",
+    "antworten": [
+      "Aluminium",
+      "Gold",
+      "Kupfer",
+      "Zinn"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zinn“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Die Materialien welcher Gruppe sind bei Raumtemperatur alle Nichtleiter (Isolatoren)?",
+    "antworten": [
+      "Porzellan, Polyethylen (PE), Polystyrol (PS)",
+      "Polytetrafluorethylen (PTFE), Polyvinylchlorid (PVC), Wolfram",
+      "Polystyrol (PS), Messing, Kork",
+      "Porzellan, Polyethylen (PE), Bronze"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Porzellan, Polyethylen (PE), Polystyrol (PS)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Batterie",
+      "Widerstand",
+      "Kondensator",
+      "Diode"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Batterie“.",
+    "bild_svg": "question_images/NB201.png"
+  },
+  {
+    "id": "NB202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Was wird durch dieses Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Masse",
+      "Batterie",
+      "Schalter",
+      "Antenne"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Masse“.",
+    "bild_svg": "question_images/NB202.png"
+  },
+  {
+    "id": "NB203",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Wie lauten die Bezeichnungen für die Anschlüsse 1 und 2 im Schaltsymbol?",
+    "antworten": [
+      "1 = Minus-Pol; 2 = Plus-Pol",
+      "1 = Süd-Pol; 2 = Nord-Pol",
+      "1 = Nord-Pol; 2 = Süd-Pol",
+      "1 = Plus-Pol; 2 = Minus-Pol"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB203). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 = Plus-Pol; 2 = Minus-Pol“.",
+    "bild_svg": "question_images/NB203.png"
+  },
+  {
+    "id": "NB204",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Folgende Schaltung besteht aus Spannungsquellen von je 1,5 V. Welche Spannung misst man zwischen den Kontakten, die mit „+“ und „-“ gekennzeichnet sind? −",
+    "antworten": [
+      "0,25 V",
+      "6 V",
+      "9 V",
+      "1,5 V"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB204). Die als fachlich korrekt festgelegte Musterlösung lautet: „9 V“.",
+    "bild_svg": "question_images/NB204.png"
+  },
+  {
+    "id": "NB205",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welchen Betrag zeigt das Spannungsmessgerät in folgender Schaltung? ?",
+    "antworten": [
+      "2,25 V",
+      "3 V",
+      "0 V",
+      "1,5 V"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB205). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 V“.",
+    "bild_svg": "question_images/NB205.png"
+  },
+  {
+    "id": "NB206",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welche Spannung zeigt das Spannungsmessgerät in folgender Schaltung? ?",
+    "antworten": [
+      "3 V",
+      "1,5 V",
+      "0 V",
+      "−3 V"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB206). Die als fachlich korrekt festgelegte Musterlösung lautet: „0 V“.",
+    "bild_svg": "question_images/NB206.png"
+  },
+  {
+    "id": "NB207",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Kann in folgender Schaltung von zwei gleichen Spannungsquellen Strom fließen? Welche Begründung ist richtig?",
+    "antworten": [
+      "Ja, weil die Spannungsquellen nie exakt identisch sind.",
+      "Ja, weil der Pluspol mit dem Minuspol verbun-",
+      "Nein, weil dies nur bei verschiedenen Spannungsquellen möglich ist.",
+      "Nein, weil kein geschlossener Stromkreis vorhanden ist."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, weil kein geschlossener Stromkreis vorhanden ist.“.",
+    "bild_svg": "question_images/NB207.png"
+  },
+  {
+    "id": "NB301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb3",
+    "frage_text": "Die Ausbreitungsgeschwindigkeit elektromagnetischer Wellen beträgt im Freiraum etwa ...",
+    "antworten": [
+      "3 000 000 km/s.",
+      "3000 km/s.",
+      "300 000 km/s.",
+      "30 000 km/s."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB301). Die als fachlich korrekt festgelegte Musterlösung lautet: „300 000 km/s.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb3",
+    "frage_text": "Welcher Frequenz 𝑓 entspricht in etwa eine Wellenlänge von 2,08 m im Freiraum?",
+    "antworten": [
+      "437 MHz",
+      "149 MHz",
+      "144 MHz",
+      "433 MHz"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB302). Die als fachlich korrekt festgelegte Musterlösung lautet: „144 MHz“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb3",
+    "frage_text": "Welcher Wellenlänge 𝜆 entspricht in etwa eine Frequenz von 433,500 MHz im Freiraum?",
+    "antworten": [
+      "0,69 m",
+      "58,0 cm",
+      "2,06 m",
+      "198 cm"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB303). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,69 m“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB304",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb3",
+    "frage_text": "Welche Polarisationen unterscheidet man üblicherweise bei der Funkwellenausbreitung im Amateurfunk und wieso sollte man diese beachten?",
+    "antworten": [
+      "Man unterscheidet kohärente, inkohärente und korrelierte Polarisation. Die Polarisation der Funkwellen sollte regelmäßig geändert werden, um die Störfestigkeit zu erhöhen.",
+      "Man unterscheidet horizontale, vertikale sowie links- und rechtszirkulare Polarisation. Die Polarisation von Sende- und Empfangsantenne sollten angeglichen sein, um eine verlustarme Übertragung zu gewährleisten.",
+      "Man unterscheidet parallele, koaxiale und drahtlose Polarisation. Die Polarisation der Antennenkabel muss auf die Antennen abgestimmt sein, um Verluste zu minimieren.",
+      "Man unterscheidet transversale, longitudinale und orthogonale Polarisation. Die Polarisation des Funkgeräts muss an das Stromnetz angepasst sein, um Kurzschlüsse zu vermeiden."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Man unterscheidet horizontale, vertikale sowie links- und rechtszirkulare Polarisation. Die Polarisation von Sende- und Empfangsantenne sollten angeglichen sein, um eine verlustarme Übertragung zu gewährleisten.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb4",
+    "frage_text": "Welches Bild zeigt eine sinusförmige Wechselspannung? 𝑈 𝑈 𝑡 𝑡 𝑈 𝑈 𝑡 𝑡",
+    "antworten": [
+      "Option A",
+      "Option D",
+      "Option C",
+      "Option B"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "bild_svg": "question_images/NB401.png"
+  },
+  {
+    "id": "NB402",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb4",
+    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 1 markiert? Feldstärke",
+    "antworten": [
+      "Amplitude",
+      "Frequenz",
+      "Periode",
+      "Wellenlänge"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amplitude“.",
+    "bild_svg": "question_images/NB402.png"
+  },
+  {
+    "id": "NB403",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb4",
+    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 2 markiert? Feldstärke",
+    "antworten": [
+      "Amplitude",
+      "Strom",
+      "Wellenlänge",
+      "Spannung"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB403). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wellenlänge“.",
+    "bild_svg": "question_images/NB403.png"
+  },
+  {
+    "id": "NB404",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb4",
+    "frage_text": "Was ist im Oszillogramm mit 1 markiert? 𝑈 𝑡",
+    "antworten": [
+      "Frequenz",
+      "Periode",
+      "Amplitude",
+      "Wellenlänge"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB404). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amplitude“.",
+    "bild_svg": "question_images/NB404.png"
+  },
+  {
+    "id": "NB405",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb4",
+    "frage_text": "Was ist im Oszillogramm mit 2 markiert? 𝑈 𝑡",
+    "antworten": [
+      "Amplitude",
+      "Strom",
+      "Spannung",
+      "Periode"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB405). Die als fachlich korrekt festgelegte Musterlösung lautet: „Periode“.",
+    "bild_svg": "question_images/NB405.png"
+  },
+  {
+    "id": "NB501",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
+    "antworten": [
+      "𝑅= 𝑈⋅𝐼",
+      "𝑈= 𝑅⋅𝐼",
+      "𝑅= 𝐼 𝑈",
+      "𝐼= 𝑅⋅𝑈"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB501). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑈= 𝑅⋅𝐼“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB502",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
+    "antworten": [
+      "𝐼= 𝑈 𝑅",
+      "𝑅= 𝐼 𝑈",
+      "𝑅= 𝑈⋅𝐼",
+      "𝐼= 𝑅⋅𝑈"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB502). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝐼= 𝑈 𝑅“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB503",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
+    "antworten": [
+      "𝑅= 𝑈⋅𝐼",
+      "𝑅= 𝑈 𝐼",
+      "𝐼= 𝑅⋅𝑈",
+      "𝑅= 𝐼 𝑈"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB503). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑅= 𝑈 𝐼“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB504",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welche Spannung lässt einen Strom von 90 mA durch den Widerstand fließen?",
+    "antworten": [
+      "1,111 V",
+      "1,111 kV",
+      "9,000 kV",
+      "9,000 V"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB504). Die als fachlich korrekt festgelegte Musterlösung lautet: „9,000 V“.",
+    "bild_svg": "question_images/NB504.png"
+  },
+  {
+    "id": "NB505",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welcher Widerstandswert liegt vor?",
+    "antworten": [
+      "0,200 Ω",
+      "3,600 Ω",
+      "40,000 Ω",
+      "0,025 Ω"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB505). Die als fachlich korrekt festgelegte Musterlösung lautet: „40,000 Ω“.",
+    "bild_svg": "question_images/NB505.png"
+  },
+  {
+    "id": "NB601",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Welche Leistung nimmt ein Transceiver bei 13,8 V Gleichspannung auf, wenn das Strommessgerät im Netzteil 1,5",
+    "antworten": [
+      "2,07 W",
+      "1,53 W",
+      "anzeigt? A 20,7 W",
+      "9,2 W"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB601). Die als fachlich korrekt festgelegte Musterlösung lautet: „anzeigt? A 20,7 W“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB602",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "An einem Vorwiderstand fällt bei einem Strom von 50 mA eine Spannung von 50 V ab. Wieviel Leistung wird an diesem in Wärme umgesetzt?",
+    "antworten": [
+      "250 mW",
+      "1 kW",
+      "1 W",
+      "2,5 W"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB602). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,5 W“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB603",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "An einem Vorwiderstand fällt bei einem Strom von 20 mA eine Spannung von 3,2 V ab. Wieviel Leistung wird an diesem in Wärme umgesetzt?",
+    "antworten": [
+      "20 mW",
+      "64,0 mW",
+      "6,25 mW",
+      "0,16 mW"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB603). Die als fachlich korrekt festgelegte Musterlösung lautet: „64,0 mW“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB604",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Ein Mobil-Transceiver (Sendeempfänger) wird aus dem Bordnetz eines Kraftfahrzeuges mit 12 V Nennspannung betrieben und hat bei Sendebetrieb eine Leistungsaufnahme von 100 W. Wie groß ist dann die Stromaufnahme?",
+    "antworten": [
+      "16,6 A",
+      "8,33 A",
+      "0,12 A",
+      "1200 A"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB604). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,33 A“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB605",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Ein Leuchtmittel hat einen Nennwert von 12 V und 3 W. Wie viel Strom fließt beim Anschluss an 12 V?",
+    "antworten": [
+      "4 A",
+      "250 mA",
+      "2,5 A",
+      "400 mA"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB605). Die als fachlich korrekt festgelegte Musterlösung lautet: „250 mA“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB606",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eb5",
+    "frage_text": "Ein gleichspannungsbetriebenes Leuchtmittel ist mit der Angabe 12 V / 48 W bedruckt. Bei einer 12 V-Versorgung beträgt die Stromentnahme ...",
+    "antworten": [
+      "36 A.",
+      "250 mA.",
+      "750 mA.",
+      "4 A."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB606). Die als fachlich korrekt festgelegte Musterlösung lautet: „4 A.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NB701",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed1",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Masse",
+      "Antenne",
+      "Schalter",
+      "Erde"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB701). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schalter“.",
+    "bild_svg": "question_images/NB701.png"
+  },
+  {
+    "id": "NB702",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed1",
+    "frage_text": "Welches Bild zeigt die technische Stromrichtung korrekt an? 𝐼 𝐼 𝐼 𝐼",
+    "antworten": [
+      "Option D",
+      "Option A",
+      "Option B",
+      "Option C"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB702). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "bild_svg": "question_images/NB702.png"
+  },
+  {
+    "id": "NB703",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed1",
+    "frage_text": "Bei welchem der abgebildeten Stromkreise leuchtet die LED?",
+    "antworten": [
+      "Stromkreis B",
+      "Stromkreis C",
+      "Stromkreis D",
+      "Stromkreis A"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB703). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stromkreis A“.",
+    "bild_svg": "question_images/NB703.png"
+  },
+  {
+    "id": "NC101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Kondensator",
+      "Diode",
+      "Spule",
+      "Widerstand"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Widerstand“.",
+    "bild_svg": "question_images/NC101.png"
+  },
+  {
+    "id": "NC102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welchem Multiplikator entspricht ein grüner Farbring auf einem Widerstand mit 4 Farbringen?",
+    "antworten": [
+      "10 000",
+      "10 000 000",
+      "1 000 000",
+      "100 000"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC102). Die als fachlich korrekt festgelegte Musterlösung lautet: „100 000“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welche drei Farbringe hat ein 1,2 kΩ Widerstand am Anfang, wenn vier Farbringe verwendet werden?",
+    "antworten": [
+      "Braun, rot, rot",
+      "Rot, braun, rot",
+      "Braun, rot, orange",
+      "Rot, orange, braun"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Braun, rot, rot“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Die Farbringe rot, violett und rot auf einem Widerstand mit 4 Farbringen bedeuten einen Widerstandswert von ...",
+    "antworten": [
+      "2,7 kΩ.",
+      "270 kΩ.",
+      "2,7 MΩ.",
+      "27 kΩ."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC104). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,7 kΩ.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC105",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Die Farbringe gelb, violett und rot auf einem Widerstand mit 4 Farbringen bedeuten einen Widerstandswert von ...",
+    "antworten": [
+      "4,7 MΩ.",
+      "4,7 kΩ.",
+      "470 kΩ.",
+      "47 kΩ."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC105). Die als fachlich korrekt festgelegte Musterlösung lautet: „4,7 kΩ.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC106",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Die Farbringe rot, violett und orange auf einem Widerstand mit 4 Farbringen bedeuten einen Widerstandswert von ...",
+    "antworten": [
+      "27 kΩ.",
+      "2,7 MΩ.",
+      "2,7 kΩ.",
+      "270 kΩ."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC106). Die als fachlich korrekt festgelegte Musterlösung lautet: „27 kΩ.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC107",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Die Farbringe gelb, violett und orange auf einem Widerstand mit 4 Farbringen bedeuten einen Widerstandswert von ...",
+    "antworten": [
+      "47 kΩ.",
+      "4,7 kΩ.",
+      "470 kΩ.",
+      "4,7 MΩ."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC107). Die als fachlich korrekt festgelegte Musterlösung lautet: „47 kΩ.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC108",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welche Toleranz weist ein Widerstand mit 4 Farbcodes auf, wenn der vierte Farbring ein silberner Farbring ist?",
+    "antworten": [
+      "±5 %",
+      "±0,1 %",
+      "±1 %",
+      "±10 %"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC108). Die als fachlich korrekt festgelegte Musterlösung lautet: „±10 %“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC109",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welche Toleranz weist ein Widerstand mit 4 Farbcodes auf, wenn der vierte Farbring ein goldener Farbring ist?",
+    "antworten": [
+      "±0,1 %",
+      "±1 %",
+      "±0,5 %",
+      "±5 %"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC109). Die als fachlich korrekt festgelegte Musterlösung lautet: „±5 %“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC110",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec1",
+    "frage_text": "Welche Toleranz weist ein Widerstand mit 4 Farbcodes auf, wenn der vierte Farbring braun ist?",
+    "antworten": [
+      "±10 %",
+      "±1 %",
+      "±5 %",
+      "±0,1 %"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC110). Die als fachlich korrekt festgelegte Musterlösung lautet: „±1 %“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec2",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Spule",
+      "Transistor",
+      "Batterie",
+      "Kondensator"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Kondensator“.",
+    "bild_svg": "question_images/NC201.png"
+  },
+  {
+    "id": "NC301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec3",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Batterie",
+      "Diode",
+      "Spule",
+      "Kondensator"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Spule“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NC401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec5",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Widerstand",
+      "Kondensator",
+      "Diode",
+      "Spule"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Diode“.",
+    "bild_svg": "question_images/NC401.png"
+  },
+  {
+    "id": "NC402",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec5",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Leuchtdiode",
+      "Spule",
+      "Batterie",
+      "Kondensator"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leuchtdiode“.",
+    "bild_svg": "question_images/NC402.png"
+  },
+  {
+    "id": "NC403",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec5",
+    "frage_text": "Wie lauten die Bezeichnungen für die Anschlüsse 1 und 2 im Schaltsymbol?",
+    "antworten": [
+      "1 = Emitter; 2 = Anode",
+      "1 = Anode; 2 = Kathode",
+      "1 = Basis; 2 = Kathode",
+      "1 = Kathode; 2 = Anode"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC403). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 = Anode; 2 = Kathode“.",
+    "bild_svg": "question_images/NC403.png"
+  },
+  {
+    "id": "NC404",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec5",
+    "frage_text": "In welchem der abgebildeten Stromkreise fließt Strom?",
+    "antworten": [
+      "Stromkreis C",
+      "Stromkreis B",
+      "Stromkreis A",
+      "Stromkreis D"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC404). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stromkreis A“.",
+    "bild_svg": "question_images/NC404.png"
+  },
+  {
+    "id": "NC501",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ec6",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Spule",
+      "Kondensator",
+      "Transistor",
+      "Diode"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC501). Die als fachlich korrekt festgelegte Musterlösung lautet: „Transistor“.",
+    "bild_svg": "question_images/NC501.png"
+  },
+  {
+    "id": "ND101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Ein Mobilfunktransceiver ist an ein Netzgerät angeschlossen. Welche Aufgabe hat das Netzgerät?",
+    "antworten": [
+      "Eine Internetverbindung zum Funkgerät herzu-",
+      "Erzeugung einer Wechselspannung aus einer Gleichspannung.",
+      "Die Stabilisierung der 230 V Wechselspannung.",
+      "Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welche Spannung liefert ein Netzgerät für einen Mobilfunk-Transceiver üblicherweise?",
+    "antworten": [
+      "ca. 13,8 V Gleichspannung",
+      "ca. 230 V Wechselspannung",
+      "ca. 230 V Gleichspannung",
+      "ca. 13,8 V Wechselspannung"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND102). Die als fachlich korrekt festgelegte Musterlösung lautet: „ca. 13,8 V Gleichspannung“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Warum ist die Spannungsversorgungsleitung vom Gleichspannungsnetzteil zum Transceiver zweipolig ausgeführt?",
+    "antworten": [
+      "Der Strom fließt in beide Leiter hinein und über die Erde zum Netzteil zurück.",
+      "Der Strom fließt in einem Leiter hin und im anderen Leiter wieder zurück.",
+      "Damit insgesamt mehr Strom fließen kann.",
+      "Der Strom fließt aus beiden Leitern heraus und über die Erde zum Netzteil zurück."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Strom fließt in einem Leiter hin und im anderen Leiter wieder zurück.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Warum ist die Spannungsversorgungsleitung vom externen Netzteil zum Transceiver zweipolig ausgeführt?",
+    "antworten": [
+      "Der Transceiver nutzt eine Leitung, die andere Leitung dient zur Erdung.",
+      "Damit von beiden Polen des Netzteils der Strom zum Transceiver fließen kann.",
+      "Damit die Spannungsreduzierung nicht zu hoch wird.",
+      "Damit der Stromkreis über den Transceiver geschlossen werden kann."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Damit der Stromkreis über den Transceiver geschlossen werden kann.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND105",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Wie sind die Klemmen einer 13,8 V Gleichspannungsversorgung gekennzeichnet?",
+    "antworten": [
+      "Pluspol blau, Minuspol rot",
+      "Pluspol braun, Minuspol grüngelb",
+      "Pluspol rot, Minuspol schwarz",
+      "Pluspol schwarz, Minuspol grüngelb"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Pluspol rot, Minuspol schwarz“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND106",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Worauf ist beim Anschluss eines Gleichspannungsnetzteils an einen Transceiver besonders zu achten?",
+    "antworten": [
+      "Korrekte Verbindung zur Antenne",
+      "Polungsrichtiger Anschluss des SWR-Meters",
+      "Polungsrichtiger Anschluss der Stromversorgungsleitung zum Transceiver",
+      "Richtige Polung des Schutzkontaktsteckers"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Polungsrichtiger Anschluss der Stromversorgungsleitung zum Transceiver“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND107",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welche Folge kann eine Verpolung der Leitung vom Netzteil zum Transceiver nach sich ziehen?",
+    "antworten": [
+      "Ausfall der Backup-Batterie im Transceiver",
+      "Beschädigung des Funkgeräts",
+      "Verzerrung des Empfangssignals",
+      "Verzerrung des Sendesignals"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beschädigung des Funkgeräts“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND108",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welche Sicherheitseinrichtungen werden in hochwertigen Gleichspannungsnetzgeräten vorgehalten?",
+    "antworten": [
+      "Spannungsstabilisierung im Kurzschlussfall",
+      "Kurzschlussstrombegrenzung und thermische Abschaltung",
+      "Automatische Erdung des Gleichspannungsausganges im Kurzschlussfall",
+      "Überspannungsreduzierung auf maximalen Kurzschlussstrom"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Kurzschlussstrombegrenzung und thermische Abschaltung“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND109",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Welche Verbindung stellt der Schutzkontakt in einem Schutzkontakt-Stecker (Schuko-Stecker) her?",
+    "antworten": [
+      "Verbindung zum N-Leiter der Steckdose",
+      "Verbindung zum L-Leiter der Steckdose",
+      "Verbindung zwischen PE- und N-Leiter in der Steckdose",
+      "Verbindung zum PE-Leiter der Steckdose"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbindung zum PE-Leiter der Steckdose“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND110",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed3",
+    "frage_text": "Was ist bei der Verwendung von Akkus und Batterien zu beachten?",
+    "antworten": [
+      "Sie müssen paarweise verwendet werden.",
+      "Sie sollen stets vollkommen entladen werden.",
+      "Sie müssen mit einem Mindestentladestrom betrieben werden.",
+      "Ein Kurzschluss ist zu vermeiden."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Kurzschluss ist zu vermeiden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "ND201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ed5",
+    "frage_text": "Was verstehen Sie unter einem „Oszillator“?",
+    "antworten": [
+      "Es ist ein sehr schmales Filter.",
+      "Es ist ein Messgerät zur Anzeige von Schwingungen.",
+      "Es ist ein Hochfrequenzverstärker.",
+      "Es ist ein Schwingungserzeuger."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist ein Schwingungserzeuger.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee1",
+    "frage_text": "Durch Modulation ...",
+    "antworten": [
+      "werden Informationen auf einen oder mehrere Träger übertragen.",
+      "werden Sprach- und CW-Signale kombiniert.",
+      "wird einem oder mehreren Trägern Informationen entnommen.",
+      "werden dem Signal NF-Komponenten entnomIn welcher der folgenden Antwortmöglich-"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE101). Die als fachlich korrekt festgelegte Musterlösung lautet: „werden Informationen auf einen oder mehrere Träger übertragen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee1",
+    "frage_text": "keiten sind ausschließlich Modulationsarten enthalten?",
+    "antworten": [
+      "M17, FT8, JS8",
+      "SSB, FM, AM",
+      "THOR, Olivia, FreeDV",
+      "RTTY, PSK31, SSTV"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE102). Die als fachlich korrekt festgelegte Musterlösung lautet: „SSB, FM, AM“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Wie werden bei „CW“ (Continuous Wave) Informationen übertragen?",
+    "antworten": [
+      "Durch Modulation eines Subträgers",
+      "Durch Ein- und Ausschalten eines HF-Trägers",
+      "Durch diskrete Phasenmodulation",
+      "Durch Änderung der Trägerfrequenz in diskreten Stufen"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch Ein- und Ausschalten eines HF-Trägers“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Welche Aussage zur Amplitudenmodulation ist richtig? Durch das Informationssignal ...",
+    "antworten": [
+      "wird die Amplitude des Trägers beeinflusst. Die Frequenz des Trägers bleibt dabei konstant.",
+      "werden gleichzeitig Amplitude und Frequenz des Trägers beeinflusst.",
+      "wird die Frequenz des Trägers beeinflusst. Die Amplitude des Trägers bleibt dabei konstant.",
+      "werden nacheinander Amplitude und Frequenz des Trägers beeinflusst."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE202). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird die Amplitude des Trägers beeinflusst. Die Frequenz des Trägers bleibt dabei konstant.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE203",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Was ist der Unterschied zwischen AM und SSB?",
+    "antworten": [
+      "AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.",
+      "AM hat keinen Träger und zwei Seitenbänder,",
+      "AM hat einen Träger und ein Seitenband, SSB arbeitet mit Trägerunterdrückung und hat zwei Seitenbänder.",
+      "AM hat keinen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE203). Die als fachlich korrekt festgelegte Musterlösung lautet: „AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE204",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "SSB arbeitet mit Träger und nur einem Seitenband. Was ist der Unterschied zwischen LSB und USB?",
+    "antworten": [
+      "LSB arbeitet mit Träger und einem Seitenband, USB arbeitet mit Trägerunterdrückung und beiden Seitenbändern.",
+      "LSB arbeitet mit Trägerunterdrückung und dem linken Seitenband, USB arbeitet mit Trägerunterdrückung und dem unteren Seitenband.",
+      "LSB arbeitet mit Trägerunterdrückung und dem unteren Seitenband, USB arbeitet mit Trägerunterdrückung und dem oberen Seitenband.",
+      "LSB arbeitet mit Träger und zwei Seitenbändern, USB arbeitet mit Trägerunterdrückung und einem Seitenband."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE204). Die als fachlich korrekt festgelegte Musterlösung lautet: „LSB arbeitet mit Trägerunterdrückung und dem unteren Seitenband, USB arbeitet mit Trägerunterdrückung und dem oberen Seitenband.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE205",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Welche Begriffe sind den Bereichen a und b des Modulationsverfahrens AM zuzuordnen? 𝑓 𝑓T",
+    "antworten": [
+      "a = NF; b = HF",
+      "a = DSB; b = SSB",
+      "a = LSB; b = USB",
+      "a = USB; b = LSB"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE205). Die als fachlich korrekt festgelegte Musterlösung lautet: „a = LSB; b = USB“.",
+    "bild_svg": "question_images/NE205.png"
+  },
+  {
+    "id": "NE206",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für die Modulationsart AM bei diesem Audiospektrum? 𝑓 [kHz] 0,3 2,7 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T",
+    "antworten": [
+      "Option B",
+      "Option D",
+      "Option A",
+      "Option C"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "bild_svg": "question_images/NE206.png"
+  },
+  {
+    "id": "NE207",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in USB bei diesem Audiospektrum? 𝑓 [kHz] 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T",
+    "antworten": [
+      "Option B",
+      "Option A",
+      "Option C",
+      "Option D"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "bild_svg": "question_images/NE207.png"
+  },
+  {
+    "id": "NE208",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in LSB bei diesem Audiospektrum? 𝑓 [kHz] 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T Die Darstellung zeigt das Display eines Trans",
+    "antworten": [
+      "Option B",
+      "Option D",
+      "Option C",
+      "Option A"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE208). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "bild_svg": "question_images/NE208.png"
+  },
+  {
+    "id": "NE209",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "ceivers. Was bedeutet die Anzeige „USB“? ∞",
+    "antworten": [
+      "Die Unterspannung der Batterie ist erreicht.",
+      "Der „Untere Schmalband Betrieb“ ist aktiviert.",
+      "Der Transceiver empfängt in der Modulationsart SSB im oberen Seitenband.",
+      "Der Transceiver empfängt in der Modulationsart SSB im unteren Seitenband."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE209). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Transceiver empfängt in der Modulationsart SSB im oberen Seitenband.“.",
+    "bild_svg": "question_images/NE209.png"
+  },
+  {
+    "id": "NE210",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Im 2 m-Band wird das „obere Seitenband“ verwendet. Auf welchen „MODE“ stellen Sie den Amateurfunk-Transceiver ein?",
+    "antworten": [
+      "FM",
+      "USB",
+      "CW",
+      "LSB"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE210). Die als fachlich korrekt festgelegte Musterlösung lautet: „USB“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE211",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Im 80 m-Band wird bei Sprechfunk das Modulationsverfahren SSB „Unteres Seitenband“ verwendet. Auf welchen „MODE“ stellen Sie den Amateurfunk-Empfänger ein?",
+    "antworten": [
+      "SSB",
+      "LSB",
+      "AM",
+      "USB"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE211). Die als fachlich korrekt festgelegte Musterlösung lautet: „LSB“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE212",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee2",
+    "frage_text": "Sie können die Sprache beim SSB-Empfang nicht verstehen. Welche Vorgehensweise führt zum Ziel?",
+    "antworten": [
+      "Sie beobachten das Wasserfalldiagramm und wechseln in die Modulationsart AM.",
+      "Sie drehen am RIT-Knopf und drücken die PTT.",
+      "Sie drehen am VFO-Knopf und drücken die TUNE-Taste.",
+      "Sie kontrollieren die Seitenbandeinstellung und drehen am VFO-Knopf."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE212). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie kontrollieren die Seitenbandeinstellung und drehen am VFO-Knopf.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Aussage zur Frequenzmodulation ist richtig? Durch das Informationssignal ...",
+    "antworten": [
+      "wird zuerst die Frequenz und dann die Amplitude des Trägers beeinflusst.",
+      "wird die Amplitude des Trägers beeinflusst. Die Frequenz des Trägers bleibt dabei konstant.",
+      "wird die Frequenz des Trägers beeinflusst. Die Amplitude des Trägers bleibt dabei konstant.",
+      "werden gleichzeitig Frequenz und Amplitude des Trägers beeinflusst."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE301). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird die Frequenz des Trägers beeinflusst. Die Amplitude des Trägers bleibt dabei konstant.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Antwort beschreibt die Modulationsart „FM“?",
+    "antworten": [
+      "Die Frequenz eines Trägersignals wird anhand eines zu übertragenden Signals verändert.",
+      "Die Polarisation eines Trägersignals wird anhand eines zu übertragenden Signals verändert.",
+      "Die Richtung eines Trägersignals wird anhand eines zu übertragenden Signals verändert.",
+      "Die Amplitude eines Trägersignals wird anhand eines zu übertragenden Signals verändert."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Frequenz eines Trägersignals wird anhand eines zu übertragenden Signals verändert.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Auswirkung hat Frequenzmodulation (FM) auf die Amplitude des Sendesignals?",
+    "antworten": [
+      "Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.",
+      "Je größer die Amplitude des Modulationssignals ist, umso größer wird die Amplitude des Sende-",
+      "Je schneller die Schwingung des Modulationssignals ist, umso größer wird die Amplitude des Sendesignals.",
+      "Idealerweise entspricht die Amplitude des Sendesignals der Amplitude des Modulationssi-"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE304",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Sie senden mit 2 W in FM auf dem 70 cm-Band. Wie groß ist die angezeigte Sendeleistung, wenn Sie zuerst laut, danach leise und dann nicht mehr in das Mikrofon sprechen?",
+    "antworten": [
+      "zuerst 1 W, dann 0,5 W und zum Schluss 0 W",
+      "immer 2 W",
+      "zuerst 2 W, dann 1 W und zum Schluss 0 W",
+      "immer 1 W"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE304). Die als fachlich korrekt festgelegte Musterlösung lautet: „immer 2 W“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE305",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Die gesamte Bandbreite einer FM-Übertragung beträgt 15 kHz. Wie weit muss die am Transceiver eingestellte Sendefrequenz von einer Bandgrenze mindestens entfernt sein, damit die Aussendung innerhalb des Bandes bleibt?",
+    "antworten": [
+      "15 kHz",
+      "2,7 kHz",
+      "0 kHz",
+      "7,5 kHz"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE305). Die als fachlich korrekt festgelegte Musterlösung lautet: „7,5 kHz“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE306",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Was kann man tun, wenn der Hub bei einem Handfunkgerät oder Mobil-Transceiver zu groß ist?",
+    "antworten": [
+      "Lauter ins Mikrofon sprechen",
+      "Mehr Leistung verwenden",
+      "Weniger Leistung verwenden",
+      "Leiser ins Mikrofon sprechen"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leiser ins Mikrofon sprechen“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE307",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Übertragungsverfahren werden bei VHF/UHF-Handfunkgeräten üblicherweise verwendet?",
+    "antworten": [
+      "AM-Sprechfunk, C4FM, FT8",
+      "CW-Morsetelegrafie, FT8, D-STAR",
+      "FM-Sprechfunk, DMR, D-STAR",
+      "SSB-Sprechfunk, DMR, RTTY"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE307). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM-Sprechfunk, DMR, D-STAR“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE308",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Übertragungsverfahren werden bei VHF/UHF-Relaisfunkstellen für Sprache benutzt?",
+    "antworten": [
+      "SSB-Sprechfunk, DMR, RTTY",
+      "CW-Morsetelegrafie, FT8, D-STAR",
+      "AM-Sprechfunk, C4FM, FT8",
+      "FM-Sprechfunk, DMR, D-STAR"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE308). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM-Sprechfunk, DMR, D-STAR“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE309",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Welche Modulationsart wird üblicherweise bei analogen VHF/UHF-Relaisfunkstellen für Sprache verwendet?",
+    "antworten": [
+      "DMR",
+      "AM",
+      "FM",
+      "SSB"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE309). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE310",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee3",
+    "frage_text": "Wie sind zwei FM-Stationen auf der Relaisausgabe zu hören, wenn sie gleich stark und gleichzeitig auf der Relaiseingabe empfangen werden?",
+    "antworten": [
+      "Sie stören sich nicht, jede Station ist mit halber Lautstärke zu hören.",
+      "Sie stören sich gegenseitig bis zur Unlesbarkeit.",
+      "Es ist nur die Station zu hören, die zuerst mit der",
+      "Sie sind auf der Ausgabe abwechselnd zu emp-"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE310). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie stören sich gegenseitig bis zur Unlesbarkeit.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee4",
+    "frage_text": "Sendung begonnen hat. Was sollten Sie bei der Übertragung eines Textes per Funkfernschreiben beachten?",
+    "antworten": [
+      "Sende- und Empfangsstation müssen die gleiche Zeitzoneneinstellung (z. B. Sommerzeit) aufweisen, damit die Übertragung erfolgreich sein",
+      "Sende- und Empfangsstation müssen das gleiche Übertragungsverfahren (z. B. JS8, PSK, RTTY) und ggf. die gleichen Verfahrensparameter ver-",
+      "Die Übertragung sollte bevorzugt mit einem schnellen Verfahren stattfinden, damit die Amateurfunkbänder nicht unnötig belastet werden.",
+      "Die Übertragung sollte bevorzugt während der Abend- und Nachtstunden stattfinden, da die Frequenzen tagsüber für Sprechverbindungen freigehalten werden."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sende- und Empfangsstation müssen das gleiche Übertragungsverfahren (z. B. JS8, PSK, RTTY) und ggf. die gleichen Verfahrensparameter ver-“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE402",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee4",
+    "frage_text": "Sie möchten an einer Funkrunde mittels digitaler Sprachübertragung (z. B. C4FM, DMR oder D-Star) über ein Repeaternetzwerk teilnehmen. Worauf müssen Sie neben der Wahl des Übertragungsverfahrens, der Frequenz und der Modulation achten?",
+    "antworten": [
+      "Alle Stationen müssen die gleiche Stationskennung, z. B. DMR-ID, einstellen.",
+      "Sie müssen geeignete Parameter, z. B. Reflektor, Zeitschlitz oder Color-Code, wählen.",
+      "Alle Stationen müssen sich in Funkreichweite desselben Repeaters befinden.",
+      "Sie müssen die gleiche Firmwareversion wie das Repeaternetzwerk verwenden."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie müssen geeignete Parameter, z. B. Reflektor, Zeitschlitz oder Color-Code, wählen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE403",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee4",
+    "frage_text": "Ist es bei bestimmten digitalen Verfahren zur Sprachübertragung (z. B. DMR oder TETRA) möglich, mehrere Sprechverbindungen gleichzeitig auf derselben Frequenz innerhalb eines Empfangsgebiets abzuwickeln?",
+    "antworten": [
+      "Ja. Die Sendeleistung wird zur Verbesserung der digitalen Fehlerkorrektur erhöht.",
+      "Nein. Sprachübertragungen können nicht in",
+      "Nein. Zeitgleich stattfindende digitale Übertragungen stören sich prinzipbedingt gegenseitig.",
+      "Ja. Die Sprachdaten werden abwechselnd in periodischen, kurzen Zeitschlitzen übertragen."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE403). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja. Die Sprachdaten werden abwechselnd in periodischen, kurzen Zeitschlitzen übertragen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE404",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee4",
+    "frage_text": "Datenpakete aufgeteilt werden. Welche Übertragungsverfahren für digitalen Sprechfunk sind im Amateurfunk gebräuchlich?",
+    "antworten": [
+      "SSB-Sprechfunk, FT8, DMR, PSK31, SSTV",
+      "DMR, D-STAR, C4FM, M17, FreeDV",
+      "AM-Sprechfunk, FM-Sprechfunk, SSBSprechfunk, Olivia, SSTV",
+      "FM-Sprechfunk, RTTY, D-STAR, JS8, Olivia"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE404). Die als fachlich korrekt festgelegte Musterlösung lautet: „DMR, D-STAR, C4FM, M17, FreeDV“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NE405",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ee4",
+    "frage_text": "Was sind „Linkstrecken“ und wozu dienen sie im Amateurfunk?",
+    "antworten": [
+      "Es ist eine Aufzählung von Links, z. B. zu Amateurfunkseiten im HAMNET.",
+      "Es sind Einrichtungen, z. B. bei Relaisfunkstellen oder Digipeatern, die eine Verbindungsherstellung über das Telefonnetz erlauben.",
+      "Es sind fest eingerichtete Funkverbindungen, z. B. zur Vernetzung von Relaisfunkstellen oder mit einem HAMNET-Knoten.",
+      "Es sind Verbindungen zwischen unterschiedlichen Netzwerkprotokollen, z. B. AX-25 und"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE405). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es sind fest eingerichtete Funkverbindungen, z. B. zur Vernetzung von Relaisfunkstellen oder mit einem HAMNET-Knoten.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Sendebetrieb. Wie wird die Anzeige 1 bezeichnet? ∞",
+    "antworten": [
+      "Amplitudenspektrum",
+      "SWR-Meter",
+      "S-Meter",
+      "Wasserfalldiagramm"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF101). Die als fachlich korrekt festgelegte Musterlösung lautet: „SWR-Meter“.",
+    "bild_svg": "question_images/NF101.png"
+  },
+  {
+    "id": "NF102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 2 im Sendebetrieb bezeichnet? ∞",
+    "antworten": [
+      "Wasserfalldiagramm",
+      "Amplitudenspektrum",
+      "SWR-Meter",
+      "Power-Meter"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Power-Meter“.",
+    "bild_svg": "question_images/NF102.png"
+  },
+  {
+    "id": "NF103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Empfangsbetrieb. Wie wird die Anzeige 2 bezeichnet? ∞",
+    "antworten": [
+      "Amplitudenspektrum",
+      "Wasserfalldiagramm",
+      "S-Meter",
+      "SWR-Meter"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF103). Die als fachlich korrekt festgelegte Musterlösung lautet: „S-Meter“.",
+    "bild_svg": "question_images/NF103.png"
+  },
+  {
+    "id": "NF104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 3 bezeichnet? ∞",
+    "antworten": [
+      "Wasserfalldiagramm",
+      "Power-Meter",
+      "Amplitudenspektrum",
+      "S-Meter"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amplitudenspektrum“.",
+    "bild_svg": "question_images/NF104.png"
+  },
+  {
+    "id": "NF105",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 4 bezeichnet? ∞",
+    "antworten": [
+      "Wasserfalldiagramm",
+      "Power-Meter",
+      "SWR-Meter",
+      "Regenbogendiagramm"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wasserfalldiagramm“.",
+    "bild_svg": "question_images/NF105.png"
+  },
+  {
+    "id": "NF106",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Was wird im Wasserfalldiagramm dargestellt und wie erfolgt die Darstellung? ∞",
+    "antworten": [
+      "Frequenz und Signalstärke auf den Achsen und Zeit als Farbton und/oder Helligkeit.",
+      "Frequenz und Zeit auf den Achsen und Signalstärke als Farbton und/oder Helligkeit.",
+      "Signalstärke und Zeit auf den Achsen und Frequenz als Farbton und/oder Helligkeit.",
+      "Signalstärke und Phase auf den Achsen und Zeit als Farbton und/oder Helligkeit."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Frequenz und Zeit auf den Achsen und Signalstärke als Farbton und/oder Helligkeit.“.",
+    "bild_svg": "question_images/NF106.png"
+  },
+  {
+    "id": "NF107",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Warum sollte ein Sender nie ohne angepasste Antenne oder Dummy Load betrieben werden?",
+    "antworten": [
+      "Durch die fehlende Last wird die Versorgungsspannung hochgeregelt, was zu Überspannungen führen kann.",
+      "Durch die absorbierte Leistung kann das Netzteil des Senders überlastet werden.",
+      "Das Stehwellenmessgerät könnte beschädigt",
+      "Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF108",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Wie wird die Taste am Mikrofon bezeichnet, mit der man einen Transceiver auf Sendung schalten kann?",
+    "antworten": [
+      "RIT",
+      "SSB",
+      "VOX",
+      "PTT"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF108). Die als fachlich korrekt festgelegte Musterlösung lautet: „PTT“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF109",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Wie wird die Einstellung bezeichnet, bei der man einen Transceiver durch die Stimme auf Sendung schalten kann?",
+    "antworten": [
+      "PTT",
+      "RIT",
+      "VOX",
+      "SSB"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF109). Die als fachlich korrekt festgelegte Musterlösung lautet: „VOX“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF110",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Ihr Transceiver schaltet automatisch auf Sendung. Was kann die Ursache sein?",
+    "antworten": [
+      "Relaisablage ist aktiviert.",
+      "VOX ist aktiviert.",
+      "Squelch ist aktiviert.",
+      "PTT ist unterbrochen."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF110). Die als fachlich korrekt festgelegte Musterlösung lautet: „VOX ist aktiviert.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF111",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Die Gegenstation antwortet Ihrem Anruf in SSB-Sprechfunk auf einer geringfügig abweichenden Frequenz. Was sollten Sie tun, um die Empfangsfrequenz Ihres Transceivers anzupassen, ohne dabei die Sendefrequenz zu verstellen?",
+    "antworten": [
+      "Notchfilter einschalten",
+      "PTT betätigen",
+      "RIT-Einstellung ändern",
+      "Passband-Tuning verstellen"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF111). Die als fachlich korrekt festgelegte Musterlösung lautet: „RIT-Einstellung ändern“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF112",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Ihr QSO-Partner meldet bei einem SSB-QSO im 2 m-Band: „Sie senden nicht exakt auf meiner Frequenz“. Was könnte die Ursache sein?",
+    "antworten": [
+      "CW-Filter ist aktiviert.",
+      "USB ist eingestellt.",
+      "LSB ist eingestellt.",
+      "RIT ist aktiviert."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF112). Die als fachlich korrekt festgelegte Musterlösung lautet: „RIT ist aktiviert.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF113",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Warum befinden sich bei Satellitenbetrieb Upund Downlink in der Regel nicht im gleichen Frequenzband? Man benutzt unterschiedliche Frequenzbänder, weil ...",
+    "antworten": [
+      "man damit den Dopplereffekt vermindert.",
+      "die Bandbreite auf beiden Frequenzbändern aufgeteilt wird und Bandbereiche besser ausgenutzt werden können.",
+      "dies eine einfachere Trennung von Sende- und Empfangssignal ermöglicht und die Baugröße von Filtern auf dem Satelliten reduziert wird.",
+      "der Uplink durch die Ionosphäre stärker bedämpft wird als der Downlink."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF113). Die als fachlich korrekt festgelegte Musterlösung lautet: „dies eine einfachere Trennung von Sende- und Empfangssignal ermöglicht und die Baugröße von Filtern auf dem Satelliten reduziert wird.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF114",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Wie kann eine Verbindung zwischen Funkgerät und Computer für digitale Übertragungsverfahren (z. B. FT8 oder WSPR) hergestellt werden?",
+    "antworten": [
+      "Es wird ein Software-Modem installiert und der ALC-Anschluss des Funkgeräts direkt mit dem Computer verbunden (ggf. auch mittels Adapter).",
+      "Eine Audioverbindung (NF-Signal oder digital z. B. per USB-Kabel) wird zwischen Computer und Funkgerät hergestellt oder es wird ein Hardware-Modem verwendet.",
+      "Der HF-Anschluss (z. B. Antennenausgang) des",
+      "Der ALC-Anschluss des Funkgeräts wird mittels eines Hardware-Modems mit Audio- oder Datenanschlüssen des Computers verbunden."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF114). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Audioverbindung (NF-Signal oder digital z. B. per USB-Kabel) wird zwischen Computer und Funkgerät hergestellt oder es wird ein Hardware-Modem verwendet.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF115",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Funkgeräts wird mittels eines Y-Kabels mit einer geeigneten Datenschnittstelle des Computers verbunden. Manche FM-Transceiver verfügen über einen analogen Datenanschluss (z. B. mit DATA beschriftet oder als 9600-Port bezeichnet). Dieser dient im Wesentlichen dazu, ...",
+    "antworten": [
+      "durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.",
+      "ohne weitere Beschaltung einen Drehwinkelgeber (Encoder) oder ein Potentiometer zur präzisen Frequenzeinstellung anzuschließen.",
+      "das empfangene HF-Signal möglichst ungefiltert an einen Computer auszuleiten und mittels digitaler Signalverarbeitung weiterzuverarbeiten.",
+      "mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern und Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF115). Die als fachlich korrekt festgelegte Musterlösung lautet: „durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF116",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Manche Transceiver verfügen über eine sogenannte CAT-Schnittstelle. Dieser Anschluss dient dazu, ...",
+    "antworten": [
+      "durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.",
+      "mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern oder Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT.",
+      "das empfangene HF-Signal möglichst ungefiltert an einen Computer zur Weiterverarbeitung mittels digitaler Signalverarbeitung auszuleiten.",
+      "ohne weitere Beschaltung einen Drehwinkelgeber (Encoder) oder ein Potentiometer zur präzisen Frequenzeinstellung anzuschließen."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF116). Die als fachlich korrekt festgelegte Musterlösung lautet: „mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern oder Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF117",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Welcher unerwünschte Effekt kann eintreten, wenn ein Funkgerät mittels Computer gesteuert wird?",
+    "antworten": [
+      "Der Vorverstärker ist außer Funktion, wodurch Nachbarkanäle und Frequenzen in anderen Bändern gestört werden könnten.",
+      "Der Computer kann wie ein Elektrolytkondensator im Antennenkreis wirken und somit die",
+      "Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr",
+      "Die automatische Pegelregelung (ALC) könnte ausgelöst werden und andere digitale Geräte stören."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF117). Die als fachlich korrekt festgelegte Musterlösung lautet: „Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF118",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Sendefrequenz verschieben. Was wird unter einem Digipeater verstanden?",
+    "antworten": [
+      "Ein integrierter Schaltkreis, der digitale Signale für die Modulation im Funkgerät vorbereitet. Hierbei wird das Rufzeichen der Station regelmäßig in den Datenstrom eingefügt.",
+      "Ein Lineartransponder, der empfangene Datenpakete auf ein anderes Frequenzband umsetzt. Hierbei bleiben die verwendete Modulationsart sowie der Inhalt des Pakets erhalten.",
+      "Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.",
+      "Eine Relaisstation, die Sprachübertragungen auf einer anderen Frequenz erneut aussendet."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF118). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef1",
+    "frage_text": "Hierbei wird die Lautstärke adaptiv mittels digitaler Signalverarbeitung angepasst. Was stellt folgendes Blockdiagramm dar?",
+    "antworten": [
+      "Relaisfunkstelle",
+      "Sender",
+      "Empfänger",
+      "Tongenerator"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Empfänger“.",
+    "bild_svg": "question_images/NF201.png"
+  },
+  {
+    "id": "NF301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef2",
+    "frage_text": "Zu welchem Zweck dient das S-Meter in einem Transceiver?",
+    "antworten": [
+      "Es dient zur Anzeige der Audiolautstärke.",
+      "Es dient zur Anzeige des Empfangspegels.",
+      "Es dient zur Anzeige der Sendeleistung.",
+      "Es dient zur Anzeige der Empfängerverstärkung."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es dient zur Anzeige des Empfangspegels.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef2",
+    "frage_text": "Was muss am Empfänger eingestellt werden, um bei FM das Grundrauschen auszublenden, wenn kein Nutzsignal empfangen wird?",
+    "antworten": [
+      "Notchfilter",
+      "RIT",
+      "Squelch",
+      "VOX"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Squelch“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef2",
+    "frage_text": "Worauf bezieht sich die Empfindlichkeit eines Empfängers?",
+    "antworten": [
+      "Auf die Fähigkeit, schwache Signale zu empfan-",
+      "Auf die Bandbreite des HF-Vorverstärkers",
+      "Auf die Stabilität des VFO",
+      "Auf die Fähigkeit, starke Signale zu unterdrü-"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Auf die Fähigkeit, schwache Signale zu empfan-“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Was stellt folgendes Blockdiagramm dar?",
+    "antworten": [
+      "Antennenvorverstärker",
+      "Relaisfunkstelle",
+      "Empfänger",
+      "Sender"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sender“.",
+    "bild_svg": "question_images/NF401.png"
+  },
+  {
+    "id": "NF402",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Aus welchen Stufen besteht ein einfacher Sender?",
+    "antworten": [
+      "Oszillator, Mischer, Filter, Leistungsverstärker",
+      "Vorverstärker, Filter, Demodulator, NFVerstärker",
+      "Vorverstärker, Filter, NF-Verstärker, Antenne",
+      "NF-Verstärker, Filter, Leistungsverstärker, AnDas nachfolgende Blockschaltbild zeigt einen"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Oszillator, Mischer, Filter, Leistungsverstärker“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NF403",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "einfachen Sender. An welcher Stelle befindet sich welche Stufe?",
+    "antworten": [
+      "1 NF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 Mischer; 5 HF-Verstärker; 6 Mischer",
+      "1 HF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 NF-Verstärker; 6 Filter",
+      "1 HF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 NFVerstärker; 5 Mischer; 6 NF-Verstärker",
+      "1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF403). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter“.",
+    "bild_svg": "question_images/NF403.png"
+  },
+  {
+    "id": "NF404",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ef3",
+    "frage_text": "Welche Eigenschaft sollte ein hinter einem VHF-Sender geschaltetes Filter haben? Dieses sollte...",
+    "antworten": [
+      "den gewünschten Frequenzbereich durchlassen.",
+      "den gewünschten Frequenzbereich sperren.",
+      "die Abstrahlung aller Nebenaussendungen zulassen.",
+      "alle Oberschwingungen durchlassen."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF404). Die als fachlich korrekt festgelegte Musterlösung lautet: „den gewünschten Frequenzbereich durchlassen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Welches Bauteil wird durch das Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Diode",
+      "Erde",
+      "Transistor",
+      "Antenne"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Antenne“.",
+    "bild_svg": "question_images/NG101.png"
+  },
+  {
+    "id": "NG102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Was wird durch dieses Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Erde",
+      "Antenne",
+      "Batterie",
+      "Diode"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Erde“.",
+    "bild_svg": "question_images/NG102.png"
+  },
+  {
+    "id": "NG103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? 𝜆",
+    "antworten": [
+      "Groundplane-Antenne",
+      "Dipol-Antenne",
+      "Endgespeiste Antenne",
+      "Yagi-Uda-Antenne"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dipol-Antenne“.",
+    "bild_svg": "question_images/NG103.png"
+  },
+  {
+    "id": "NG104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Eine Marconi-Antenne ist ...",
+    "antworten": [
+      "eine 5/8-𝜆-Antenne mit abgestimmten Radials.",
+      "eine gegen Erde erregte 𝜆/4-Vertikalantenne.",
+      "eine horizontale 𝜆/2-Langdrahtantenne.",
+      "eine vertikale Halbwellenantenne."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG104). Die als fachlich korrekt festgelegte Musterlösung lautet: „eine gegen Erde erregte 𝜆/4-Vertikalantenne.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG105",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet?",
+    "antworten": [
+      "Endgespeiste Antenne",
+      "Yagi-Uda-Antenne",
+      "Groundplane-Antenne",
+      "Dipol-Antenne"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Groundplane-Antenne“.",
+    "bild_svg": "question_images/NG105.png"
+  },
+  {
+    "id": "NG106",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Die elektrischen Gegengewichte einer Groundplane-Antenne bezeichnet man auch",
+    "antworten": [
+      "Reflektoren.",
+      "Erdelemente.",
+      "Direktoren.",
+      "Radials."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Radials.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG107",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? 𝜆",
+    "antworten": [
+      "Yagi-Uda-Antenne",
+      "Endgespeiste Antenne",
+      "Groundplane-Antenne",
+      "Dipol-Antenne"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Endgespeiste Antenne“.",
+    "bild_svg": "question_images/NG107.png"
+  },
+  {
+    "id": "NG108",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet?",
+    "antworten": [
+      "Yagi-Uda-Antenne",
+      "Dipol-Antenne",
+      "Endgespeiste Antenne",
+      "Groundplane-Antenne"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Yagi-Uda-Antenne“.",
+    "bild_svg": "question_images/NG108.png"
+  },
+  {
+    "id": "NG109",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Welche Antennenform wird von Funkamateuren in der Regel nur im Kurzwellenbereich und nicht im VHF/UHF-Bereich verwendet?",
+    "antworten": [
+      "Groundplane-Antenne",
+      "Yagi-Uda-Antenne",
+      "Quad-Antenne",
+      "Langdraht-Antenne"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Langdraht-Antenne“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG110",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Welche Antenne ist für eine 2 m-QSO-Runde mit im Umkreis verteilten Funkamateuren am besten geeignet?",
+    "antworten": [
+      "Rundstrahlantenne",
+      "Yagi-Uda-Antenne",
+      "Langdrahtantenne",
+      "Ferritantenne"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Rundstrahlantenne“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG111",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg1",
+    "frage_text": "Welche Antennenkonfiguration ist zu wählen, wenn möglichst viele umliegende Relaisstationen im 2 m- oder im 70 cm-Band erreicht werden sollen?",
+    "antworten": [
+      "Ein Rundstrahler auf dem Hausdach.",
+      "Eine Magnetfußantenne auf dem Dachboden.",
+      "Eine Ferritantenne auf der Fensterbank.",
+      "Eine in einer Richtung fest montierte horizontale Richtantenne."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG111). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Rundstrahler auf dem Hausdach.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Koaxialkabel weisen typischerweise Wellenwiderstände von ...",
+    "antworten": [
+      "60, 120 und 240 Ω auf.",
+      "50, 75 und 240 Ω auf.",
+      "50, 60 und 75 Ω auf.",
+      "50, 300 und 600 Ω auf."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG201). Die als fachlich korrekt festgelegte Musterlösung lautet: „50, 60 und 75 Ω auf.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Welches HF-Steckverbindungs-System wird in der folgenden Darstellung gezeigt?",
+    "antworten": [
+      "BNC",
+      "PL",
+      "SMA",
+      "N"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG202). Die als fachlich korrekt festgelegte Musterlösung lautet: „PL“.",
+    "bild_svg": "question_images/NG202.png"
+  },
+  {
+    "id": "NG203",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Welches HF-Steckverbindungs-System wird in der folgenden Darstellung gezeigt?",
+    "antworten": [
+      "N",
+      "BNC",
+      "SMA",
+      "PL"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG203). Die als fachlich korrekt festgelegte Musterlösung lautet: „BNC“.",
+    "bild_svg": "question_images/NG203.png"
+  },
+  {
+    "id": "NG204",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Welches HF-Steckverbindungs-System wird in der folgenden Darstellung gezeigt?",
+    "antworten": [
+      "BNC",
+      "N",
+      "PL",
+      "SMA"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG204). Die als fachlich korrekt festgelegte Musterlösung lautet: „N“.",
+    "bild_svg": "question_images/NG204.png"
+  },
+  {
+    "id": "NG205",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Welches HF-Steckverbindungs-System wird in der folgenden Darstellung gezeigt?",
+    "antworten": [
+      "SMA",
+      "PL",
+      "N",
+      "BNC"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG205). Die als fachlich korrekt festgelegte Musterlösung lautet: „SMA“.",
+    "bild_svg": "question_images/NG205.png"
+  },
+  {
+    "id": "NG206",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Welche der folgenden HF-SteckverbindungsSysteme sind für hohe Frequenzen (oberhalb 300 MHz) am besten geeignet?",
+    "antworten": [
+      "N und SMA",
+      "BNC und Cinch",
+      "UHF und BNetzA",
+      "Cinch und SMA"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG206). Die als fachlich korrekt festgelegte Musterlösung lautet: „N und SMA“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG207",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Zwischen VHF/UHF-Transceiver und Antenne soll ein Koaxialkabel verwendet werden. Welche Aspekte sind neben dem richtigen Wellenwiderstand bei der Kabelauswahl zu beachten?",
+    "antworten": [
+      "Die Verluste steigen mit zunehmender Länge und Frequenz.",
+      "Die Frequenz hat keinen Einfluss auf die Kabeldämpfung.",
+      "Die Kabellänge hat keinen Einfluss auf die Kabeldämpfung.",
+      "Die Dämpfung sinkt mit zunehmender Länge und Frequenz."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Verluste steigen mit zunehmender Länge und Frequenz.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG208",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg3",
+    "frage_text": "Das koaxiale 50 Ω-Antennenkabel der 2 mAmateurfunkstation wird mit einem gleichwertigen Koaxialkabel verlängert. Die Messung des SWR ergibt nach der Verlängerung einen besseren Wert. Was schließen Sie daraus? Durch die Verlängerung wird...",
+    "antworten": [
+      "die Dämpfung verringert und das reflektierte",
+      "die Dämpfung erhöht und das reflektierte Signal verringert.",
+      "die Dämpfung erhöht und das reflektierte Signal verstärkt",
+      "die Dämpfung verringert und das reflektierte Signal verstärkt."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG208). Die als fachlich korrekt festgelegte Musterlösung lautet: „die Dämpfung erhöht und das reflektierte Signal verringert.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg4",
+    "frage_text": "Signal verringert. Bei welchem Stehwellenverhältnis (SWR) ist eine Antenne am besten an die Speiseleitung angepasst?",
+    "antworten": [
+      "1",
+      "0",
+      "∞",
+      "3"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG301). Die als fachlich korrekt festgelegte Musterlösung lautet: „1“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg4",
+    "frage_text": "Worauf deutet die dargestellte Anzeige des SWR-Meters hin? ∞",
+    "antworten": [
+      "Eine zu hohe Sendeleistung",
+      "Eine gut angepasste Antenne",
+      "Eine zu geringe Sendeleistung",
+      "Eine schlecht angepasste Antenne"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine schlecht angepasste Antenne“.",
+    "bild_svg": "question_images/NG302.png"
+  },
+  {
+    "id": "NG303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg4",
+    "frage_text": "Fehlanpassungen oder Beschädigungen von HF-Übertragungsleitungen führen ...",
+    "antworten": [
+      "zur Erzeugung unerwünschter Aussendungen, da innerhalb der erforderlichen Bandbreite keine Anpassung gegeben ist.",
+      "zu einem SWR von kleiner oder gleich 1.",
+      "zu Reflexionen des übertragenen HF-Signals und einem erhöhten SWR.",
+      "zu einer Überbeanspruchung der angeschlossenen Antenne."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG303). Die als fachlich korrekt festgelegte Musterlösung lautet: „zu Reflexionen des übertragenen HF-Signals und einem erhöhten SWR.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG304",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg4",
+    "frage_text": "Ihre selbstgebaute Dipol-Antenne ist unterhalb der gewünschten Frequenz resonant. Welche Änderung können Sie vornehmen, um die Resonanz in den gewünschten Bereich zu bringen?",
+    "antworten": [
+      "Beide Enden gleichmäßig verlängern",
+      "Sendeleistung erhöhen",
+      "Sendeleistung verringern",
+      "Beide Enden gleichmäßig kürzen"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beide Enden gleichmäßig kürzen“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG305",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg4",
+    "frage_text": "Ihre selbstgebaute Dipol-Antenne ist oberhalb der gewünschten Frequenz resonant. Welche Änderung können Sie vornehmen, um die Resonanz in den gewünschten Bereich zu bringen?",
+    "antworten": [
+      "Beide Enden gleichmäßig kürzen",
+      "Beide Enden gleichmäßig verlängern",
+      "Sendeleistung erhöhen",
+      "Sendeleistung verringern"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beide Enden gleichmäßig verlängern“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg5",
+    "frage_text": "Die effektive Strahlungsleistung ERP (Effective Radiated Power) ist die von ...",
+    "antworten": [
+      "einem Halbwellendipol abgestrahlte Leistung, bezogen auf eine Antenne.",
+      "einer Antenne abgestrahlte Leistung, bezogen auf einen Halbwellendipol.",
+      "einer Antenne abgestrahlte Leistung, bezogen auf einen isotropen Strahler.",
+      "einem isotropen Strahler abgestrahlte Leistung, bezogen auf eine Antenne."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG401). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer Antenne abgestrahlte Leistung, bezogen auf einen Halbwellendipol.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NG402",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eg5",
+    "frage_text": "Die gleichwertige isotrope Strahlungsleistung EIRP (Equivalent Isotropic Radiated Power) ist die von ...",
+    "antworten": [
+      "einer Antenne abgestrahlte Leistung, bezogen auf einen isotropen Strahler.",
+      "einem Halbwellendipol abgestrahlte Leistung, bezogen auf eine Antenne.",
+      "einer Antenne abgestrahlte Leistung, bezogen auf einen Halbwellendipol.",
+      "einem isotropen Strahler abgestrahlte Leistung, bezogen auf eine Antenne."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG402). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer Antenne abgestrahlte Leistung, bezogen auf einen isotropen Strahler.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh1",
+    "frage_text": "Wie nennt sich der Bereich in der Atmosphäre, in dem die Kurzwellenausbreitung durch Brechung (Refraktion) ermöglicht wird?",
+    "antworten": [
+      "Hydrosphäre",
+      "Hemisphäre",
+      "Ionosphäre",
+      "Magnetosphäre"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ionosphäre“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh1",
+    "frage_text": "Warum ist die Ionosphäre ausschlaggebend für die Kurzwellenausbreitung? In der Ionosphäre werden elektromagnetische Wellen durch ...",
+    "antworten": [
+      "Kälte gebrochen und reflektiert.",
+      "Temperaturübergänge gebrochen (refraktiert).",
+      "Wärme verstärkt und reflektiert.",
+      "elektrisch geladene Teilchen gebrochen (refraktiert)."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH102). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrisch geladene Teilchen gebrochen (refraktiert).“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh2",
+    "frage_text": "Was ist ein wesentlicher Faktor für die Ausbreitung von Kurzwellen über die Ionosphäre?",
+    "antworten": [
+      "Der elfjährige Sonnenzyklus",
+      "Die präzise Antennenausrichtung zum Äquator",
+      "Die Bandbreite der Antenne",
+      "Die Filterfunktion des Empfängers"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der elfjährige Sonnenzyklus“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "Wie weit etwa reicht der Funkhorizont im UKW-Bereich über den geografischen Horizont hinaus? Er reicht etwa ...",
+    "antworten": [
+      "doppelt so weit.",
+      "bis zu viermal so weit.",
+      "halb so weit.",
+      "15 % weiter."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH301). Die als fachlich korrekt festgelegte Musterlösung lautet: „15 % weiter.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "Wie wirkt sich die Antennenhöhe auf die Reichweite einer UKW-Verbindung aus? Die Reichweite steigt mit zunehmender Antennenhöhe, weil ...",
+    "antworten": [
+      "dadurch steiler abgestrahlt werden kann.",
+      "in höheren Luftschichten die Temperatur sinkt.",
+      "sie näher an der Ionosphäre ist.",
+      "die quasi-optische Sichtweite zunimmt."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH302). Die als fachlich korrekt festgelegte Musterlösung lautet: „die quasi-optische Sichtweite zunimmt.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "In dem folgenden Geländeprofil sei S ein Sender im 2 m-Band. Welche der Empfangsstationen E1 bis E4 wird das Signal des Senders wahrscheinlich am besten empfangen?",
+    "antworten": [
+      "E3",
+      "E1",
+      "E2",
+      "E4"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH303). Die als fachlich korrekt festgelegte Musterlösung lautet: „E3“.",
+    "bild_svg": "question_images/NH303.png"
+  },
+  {
+    "id": "NH304",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "Welcher Effekt ist normalerweise für die Ausbreitung eines VHF-Signals über 800 bis 1000 km verantwortlich?",
+    "antworten": [
+      "Troposphärische Inversionsbildung",
+      "Reflexion an der Mondoberfläche",
+      "Bodenwellenausbreitung",
+      "Atmosphärische Absorption"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Troposphärische Inversionsbildung“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH305",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "Bei welcher Ausbreitungsart wird über stark ionisierte Bereiche gearbeitet, die sich vor allem in den Sommermonaten in etwa 100 bis 110 Kilometer Höhe bilden?",
+    "antworten": [
+      "Reflexion an Inversionsschichten",
+      "Troposphärische Ausbreitung",
+      "Sporadic-E",
+      "Reflexion an Gewitterwolken"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sporadic-E“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NH306",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_eh3",
+    "frage_text": "Ein Funkamateur sagt, dass auf dem 2 m-Band „Sporadic-E-Bedingungen“ herrschen. Er meint damit, dass derzeit ...",
+    "antworten": [
+      "Stationen aus Nordamerika zu hören sind, die über Reflexion an Ionisationserscheinungen des Polarkreises empfangen werden.",
+      "Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Refraktion (Brechung) in der sporadischen E-Region empfangen werden.",
+      "Stationen aus Nordamerika zu hören sind, die über Refraktion (Brechung) an energiereichen leuchtenden Nachtwolken (NLCs) empfangen",
+      "Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Reflexion an Ionisationserscheinungen des Polarkreises empfangen werden."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Refraktion (Brechung) in der sporadischen E-Region empfangen werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei1",
+    "frage_text": "Was wird durch dieses Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Spannungsmessgerät",
+      "Strommessgerät",
+      "Stromquelle",
+      "Spannungsquelle"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Spannungsmessgerät“.",
+    "bild_svg": "question_images/NI101.png"
+  },
+  {
+    "id": "NI102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei1",
+    "frage_text": "Was wird durch dieses Schaltzeichen symbolisiert?",
+    "antworten": [
+      "Strommessgerät",
+      "Spannungsmessgerät",
+      "Spannungsquelle",
+      "Stromquelle"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Strommessgerät“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI103",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei1",
+    "frage_text": "In welcher Schaltung ist ein Multimeter richtig eingesetzt, um die Spannung der Batterie im laufenden Betrieb zu messen?",
+    "antworten": [
+      "Schaltung D",
+      "Schaltung B",
+      "Schaltung C",
+      "Schaltung A"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "bild_svg": "question_images/NI103.png"
+  },
+  {
+    "id": "NI104",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei1",
+    "frage_text": "In welcher Schaltung ist ein Multimeter richtig eingesetzt, um den Strom durch den Widerstand und die LED zu messen? A Mit welchem Messgerät lässt sich die Anten",
+    "antworten": [
+      "Schaltung A",
+      "Schaltung C",
+      "Schaltung D",
+      "Schaltung B"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "bild_svg": "question_images/NI104.png"
+  },
+  {
+    "id": "NI201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei4",
+    "frage_text": "nenanpassung bestimmen?",
+    "antworten": [
+      "Multimeter",
+      "Stehwellenmessgerät",
+      "Feldstärkemessgerät",
+      "Frequenzzähler"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stehwellenmessgerät“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei4",
+    "frage_text": "Wenn das SWR-Meter auf der einen Seite mit der Antenne verbunden ist, was muss dann auf der anderen Seite angeschlossen werden, um Reflexionen zu messen?",
+    "antworten": [
+      "Antennenschalter",
+      "Dummy Load",
+      "Transceiver",
+      "Netzteil"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Transceiver“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI203",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei4",
+    "frage_text": "Ein Stehwellenmessgerät wird in ein ideal angepasstes Sender-/Antennensystem eingeschleift. Das Messgerät sollte ...",
+    "antworten": [
+      "einen Rücklauf von 100 % anzeigen.",
+      "ein Stehwellenverhältnis von 1 anzeigen.",
+      "ein Stehwellenverhältnis von 0 anzeigen.",
+      "ein Stehwellenverhältnis von unendlich (∞) anzeigen."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI203). Die als fachlich korrekt festgelegte Musterlösung lautet: „ein Stehwellenverhältnis von 1 anzeigen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei5",
+    "frage_text": "Mit welchem Gerät kann die Sendefrequenz eines Senders gemessen werden?",
+    "antworten": [
+      "HF-Voltmeter",
+      "S-Meter",
+      "Frequenzzähler",
+      "SWR-Meter"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Frequenzzähler“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NI401",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ei3",
+    "frage_text": "Was ist der Unterschied zwischen einem Oszillogramm und einem Amplitudenspektrum?",
+    "antworten": [
+      "Ein Oszillogramm zeigt einen zeitlichen Verlauf und ein Amplitudenspektrum die Frequenzanteile eines Signals.",
+      "Ein Oszillogramm zeigt die Spannung und ein Amplitudenspektrum den Strom eines Signals.",
+      "Ein Oszillogramm zeigt die Frequenzanteile und ein Amplitudenspektrum einen zeitlichen Verlauf eines Signals.",
+      "Ein Oszillogramm zeigt den Strom und ein Amplitudenspektrum die Spannung eines Signals."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Oszillogramm zeigt einen zeitlichen Verlauf und ein Amplitudenspektrum die Frequenzanteile eines Signals.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NJ101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej1",
+    "frage_text": "Alle Geräte, die HF-Ströme übertragen, soll",
+    "antworten": [
+      "nicht geerdet sein.",
+      "über das Stromversorgungsnetz geerdet sein.",
+      "möglichst gut geschirmt sein.",
+      "durch Kunststoffabdeckungen geschützt sein."
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ101). Die als fachlich korrekt festgelegte Musterlösung lautet: „möglichst gut geschirmt sein.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NJ102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej1",
+    "frage_text": "Welche Reaktion ist angebracht, wenn ihr Nachbar sich über Störungen beklagt?",
+    "antworten": [
+      "Er sollte darauf hingewiesen werden, dass Sie hierfür nicht zuständig sind.",
+      "Sie bieten höflich an, die erforderlichen Prüfungen in die Wege zu leiten.",
+      "Er sollte höflich darauf hingewiesen werden, dass es an seiner eigenen Einrichtung liegt.",
+      "Sie bieten an, das örtlich zuständige Hauptzollamt zu benachrichtigen."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie bieten höflich an, die erforderlichen Prüfungen in die Wege zu leiten.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NJ201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej2",
+    "frage_text": "Ein Sender sollte so betrieben werden, dass ...",
+    "antworten": [
+      "parasitäre Schwingungen vorhanden sind.",
+      "er keine unerwünschten Aussendungen hervor-",
+      "die Selbsterregung maximiert wird.",
+      "die Oberwellenabschirmung minimiert wird."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ201). Die als fachlich korrekt festgelegte Musterlösung lautet: „er keine unerwünschten Aussendungen hervor-“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NJ202",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej2",
+    "frage_text": "Wie verhindern Sie beim Abgleichen Ihres selbstgebauten Senders Störungen anderer Funkverbindungen?",
+    "antworten": [
+      "Ich verwende einen geeigneten Abschlusswiderstand (Dummy Load).",
+      "Ich versuche unnötige Modulation zu vermei-",
+      "Ich führe die Abstimmarbeiten auf einer sogenannten ISM-Frequenz aus.",
+      "Ich sende nur mit halber Sendeleistung."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich verwende einen geeigneten Abschlusswiderstand (Dummy Load).“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK101",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej1",
+    "frage_text": "In Bezug auf EMV sollten HF-Stufen ...",
+    "antworten": [
+      "eine besonders abgeschirmte Masseleitung erhalten.",
+      "gut abgeschirmt werden.",
+      "in Kunststoff eingehüllt werden.",
+      "nur kapazitive Auskopplungen enthalten."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK101). Die als fachlich korrekt festgelegte Musterlösung lautet: „gut abgeschirmt werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK102",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ej1",
+    "frage_text": "Um eine Amateurfunkstelle in Bezug auf EMV zu optimieren, ...",
+    "antworten": [
+      "sollten alle hochohmigen Erdverbindungen entfernt werden.",
+      "sollte der Sender mit der Wasserleitung im Haus verbunden werden.",
+      "sollten alle Einrichtungen mit einer guten HFErdung versehen werden.",
+      "sollte der Sender mit der Abwasserleitung im"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK102). Die als fachlich korrekt festgelegte Musterlösung lautet: „sollten alle Einrichtungen mit einer guten HFErdung versehen werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK201",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek1",
+    "frage_text": "Haus verbunden werden. Warum muss ein Funkamateur Kenntnisse zum Personenschutz in elektromagnetischen Feldern haben?",
+    "antworten": [
+      "Damit er bei einem Stromunfall als Ersthelfer tätig werden kann.",
+      "Weil zu hohe Feldstärken in Antennennähe schädigend auf den menschlichen Körper wirken können.",
+      "Damit er seinen Sender optimal an die Antenne anpassen kann.",
+      "Weil eine Standortbescheinigung der Bundesnetzagentur hierfür nicht gültig wäre."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Weil zu hohe Feldstärken in Antennennähe schädigend auf den menschlichen Körper wirken können.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK301",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Ab welcher Höhe kann das Berühren elektrischer Wechselspannung (AC) und elektrischer Gleichspannung (DC) für den erwachsenen Menschen lebensgefährlich sein?",
+    "antworten": [
+      "50 V (AC), 120 V (DC)",
+      "100 V (AC), 140 V (DC)",
+      "20 V (AC), 60 V (DC)",
+      "75 V (AC), 150 V (DC)"
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK301). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 V (AC), 120 V (DC)“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK302",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Die größten Gefährdungen durch elektrischen Strom sind insbesondere ...",
+    "antworten": [
+      "Stromunfälle, Spannungsabfälle, Unfälle durch Erschrecken",
+      "elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle",
+      "Lichtblitze, Stromspitzen, Folgeschäden durch",
+      "Stromschlag, Kurzschluss, Auslösen von Siche-"
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK302). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK303",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Welche gefährlichen Folgen kann eine Körperdurchströmung mit elektrischem Strom verursachen?",
+    "antworten": [
+      "Verbrühungen, Muskelkater, Atembeschwerden",
+      "Verkochungen, Muskelzucken, Herzasthma",
+      "Verätzungen, Muskelentzündungen, Herzklop-",
+      "Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK304",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Welche Maßnahme ist nach einem Elektrounfall mit Körperdurchströmung (Stromschlag) zu ergreifen?",
+    "antworten": [
+      "Bei Stromschlag mit Wechselstrom (AC) ist ein Arzt aufzusuchen, bei Stromschlag mit",
+      "Personen, die einen Stromschlag erlitten haben, sind unverzüglich in eine stabile Seitenlage zu",
+      "Sofern sich die verunfallte Person gut fühlt, sind keine Maßnahmen erforderlich.",
+      "Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK305",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Gleichstrom (DC) ist kein Arzt erforderlich. Feinsicherungen in den Versorgungszuleitungen elektrischer Geräte dienen dem Schutz des jeweiligen Gerätes oder Stromkreises bei Kurzschlüssen. Beim Ersatz einer durchgebrannten Sicherung ...",
+    "antworten": [
+      "sollte bei der Fehlersuche zum schnellen Auffinden des Fehlers die defekte Sicherung durch Aluminiumfolie überbrückt werden.",
+      "ist ein Typ gleichen Stromwertes sowie gleicher Auslösecharakteristik einzusetzen.",
+      "ist ein Ersatztyp mit bis zu fünffachem Auslösestrom erlaubt.",
+      "darf eine Porzellansicherung nicht durch eine Glassicherung ersetzt werden und umgekehrt."
+    ],
+    "richtige_antwort": 1,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK305). Die als fachlich korrekt festgelegte Musterlösung lautet: „ist ein Typ gleichen Stromwertes sowie gleicher Auslösecharakteristik einzusetzen.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK306",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Welche Gefahren drohen dem Anwender bei unsachgemäßem Umgang mit wiederaufladbaren Batterien?",
+    "antworten": [
+      "Anstieg des Innenwiderstands, Spannungsschwankungen, Leistungsreduzierung",
+      "Verätzungen, Spannungsschwankungen, Ruhestromanstieg",
+      "Überstrom, Unterspannung, Leistungsreduzie-",
+      "Verbrennungen, Verätzungen, Vergiftungen"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbrennungen, Verätzungen, Vergiftungen“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK307",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Welche Gefahren können beim unsachgemäßen Anschließen eines Funkgerätes an die 12 V-Batterie in einem Kraftfahrzeug entstehen?",
+    "antworten": [
+      "Keine, da 12 V-Gleichspannung aus der KfzBatterie für den Menschen ungefährlich ist",
+      "Elektrischer Schock durch Überschläge aus der Zündspule",
+      "Lichtbogen und Fahrzeugbrand",
+      "Überlastung der Sendeendstufe im Funkgerät durch zu hohe Versorgungsspannung"
+    ],
+    "richtige_antwort": 2,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK307). Die als fachlich korrekt festgelegte Musterlösung lautet: „Lichtbogen und Fahrzeugbrand“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK308",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Damit die Zulassung eines Kraftfahrzeugs nicht ungültig wird, sind vor dem Einbau einer mobilen Sende-/Empfangseinrichtung grundsätzlich die Anweisungen ...",
+    "antworten": [
+      "des Kfz-Herstellers zu beachten.",
+      "des Amateurfunkgeräte-Herstellers zu beachten.",
+      "für den Einbau mobiler Sendeanlagen der Bundesnetzagentur einzuhalten.",
+      "des Kraftfahrt-Bundesamtes einzuhalten."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK308). Die als fachlich korrekt festgelegte Musterlösung lautet: „des Kfz-Herstellers zu beachten.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK309",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Um eine Beeinflussung der Elektronik des Kraftfahrzeugs zu verhindern, sollte das Antennenkabel ...",
+    "antworten": [
+      "nicht parallel und möglichst weit von der Fahrzeugverkabelung entfernt verlegt werden.",
+      "entlang der Innenseite des Motorraumes verlegt",
+      "im Kabelbaum des Kraftfahrzeugs geführt werden.",
+      "über das Fahrzeugdach verlegt sein."
+    ],
+    "richtige_antwort": 0,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK309). Die als fachlich korrekt festgelegte Musterlösung lautet: „nicht parallel und möglichst weit von der Fahrzeugverkabelung entfernt verlegt werden.“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK310",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Wo sollte aus funktechnischer Sicht eine mobile VHF-Antenne an einem PKW vorzugsweise installiert werden?",
+    "antworten": [
+      "Auf dem vorderen Kotflügel",
+      "Auf dem Armaturenbrett",
+      "Auf der hinteren Stoßstange",
+      "Auf der Mitte des Metalldaches"
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK310). Die als fachlich korrekt festgelegte Musterlösung lautet: „Auf der Mitte des Metalldaches“.",
+    "bild_svg": null
+  },
+  {
+    "id": "NK311",
+    "kategorie": "Technik",
+    "topic_id": "top_technik_ek2",
+    "frage_text": "Was ist bei der Installation von Außenantennen insbesondere zu beachten?",
+    "antworten": [
+      "An der Antenne müssen die Kontaktdaten des Betreibers erkennbar angebracht sein.",
+      "Zu benachbarten Energieversorgungsleitungen ist ein seitlicher Abstand von 8 m einzuhalten.",
+      "Für die Antenne muss eine Sturmversicherung abgeschlossen werden.",
+      "Im Falle einer Beschädigung dürfen umstürzende oder herabfallende Teile und Leitungen keine Energieversorgungsleitungen berühren."
+    ],
+    "richtige_antwort": 3,
+    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK311). Die als fachlich korrekt festgelegte Musterlösung lautet: „Im Falle einer Beschädigung dürfen umstürzende oder herabfallende Teile und Leitungen keine Energieversorgungsleitungen berühren.“.",
+    "bild_svg": null
   }
 ]

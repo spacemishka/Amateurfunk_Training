@@ -10,6 +10,7 @@ import com.spacemishka.app.amateurfunktraining.core.data.ThemeMode
 import com.spacemishka.app.amateurfunktraining.core.model.AppBackupDto
 import com.spacemishka.app.amateurfunktraining.core.model.BackupSummary
 import com.spacemishka.app.amateurfunktraining.core.model.ImportMode
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
@@ -17,6 +18,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.InputStream
 import java.io.OutputStream
 
@@ -48,44 +50,54 @@ class SettingsViewModel(
         settingsRepository.setOnboardingCompleted(completed)
     }
 
-    fun exportBackup(outputStream: OutputStream) {
+    /**
+     * Schreibt das Backup in [outputStream].
+     *
+     * Bewusst `suspend` und ohne eigenes `viewModelScope.launch`: der Aufrufer öffnet den Stream
+     * über den ContentResolver und schließt ihn in seinem `use`-Block. Startet diese Funktion
+     * selbst eine Coroutine und kehrt sofort zurück, schließt der Aufrufer den Stream, bevor
+     * geschrieben wurde -> IOException "Stream Closed".
+     */
+    suspend fun exportBackup(outputStream: OutputStream) {
         val manager = backupManager ?: return
-        viewModelScope.launch {
-            _isProcessing.value = true
-            try {
-                val jsonString = manager.createBackupJson()
+        _isProcessing.value = true
+        try {
+            val jsonString = manager.createBackupJson()
+            withContext(Dispatchers.IO) {
                 outputStream.bufferedWriter(Charsets.UTF_8).use { writer ->
                     writer.write(jsonString)
+                    writer.flush()
                 }
-                _snackbarMessage.emit("Lernstand erfolgreich als Backup exportiert.")
-            } catch (e: Exception) {
-                _snackbarMessage.emit("Fehler beim Exportieren: ${e.message ?: "Unbekannter Fehler"}")
-            } finally {
-                _isProcessing.value = false
             }
+            _snackbarMessage.emit("Lernstand erfolgreich als Backup exportiert.")
+        } catch (e: Exception) {
+            _snackbarMessage.emit("Fehler beim Exportieren: ${e.message ?: "Unbekannter Fehler"}")
+        } finally {
+            _isProcessing.value = false
         }
     }
 
-    fun onFileSelectedForImport(inputStream: InputStream) {
+    /** Liest das Backup aus [inputStream]; gleiches Stream-Lebensdauer-Muster wie beim Export. */
+    suspend fun onFileSelectedForImport(inputStream: InputStream) {
         val manager = backupManager ?: return
-        viewModelScope.launch {
-            _isProcessing.value = true
-            try {
-                val jsonString = inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-                val validationResult = manager.validateBackupJson(jsonString)
-                validationResult.fold(
-                    onSuccess = { pair ->
-                        _pendingBackupForImport.value = pair
-                    },
-                    onFailure = { error ->
-                        _snackbarMessage.emit(error.message ?: "Ungültiges Backup")
-                    }
-                )
-            } catch (e: Exception) {
-                _snackbarMessage.emit("Fehler beim Lesen der Datei: ${e.message}")
-            } finally {
-                _isProcessing.value = false
+        _isProcessing.value = true
+        try {
+            val jsonString = withContext(Dispatchers.IO) {
+                inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }
             }
+            val validationResult = manager.validateBackupJson(jsonString)
+            validationResult.fold(
+                onSuccess = { pair ->
+                    _pendingBackupForImport.value = pair
+                },
+                onFailure = { error ->
+                    _snackbarMessage.emit(error.message ?: "Ungültiges Backup")
+                }
+            )
+        } catch (e: Exception) {
+            _snackbarMessage.emit("Fehler beim Lesen der Datei: ${e.message}")
+        } finally {
+            _isProcessing.value = false
         }
     }
 

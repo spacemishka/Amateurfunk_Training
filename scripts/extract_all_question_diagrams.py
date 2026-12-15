@@ -1,5 +1,5 @@
 """
-Vollstaendige und fehlerfreie Extraktion aller 839 BNetzA Pruefungsfragen der Klasse E
+Vollstaendige und fehlerfreie Extraktion aller 1034 BNetzA Pruefungsfragen der Klasse E
 inklusive aller Schaltskizzen, Diagramme und Kennlinien.
 """
 import fitz
