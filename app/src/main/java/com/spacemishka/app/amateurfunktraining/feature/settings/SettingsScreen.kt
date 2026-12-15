@@ -54,6 +54,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -73,6 +74,7 @@ import com.spacemishka.app.amateurfunktraining.core.model.BackupSummary
 import com.spacemishka.app.amateurfunktraining.core.model.ImportMode
 import com.spacemishka.app.amateurfunktraining.ui.theme.RadioBlue
 import com.spacemishka.app.amateurfunktraining.ui.theme.radioBlueButtonColors
+import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -91,6 +93,7 @@ fun SettingsScreen(
     val isProcessing by viewModel.isProcessing.collectAsState()
 
     val snackbarHostState = remember { SnackbarHostState() }
+    val scope = rememberCoroutineScope()
 
     LaunchedEffect(Unit) {
         viewModel.snackbarMessage.collect { message ->
@@ -98,32 +101,38 @@ fun SettingsScreen(
         }
     }
 
-    // Export launcher (Create Document)
+    // Export launcher (Create Document).
+    // Der Stream muss offen bleiben, bis exportBackup() fertig geschrieben hat – darum liegt der
+    // `use`-Block in einer Coroutine hier, nicht in der (jetzt suspendierenden) ViewModel-Funktion.
     val exportLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.CreateDocument("application/json")
     ) { uri ->
         if (uri != null) {
-            try {
-                context.contentResolver.openOutputStream(uri)?.use { outputStream ->
-                    viewModel.exportBackup(outputStream)
+            scope.launch {
+                try {
+                    context.contentResolver.openOutputStream(uri)?.use { outputStream ->
+                        viewModel.exportBackup(outputStream)
+                    }
+                } catch (e: Exception) {
+                    // Wird über viewModel.snackbarMessage gemeldet
                 }
-            } catch (e: Exception) {
-                // Handled via ViewModel
             }
         }
     }
 
-    // Import launcher (Open Document)
+    // Import launcher (Open Document) – gleiches Muster wie beim Export.
     val importLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.OpenDocument()
     ) { uri ->
         if (uri != null) {
-            try {
-                context.contentResolver.openInputStream(uri)?.use { inputStream ->
-                    viewModel.onFileSelectedForImport(inputStream)
+            scope.launch {
+                try {
+                    context.contentResolver.openInputStream(uri)?.use { inputStream ->
+                        viewModel.onFileSelectedForImport(inputStream)
+                    }
+                } catch (e: Exception) {
+                    // Wird über viewModel.snackbarMessage gemeldet
                 }
-            } catch (e: Exception) {
-                // Handled via ViewModel
             }
         }
     }
@@ -419,7 +428,7 @@ fun SettingsScreen(
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
-                            text = "Version 1.6.0 (MVP 6) • Datenportabilität & Wasm-Ready • 839 BNetzA-Prüfungsfragen",
+                            text = "Version 1.6.0 (MVP 6) • Datenportabilität & Wasm-Ready • 1034 BNetzA-Prüfungsfragen",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

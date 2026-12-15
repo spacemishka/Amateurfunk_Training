@@ -9,7 +9,7 @@
 
 | Feature | Beschreibung |
 |---|---|
-| 📚 **Fragenkatalog** | Alle 839 offiziellen BNetzA-Prüfungsfragen für Klasse E inkl. Schaltbildern & Diagrammen |
+| 📚 **Fragenkatalog** | Alle 1034 offiziellen BNetzA-Prüfungsfragen für Klasse E (204 Vorschriften + 172 Betrieb + 658 Technik) inkl. Schaltbildern & Diagrammen |
 | 🔍 **Fragensuche** | Schnelle Suche nach Frage-ID (z. B. `EI502`) oder Stichworten mit direktem Übungsstart |
 | 🃏 **Leitner-System** | Intelligentes Karteikarten-Lernen mit 5 Boxen (Spaced Repetition), Lesezeichen & Problemfragen |
 | 🎯 **Prüfungssimulation** | Realistische BNetzA-Prüfung mit Timer, Prüfungsreife-Indikator, Auswertung & Fehlertraining |

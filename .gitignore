@@ -25,3 +25,5 @@ scratch_dump.xml
 
 # Leere CI-Verzeichnisse
 .gitlab-ci/
+
+__pycache__/

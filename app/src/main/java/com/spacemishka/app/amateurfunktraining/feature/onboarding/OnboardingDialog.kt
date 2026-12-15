@@ -330,7 +330,7 @@ private fun WelcomePage() {
             OnboardingFeatureCard(
                 icon = Icons.AutoMirrored.Filled.MenuBook,
                 iconTint = RadioBlue,
-                title = "839 Originalprüfungsfragen",
+                title = "1034 Originalprüfungsfragen",
                 description = "Vollständiger Fragenkatalog mit allen originalen Schaltbildern, Formeln und Kennlinien."
             )
             OnboardingFeatureCard(
