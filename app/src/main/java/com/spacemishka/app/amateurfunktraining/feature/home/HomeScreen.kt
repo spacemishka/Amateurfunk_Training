@@ -50,6 +50,9 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedButton
+import androidx.compose.material3.SegmentedButtonDefaults
+import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -57,6 +60,9 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -72,6 +78,8 @@ import androidx.compose.ui.unit.sp
 import com.spacemishka.app.amateurfunktraining.R
 import com.spacemishka.app.amateurfunktraining.core.model.Category
 import com.spacemishka.app.amateurfunktraining.core.model.CategoryProgress
+import com.spacemishka.app.amateurfunktraining.core.model.ExamClass
+import com.spacemishka.app.amateurfunktraining.core.model.ExamConfig
 import com.spacemishka.app.amateurfunktraining.core.model.ExamHistoryEntry
 import com.spacemishka.app.amateurfunktraining.core.model.ExamReadiness
 import com.spacemishka.app.amateurfunktraining.core.model.ReadinessLevel
@@ -93,7 +101,7 @@ import com.spacemishka.app.amateurfunktraining.ui.theme.radioBlueButtonColors
 fun HomeScreen(
     viewModel: HomeViewModel,
     onSelectPracticeMode: (PracticeMode) -> Unit,
-    onStartExam: () -> Unit,
+    onStartExam: (ExamConfig) -> Unit,
     onOpenLexicon: () -> Unit,
     onOpenReferenceHub: () -> Unit,
     onOpenPhoneticQuiz: () -> Unit,
@@ -926,10 +934,17 @@ private fun ExamSimulationCard(
     readiness: ExamReadiness?,
     lastExam: ExamHistoryEntry?,
     mistakeCount: Int,
-    onStartExam: () -> Unit,
+    onStartExam: (ExamConfig) -> Unit,
     onStartMistakes: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    var selectedClass by remember { mutableStateOf(ExamClass.KLASSE_E) }
+    val activeConfig = if (selectedClass == ExamClass.KLASSE_N) {
+        ExamConfig.DEFAULT_KLASSE_N
+    } else {
+        ExamConfig.DEFAULT_KLASSE_E
+    }
+
     Card(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(20.dp),
@@ -968,7 +983,7 @@ private fun ExamSimulationCard(
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
-                            text = "BNetzA-Prüfungsordnung (Klasse E)",
+                            text = "BNetzA-Prüfungsordnung (${selectedClass.displayName})",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -1008,6 +1023,27 @@ private fun ExamSimulationCard(
                 }
             }
 
+            SingleChoiceSegmentedButtonRow(
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                ExamClass.entries.forEachIndexed { index, examClass ->
+                    SegmentedButton(
+                        selected = selectedClass == examClass,
+                        onClick = { selectedClass = examClass },
+                        shape = SegmentedButtonDefaults.itemShape(
+                            index = index,
+                            count = ExamClass.entries.size
+                        ),
+                        label = {
+                            Text(
+                                text = examClass.displayName,
+                                fontWeight = if (selectedClass == examClass) FontWeight.SemiBold else FontWeight.Normal
+                            )
+                        }
+                    )
+                }
+            }
+
             Surface(
                 shape = RoundedCornerShape(10.dp),
                 color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.4f),
@@ -1018,11 +1054,11 @@ private fun ExamSimulationCard(
                     horizontalArrangement = Arrangement.SpaceAround
                 ) {
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(text = "84", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                        Text(text = "${activeConfig.totalQuestions}", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
                         Text(text = "Fragen", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(text = "150 Min.", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                        Text(text = "${activeConfig.durationMinutes} Min.", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
                         Text(text = "Zeitlimit", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -1057,12 +1093,12 @@ private fun ExamSimulationCard(
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Button(
-                    onClick = onStartExam,
+                    onClick = { onStartExam(activeConfig) },
                     colors = radioBlueButtonColors(),
                     shape = RoundedCornerShape(12.dp),
                     modifier = Modifier
                         .weight(1f)
-                        .semantics { contentDescription = "Prüfungssimulation starten" }
+                        .semantics { contentDescription = "Prüfungssimulation ${selectedClass.displayName} starten" }
                 ) {
                     Text("Simulation starten", fontWeight = FontWeight.SemiBold)
                     Spacer(modifier = Modifier.width(6.dp))
