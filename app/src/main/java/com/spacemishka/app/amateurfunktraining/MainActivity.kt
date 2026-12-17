@@ -215,8 +215,8 @@ fun AmateurfunkApp(
                     practiceViewModel.startPractice(mode)
                     currentScreen = Screen.Practice(mode)
                 },
-                onStartExam = {
-                    examViewModel.startExam()
+                onStartExam = { config ->
+                    examViewModel.startExam(config)
                     currentScreen = Screen.Exam
                 },
                 onOpenLexicon = {

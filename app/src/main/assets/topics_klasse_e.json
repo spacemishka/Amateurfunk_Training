@@ -20,7 +20,7 @@
     "kernaussage": "Digitale Schaltungen verarbeiten Informationen ausschließlich im Dualsystem mit den logischen Zuständen 0 und 1.",
     "erklaerung": "Ein Bit repräsentiert die kleinste Informationseinheit (0 oder 1). 8 Bits bilden ein Byte. Im Binärsystem hat jede Stelle eine Wertigkeit als Zweierpotenz (1, 2, 4, 8, 16, 32, 64, 128). Hexadezimale Zahlen fassen jeweils 4 Bits zu einem Zeichen von 0–9 und A–F zusammen, was Adressen und Datenworte übersichtlich macht.",
     "formel": "Dezimal = b₀·2⁰ + b₁·2¹ + b₂·2² + ...; 1 Byte = 256 Zustände (0 bis 255)",
-    "merksatz": "Es gibt 10 Arten von Menschen: Diejenigen, die Binärcode verstehen, und diejenigen, die es nicht tun!",
+    "merksatz": "Es gibt 10 Arten von Menschen: die, die Binär verstehen, und die, die es nicht tun! (Der Witz: '10' ist im Binärsystem die Zwei!)",
     "verwandte_themen": [
       "top_technik_ea1",
       "top_technik_ee4",
@@ -90,7 +90,7 @@
     "kernaussage": "Elektrische Leistung ist das Produkt aus Spannung und Stromstärke, am ohmschen Widerstand vollständig in Wärme gewandelt.",
     "erklaerung": "Das ohmsche Gesetz verknüpft Spannung U, Strom I und Widerstand R. Die Wirkleistung P in Watt gibt an, wie viel Energie pro Sekunde umgesetzt wird. Bei doppelter Spannung an einem konstanten Widerstand vervierfacht sich die Leistung! In HF-Systemen unterscheidet man zwischen Dauerleistung und Spitzenleistung (PEP).",
     "formel": "U = R · I;  P = U · I = I² · R = U² / R",
-    "merksatz": "U = R · I (Uri) und P = U · I (Pui) – das fundamentale Fundament jeder Schaltung!",
+    "merksatz": "Ohm'sches Gesetz als Dreieck: U oben, R und I unten — abdecken, was du berechnen willst!",
     "verwandte_themen": [
       "top_technik_ec1",
       "top_technik_ed1",
@@ -118,7 +118,7 @@
     "kernaussage": "Kondensatoren speichern elektrische Energie im elektrostatischen Feld und sperren Gleichstrom.",
     "erklaerung": "Die Kapazität C in Farad hängt von der Plattenfläche, dem Plattenabstand und dem Dielektrikum ab. An Wechselspannung besitzt ein Kondensator einen kapazitiven Blindwiderstand Xc, der mit steigender Frequenz abnimmt. Die Spannung eilt dem Strom um 90° phasenverschoben hinterher. Elektrolytkondensatoren (Elkos) sind gepolt und dürfen nicht verpolt betrieben werden.",
     "formel": "C = ε · A / d;  X_C = 1 / (2 · π · f · C)",
-    "merksatz": "Am Kondensator eilt der Strom voraus (Merksatz: 'Beim Kondensat-or eilt der Strom vor')!",
+    "merksatz": "Beim Kondensator eilt der Strom der Spannung um 90° voraus — die Spannung hängt hinterher!",
     "verwandte_themen": [
       "top_technik_eb1",
       "top_technik_ec3",
@@ -132,7 +132,7 @@
     "kernaussage": "Spulen speichern Energie im magnetischen Feld und setzen jeder Stromänderung einen Gegenstrom entgegen.",
     "erklaerung": "Die Induktivität L in Henry steigt quadratisch mit der Windungszahl und proportional zur Permeabilität des Kernmaterials (z. B. Ferrit, Eisenpulver). An Wechselspannung besitzt die Spule einen induktiven Blindwiderstand XL, der proportional mit der Frequenz zunimmt. Die Spannung eilt dem Strom um 90° voraus (Lenzsche Regel: Induktionsspannung wirkt ihrer Ursache entgegen).",
     "formel": "L = µ · N² · A / l;  X_L = 2 · π · f · L",
-    "merksatz": "Bei Induktivitäten die Ströme sich verspäten!",
+    "merksatz": "Bei der Spule eilt die Spannung dem Strom um 90° voraus — der Strom verspätet sich!",
     "verwandte_themen": [
       "top_technik_eb2",
       "top_technik_ec2",
@@ -173,7 +173,7 @@
     "kernaussage": "Transistoren sind steuerbare elektronische Halbleiterbauelemente zur Signalverstärkung und Schaltung.",
     "erklaerung": "Bipolartransistoren (NPN, PNP) sind stromgesteuert: Ein kleiner Basisstrom steuert einen großen Kollektorstrom (Gleichstromverstärkung B = Ic / Ib). Feldeffekttransistoren (JFET, MOSFET) sind spannungsgesteuert: Eine elektrische Spannung am Gate steuert den Drain-Source-Strom nahezu leistungs- und stromlos. Transistoren werden als Schalter, NF- und HF-Verstärker oder Oszillatoren eingesetzt.",
     "formel": "I_E = I_B + I_C;  B = I_C / I_B",
-    "merksatz": "NPN-Pfeil am Emitter zeigt: 'Nicht Pfeil Nach innen' (zeigt nach außen)!",
+    "merksatz": "NPN: Der Emitter-Pfeil zeigt vom Basis-Anschluss nach außen ('Not Pointing iN'); bei PNP zeigt er nach innen.",
     "verwandte_themen": [
       "top_technik_ec5",
       "top_technik_ed4",
@@ -187,7 +187,7 @@
     "kernaussage": "In der Reihenschaltung addieren sich Widerstände und Teilspannungen; in der Parallelschaltung addieren sich Teilströme.",
     "erklaerung": "Reihenschaltung: Der Strom ist überall gleich groß, Spannungen teilen sich proportional zu den Widerständen auf. Parallelschaltung: Die Spannung ist an allen Zweigen gleich groß, der Gesamtwiderstand ist stets kleiner als der kleinste Einzelwiderstand. Kondensatoren verhalten sich exakt umgekehrt wie Widerstände (parallel addieren sich Kapazitäten, in Reihe sinkt die Gesamtkapazität).",
     "formel": "Reihe: R_ges = R₁ + R₂;  Parallel: 1/R_ges = 1/R₁ + 1/R₂  (bzw. (R₁·R₂)/(R₁+R₂))",
-    "merksatz": "Kondensatoren rechnen sich genau umgekehrt zu Widerständen und Spulen!",
+    "merksatz": "Kondensatoren: parallel addieren sich ihre Werte, in Reihe wird reziprok gerechnet — genau umgekehrt wie Widerstände!",
     "verwandte_themen": [
       "top_technik_eb5",
       "top_technik_ec1",
@@ -410,7 +410,7 @@
     "kernaussage": "Verkürzungsfaktor, Fußpunktimpedanz, Resonanz, Polarisation und Richtwirkung bestimmen die Abstrahleigenschaften jeder Antenne.",
     "erklaerung": "Wegen des Schlankheitsgrads und Endkapazitäten breitet sich Strom auf Antennendrähten langsamer aus als im Vakuum (Verkürzungsfaktor Vk typisch ca. 0,95 bzw. 95 %). Im Resonanzfall besitzt ein mittengespeister Halbwellendipol im Zentrum ein Strommaximum (Strombauch) und minimale Spannung (Spannungsknoten), was eine niederohmige Speiseimpedanz von ca. 73 Ω ergibt (Stromspeisung). Endgespeiste Halbwellenleiter erfordern dagegen Spannungsspeisung bei sehr hoher Impedanz (mehrere kΩ). Der Faltdipol hat ca. 240–300 Ω, eine Groundplane mit Radialen ca. 36 Ω. Yagi-Richtantennen besitzen einen getriebenen Dipol, längere Reflektoren und kürzere Direktoren. Der Gewinn wird in dBi (Bezug Kugelstrahler) oder dBd (Bezug Halbwellendipol) angegeben: G [dBi] = G [dBd] + 2,15 dB. Die Polarisation richtet sich nach dem elektrischen Feldvektor (z. B. horizontaler Dipol = horizontale Polarisation).",
     "formel": "l [m] = 0,95 · (λ / 2); Z_Dipol ≈ 73 Ω; Z_Faltdipol ≈ 240–300 Ω; G [dBi] = G [dBd] + 2,15 dB",
-    "merksatz": "In der Mitte Strombauch (niederohmig ~73 Ω), am Ende Spannungsbauch (hochohmig); dBi ist immer um 2,15 dB größer als dBd!",
+    "merksatz": "Mittengespeister Dipol: Strombauch in der Mitte (niederohmig, ca. 73 Ω), Spannungsbauch an den Enden (hochohmig)!",
     "verwandte_themen": [
       "top_technik_eg1",
       "top_technik_eg3",
@@ -465,7 +465,7 @@
     "kernaussage": "Die Ionosphäre reflektiert Kurzwellen und ermöglicht weltweite Funkverbindungen ohne Satelliten.",
     "erklaerung": "Durch solare UV- und Röntgenstrahlung werden Gasmoleküle in 60 bis 400 km Höhe ionisiert. Man unterscheidet: D-Schicht (60–90 km, dämpft tagsüber tiefere KW-Bänder, verschwindet nachts), E-Schicht (100–120 km, ermöglicht Sporadic-E im Sommer), F1- und F2-Schicht (150–400 km, verschmelzen nachts zur F-Schicht). Die Ionisation folgt dem 11-jährigen Sonnenfleckenzyklus.",
     "formel": "Grenzfrequenz f_g ≈ 9 · √(N_max) [Hz]",
-    "merksatz": "D-Schicht dämpft am Tag (Dead on Day); F-Schicht funkt Tag und Nacht (Far away)!",
+    "merksatz": "D = Day: Die D-Schicht gibt es nur am Tag und sie dämpft; F = Forever: Die F-Schicht funktioniert Tag und Nacht!",
     "verwandte_themen": [
       "top_technik_eh2",
       "top_technik_eh3"
@@ -667,7 +667,7 @@
     "kernaussage": "Amateurfunkbänder sind nach Frequenz und Wellenlänge in HF (Kurzwelle), VHF (UKW) und UHF (Dezimeterwelle) unterteilt.",
     "erklaerung": "Das Funkspektrum ist in standardisierte Frequenzbereiche gegliedert: Kurzwelle / HF (High Frequency, 3–30 MHz, Dekameterwellen) umfasst unter anderem das 10m-Band (28–29,7 MHz) sowie für Klasse E auch 160m, 80m und 15m. VHF / UKW (Very High Frequency, 30–300 MHz, Meterwellen) beinhaltet das populäre 2m-Band (144–146 MHz). UHF (Ultra High Frequency, 300–3000 MHz, Dezimeterwellen) beherbergt das 70cm-Band (430–440 MHz). Die Wellenlänge berechnet sich über die Faustformel λ [m] ≈ 300 / f [MHz].",
     "formel": "HF = 3–30 MHz (KW / 10m); VHF = 30–300 MHz (UKW / 2m); UHF = 300–3000 MHz (70cm)",
-    "merksatz": "HF ist Kurzwelle (10m), VHF ist UKW (2m), UHF ist Dezimeterwelle (70cm)!",
+    "merksatz": "HF = Kurzwelle (z. B. 80m bis 10m), VHF = UKW (2m), UHF = Dezimeterwelle (70cm)!",
     "verwandte_themen": [
       "top_betrieb_bc2",
       "top_vorschriften_vd7",
@@ -695,7 +695,7 @@
     "kernaussage": "Deutsche Rufzeichen kennzeichnen durch Präfix und Ziffer eindeutig Lizenzklasse, Stationsart oder Sonderfunktion.",
     "erklaerung": "Deutsche Amateurfunkrufzeichen beginnen mit den ITU-Landeskennern DA bis DR. Einzelpersonen erhalten in Klasse E ein personengebundenes Rufzeichen mit dem Präfix 'DO' (DO1–DO9) und zweistelligem oder dreistelligem Suffix (z. B. DO1ABC). Klasse A nutzt Rufzeichen wie 'DL', 'DJ', 'DK', 'DD', 'DF', 'DG', 'DH', 'DM' (z. B. DL1ABC). 'DN' kennzeichnet Ausbildungsstationen (z. B. DN9 für Ausbildung in Klasse E). 'DA0', 'DF0', 'DK0', 'DL0' etc. sind Klubstationen. Extraterritoriale Sonderstationen (z. B. DP0GVN in der Antarktis, DP0POL auf dem Forschungsschiff Polarstern) und Baken nutzen das Präfix 'DP'.",
     "formel": "DO = Klasse E; DL/DJ/DK = Klasse A; DN = Ausbildung; DF0/DL0 = Klubstation; DP0 = Sonderstation",
-    "merksatz": "DO funkt mit Klasse E, DL mit Klasse A, DN bildet aus und Nullstellen (0) gehören Klubs und Baken!",
+    "merksatz": "DO = E-Klasse, DL & Co. = A-Klasse, DN = Ausbildung, die 0 als erste Ziffer = Klubstation, DP = Sonder- und Bakenstationen!",
     "verwandte_themen": [
       "top_betrieb_bd2",
       "top_betrieb_bd3",

@@ -57,7 +57,8 @@ object ExamEvaluationEngine {
             partResults = partResults,
             isOverallPassed = isOverallPassed,
             wrongQuestions = wrongQuestions,
-            selectedAnswers = selectedAnswers
+            selectedAnswers = selectedAnswers,
+            examClass = config.examClass
         )
     }
 }

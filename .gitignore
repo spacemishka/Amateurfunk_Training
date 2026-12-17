@@ -27,3 +27,7 @@ scratch_dump.xml
 .gitlab-ci/
 
 __pycache__/
+
+# Signierschluessel (Passwort liegt im Klartext daneben)
+release.keystore
+release.keystore.base64.txt

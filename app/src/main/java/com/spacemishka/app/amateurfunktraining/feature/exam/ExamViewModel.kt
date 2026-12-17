@@ -55,6 +55,7 @@ class ExamViewModel(
                 _uiState.update {
                     it.copy(
                         isLoading = false,
+                        examClass = config.examClass,
                         questions = examQuestions,
                         currentIndex = 0,
                         showSubmitDialog = false,

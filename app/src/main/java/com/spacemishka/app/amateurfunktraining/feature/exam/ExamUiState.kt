@@ -1,11 +1,13 @@
 package com.spacemishka.app.amateurfunktraining.feature.exam
 
+import com.spacemishka.app.amateurfunktraining.core.model.ExamClass
 import com.spacemishka.app.amateurfunktraining.core.model.ExamQuestionState
 import com.spacemishka.app.amateurfunktraining.core.model.ExamResult
 import com.spacemishka.app.amateurfunktraining.core.model.Question
 
 data class ExamUiState(
     val isLoading: Boolean = false,
+    val examClass: ExamClass = ExamClass.KLASSE_E,
     val questions: List<ExamQuestionState> = emptyList(),
     val currentIndex: Int = 0,
     val remainingSeconds: Long = 0L,

@@ -17,7 +17,12 @@ object ExamGenerator {
 
         for (partConfig in config.parts) {
             val categoryPool = allQuestions
-                .filter { it.category == partConfig.category }
+                .filter { question ->
+                    question.category == partConfig.category &&
+                        (partConfig.idPrefixes.isEmpty() || partConfig.idPrefixes.any { prefix ->
+                            question.id.startsWith(prefix, ignoreCase = true)
+                        })
+                }
                 .distinctBy { it.id }
 
             val shuffledPool = categoryPool.shuffled(random)
