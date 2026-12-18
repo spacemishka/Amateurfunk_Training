@@ -81,7 +81,7 @@
     "frage_text": "Wie ist die „Amateurfunkstelle“ in den Radio Regulations (RR) definiert? Eine Amateurfunkstelle ist ...",
     "antworten": [
       "eine Funkstelle, die von Funkamateuren bedient wird.",
-      "eine Funkstelle mit Rufzeichen. 1.1.3 Artikel 25",
+      "eine Funkstelle mit Rufzeichen.",
       "eine Funkstelle, die auf Amateurfunkfrequenzen sendet.",
       "eine Funkstelle des Amateurfunkdienstes."
     ],
@@ -141,7 +141,7 @@
     "frage_text": "Was ist in den Radio Regulations (RR) bezüglich der Morsequalifikation für Funkamateure festgelegt?",
     "antworten": [
       "Wer Frequenzen unter 30 MHz nutzen will, muss eine Morseprüfung ablegen.",
-      "In den Radio Regulations (RR) werden bezüglich der Morsequalifikation keine Regelungen getroffen. 1.1.4 Weitere Regelungen",
+      "In den Radio Regulations (RR) werden bezüglich der Morsequalifikation keine Regelungen getroffen.",
       "Die nationale Verwaltung eines jeden Landes legt eigenständig fest, ob eine Morseprüfung erforderlich ist.",
       "Bei einer Sendeleistung von mehr als 100 W benötigt der Funkamateur den Nachweis einer erfolgreich abgelegten Morseprüfung."
     ],
@@ -168,7 +168,7 @@
     "id": "VA402",
     "kategorie": "Vorschriften",
     "topic_id": "top_vorschriften_va4",
-    "frage_text": "Nach den Radio Regulations (RR) ist die Welt für die Zuweisung von Frequenzbereichen an Funkdienste in Regionen aufgeteilt.",
+    "frage_text": "Nach den Radio Regulations (RR) ist die Welt für die Zuweisung von Frequenzbereichen an Funkdienste in Regionen aufgeteilt. Wie viele Regionen gibt es?",
     "antworten": [
       "Zwei",
       "Vier",
@@ -246,7 +246,7 @@
     "frage_text": "In welchem internationalen Regelwerk können die Bedeutungen der im Amateurfunk gebräuchlichen Q-Gruppen nachgeschlagen werden? In den ...",
     "antworten": [
       "Empfehlungen der International Amateur Radio Union (IARU)",
-      "Empfehlungen der Internationalen Organisation für Normung (ISO) 1.2 Regelungen der CEPT (Europäische Konferenz der Verwaltungen für Post und Telekommunikation)",
+      "Empfehlungen der Internationalen Organisation für Normung (ISO)",
       "Standards des European Telecommunications Standards Institute (ETSI)",
       "Radio Regulations (RR)"
     ],
@@ -363,7 +363,7 @@
     "id": "VB108",
     "kategorie": "Vorschriften",
     "topic_id": "top_vorschriften_vb1",
-    "frage_text": "Darf ein Funkamateur mit einer deutschen Zulassung zur Teilnahme am Amateurfunkdienst der Klasse A oder E auch in Nicht-CEPT-Ländern auf Grundlage der CEPT-Empfehlungen T/R 61-01 bzw.",
+    "frage_text": "Darf ein Funkamateur mit einer deutschen Zulassung zur Teilnahme am Amateurfunkdienst der Klasse A oder E auch in Nicht-CEPT-Ländern auf Grundlage der CEPT-Empfehlungen T/R 61-01 bzw. ECC (05)06 Amateurfunkverkehr abwickeln?",
     "antworten": [
       "Nein, die Anwendung der CEPT-Empfehlungen ist Mitgliedern der CEPT vorbehalten.",
       "Ja, wenn diese Länder die entsprechende CEPT-Empfehlung anwenden.",
@@ -457,7 +457,7 @@
     "antworten": [
       "Ja, der Betrieb einer Klubstation ist zulässig, wenn der zuständigen Außenstelle der Bundesnetzagentur der vorgesehene Standort im Ausland vorher mitgeteilt worden ist.",
       "Nein, der Betrieb einer Klubstation bedarf der Beantragung einer Gastgenehmigung.",
-      "Nein, weil es in den übrigen CEPT-Ländern keine Klubstationen gibt. 1.3 Amateurfunkgesetz (AFuG)",
+      "Nein, weil es in den übrigen CEPT-Ländern keine Klubstationen gibt.",
       "Ja, aber nur, wenn die Klubstation im Ausland an keinem festen Standort betrieben wird."
     ],
     "richtige_antwort": 1,
@@ -831,7 +831,7 @@
     "frage_text": "Was hat ein Funkamateur zu erwarten, der seine Amateurfunkstelle ordnungswidrig betreibt?",
     "antworten": [
       "Die Bundesnetzagentur kann einen Verstoß mit einer Geldbuße ahnden.",
-      "Die Bundesnetzagentur kann eine kostenpflichtige Nachprüfung anordnen. 1.4 Amateurfunkverordnung (AFuV) 1.4.1 Allgemeines",
+      "Die Bundesnetzagentur kann eine kostenpflichtige Nachprüfung anordnen.",
       "Der Funkamateur hat mit dem Entzug des Amateurfunkzeugnisses zu rechnen.",
       "Der Funkamateur hat mit der Beschlagnahmung der Amateurfunkanlage durch die BNetzA zu rechnen."
     ],
@@ -963,7 +963,7 @@
     "id": "VD109",
     "kategorie": "Vorschriften",
     "topic_id": "top_vorschriften_vd1",
-    "frage_text": "Wann muss der Funkamateur Angaben über den Betrieb seiner Amateurfunkstelle schriftlich festhalten, z.",
+    "frage_text": "Wann muss der Funkamateur Angaben über den Betrieb seiner Amateurfunkstelle schriftlich festhalten, z. B. als Logbuch?",
     "antworten": [
       "In den ersten 12 Monaten nach der Zulassung",
       "Auf Verlangen der Bundesnetzagentur",
@@ -1115,7 +1115,7 @@
     "topic_id": "top_vorschriften_vd1",
     "frage_text": "Wie ist der Begriff „Funkbake“ nach dem Wortlaut der Amateurfunkverordnung (AFuV) definiert?",
     "antworten": [
-      "Eine „Funkbake“ ist eine Amateurfunk-Sendeanlage, die ständig wiederkehrende Signale zur Identifikation der Kurzwellen-Bandgrenzen aussendet. 1.4.2 Rufzeichen und Rufzeichenanwendung",
+      "Eine „Funkbake“ ist eine Amateurfunk-Sendeanlage, die ständig wiederkehrende Signale zur Identifikation der Kurzwellen-Bandgrenzen aussendet.",
       "Eine „Funkbake“ ist eine automatisch arbeitende Amateurfunk-Sendeanlage (auch in Satelliten), die selbsttätig ständig wiederkehrende Aussendungen zur Feldstärkebeobachtung oder zu Empfangsversuchen erzeugt.",
       "Eine „Funkbake“ ist eine automatisch arbeitende Amateurfunk-Sendeanlage (auch in Satelliten), die selbsttätig ständig wiederkehrende Aussendungen zur Positionsbestimmung auf hoher See erzeugt.",
       "Eine „Funkbake“ ist eine Amateurfunk-Sendeanlage, die ständig wiederkehrende Aussendungen zur Positionsbestimmung in Notund Katastrophenfällen erzeugt."
@@ -1325,7 +1325,7 @@
     "topic_id": "top_vorschriften_vd3",
     "frage_text": "Von wem ist während des Ausbildungsfunkbetriebs der Rufzeichenzusatz „/T“ bzw. „/Trainee“ zu benutzen?",
     "antworten": [
-      "Vom Verantwortlichen der Schulstation 1.4.4 Klubstationen",
+      "Vom Verantwortlichen der Schulstation",
       "Vom Auszubildenden und vom Ausbilder",
       "Vom Auszubildenden",
       "Vom Ausbilder"
@@ -1446,7 +1446,7 @@
     "frage_text": "Welche Aussage ist hinsichtlich der Standortänderung einer Klubstation zutreffend?",
     "antworten": [
       "Kurzzeitige Standortänderungen sind der BNetzA anzuzeigen.",
-      "Standortänderungen müssen der BNetzA grundsätzlich nicht angezeigt werden. 1.4.5 Relaisfunkstellen und Funkbaken",
+      "Standortänderungen müssen der BNetzA grundsätzlich nicht angezeigt werden.",
       "Standortänderungen sind bei Klubstationen nicht zulässig.",
       "Kurzzeitige Standortänderungen müssen der BNetzA nicht angezeigt werden."
     ],
@@ -1505,7 +1505,7 @@
     "topic_id": "top_vorschriften_vd5",
     "frage_text": "Wann kann ein verantwortlicher Funkamateur einen bestimmten Funkamateur vom Betrieb über die von ihm betreute Relaisfunkstelle ausschließen?",
     "antworten": [
-      "Wenn ein Funkamateur das Mindestalter noch nicht erreicht hat 1.4.6 Remote-Stationen",
+      "Wenn ein Funkamateur das Mindestalter noch nicht erreicht hat",
       "Wenn ein Funkamateur die Relaisfunkstelle zu häufig benutzt",
       "Wenn dies dazu dient, den störungsfreien Betrieb der Relaisfunkstelle sicherzustellen",
       "Wenn die Relaisnutzungsgebühr nicht entrichtet wurde"
@@ -2287,7 +2287,7 @@
     "antworten": [
       "10 W",
       "5 W",
-      "25 W 1.5 Weitere Gesetze, Vorschriften und Bestimmungen 1.5.1 Telekommunikationsgesetz (TKG)",
+      "25 W",
       "100 W"
     ],
     "richtige_antwort": 0,
@@ -2332,7 +2332,7 @@
     "antworten": [
       "Nutzung von öffentlichen Telekommunikationseinrichtungen zur Vernetzung von Relaisfunkstellen",
       "Die Übermittlung von Amateurfunknachrichten von oder an Dritte durch einen Funkamateur",
-      "Der Betrieb einer Amateurfunkstelle zu gewerblich-wirtschaftlichen Zwecken 1.5.2 Telekommunikation-Telemedien-Datenschutz-Gesetz (TTDSG)",
+      "Der Betrieb einer Amateurfunkstelle zu gewerblich-wirtschaftlichen Zwecken",
       "Nutzung von Frequenzen ohne Frequenzzuteilung"
     ],
     "richtige_antwort": 3,
@@ -2390,7 +2390,7 @@
     "topic_id": "top_vorschriften_ve2",
     "frage_text": "Bei welchen der genannten Geräte sind nach dem Telekommunikation-Telemedien-Datenschutz-Gesetz (TTDSG) sowohl die Herstellung als auch der Besitz verboten? Bei ...",
     "antworten": [
-      "digitalen Tonabspielgeräten, welche auch geeignet sind, Tonaufnahmen anzufertigen 1.5.3 Gesetz über die elektromagnetische Verträglichkeit von Geräten (EMVG), Störfälle",
+      "digitalen Tonabspielgeräten, welche auch geeignet sind, Tonaufnahmen anzufertigen",
       "Richtmikrofonen, die geeignet sind, das nichtöffentlich gesprochene Wort eines anderen unbemerkt abzuhören",
       "Sendeanlagen, die einen anderen Gegenstand vortäuschen und somit zum Abhören des nichtöffentlich gesprochenen Wortes brauchbar sind",
       "Scannern, die ein breitbandiges Abhören des Funkspektrums ermöglichen"
@@ -2493,7 +2493,7 @@
     "id": "VE307",
     "kategorie": "Vorschriften",
     "topic_id": "top_vorschriften_ve3",
-    "frage_text": "Der Empfang Ihrer Amateurfunkstation ist auf allen Bändern gestört.",
+    "frage_text": "Der Empfang Ihrer Amateurfunkstation ist auf allen Bändern gestört. Welche Maßnahme sollten Sie als erstes ergreifen?",
     "antworten": [
       "Das Intruder Monitoring eines Amateurfunkverbandes informieren.",
       "Die Funkstörungsannahme der Bundesnetzagentur telefonisch oder per E-Mail informieren.",
@@ -2600,7 +2600,7 @@
     "topic_id": "top_vorschriften_ve4",
     "frage_text": "Wird für von Funkamateuren zusammengebaute Funkanlagen der Nachweis auf Einhaltung der technischen Vorschriften nach den Bestimmungen des Funkanlagengesetzes (FuAG) verlangt?",
     "antworten": [
-      "Solche Amateurfunkanlagen müssen der BNetzA zur Prüfung vorgestellt werden. 1.5.5 EMVU (elektromagnetische Umweltverträglichkeit) / BEMFV",
+      "Solche Amateurfunkanlagen müssen der BNetzA zur Prüfung vorgestellt werden.",
       "Solche Amateurfunkanlagen sind nach den Funkanlagengesetzes (FuAG) nicht zulässig.",
       "Solche Amateurfunkanlagen müssen nicht den Anforderungen des Funkanlagengesetzes (FuAG) genügen.",
       "Solche Amateurfunkanlagen müssen den Anforderungen des Funkanlagengesetzes (FuAG) genügen."
@@ -3203,7 +3203,7 @@
       "Italy Golf 9 Stroke Delta Lima 4 Honolulu Romeo",
       "India Guatemala 9 Stroke Delta Lima 4 Honolulu Romeo",
       "India Golf 9 Stroke Delta Lima 4 Hotel Romeo",
-      "Italy Guatemala 9 Stroke Delta Lima 4 Hotel Romeo 2.2 Betriebliche Abkürzungen und Q-Gruppen 2.2.1 Betriebliche Abkürzungen"
+      "Italy Guatemala 9 Stroke Delta Lima 4 Hotel Romeo"
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA110). Die als fachlich korrekt festgelegte Musterlösung lautet: „India Golf 9 Stroke Delta Lima 4 Hotel Romeo“.",
@@ -3213,7 +3213,7 @@
     "id": "BB101",
     "kategorie": "Betrieb",
     "topic_id": "top_betrieb_bb1",
-    "frage_text": "Warum werden insbesondere in der Telegrafie (z.",
+    "frage_text": "Warum werden insbesondere in der Telegrafie (z. B. CW, JS8, RTTY) betriebliche Abkürzungen und Q-Gruppen verwendet?",
     "antworten": [
       "Der Betriebsablauf wird vereinfacht und der zu übertragende Informationsgehalt pro Zeiteinheit optimiert.",
       "Sie werden bei Verbindungen über Amateurfunksatelliten benutzt, um den Dopplereffekt durch kürzere Durchgänge zu vermeiden.",
@@ -3273,7 +3273,7 @@
     "id": "BB105",
     "kategorie": "Betrieb",
     "topic_id": "top_betrieb_bb1",
-    "frage_text": "Eine Station ruft in der Nacht auf 3790 kHz „CQ DX“. Wer soll antworten? Nur Stationen ...",
+    "frage_text": "Eine Station ruft in der Nacht auf 3790 kHz „CQ DX“. Wer soll antworten?",
     "antworten": [
       "aus Deutschland",
       "mit DX-Präfix",
@@ -3352,7 +3352,7 @@
     "antworten": [
       "Rapport (Bericht)",
       "Repeat (wiederhole)",
-      "Readability (Lesbarkeit) 2.2.2 Q-Gruppen",
+      "Readability (Lesbarkeit)",
       "Received (empfangen)"
     ],
     "richtige_antwort": 3,
@@ -3438,12 +3438,12 @@
     "id": "BB206",
     "kategorie": "Betrieb",
     "topic_id": "top_betrieb_bb2",
-    "frage_text": "Wie verhalten Sie sich, wenn Sie „PSE QSY ...“ aufnehmen?",
+    "frage_text": "Wie verhalten Sie sich, wenn Sie „PSE QSY ...",
     "antworten": [
       "Sie wechseln die Frequenz.",
       "Sie erhöhen die Sendeleistung.",
       "Sie verringern die Sendeleistung.",
-      "Sie senden eine Bestätigungskarte an die Gegenstation. 2.3 Frequenzbereiche 2.3.1 Frequenzbereiche"
+      "Sie senden eine Bestätigungskarte an die Gegenstation."
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie wechseln die Frequenz.“.",
@@ -3531,7 +3531,7 @@
     "frage_text": "Wie wird der Frequenzbereich zwischen 300–3000 MHz bezeichnet?",
     "antworten": [
       "High Frequency (HF), Short Wave (SW) oder Kurzwelle (KW)",
-      "Medium Frequency (MF) oder Mittelwelle (MW) 2.3.2 IARU-Bandpläne",
+      "Medium Frequency (MF) oder Mittelwelle (MW)",
       "Ultra High Frequency (UHF) oder Dezimeterwelle",
       "Very High Frequency (VHF) oder Ultrakurzwelle (UKW)"
     ],
@@ -3862,7 +3862,7 @@
     "antworten": [
       "Satellitenfunk.",
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren.",
-      "Baken. 2.4 Rufzeichen und Landeskenner 2.4.1 Rufzeichen",
+      "Baken.",
       "Repeater."
     ],
     "richtige_antwort": 3,
@@ -3997,7 +3997,7 @@
     "antworten": [
       "MO, MOE, MOI, MOS, MOH oder MO5",
       "DO, DOE, DOI, DOS, DOH oder DO5",
-      "ARDF, ARDF1, ARDF2, ARDF3, ARDF4 oder ARDF5 2.4.2 Rufzeichenzusätze",
+      "ARDF, ARDF1, ARDF2, ARDF3, ARDF4 oder ARDF5",
       "DL, DL1, DL2, DL3, DL4 oder DL5"
     ],
     "richtige_antwort": 0,
@@ -4207,7 +4207,7 @@
     "antworten": [
       "HB9/DL9MJ",
       "DL9MJ/HB3",
-      "HB3/DL9MJ 2.4.3 Landeskenner",
+      "HB3/DL9MJ",
       "DL9MJ/HB9"
     ],
     "richtige_antwort": 0,
@@ -4477,7 +4477,7 @@
     "antworten": [
       "JA, VU und PY",
       "BY, JA und VU",
-      "LU, DS und JA 2.5 Abwicklung des Amateurfunkverkehrs 2.5.1 Betriebsabwicklung",
+      "LU, DS und JA",
       "VU, JA und K"
     ],
     "richtige_antwort": 1,
@@ -5193,7 +5193,7 @@
     "id": "BE407",
     "kategorie": "Betrieb",
     "topic_id": "top_betrieb_be4",
-    "frage_text": "Warum sollten Sie bei Nutzung eines FM-Repeaters darauf achten, Schmalband-FM (Narrow-FM) an Ihrem Handfunkgerät einzustellen? Da ansonsten ...",
+    "frage_text": "Warum sollten Sie bei Nutzung eines FM-Repeaters darauf achten, Schmalband-FM (Narrow-FM) an Ihrem Handfunkgerät einzustellen?",
     "antworten": [
       "eine übermäßige Abnutzung des Vorverstärkers des Repeaters durch Überlastung eintreten könnte und der Repeater dann ausfallen würde.",
       "Repeater-Eingaben auf benachbarten Frequenzen gestört werden können und der verwendete Repeater das Signal verzerrt ausgeben könnte.",
@@ -5993,7 +5993,7 @@
       "248",
       "78",
       "156",
-      "142 4.2 Elektrizitäts-, Elektromagnetismus- und Funktheorie 4.2.1 Elektrisches Feld"
+      "142"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA208). Die als fachlich korrekt festgelegte Musterlösung lautet: „248“.",
@@ -6156,7 +6156,7 @@
     "frage_text": "Wie werden die mit X gekennzeichneten Feldlinien einer Vertikalantenne bezeichnet?",
     "antworten": [
       "Elektrische Feldlinien",
-      "Vertikale Feldlinien 4.2.3 Elektromagnetisches Feld",
+      "Vertikale Feldlinien",
       "Magnetische Feldlinien",
       "Offene Feldlinien"
     ],
@@ -6395,7 +6395,7 @@
     "topic_id": "top_technik_eb3",
     "frage_text": "Eine Wellenlänge 𝜆 von 10 cm im Freiraum entspricht in etwa einer Frequenz von ...",
     "antworten": [
-      "10 GHz. 4.2.4 Sinusförmige Signale",
+      "10 GHz.",
       "1 GHz.",
       "3 GHz.",
       "3 MHz."
@@ -7068,7 +7068,7 @@
     "id": "EC203",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec2",
-    "frage_text": "Wodurch verringert sich die Kapazität eines Plattenkondensators? Durch ...",
+    "frage_text": "Wodurch verringert sich die Kapazität eines Plattenkondensators?",
     "antworten": [
       "einen größeren Plattenabstand.",
       "eine größere Dielektrizitätskonstante des Dielektrikums.",
@@ -7158,7 +7158,7 @@
     "id": "EC302",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec3",
-    "frage_text": "Schaltet man zwei Leuchtmittel gleichzeitig an eine Gleichspannungsquelle, wobei ein Leuchtmittel, Lampe 1, zum Helligkeitsausgleich über einen Widerstand und das andere, Lampe 2, über eine Spule mit vielen Windungen und Eisenkern angeschlossen ist, so ... Lampe1 Lampe2",
+    "frage_text": "Schaltet man zwei Leuchtmittel gleichzeitig an eine Gleichspannungsquelle, wobei ein Leuchtmittel, Lampe 1, zum Helligkeitsausgleich über einen Widerstand und das andere, Lampe 2, über eine Spule mit vielen Windungen und Eisenkern angeschlossen ist, so ...",
     "antworten": [
       "leuchtet Lampe 1 zuerst.",
       "leuchten Lampe 1 und Lampe 2 genau gleichzeitig.",
@@ -7237,7 +7237,7 @@
     "antworten": [
       "Die Induktivität steigt auf 48 µH.",
       "Die Induktivität sinkt auf 6 µH.",
-      "Die Induktivität sinkt auf 3 µH. 4.3.4 Übertrager und Transformatoren",
+      "Die Induktivität sinkt auf 3 µH.",
       "Die Induktivität steigt auf 24 µH."
     ],
     "richtige_antwort": 0,
@@ -7298,7 +7298,7 @@
       "600 Windungen",
       "850 Windungen",
       "38 Windungen",
-      "30 Windungen 4.3.5 Diode"
+      "30 Windungen"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC404). Die als fachlich korrekt festgelegte Musterlösung lautet: „600 Windungen“.",
@@ -7623,11 +7623,11 @@
     "id": "EC522",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec5",
-    "frage_text": "Folgende Schaltung einer Stabilisierungsschaltung mit Z-Diode ist gegeben. Der Strom durch die Z-Diode soll 25 mA betragen und der Laststrom ist 20 mA. Der Wert des notwendigen Vorwiderstandes beträgt ... +13,8 V 𝑅V 𝐼L 𝐼Z 𝑅L 4,7 V 0 V",
+    "frage_text": "Folgende Schaltung einer Stabilisierungsschaltung mit Z-Diode ist gegeben. Der Strom durch die Z-Diode soll 25 mA betragen und der Laststrom ist 20 mA. Der Wert des notwendigen Vorwiderstandes beträgt ...",
     "antworten": [
       "ca. 202 Ω.",
       "ca. 188 Ω.",
-      "ca. 235 Ω. 4.3.6 Transistor",
+      "ca. 235 Ω.",
       "ca. 364 Ω."
     ],
     "richtige_antwort": 0,
@@ -7968,7 +7968,7 @@
     "id": "ED108",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 500 Ω und 𝑅3 = 1 kΩ 𝑅1 𝑅2 𝑅3",
     "antworten": [
       "1 kΩ",
       "2 kΩ",
@@ -7983,7 +7983,7 @@
     "id": "ED109",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 1,5 kΩ und 𝑅3 = 2 kΩ 𝑅1 𝑅2 𝑅3",
     "antworten": [
       "4 kΩ",
       "2 kΩ",
@@ -7998,7 +7998,7 @@
     "id": "ED110",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 1000 Ω und 𝑅3 = 1 kΩ 𝑅1 𝑅3 𝑅2",
     "antworten": [
       "2,5 kΩ",
       "5,1 kΩ",
@@ -8013,7 +8013,7 @@
     "id": "ED111",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 1 kΩ, 𝑅2 = 2000 Ω und 𝑅3 = 2 kΩ 𝑅1 𝑅3 𝑅2",
     "antworten": [
       "2 kΩ",
       "2,5 kΩ",
@@ -8283,7 +8283,7 @@
     "id": "ED205",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed2",
-    "frage_text": "Der im folgenden Bild dargestellte Impedanzfrequenzgang ist typisch für ... 𝑍 𝑓",
+    "frage_text": "Der im folgenden Bild dargestellte Impedanzfrequenzgang ist typisch für ...",
     "antworten": [
       "eine Kapazität.",
       "eine Induktivität.",
@@ -8298,7 +8298,7 @@
     "id": "ED206",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed2",
-    "frage_text": "Der im folgenden Bild dargestellte Impedanzfrequenzgang ist typisch für ... 𝑍 𝑓",
+    "frage_text": "Der im folgenden Bild dargestellte Impedanzfrequenzgang ist typisch für ...",
     "antworten": [
       "einen Parallelschwingkreis.",
       "einen Serienschwingkreis.",
@@ -8450,7 +8450,7 @@
     "topic_id": "top_technik_ed2",
     "frage_text": "Welche Kondensatoren sollen vorzugsweise für HF-Filter verwendet werden?",
     "antworten": [
-      "Folienkondensatoren 4.4.3 Strom- und Spannungsversorgung",
+      "Folienkondensatoren",
       "Keramik- oder Luftkondensatoren",
       "Aluminium-Elektrolytkondensatoren",
       "Tantal-Elektrolytkondensatoren"
@@ -8558,7 +8558,7 @@
       "Anhebung des Sendesignals",
       "Modulation des Sendesignals",
       "Mischung des Sendesignals",
-      "Filterung des Sendesignals 4.4.5 Oszillator"
+      "Filterung des Sendesignals"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED403). Die als fachlich korrekt festgelegte Musterlösung lautet: „Anhebung des Sendesignals“.",
@@ -8662,7 +8662,7 @@
     "antworten": [
       "eine breitere Resonanzkurve haben.",
       "eine bessere Frequenzstabilität aufweisen.",
-      "keine Oberschwingungen erzeugen. 4.5 Modulations- und Übertragungsverfahren 4.5.1 Modulation allgemein",
+      "keine Oberschwingungen erzeugen.",
       "einen größeren Abstimmbereich aufweisen."
     ],
     "richtige_antwort": 1,
@@ -8718,7 +8718,7 @@
     "id": "EE203",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Ein Träger von 21,250 MHz wird mit der NF-Frequenz von 1 kHz in SSB (USB) moduliert.",
+    "frage_text": "Ein Träger von 21,250 MHz wird mit der NF-Frequenz von 1 kHz in SSB (USB) moduliert. Welche Frequenz tritt im ideal modulierten HF-Signal auf?",
     "antworten": [
       "21,249 MHz",
       "21,251 MHz",
@@ -8733,7 +8733,7 @@
     "id": "EE204",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Ein Träger von 3,65 MHz wird mit der NF-Frequenz von 2 kHz in SSB (LSB) moduliert.",
+    "frage_text": "Ein Träger von 3,65 MHz wird mit der NF-Frequenz von 2 kHz in SSB (LSB) moduliert. Welche Frequenz/Frequenzen treten im modulierten HF-Signal hauptsächlich auf?",
     "antworten": [
       "3,648 MHz",
       "3,648 MHz und 3,650 MHz",
@@ -8783,7 +8783,7 @@
       "In beiden Fällen weist CW eine kleinere Bandbreite auf.",
       "In beiden Fällen weist CW eine größere Bandbreite auf.",
       "Die Bandbreite von CW ist kleiner als bei SSB, jedoch größer als bei AM.",
-      "Die Bandbreite von CW ist größer als bei SSB, jedoch kleiner als bei AM. 4.5.3 Frequenz- und Phasenmodulation"
+      "Die Bandbreite von CW ist größer als bei SSB, jedoch kleiner als bei AM."
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE207). Die als fachlich korrekt festgelegte Musterlösung lautet: „In beiden Fällen weist CW eine kleinere Bandbreite auf.“.",
@@ -8871,7 +8871,7 @@
     "frage_text": "Wodurch wird bei Frequenzmodulation die Lautstärke-Information übertragen?",
     "antworten": [
       "Durch die Häufigkeit der Trägerfrequenzänderung.",
-      "Durch die Größe der Amplitude des HF-Signals. 4.5.4 Digitale Übertragungsverfahren",
+      "Durch die Größe der Amplitude des HF-Signals.",
       "Durch die Häufigkeit des Frequenzhubes.",
       "Durch die Trägerfrequenzauslenkung."
     ],
@@ -9127,7 +9127,7 @@
     "antworten": [
       "Höhere Bandbreiten",
       "Bessere Trennschärfe",
-      "Wesentlich einfachere Konstruktion 4.6.2 Empfängerstufen",
+      "Wesentlich einfachere Konstruktion",
       "Geringere Anforderungen an die VFO-Stabilität"
     ],
     "richtige_antwort": 1,
@@ -9412,7 +9412,7 @@
     "antworten": [
       "Punkt 4",
       "Punkt 1",
-      "Punkt 3 4.6.3 Sender und Senderstufen",
+      "Punkt 3",
       "Punkt 2"
     ],
     "richtige_antwort": 0,
@@ -9561,7 +9561,7 @@
     "frage_text": "Welche Bandbreite sollte das nachgeschaltete Filter zur Unterdrückung eines Seitenbandes bei der Erzeugung eines SSB-Telefoniesignals haben?",
     "antworten": [
       "2,4 kHz",
-      "10,7 MHz 4.6.4 Leistungsverstärker",
+      "10,7 MHz",
       "455 kHz",
       "800 Hz"
     ],
@@ -9637,7 +9637,7 @@
     "antworten": [
       "Sie sollte gegen HF-Einstrahlung gut entkoppelt sein.",
       "Sie sollte möglichst hochohmig sein.",
-      "Sie sollte mit möglichst wenig Kapazität gegen Masse ausgelegt werden. 4.6.5 Konverter und Transverter",
+      "Sie sollte mit möglichst wenig Kapazität gegen Masse ausgelegt werden.",
       "Sie sollte über das Leistungsverstärkergehäuse geführt werden."
     ],
     "richtige_antwort": 0,
@@ -9702,7 +9702,7 @@
     ],
     "richtige_antwort": 3,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF504). Die als fachlich korrekt festgelegte Musterlösung lautet: „Einen 13 cm-Konverter für einen VHF-Sender“.",
-    "bild_svg": null
+    "bild_svg": "question_images/EF504.png"
   },
   {
     "id": "EF505",
@@ -9755,7 +9755,7 @@
     "topic_id": "top_technik_ef6",
     "frage_text": "Worauf deutet die Bezeichnung SDR bei einem Transceiver oder Empfänger hin?",
     "antworten": [
-      "Die Aussendung bzw. der Empfang erfolgt über das Internet und nicht per Funk. 4.7 Antennen und Übertragungsleitungen 4.7.1 Antennen",
+      "Die Aussendung bzw. der Empfang erfolgt über das Internet und nicht per Funk.",
       "Zumindest ein Teil der Signalauﮓereitung ist in Software realisiert.",
       "Zumindest im NF-Bereich wird Analogtechnik eingesetzt, um besseren Klang zu erreichen.",
       "Es werden spezielle Antennenanschlüsse für digitale Signale verwendet."
@@ -9918,7 +9918,7 @@
     "id": "EG111",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Das folgende Bild enthält eine einfache Richtantenne. Die Bezeichnungen der Elemente in numerischer Reihenfolge lauten ... 1 2 3",
+    "frage_text": "Das folgende Bild enthält eine einfache Richtantenne. Die Bezeichnungen der Elemente in numerischer Reihenfolge lauten ...",
     "antworten": [
       "1 Reflektor, 2 Strahler und 3 Direktor.",
       "1 Strahler, 2 Direktor und 3 Reflektor.",
@@ -9967,7 +9967,7 @@
     "antworten": [
       "Genau zwei Wellenlängen (Lambda) der verwendeten Frequenz.",
       "Mindestens fünf Wellenlängen (Lambda) der verwendeten Frequenz.",
-      "Eine Wellenlänge (Lambda) der verwendeten Frequenz. 4.7.2 Antennenmerkmale",
+      "Eine Wellenlänge (Lambda) der verwendeten Frequenz.",
       "Höchstens drei Wellenlängen (Lambda) der verwendeten Frequenz."
     ],
     "richtige_antwort": 1,
@@ -10312,7 +10312,7 @@
     "antworten": [
       "sie eine geringere Anzahl von Harmonischen abstrahlt.",
       "sie in geringerem Ausmaß Ausstrahlungen unterworfen ist.",
-      "das Sendesignal einen niedrigeren Pegel aufweist. 4.7.3 Übertragungsleitungen",
+      "das Sendesignal einen niedrigeren Pegel aufweist.",
       "die Kopplung mit den elektrischen Leitungen im Haus reduziert wird."
     ],
     "richtige_antwort": 3,
@@ -10413,7 +10413,7 @@
     "id": "EG307",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg3",
-    "frage_text": "Die Skizze zeigt den Aufbau einer Amateurfunkstelle. Die Summe aller Kabelverluste in Dezibel betragen ... Antenne PA 2 dB 6 dB Verstärkung Gewinn TX Kabel 1 Kabel 2 2 dB 3 dB Dämpfung Dämpfung",
+    "frage_text": "Die Skizze zeigt den Aufbau einer Amateurfunkstelle. Die Summe aller Kabelverluste in Dezibel betragen ...",
     "antworten": [
       "−3 dB",
       "−5 dB",
@@ -10497,7 +10497,7 @@
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG312). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 dB“.",
-    "bild_svg": null
+    "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
     "id": "EG313",
@@ -10512,7 +10512,7 @@
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG313). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 dB“.",
-    "bild_svg": null
+    "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
     "id": "EG314",
@@ -10527,7 +10527,7 @@
     ],
     "richtige_antwort": 1,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG314). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 dB“.",
-    "bild_svg": null
+    "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
     "id": "EG315",
@@ -10542,7 +10542,7 @@
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG315). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,8 dB“.",
-    "bild_svg": null
+    "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
     "id": "EG316",
@@ -10552,12 +10552,12 @@
     "antworten": [
       "12,6 dB",
       "8,2 dB",
-      "6,2 dB 4.7.4 Anpassung, Transformation, Symmetrierung und Mantelwellen",
+      "6,2 dB",
       "10,4 dB"
     ],
     "richtige_antwort": 1,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG316). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,2 dB“.",
-    "bild_svg": null
+    "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
     "id": "EG401",
@@ -10672,7 +10672,7 @@
     "antworten": [
       "lassen sich Mantelwellen dämpfen.",
       "lässt sich die Trennschärfe verbessern.",
-      "lassen sich Oberwellen unterdrücken. 4.7.5 Strahlungsleistung (EIRP und ERP)",
+      "lassen sich Oberwellen unterdrücken.",
       "lassen sich statische Aufladungen verhindern."
     ],
     "richtige_antwort": 0,
@@ -10838,7 +10838,7 @@
       "3 W",
       "10 W",
       "5 W",
-      "2 W 4.8 Wellenausbreitung und Ionosphäre 4.8.1 Ionosphäre"
+      "2 W"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG511). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 W“.",
@@ -10941,7 +10941,7 @@
     "frage_text": "Die Sonnenaktivität ist einem regelmäßigen Zyklus unterworfen. Welchen Zeitraum hat dieser Zyklus ungefähr?",
     "antworten": [
       "12 Monate",
-      "7 Jahre 4.8.2 Kurzwellenausbreitung",
+      "7 Jahre",
       "11 Jahre",
       "6 Monate"
     ],
@@ -11225,7 +11225,7 @@
     "topic_id": "top_technik_eh2",
     "frage_text": "Welches Frequenzband kann im Sonnenfleckenmaximum tagsüber auch mit kleiner Leistung für weltweite Funkverbindungen verwendet werden?",
     "antworten": [
-      "160 m-Band 4.8.3 Wellenausbreitung oberhalb 30 MHz",
+      "160 m-Band",
       "2 m-Band",
       "10 m-Band",
       "80 m-Band"
@@ -11361,7 +11361,7 @@
     "frage_text": "Welche Spannung wird bei dem folgenden Messinstrument angezeigt, wenn dessen Messbereich auf 300 V eingestellt ist?",
     "antworten": [
       "8,8 V",
-      "290 V 4.9.2 Vektorieller Netzwerk Analysator (VNA)",
+      "290 V",
       "88 V",
       "29 V"
     ],
@@ -11493,7 +11493,7 @@
     "id": "EI303",
     "kategorie": "Technik",
     "topic_id": "top_technik_ei3",
-    "frage_text": "Die Impulsdauer beträgt hier ... 3 V/Div. 0 V 50 µs/Div.",
+    "frage_text": "Die Impulsdauer beträgt hier ...",
     "antworten": [
       "230 µs.",
       "260 µs.",
@@ -11511,7 +11511,7 @@
     "frage_text": "Welches dieser Geräte wird für die Anzeige von NF-Verzerrungen verwendet?",
     "antworten": [
       "Ein Transistorvoltmeter",
-      "Ein Frequenzzähler 4.9.4 Stehwellenmessgerät",
+      "Ein Frequenzzähler",
       "Ein Oszilloskop",
       "Ein Vielfachmessgerät"
     ],
@@ -11586,7 +11586,7 @@
     "frage_text": "An welchem Punkt sollte das Stehwellenmessgerät eingeschleift werden, um zu prüfen, ob die Antennenanlage gut an den Sender angepasst ist?",
     "antworten": [
       "Punkt 1",
-      "Punkt 4 4.9.5 Frequenzmessung",
+      "Punkt 4",
       "Punkt 2",
       "Punkt 3"
     ],
@@ -11658,7 +11658,7 @@
     "id": "EJ101",
     "kategorie": "Technik",
     "topic_id": "top_technik_ej1",
-    "frage_text": "In welchem Fall spricht man von Einströmungen? Einströmungen liegen dann vor, wenn Hochfrequenz ...",
+    "frage_text": "In welchem Fall spricht man von Einströmungen?",
     "antworten": [
       "wegen eines schlechten Stehwellenverhältnisses wieder zum Sender zurück strömt.",
       "über Leitungen oder Kabel in ein Gerät gelangt.",
@@ -12183,7 +12183,7 @@
     "id": "EJ212",
     "kategorie": "Technik",
     "topic_id": "top_technik_ej2",
-    "frage_text": "Sie modulieren Ihren FM-Sender mit einem AFSK-Signal (Niederfrequenzumtastung). Wie können Sie die Bandbreite der Aussendung reduzieren? Durch ...",
+    "frage_text": "Sie modulieren Ihren FM-Sender mit einem AFSK-Signal (Niederfrequenzumtastung). Wie können Sie die Bandbreite der Aussendung reduzieren?",
     "antworten": [
       "Absenken der Sendeleistung oder der ZF",
       "Anheben des NF-Pegels oder des Frequenzhubs",
@@ -12828,7 +12828,7 @@
     "id": "NB101",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec1",
-    "frage_text": "145 km/s. Welches der genannten Metalle hat bei Raumtemperatur die höchste elektrische Leitfähigkeit?",
+    "frage_text": "Welches der genannten Metalle hat bei Raumtemperatur die höchste elektrische Leitfähigkeit?",
     "antworten": [
       "Aluminium",
       "Zink",
@@ -12948,7 +12948,7 @@
     "id": "NB205",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed3",
-    "frage_text": "Welchen Betrag zeigt das Spannungsmessgerät in folgender Schaltung? ?",
+    "frage_text": "Welchen Betrag zeigt das Spannungsmessgerät in folgender Schaltung? 1,5 V V ?",
     "antworten": [
       "2,25 V",
       "3 V",
@@ -12963,7 +12963,7 @@
     "id": "NB206",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed3",
-    "frage_text": "Welche Spannung zeigt das Spannungsmessgerät in folgender Schaltung? ?",
+    "frage_text": "Welche Spannung zeigt das Spannungsmessgerät in folgender Schaltung? 1,5 V V ?",
     "antworten": [
       "3 V",
       "1,5 V",
@@ -12981,7 +12981,7 @@
     "frage_text": "Kann in folgender Schaltung von zwei gleichen Spannungsquellen Strom fließen? Welche Begründung ist richtig?",
     "antworten": [
       "Ja, weil die Spannungsquellen nie exakt identisch sind.",
-      "Ja, weil der Pluspol mit dem Minuspol verbun-",
+      "Ja, weil der Pluspol mit dem Minuspol verbunden ist.",
       "Nein, weil dies nur bei verschiedenen Spannungsquellen möglich ist.",
       "Nein, weil kein geschlossener Stromkreis vorhanden ist."
     ],
@@ -13053,7 +13053,7 @@
     "id": "NB401",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Welches Bild zeigt eine sinusförmige Wechselspannung? 𝑈 𝑈 𝑡 𝑡 𝑈 𝑈 𝑡 𝑡",
+    "frage_text": "Welches Bild zeigt eine sinusförmige Wechselspannung?",
     "antworten": [
       "Option A",
       "Option D",
@@ -13068,7 +13068,7 @@
     "id": "NB402",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 1 markiert? Feldstärke",
+    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 1 markiert?",
     "antworten": [
       "Amplitude",
       "Frequenz",
@@ -13083,7 +13083,7 @@
     "id": "NB403",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 2 markiert? Feldstärke",
+    "frage_text": "Was ist in der dargestellten Momentaufnahme einer Welle mit 2 markiert?",
     "antworten": [
       "Amplitude",
       "Strom",
@@ -13098,7 +13098,7 @@
     "id": "NB404",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Was ist im Oszillogramm mit 1 markiert? 𝑈 𝑡",
+    "frage_text": "Was ist im Oszillogramm mit 1 markiert?",
     "antworten": [
       "Frequenz",
       "Periode",
@@ -13113,7 +13113,7 @@
     "id": "NB405",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Was ist im Oszillogramm mit 2 markiert? 𝑈 𝑡",
+    "frage_text": "Was ist im Oszillogramm mit 2 markiert?",
     "antworten": [
       "Amplitude",
       "Strom",
@@ -13203,11 +13203,11 @@
     "id": "NB601",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb5",
-    "frage_text": "Welche Leistung nimmt ein Transceiver bei 13,8 V Gleichspannung auf, wenn das Strommessgerät im Netzteil 1,5",
+    "frage_text": "Welche Leistung nimmt ein Transceiver bei 13,8 V Gleichspannung auf, wenn das Strommessgerät im Netzteil 1,5 A anzeigt?",
     "antworten": [
       "2,07 W",
       "1,53 W",
-      "anzeigt? A 20,7 W",
+      "20,7 W",
       "9,2 W"
     ],
     "richtige_antwort": 2,
@@ -13308,7 +13308,7 @@
     "id": "NB702",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Welches Bild zeigt die technische Stromrichtung korrekt an? 𝐼 𝐼 𝐼 𝐼",
+    "frage_text": "Welches Bild zeigt die technische Stromrichtung korrekt an?",
     "antworten": [
       "Option D",
       "Option A",
@@ -13595,7 +13595,7 @@
     "topic_id": "top_technik_ed3",
     "frage_text": "Ein Mobilfunktransceiver ist an ein Netzgerät angeschlossen. Welche Aufgabe hat das Netzgerät?",
     "antworten": [
-      "Eine Internetverbindung zum Funkgerät herzu-",
+      "Eine Internetverbindung zum Funkgerät herzustellen.",
       "Erzeugung einer Wechselspannung aus einer Gleichspannung.",
       "Die Stabilisierung der 230 V Wechselspannung.",
       "Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz."
@@ -13763,7 +13763,7 @@
       "werden Informationen auf einen oder mehrere Träger übertragen.",
       "werden Sprach- und CW-Signale kombiniert.",
       "wird einem oder mehreren Trägern Informationen entnommen.",
-      "werden dem Signal NF-Komponenten entnomIn welcher der folgenden Antwortmöglich-"
+      "werden dem Signal NF-Komponenten entnommen."
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE101). Die als fachlich korrekt festgelegte Musterlösung lautet: „werden Informationen auf einen oder mehrere Träger übertragen.“.",
@@ -13773,7 +13773,7 @@
     "id": "NE102",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee1",
-    "frage_text": "keiten sind ausschließlich Modulationsarten enthalten?",
+    "frage_text": "In welcher der folgenden Antwortmöglichkeiten sind ausschließlich Modulationsarten enthalten?",
     "antworten": [
       "M17, FT8, JS8",
       "SSB, FM, AM",
@@ -13833,7 +13833,7 @@
     "id": "NE204",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "SSB arbeitet mit Träger und nur einem Seitenband. Was ist der Unterschied zwischen LSB und USB?",
+    "frage_text": "Was ist der Unterschied zwischen LSB und USB?",
     "antworten": [
       "LSB arbeitet mit Träger und einem Seitenband, USB arbeitet mit Trägerunterdrückung und beiden Seitenbändern.",
       "LSB arbeitet mit Trägerunterdrückung und dem linken Seitenband, USB arbeitet mit Trägerunterdrückung und dem unteren Seitenband.",
@@ -13848,7 +13848,7 @@
     "id": "NE205",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Welche Begriffe sind den Bereichen a und b des Modulationsverfahrens AM zuzuordnen? 𝑓 𝑓T",
+    "frage_text": "Welche Begriffe sind den Bereichen a und b des Modulationsverfahrens AM zuzuordnen?",
     "antworten": [
       "a = NF; b = HF",
       "a = DSB; b = SSB",
@@ -13863,7 +13863,7 @@
     "id": "NE206",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Welche spektrale Darstellung ergibt sich für die Modulationsart AM bei diesem Audiospektrum? 𝑓 [kHz] 0,3 2,7 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für die Modulationsart AM bei diesem Audiospektrum?",
     "antworten": [
       "Option B",
       "Option D",
@@ -13878,7 +13878,7 @@
     "id": "NE207",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in USB bei diesem Audiospektrum? 𝑓 [kHz] 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in USB bei diesem Audiospektrum?",
     "antworten": [
       "Option B",
       "Option A",
@@ -13893,7 +13893,7 @@
     "id": "NE208",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in LSB bei diesem Audiospektrum? 𝑓 [kHz] 𝑓 𝑓 𝑓T 𝑓T 𝑓 𝑓 𝑓T 𝑓T Die Darstellung zeigt das Display eines Trans",
+    "frage_text": "Welche spektrale Darstellung ergibt sich für Einseitenbandmodulation in LSB bei diesem Audiospektrum?",
     "antworten": [
       "Option B",
       "Option D",
@@ -13908,7 +13908,7 @@
     "id": "NE209",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee2",
-    "frage_text": "ceivers. Was bedeutet die Anzeige „USB“? ∞",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Was bedeutet die Anzeige „USB“?",
     "antworten": [
       "Die Unterspannung der Batterie ist erreicht.",
       "Der „Untere Schmalband Betrieb“ ist aktiviert.",
@@ -14001,9 +14001,9 @@
     "frage_text": "Welche Auswirkung hat Frequenzmodulation (FM) auf die Amplitude des Sendesignals?",
     "antworten": [
       "Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.",
-      "Je größer die Amplitude des Modulationssignals ist, umso größer wird die Amplitude des Sende-",
+      "Je größer die Amplitude des Modulationssignals ist, umso größer wird die Amplitude des Sendesignals.",
       "Je schneller die Schwingung des Modulationssignals ist, umso größer wird die Amplitude des Sendesignals.",
-      "Idealerweise entspricht die Amplitude des Sendesignals der Amplitude des Modulationssi-"
+      "Idealerweise entspricht die Amplitude des Sendesignals der Amplitude des Modulationssignals."
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.“.",
@@ -14108,7 +14108,7 @@
       "Sie stören sich nicht, jede Station ist mit halber Lautstärke zu hören.",
       "Sie stören sich gegenseitig bis zur Unlesbarkeit.",
       "Es ist nur die Station zu hören, die zuerst mit der",
-      "Sie sind auf der Ausgabe abwechselnd zu emp-"
+      "Sie sind auf der Ausgabe abwechselnd zu empfangen."
     ],
     "richtige_antwort": 1,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE310). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie stören sich gegenseitig bis zur Unlesbarkeit.“.",
@@ -14118,10 +14118,10 @@
     "id": "NE401",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee4",
-    "frage_text": "Sendung begonnen hat. Was sollten Sie bei der Übertragung eines Textes per Funkfernschreiben beachten?",
+    "frage_text": "Was sollten Sie bei der Übertragung eines Textes per Funkfernschreiben beachten?",
     "antworten": [
       "Sende- und Empfangsstation müssen die gleiche Zeitzoneneinstellung (z. B. Sommerzeit) aufweisen, damit die Übertragung erfolgreich sein",
-      "Sende- und Empfangsstation müssen das gleiche Übertragungsverfahren (z. B. JS8, PSK, RTTY) und ggf. die gleichen Verfahrensparameter ver-",
+      "Sende- und Empfangsstation müssen das gleiche Übertragungsverfahren (z. B. JS8, PSK, RTTY) und ggf. die gleichen Verfahrensparameter verwenden.",
       "Die Übertragung sollte bevorzugt mit einem schnellen Verfahren stattfinden, damit die Amateurfunkbänder nicht unnötig belastet werden.",
       "Die Übertragung sollte bevorzugt während der Abend- und Nachtstunden stattfinden, da die Frequenzen tagsüber für Sprechverbindungen freigehalten werden."
     ],
@@ -14163,7 +14163,7 @@
     "id": "NE404",
     "kategorie": "Technik",
     "topic_id": "top_technik_ee4",
-    "frage_text": "Datenpakete aufgeteilt werden. Welche Übertragungsverfahren für digitalen Sprechfunk sind im Amateurfunk gebräuchlich?",
+    "frage_text": "Welche Übertragungsverfahren für digitalen Sprechfunk sind im Amateurfunk gebräuchlich?",
     "antworten": [
       "SSB-Sprechfunk, FT8, DMR, PSK31, SSTV",
       "DMR, D-STAR, C4FM, M17, FreeDV",
@@ -14403,7 +14403,7 @@
     "id": "NF115",
     "kategorie": "Technik",
     "topic_id": "top_technik_ef3",
-    "frage_text": "Funkgeräts wird mittels eines Y-Kabels mit einer geeigneten Datenschnittstelle des Computers verbunden. Manche FM-Transceiver verfügen über einen analogen Datenanschluss (z. B. mit DATA beschriftet oder als 9600-Port bezeichnet). Dieser dient im Wesentlichen dazu, ...",
+    "frage_text": "Manche FM-Transceiver verfügen über einen analogen Datenanschluss (z. B. mit DATA beschriftet oder als 9600-Port bezeichnet). Dieser dient im Wesentlichen dazu, ...",
     "antworten": [
       "durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.",
       "ohne weitere Beschaltung einen Drehwinkelgeber (Encoder) oder ein Potentiometer zur präzisen Frequenzeinstellung anzuschließen.",
@@ -14448,7 +14448,7 @@
     "id": "NF118",
     "kategorie": "Technik",
     "topic_id": "top_technik_ef3",
-    "frage_text": "Sendefrequenz verschieben. Was wird unter einem Digipeater verstanden?",
+    "frage_text": "Was wird unter einem Digipeater verstanden?",
     "antworten": [
       "Ein integrierter Schaltkreis, der digitale Signale für die Modulation im Funkgerät vorbereitet. Hierbei wird das Rufzeichen der Station regelmäßig in den Datenstrom eingefügt.",
       "Ein Lineartransponder, der empfangene Datenpakete auf ein anderes Frequenzband umsetzt. Hierbei bleiben die verwendete Modulationsart sowie der Inhalt des Pakets erhalten.",
@@ -14463,7 +14463,7 @@
     "id": "NF201",
     "kategorie": "Technik",
     "topic_id": "top_technik_ef1",
-    "frage_text": "Hierbei wird die Lautstärke adaptiv mittels digitaler Signalverarbeitung angepasst. Was stellt folgendes Blockdiagramm dar?",
+    "frage_text": "Was stellt folgendes Blockdiagramm dar?",
     "antworten": [
       "Relaisfunkstelle",
       "Sender",
@@ -14510,10 +14510,10 @@
     "topic_id": "top_technik_ef2",
     "frage_text": "Worauf bezieht sich die Empfindlichkeit eines Empfängers?",
     "antworten": [
-      "Auf die Fähigkeit, schwache Signale zu empfan-",
+      "Auf die Fähigkeit, schwache Signale zu empfangen",
       "Auf die Bandbreite des HF-Vorverstärkers",
       "Auf die Stabilität des VFO",
-      "Auf die Fähigkeit, starke Signale zu unterdrü-"
+      "Auf die Fähigkeit, starke Signale zu unterdrücken"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Auf die Fähigkeit, schwache Signale zu empfan-“.",
@@ -14553,7 +14553,7 @@
     "id": "NF403",
     "kategorie": "Technik",
     "topic_id": "top_technik_ef3",
-    "frage_text": "einfachen Sender. An welcher Stelle befindet sich welche Stufe?",
+    "frage_text": "Das nachfolgende Blockschaltbild zeigt einen einfachen Sender. An welcher Stelle befindet sich welche Stufe?",
     "antworten": [
       "1 NF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 Mischer; 5 HF-Verstärker; 6 Mischer",
       "1 HF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 NF-Verstärker; 6 Filter",
@@ -14568,7 +14568,7 @@
     "id": "NF404",
     "kategorie": "Technik",
     "topic_id": "top_technik_ef3",
-    "frage_text": "Welche Eigenschaft sollte ein hinter einem VHF-Sender geschaltetes Filter haben? Dieses sollte...",
+    "frage_text": "Welche Eigenschaft sollte ein hinter einem VHF-Sender geschaltetes Filter haben?",
     "antworten": [
       "den gewünschten Frequenzbereich durchlassen.",
       "den gewünschten Frequenzbereich sperren.",
@@ -14658,7 +14658,7 @@
     "id": "NG106",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Die elektrischen Gegengewichte einer Groundplane-Antenne bezeichnet man auch",
+    "frage_text": "Die elektrischen Gegengewichte einer Groundplane-Antenne bezeichnet man auch als ...",
     "antworten": [
       "Reflektoren.",
       "Erdelemente.",
@@ -14868,7 +14868,7 @@
     "id": "NG301",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg4",
-    "frage_text": "Signal verringert. Bei welchem Stehwellenverhältnis (SWR) ist eine Antenne am besten an die Speiseleitung angepasst?",
+    "frage_text": "Bei welchem Stehwellenverhältnis (SWR) ist eine Antenne am besten an die Speiseleitung angepasst?",
     "antworten": [
       "1",
       "0",
@@ -15132,7 +15132,7 @@
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NI102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Strommessgerät“.",
-    "bild_svg": null
+    "bild_svg": "question_images/NI102.png"
   },
   {
     "id": "NI103",
@@ -15153,7 +15153,7 @@
     "id": "NI104",
     "kategorie": "Technik",
     "topic_id": "top_technik_ei1",
-    "frage_text": "In welcher Schaltung ist ein Multimeter richtig eingesetzt, um den Strom durch den Widerstand und die LED zu messen? A Mit welchem Messgerät lässt sich die Anten",
+    "frage_text": "In welcher Schaltung ist ein Multimeter richtig eingesetzt, um den Strom durch den Widerstand und die LED zu messen?",
     "antworten": [
       "Schaltung A",
       "Schaltung C",
@@ -15168,7 +15168,7 @@
     "id": "NI201",
     "kategorie": "Technik",
     "topic_id": "top_technik_ei4",
-    "frage_text": "nenanpassung bestimmen?",
+    "frage_text": "Mit welchem Messgerät lässt sich die Antennenanpassung bestimmen?",
     "antworten": [
       "Multimeter",
       "Stehwellenmessgerät",
@@ -15243,7 +15243,7 @@
     "id": "NJ101",
     "kategorie": "Technik",
     "topic_id": "top_technik_ej1",
-    "frage_text": "Alle Geräte, die HF-Ströme übertragen, soll",
+    "frage_text": "Alle Geräte, die HF-Ströme übertragen, sollten ...",
     "antworten": [
       "nicht geerdet sein.",
       "über das Stromversorgungsnetz geerdet sein.",
@@ -15276,7 +15276,7 @@
     "frage_text": "Ein Sender sollte so betrieben werden, dass ...",
     "antworten": [
       "parasitäre Schwingungen vorhanden sind.",
-      "er keine unerwünschten Aussendungen hervor-",
+      "er keine unerwünschten Aussendungen hervorruft.",
       "die Selbsterregung maximiert wird.",
       "die Oberwellenabschirmung minimiert wird."
     ],
@@ -15291,7 +15291,7 @@
     "frage_text": "Wie verhindern Sie beim Abgleichen Ihres selbstgebauten Senders Störungen anderer Funkverbindungen?",
     "antworten": [
       "Ich verwende einen geeigneten Abschlusswiderstand (Dummy Load).",
-      "Ich versuche unnötige Modulation zu vermei-",
+      "Ich versuche unnötige Modulation zu vermeiden.",
       "Ich führe die Abstimmarbeiten auf einer sogenannten ISM-Frequenz aus.",
       "Ich sende nur mit halber Sendeleistung."
     ],
@@ -15333,7 +15333,7 @@
     "id": "NK201",
     "kategorie": "Technik",
     "topic_id": "top_technik_ek1",
-    "frage_text": "Haus verbunden werden. Warum muss ein Funkamateur Kenntnisse zum Personenschutz in elektromagnetischen Feldern haben?",
+    "frage_text": "Warum muss ein Funkamateur Kenntnisse zum Personenschutz in elektromagnetischen Feldern haben?",
     "antworten": [
       "Damit er bei einem Stromunfall als Ersthelfer tätig werden kann.",
       "Weil zu hohe Feldstärken in Antennennähe schädigend auf den menschlichen Körper wirken können.",
@@ -15368,7 +15368,7 @@
       "Stromunfälle, Spannungsabfälle, Unfälle durch Erschrecken",
       "elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle",
       "Lichtblitze, Stromspitzen, Folgeschäden durch",
-      "Stromschlag, Kurzschluss, Auslösen von Siche-"
+      "Stromschlag, Kurzschluss, Auslösen von Sicherungen."
     ],
     "richtige_antwort": 1,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK302). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle“.",
@@ -15382,7 +15382,7 @@
     "antworten": [
       "Verbrühungen, Muskelkater, Atembeschwerden",
       "Verkochungen, Muskelzucken, Herzasthma",
-      "Verätzungen, Muskelentzündungen, Herzklop-",
+      "Verätzungen, Muskelentzündungen, Herzklopfen.",
       "Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen"
     ],
     "richtige_antwort": 3,
@@ -15408,7 +15408,7 @@
     "id": "NK305",
     "kategorie": "Technik",
     "topic_id": "top_technik_ek2",
-    "frage_text": "Gleichstrom (DC) ist kein Arzt erforderlich. Feinsicherungen in den Versorgungszuleitungen elektrischer Geräte dienen dem Schutz des jeweiligen Gerätes oder Stromkreises bei Kurzschlüssen. Beim Ersatz einer durchgebrannten Sicherung ...",
+    "frage_text": "Feinsicherungen in den Versorgungszuleitungen elektrischer Geräte dienen dem Schutz des jeweiligen Gerätes oder Stromkreises bei Kurzschlüssen. Beim Ersatz einer durchgebrannten Sicherung ...",
     "antworten": [
       "sollte bei der Fehlersuche zum schnellen Auffinden des Fehlers die defekte Sicherung durch Aluminiumfolie überbrückt werden.",
       "ist ein Typ gleichen Stromwertes sowie gleicher Auslösecharakteristik einzusetzen.",
@@ -15427,7 +15427,7 @@
     "antworten": [
       "Anstieg des Innenwiderstands, Spannungsschwankungen, Leistungsreduzierung",
       "Verätzungen, Spannungsschwankungen, Ruhestromanstieg",
-      "Überstrom, Unterspannung, Leistungsreduzie-",
+      "Überstrom, Unterspannung, Leistungsreduzierung.",
       "Verbrennungen, Verätzungen, Vergiftungen"
     ],
     "richtige_antwort": 3,

@@ -47,6 +47,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -271,12 +272,19 @@ fun PracticeScreen(
                                         .widthIn(max = 1300.dp),
                                     horizontalArrangement = Arrangement.spacedBy(24.dp)
                                 ) {
+                                    val leftScroll = rememberScrollState()
+                                    val rightScroll = rememberScrollState()
+                                    LaunchedEffect(state.currentIndex) {
+                                        leftScroll.scrollTo(0)
+                                        rightScroll.scrollTo(0)
+                                    }
+
                                     // Left Pane: Frage, Erklärung & Themenwissen
                                     Column(
                                         modifier = Modifier
                                             .weight(1f)
                                             .fillMaxHeight()
-                                            .verticalScroll(rememberScrollState()),
+                                            .verticalScroll(leftScroll),
                                         verticalArrangement = Arrangement.spacedBy(14.dp)
                                     ) {
                                         QuestionCard(
@@ -330,7 +338,7 @@ fun PracticeScreen(
                                         modifier = Modifier
                                             .weight(1.05f)
                                             .fillMaxHeight()
-                                            .verticalScroll(rememberScrollState()),
+                                            .verticalScroll(rightScroll),
                                         verticalArrangement = Arrangement.spacedBy(12.dp)
                                     ) {
                                         question.answers.forEachIndexed { index, answerText ->
@@ -391,10 +399,12 @@ fun PracticeScreen(
                                 }
                             }
                         } else {
+                            val phoneScroll = rememberScrollState()
+                            LaunchedEffect(state.currentIndex) { phoneScroll.scrollTo(0) }
                             Column(
                                 modifier = Modifier
                                     .fillMaxSize()
-                                    .verticalScroll(rememberScrollState())
+                                    .verticalScroll(phoneScroll)
                                     .padding(vertical = 16.dp),
                                 verticalArrangement = Arrangement.spacedBy(14.dp)
                             ) {

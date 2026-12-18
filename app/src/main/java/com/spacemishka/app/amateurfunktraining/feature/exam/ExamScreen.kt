@@ -273,12 +273,19 @@ fun ExamScreen(
                                 .widthIn(max = 1300.dp),
                             horizontalArrangement = Arrangement.spacedBy(24.dp)
                         ) {
+                            val leftScrollState = rememberScrollState()
+                            val rightScrollState = rememberScrollState()
+                            LaunchedEffect(state.currentIndex) {
+                                leftScrollState.scrollTo(0)
+                                rightScrollState.scrollTo(0)
+                            }
+
                             // Left Pane: Fragekarte
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxHeight()
-                                    .verticalScroll(rememberScrollState()),
+                                    .verticalScroll(leftScrollState),
                                 verticalArrangement = Arrangement.spacedBy(14.dp)
                             ) {
                                 Card(
@@ -329,7 +336,7 @@ fun ExamScreen(
                                 modifier = Modifier
                                     .weight(1.05f)
                                     .fillMaxHeight()
-                                    .verticalScroll(rememberScrollState()),
+                                    .verticalScroll(rightScrollState),
                                 verticalArrangement = Arrangement.spacedBy(12.dp)
                             ) {
                                 val optionLetters = listOf("A", "B", "C", "D")
@@ -400,10 +407,12 @@ fun ExamScreen(
                         }
                     }
                 } else {
+                    val bodyScrollState = rememberScrollState()
+                    LaunchedEffect(state.currentIndex) { bodyScrollState.scrollTo(0) }
                     Column(
                         modifier = Modifier
                             .weight(1f)
-                            .verticalScroll(rememberScrollState())
+                            .verticalScroll(bodyScrollState)
                             .padding(horizontal = 16.dp, vertical = 8.dp),
                         verticalArrangement = Arrangement.spacedBy(14.dp)
                     ) {
