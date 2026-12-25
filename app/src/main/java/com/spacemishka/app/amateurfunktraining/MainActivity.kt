@@ -11,6 +11,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.spacemishka.app.amateurfunktraining.core.backup.BackupManager
 import com.spacemishka.app.amateurfunktraining.core.data.AssetQuestionRepository
@@ -20,6 +21,7 @@ import com.spacemishka.app.amateurfunktraining.core.data.ExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.ProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.ReferenceRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SettingsRepository
+import com.spacemishka.app.amateurfunktraining.core.reminder.DailyReminderScheduler
 import com.spacemishka.app.amateurfunktraining.core.data.SharedPrefSettingsRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteProgressRepository
@@ -108,6 +110,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
+        // Taegliche Lern-Erinnerung: Zustand aus den Einstellungen in WorkManager spiegeln.
+        DailyReminderScheduler.sync(applicationContext, settingsRepository.settingsFlow.value.dailyReminderEnabled)
+
         setContent {
             val settings by settingsRepository.settingsFlow.collectAsState()
 
@@ -193,10 +198,17 @@ fun AmateurfunkApp(
         CalculatorViewModel()
     }
 
+    val appContext = LocalContext.current.applicationContext
     val settingsViewModel = viewModel {
         SettingsViewModel(
             settingsRepository = settingsRepository,
-            backupManager = backupManager
+            backupManager = backupManager,
+            onDailyReminderChanged = { enabled ->
+                DailyReminderScheduler.sync(appContext, enabled)
+            },
+            onTestDailyReminder = {
+                DailyReminderScheduler.runNow(appContext)
+            }
         )
     }
 

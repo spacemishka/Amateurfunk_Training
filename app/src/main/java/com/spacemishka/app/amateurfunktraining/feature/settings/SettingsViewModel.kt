@@ -24,7 +24,11 @@ import java.io.OutputStream
 
 class SettingsViewModel(
     private val settingsRepository: SettingsRepository,
-    private val backupManager: BackupManager? = null
+    private val backupManager: BackupManager? = null,
+    /** Wird beim Umschalten der taeglichen Erinnerung aufgerufen (plant/entfernt die Arbeit). */
+    private val onDailyReminderChanged: (Boolean) -> Unit = {},
+    /** Postet die Erinnerung sofort (Test-Knopf). */
+    private val onTestDailyReminder: () -> Unit = {}
 ) : ViewModel() {
 
     val settings: StateFlow<AppSettings> = settingsRepository.settingsFlow
@@ -49,6 +53,14 @@ class SettingsViewModel(
     fun setOnboardingCompleted(completed: Boolean) {
         settingsRepository.setOnboardingCompleted(completed)
     }
+
+    fun setDailyReminderEnabled(enabled: Boolean) {
+        settingsRepository.setDailyReminderEnabled(enabled)
+        onDailyReminderChanged(enabled)
+    }
+
+    /** Test-Knopf: Erinnerung sofort ausloesen. */
+    fun testDailyReminder() = onTestDailyReminder()
 
     /**
      * Schreibt das Backup in [outputStream].

@@ -23,7 +23,9 @@ enum class FontScaleOption(val scale: Float, val displayName: String) {
 data class AppSettings(
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val fontScale: FontScaleOption = FontScaleOption.NORMAL,
-    val isOnboardingCompleted: Boolean = false
+    val isOnboardingCompleted: Boolean = false,
+    /** Taegliche Lern-Erinnerung (Notification) - in den Einstellungen abschaltbar. */
+    val dailyReminderEnabled: Boolean = false
 )
 
 interface SettingsRepository {
@@ -31,6 +33,7 @@ interface SettingsRepository {
     fun setThemeMode(mode: ThemeMode)
     fun setFontScale(scale: FontScaleOption)
     fun setOnboardingCompleted(completed: Boolean)
+    fun setDailyReminderEnabled(enabled: Boolean)
     fun exportSettings(): SettingsBackupDto
     fun importSettings(dto: SettingsBackupDto)
 }
@@ -51,6 +54,10 @@ class InMemorySettingsRepository(
 
     override fun setOnboardingCompleted(completed: Boolean) {
         _settingsFlow.value = _settingsFlow.value.copy(isOnboardingCompleted = completed)
+    }
+
+    override fun setDailyReminderEnabled(enabled: Boolean) {
+        _settingsFlow.value = _settingsFlow.value.copy(dailyReminderEnabled = enabled)
     }
 
     override fun exportSettings(): SettingsBackupDto {
@@ -96,6 +103,11 @@ class SharedPrefSettingsRepository(
         _settingsFlow.value = _settingsFlow.value.copy(isOnboardingCompleted = completed)
     }
 
+    override fun setDailyReminderEnabled(enabled: Boolean) {
+        prefs.edit().putBoolean(KEY_DAILY_REMINDER, enabled).apply()
+        _settingsFlow.value = _settingsFlow.value.copy(dailyReminderEnabled = enabled)
+    }
+
     override fun exportSettings(): SettingsBackupDto {
         val s = _settingsFlow.value
         return SettingsBackupDto(
@@ -117,6 +129,7 @@ class SharedPrefSettingsRepository(
         val themeStr = prefs.getString(KEY_THEME_MODE, ThemeMode.SYSTEM.name)
         val fontStr = prefs.getString(KEY_FONT_SCALE, FontScaleOption.NORMAL.name)
         val onboardingCompleted = prefs.getBoolean(KEY_ONBOARDING_COMPLETED, false)
+        val dailyReminderEnabled = prefs.getBoolean(KEY_DAILY_REMINDER, false)
 
         val theme = try {
             ThemeMode.valueOf(themeStr ?: ThemeMode.SYSTEM.name)
@@ -133,7 +146,8 @@ class SharedPrefSettingsRepository(
         return AppSettings(
             themeMode = theme,
             fontScale = font,
-            isOnboardingCompleted = onboardingCompleted
+            isOnboardingCompleted = onboardingCompleted,
+            dailyReminderEnabled = dailyReminderEnabled
         )
     }
 
@@ -142,5 +156,6 @@ class SharedPrefSettingsRepository(
         private const val KEY_THEME_MODE = "key_theme_mode"
         private const val KEY_FONT_SCALE = "key_font_scale"
         private const val KEY_ONBOARDING_COMPLETED = "key_onboarding_completed"
+        private const val KEY_DAILY_REMINDER = "key_daily_reminder"
     }
 }
