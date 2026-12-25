@@ -11645,7 +11645,7 @@
     "topic_id": "top_technik_ei5",
     "frage_text": "Wenn ein 10:1-Frequenzteiler vor einem Frequenzzähler geschaltet wird und der Zähler 14,5625 MHz anzeigt, beträgt die tatsächliche Frequenz ...",
     "antworten": [
-      "14,5625 kHz. 4.10 Störemissionen, -festigkeit, Schutzanforderungen, Ursachen, Abhilfe 4.10.1 Störungen elektronischer Geräte",
+      "14,5625 kHz.",
       "145,625 MHz.",
       "1,456 25 MHz.",
       "14,5625 MHz."
@@ -12007,7 +12007,7 @@
     "antworten": [
       "die Rückseite des Fernsehgeräts zu entfernen und das Gehäuse zu erden.",
       "die zuständige Außenstelle der Bundesnetzagentur um Prüfung der Gegebenheiten zu bitten.",
-      "ein Fernsehtechniker des Fachhandwerks um Prüfung des Fernsehgeräts zu bitten. 4.10.2 Unerwünschte Aussendungen",
+      "ein Fernsehtechniker des Fachhandwerks um Prüfung des Fernsehgeräts zu bitten.",
       "der Sender an die Bundesnetzagentur zu senden."
     ],
     "richtige_antwort": 1,
@@ -12293,7 +12293,7 @@
       "Das Oberwellenfilter sollte abgeschaltet werden.",
       "Der NF-Pegel am Eingang des Funkgerätes sollte reduziert werden.",
       "Die Sendeleistung sollte erhöht werden.",
-      "Es sollte mit der RIT gegengesteuert werden. 4.11 Elektromagnetische Verträglichkeit, Anwendung, Personen- und Sachschutz 4.11.1 Schutz von Personen"
+      "Es sollte mit der RIT gegengesteuert werden."
     ],
     "richtige_antwort": 1,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ219). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der NF-Pegel am Eingang des Funkgerätes sollte reduziert werden.“.",
@@ -12413,7 +12413,7 @@
       "5,0 m",
       "2,5 m",
       "3,9 m",
-      "20,7 m 4.11.2 Sicherheit"
+      "20,7 m"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK108). Die als fachlich korrekt festgelegte Musterlösung lautet: „5,0 m“.",
@@ -14167,7 +14167,7 @@
     "antworten": [
       "SSB-Sprechfunk, FT8, DMR, PSK31, SSTV",
       "DMR, D-STAR, C4FM, M17, FreeDV",
-      "AM-Sprechfunk, FM-Sprechfunk, SSBSprechfunk, Olivia, SSTV",
+      "AM-Sprechfunk, FM-Sprechfunk, SSB-Sprechfunk, Olivia, SSTV",
       "FM-Sprechfunk, RTTY, D-STAR, JS8, Olivia"
     ],
     "richtige_antwort": 1,
@@ -14541,9 +14541,9 @@
     "frage_text": "Aus welchen Stufen besteht ein einfacher Sender?",
     "antworten": [
       "Oszillator, Mischer, Filter, Leistungsverstärker",
-      "Vorverstärker, Filter, Demodulator, NFVerstärker",
+      "Vorverstärker, Filter, Demodulator, NF-Verstärker",
       "Vorverstärker, Filter, NF-Verstärker, Antenne",
-      "NF-Verstärker, Filter, Leistungsverstärker, AnDas nachfolgende Blockschaltbild zeigt einen"
+      "NF-Verstärker, Filter, Leistungsverstärker, Antenne"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Oszillator, Mischer, Filter, Leistungsverstärker“.",
@@ -14557,7 +14557,7 @@
     "antworten": [
       "1 NF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 Mischer; 5 HF-Verstärker; 6 Mischer",
       "1 HF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 NF-Verstärker; 6 Filter",
-      "1 HF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 NFVerstärker; 5 Mischer; 6 NF-Verstärker",
+      "1 HF-Verstärker; 2 Filter; 3 HF-Oszillator; 4 NF-Verstärker; 5 Mischer; 6 NF-Verstärker",
       "1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter"
     ],
     "richtige_antwort": 3,
@@ -15322,7 +15322,7 @@
     "antworten": [
       "sollten alle hochohmigen Erdverbindungen entfernt werden.",
       "sollte der Sender mit der Wasserleitung im Haus verbunden werden.",
-      "sollten alle Einrichtungen mit einer guten HFErdung versehen werden.",
+      "sollten alle Einrichtungen mit einer guten HF-Erdung versehen werden.",
       "sollte der Sender mit der Abwasserleitung im Haus verbunden werden."
     ],
     "richtige_antwort": 2,
@@ -15440,7 +15440,7 @@
     "topic_id": "top_technik_ek2",
     "frage_text": "Welche Gefahren können beim unsachgemäßen Anschließen eines Funkgerätes an die 12 V-Batterie in einem Kraftfahrzeug entstehen?",
     "antworten": [
-      "Keine, da 12 V-Gleichspannung aus der KfzBatterie für den Menschen ungefährlich ist",
+      "Keine, da 12 V-Gleichspannung aus der Kfz-Batterie für den Menschen ungefährlich ist",
       "Elektrischer Schock durch Überschläge aus der Zündspule",
       "Lichtbogen und Fahrzeugbrand",
       "Überlastung der Sendeendstufe im Funkgerät durch zu hohe Versorgungsspannung"
