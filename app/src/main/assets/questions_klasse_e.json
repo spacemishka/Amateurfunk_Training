@@ -12726,8 +12726,8 @@
     "frage_text": "Wenn s für Sekunde steht, gilt für die Einheit der Frequenz ...",
     "antworten": [
       "Hz = s2",
-      "Hz = 1",
-      "Hz = 1",
+      "Hz = 1/s²",
+      "Hz = 1/s",
       "Hz = s"
     ],
     "richtige_antwort": 2,
@@ -12815,7 +12815,7 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "Welche Aussage ist für eine Schwingung von 145 000 000 Perioden pro Sekunde richtig?",
     "antworten": [
-      "Ihre Ausbreitungsgeschwindigkeit beträgt",
+      "Ihre Ausbreitungsgeschwindigkeit beträgt 145 km/s.",
       "Ihre Frequenz beträgt 145 MHz.",
       "Ihre Amplitude beträgt 145 pps.",
       "Ihre Periodendauer beträgt 145 µs."
@@ -13821,9 +13821,9 @@
     "frage_text": "Was ist der Unterschied zwischen AM und SSB?",
     "antworten": [
       "AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.",
-      "AM hat keinen Träger und zwei Seitenbänder,",
+      "AM hat keinen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.",
       "AM hat einen Träger und ein Seitenband, SSB arbeitet mit Trägerunterdrückung und hat zwei Seitenbänder.",
-      "AM hat keinen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband."
+      "AM hat keinen Träger und zwei Seitenbänder, SSB arbeitet mit Träger und nur einem Seitenband."
     ],
     "richtige_antwort": 0,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE203). Die als fachlich korrekt festgelegte Musterlösung lautet: „AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.“.",
@@ -14107,7 +14107,7 @@
     "antworten": [
       "Sie stören sich nicht, jede Station ist mit halber Lautstärke zu hören.",
       "Sie stören sich gegenseitig bis zur Unlesbarkeit.",
-      "Es ist nur die Station zu hören, die zuerst mit der",
+      "Es ist nur die Station zu hören, die zuerst mit der Sendung begonnen hat.",
       "Sie sind auf der Ausgabe abwechselnd zu empfangen."
     ],
     "richtige_antwort": 1,
@@ -14120,7 +14120,7 @@
     "topic_id": "top_technik_ee4",
     "frage_text": "Was sollten Sie bei der Übertragung eines Textes per Funkfernschreiben beachten?",
     "antworten": [
-      "Sende- und Empfangsstation müssen die gleiche Zeitzoneneinstellung (z. B. Sommerzeit) aufweisen, damit die Übertragung erfolgreich sein",
+      "Sende- und Empfangsstation müssen die gleiche Zeitzoneneinstellung (z. B. Sommerzeit) aufweisen, damit die Übertragung erfolgreich sein kann.",
       "Sende- und Empfangsstation müssen das gleiche Übertragungsverfahren (z. B. JS8, PSK, RTTY) und ggf. die gleichen Verfahrensparameter verwenden.",
       "Die Übertragung sollte bevorzugt mit einem schnellen Verfahren stattfinden, damit die Amateurfunkbänder nicht unnötig belastet werden.",
       "Die Übertragung sollte bevorzugt während der Abend- und Nachtstunden stattfinden, da die Frequenzen tagsüber für Sprechverbindungen freigehalten werden."
@@ -14151,7 +14151,7 @@
     "frage_text": "Ist es bei bestimmten digitalen Verfahren zur Sprachübertragung (z. B. DMR oder TETRA) möglich, mehrere Sprechverbindungen gleichzeitig auf derselben Frequenz innerhalb eines Empfangsgebiets abzuwickeln?",
     "antworten": [
       "Ja. Die Sendeleistung wird zur Verbesserung der digitalen Fehlerkorrektur erhöht.",
-      "Nein. Sprachübertragungen können nicht in",
+      "Nein. Sprachübertragungen können nicht in Datenpakete aufgeteilt werden.",
       "Nein. Zeitgleich stattfindende digitale Übertragungen stören sich prinzipbedingt gegenseitig.",
       "Ja. Die Sprachdaten werden abwechselnd in periodischen, kurzen Zeitschlitzen übertragen."
     ],
@@ -14183,7 +14183,7 @@
       "Es ist eine Aufzählung von Links, z. B. zu Amateurfunkseiten im HAMNET.",
       "Es sind Einrichtungen, z. B. bei Relaisfunkstellen oder Digipeatern, die eine Verbindungsherstellung über das Telefonnetz erlauben.",
       "Es sind fest eingerichtete Funkverbindungen, z. B. zur Vernetzung von Relaisfunkstellen oder mit einem HAMNET-Knoten.",
-      "Es sind Verbindungen zwischen unterschiedlichen Netzwerkprotokollen, z. B. AX-25 und"
+      "Es sind Verbindungen zwischen unterschiedlichen Netzwerkprotokollen, z. B. AX-25 und TCP/IP."
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE405). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es sind fest eingerichtete Funkverbindungen, z. B. zur Vernetzung von Relaisfunkstellen oder mit einem HAMNET-Knoten.“.",
@@ -14287,7 +14287,7 @@
     "antworten": [
       "Durch die fehlende Last wird die Versorgungsspannung hochgeregelt, was zu Überspannungen führen kann.",
       "Durch die absorbierte Leistung kann das Netzteil des Senders überlastet werden.",
-      "Das Stehwellenmessgerät könnte beschädigt",
+      "Das Stehwellenmessgerät könnte beschädigt werden.",
       "Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden."
     ],
     "richtige_antwort": 3,
@@ -14392,7 +14392,7 @@
     "antworten": [
       "Es wird ein Software-Modem installiert und der ALC-Anschluss des Funkgeräts direkt mit dem Computer verbunden (ggf. auch mittels Adapter).",
       "Eine Audioverbindung (NF-Signal oder digital z. B. per USB-Kabel) wird zwischen Computer und Funkgerät hergestellt oder es wird ein Hardware-Modem verwendet.",
-      "Der HF-Anschluss (z. B. Antennenausgang) des",
+      "Der HF-Anschluss (z. B. Antennenausgang) des Funkgeräts wird mittels eines Y-Kabels mit einer geeigneten Datenschnittstelle des Computers verbunden.",
       "Der ALC-Anschluss des Funkgeräts wird mittels eines Hardware-Modems mit Audio- oder Datenanschlüssen des Computers verbunden."
     ],
     "richtige_antwort": 1,
@@ -14436,8 +14436,8 @@
     "frage_text": "Welcher unerwünschte Effekt kann eintreten, wenn ein Funkgerät mittels Computer gesteuert wird?",
     "antworten": [
       "Der Vorverstärker ist außer Funktion, wodurch Nachbarkanäle und Frequenzen in anderen Bändern gestört werden könnten.",
-      "Der Computer kann wie ein Elektrolytkondensator im Antennenkreis wirken und somit die",
-      "Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr",
+      "Der Computer kann wie ein Elektrolytkondensator im Antennenkreis wirken und somit die Sendefrequenz verschieben.",
+      "Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr bringen.",
       "Die automatische Pegelregelung (ALC) könnte ausgelöst werden und andere digitale Geräte stören."
     ],
     "richtige_antwort": 2,
@@ -14453,7 +14453,7 @@
       "Ein integrierter Schaltkreis, der digitale Signale für die Modulation im Funkgerät vorbereitet. Hierbei wird das Rufzeichen der Station regelmäßig in den Datenstrom eingefügt.",
       "Ein Lineartransponder, der empfangene Datenpakete auf ein anderes Frequenzband umsetzt. Hierbei bleiben die verwendete Modulationsart sowie der Inhalt des Pakets erhalten.",
       "Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.",
-      "Eine Relaisstation, die Sprachübertragungen auf einer anderen Frequenz erneut aussendet."
+      "Eine Relaisstation, die Sprachübertragungen auf einer anderen Frequenz erneut aussendet. Hierbei wird die Lautstärke adaptiv mittels digitaler Signalverarbeitung angepasst."
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF118). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.“.",
@@ -14855,7 +14855,7 @@
     "topic_id": "top_technik_eg3",
     "frage_text": "Das koaxiale 50 Ω-Antennenkabel der 2 mAmateurfunkstation wird mit einem gleichwertigen Koaxialkabel verlängert. Die Messung des SWR ergibt nach der Verlängerung einen besseren Wert. Was schließen Sie daraus? Durch die Verlängerung wird...",
     "antworten": [
-      "die Dämpfung verringert und das reflektierte",
+      "die Dämpfung verringert und das reflektierte Signal verringert.",
       "die Dämpfung erhöht und das reflektierte Signal verringert.",
       "die Dämpfung erhöht und das reflektierte Signal verstärkt",
       "die Dämpfung verringert und das reflektierte Signal verstärkt."
@@ -15097,7 +15097,7 @@
     "antworten": [
       "Stationen aus Nordamerika zu hören sind, die über Reflexion an Ionisationserscheinungen des Polarkreises empfangen werden.",
       "Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Refraktion (Brechung) in der sporadischen E-Region empfangen werden.",
-      "Stationen aus Nordamerika zu hören sind, die über Refraktion (Brechung) an energiereichen leuchtenden Nachtwolken (NLCs) empfangen",
+      "Stationen aus Nordamerika zu hören sind, die über Refraktion (Brechung) an energiereichen leuchtenden Nachtwolken (NLCs) empfangen werden.",
       "Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Reflexion an Ionisationserscheinungen des Polarkreises empfangen werden."
     ],
     "richtige_antwort": 1,
@@ -15323,7 +15323,7 @@
       "sollten alle hochohmigen Erdverbindungen entfernt werden.",
       "sollte der Sender mit der Wasserleitung im Haus verbunden werden.",
       "sollten alle Einrichtungen mit einer guten HFErdung versehen werden.",
-      "sollte der Sender mit der Abwasserleitung im"
+      "sollte der Sender mit der Abwasserleitung im Haus verbunden werden."
     ],
     "richtige_antwort": 2,
     "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK102). Die als fachlich korrekt festgelegte Musterlösung lautet: „sollten alle Einrichtungen mit einer guten HFErdung versehen werden.“.",
@@ -15367,7 +15367,7 @@
     "antworten": [
       "Stromunfälle, Spannungsabfälle, Unfälle durch Erschrecken",
       "elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle",
-      "Lichtblitze, Stromspitzen, Folgeschäden durch",
+      "Lichtblitze, Stromspitzen, Folgeschäden durch Ohnmacht.",
       "Stromschlag, Kurzschluss, Auslösen von Sicherungen."
     ],
     "richtige_antwort": 1,
@@ -15395,8 +15395,8 @@
     "topic_id": "top_technik_ek2",
     "frage_text": "Welche Maßnahme ist nach einem Elektrounfall mit Körperdurchströmung (Stromschlag) zu ergreifen?",
     "antworten": [
-      "Bei Stromschlag mit Wechselstrom (AC) ist ein Arzt aufzusuchen, bei Stromschlag mit",
-      "Personen, die einen Stromschlag erlitten haben, sind unverzüglich in eine stabile Seitenlage zu",
+      "Bei Stromschlag mit Wechselstrom (AC) ist ein Arzt aufzusuchen, bei Stromschlag mit Gleichstrom (DC) ist kein Arzt erforderlich.",
+      "Personen, die einen Stromschlag erlitten haben, sind unverzüglich in eine stabile Seitenlage zu bringen.",
       "Sofern sich die verunfallte Person gut fühlt, sind keine Maßnahmen erforderlich.",
       "Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können."
     ],
