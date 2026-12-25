@@ -294,7 +294,7 @@ fun SettingsScreen(
             item {
                 SettingsSectionCard(
                     title = "Lern-Erinnerung",
-                    subtitle = "Taegliche Benachrichtigung ans Lernen – hier abschaltbar",
+                    subtitle = "Tägliche Benachrichtigung ans Lernen – hier abschaltbar",
                     icon = Icons.Default.Notifications
                 ) {
                     val reminderTime = remember {
@@ -313,7 +313,7 @@ fun SettingsScreen(
                     ) {
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
-                                text = "Taegliche Erinnerung",
+                                text = "Tägliche Erinnerung",
                                 style = MaterialTheme.typography.bodyLarge.copy(
                                     fontWeight = if (settings.dailyReminderEnabled) FontWeight.Bold else FontWeight.Normal
                                 ),
@@ -344,9 +344,9 @@ fun SettingsScreen(
                             },
                             modifier = Modifier.semantics {
                                 contentDescription = if (settings.dailyReminderEnabled) {
-                                    "Taegliche Lern-Erinnerung, eingeschaltet"
+                                    "Tägliche Lern-Erinnerung, eingeschaltet"
                                 } else {
-                                    "Taegliche Lern-Erinnerung, ausgeschaltet"
+                                    "Tägliche Lern-Erinnerung, ausgeschaltet"
                                 }
                             }
                         )
