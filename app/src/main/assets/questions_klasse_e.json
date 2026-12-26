@@ -6671,7 +6671,7 @@
       "400 W."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB507). Die als fachlich korrekt festgelegte Musterlösung lautet: „200 W.“.",
+    "erklaerung": "Leistung aus Spannung und Widerstand: P = U²/R = (100 V)² / 50 Ω = 10 000 V² / 50 Ω = 200 W. Gegenprobe: I = U/R = 2 A, P = U·I = 100 V · 2 A = 200 W — konsistent.",
     "bild_svg": null
   },
   {
@@ -6686,7 +6686,7 @@
       "200 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB508). Die als fachlich korrekt festgelegte Musterlösung lautet: „200 W“.",
+    "erklaerung": "Leistung aus Strom und Widerstand: P = I²·R = (2 A)² · 50 Ω = 4 A² · 50 Ω = 200 W. Gegenprobe: U = I·R = 100 V, P = U·I = 200 W — konsistent.",
     "bild_svg": null
   },
   {
@@ -6701,7 +6701,7 @@
       "0,10 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB509). Die als fachlich korrekt festgelegte Musterlösung lautet: „1,00 W“.",
+    "erklaerung": "Der Widerstand muss P = U²/R = (10 V)² / 100 Ω = 100 V² / 100 Ω = 1,00 W abführen. Gegenprobe: I = U/R = 0,1 A, P = U·I = 10 V · 0,1 A = 1 W. Ein niedrigerer Nennwert als 1 W würde bei 10 V überhitzen.",
     "bild_svg": null
   },
   {
@@ -6716,7 +6716,7 @@
       "0,7 kV"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB510). Die als fachlich korrekt festgelegte Musterlösung lautet: „100 V“.",
+    "erklaerung": "Es greifen zwei Grenzen: Spannungsfestigkeit 700 V und Belastbarkeit 1 W. Aus der Leistung: U = √(P·R) = √(1 W · 10 000 Ω) = 100 V. Da 100 V weit unter 700 V liegt, entscheidend die Belastbarkeit. Gegenprobe: P(100 V) = U²/R = 10 000 V² / 10 000 Ω = 1 W.",
     "bild_svg": null
   },
   {
@@ -6746,7 +6746,7 @@
       "2,28 A"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB512). Die als fachlich korrekt festgelegte Musterlösung lautet: „438 mA“.",
+    "erklaerung": "Aus der Belastbarkeit: I = √(P/R) = √(23 W / 120 Ω) ≈ 0,438 A = 438 mA. Gegenprobe: P = I²·R = (0,438 A)² · 120 Ω ≈ 23 W. Hinweis: der Lockwert 192 mA entsteht aus P/R — hier fehlt die Wurzel.",
     "bild_svg": null
   },
   {
@@ -6761,7 +6761,7 @@
       "8,8 mA."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB513). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,8 mA.“.",
+    "erklaerung": "Spitze-Spitze zu Effektiv: U = Uss / (2√2) = 25 V / 2,828 ≈ 8,84 V. Dann I = U/R = 8,84 V / 1000 Ω ≈ 8,8 mA. Gegenprobe: 2√2 · 8,84 V ≈ 25 V. Typische Fehler: 25 mA nimmt Uss direkt, 12,5 mA teilt nur durch 2 statt 2√2.",
     "bild_svg": null
   },
   {
@@ -6776,7 +6776,7 @@
       "0,45 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB514). Die als fachlich korrekt festgelegte Musterlösung lautet: „55 W“.",
+    "erklaerung": "Bei Parallelschaltung addieren sich die Belastbarkeiten: jeder der 11 Widerstände darf 5 W abführen, also 11 · 5 W = 55 W. Die 560-Ω-Widerstände ergeben parallel ≈ 50,9 Ω ≈ 50 Ω (daraus wird die 50-Ω-Künstiantenne), ändern aber an der Leistungssumme nichts.",
     "bild_svg": null
   },
   {
@@ -13181,7 +13181,7 @@
       "9,000 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB504). Die als fachlich korrekt festgelegte Musterlösung lautet: „9,000 V“.",
+    "erklaerung": "Gesetz von Ohm: U = R·I = 100 Ω · 0,090 A = 9 V. Der Widerstand im Bild ist 100 Ω — nicht 100 kΩ: mit 100 kΩ kämen 9 kV heraus (das wäre die Option 9,000 kV). 90 mA · 100 Ω = exakt 9 V.",
     "bild_svg": "question_images/NB504.png"
   },
   {
@@ -13211,7 +13211,7 @@
       "9,2 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB601). Die als fachlich korrekt festgelegte Musterlösung lautet: „anzeigt? A 20,7 W“.",
+    "erklaerung": "P = U·I = 13,8 V · 1,5 A = 20,7 W. Hinweis: 13,8 V / 1,5 A = 9,2 Ω ist der Widerstand, nicht die Leistung — die Option 9,2 W ist der zugehörige Lockwert. Gegenprobe: 20,7 W / 13,8 V = 1,5 A.",
     "bild_svg": null
   },
   {
@@ -13226,7 +13226,7 @@
       "2,5 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB602). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,5 W“.",
+    "erklaerung": "P = U·I = 50 V · 0,050 A = 2,5 W. Gegenprobe: R = U/I = 1000 Ω, P = I²·R = (0,05 A)² · 1000 Ω = 2,5 W.",
     "bild_svg": null
   },
   {
@@ -13241,7 +13241,7 @@
       "0,16 mW"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB603). Die als fachlich korrekt festgelegte Musterlösung lautet: „64,0 mW“.",
+    "erklaerung": "P = U·I = 3,2 V · 0,020 A = 0,064 W = 64,0 mW. Gegenprobe: R = U/I = 160 Ω, P = I²·R = (0,02 A)² · 160 Ω = 64 mW.",
     "bild_svg": null
   },
   {
@@ -13256,7 +13256,7 @@
       "1200 A"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB604). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,33 A“.",
+    "erklaerung": "I = P/U = 100 W / 12 V ≈ 8,33 A. Gegenprobe: P = U·I = 12 V · 8,33 A ≈ 100 W. Die Option 1200 A entstünde durch Multiplizieren (100 · 12) statt Dividieren.",
     "bild_svg": null
   },
   {
@@ -13271,7 +13271,7 @@
       "400 mA"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB605). Die als fachlich korrekt festgelegte Musterlösung lautet: „250 mA“.",
+    "erklaerung": "I = P/U = 3 W / 12 V = 0,25 A = 250 mA. Gegenprobe: P = U·I = 12 V · 0,25 A = 3 W. Die Option 4 A ist eine Falle: 12 / 3 = 4, aber das ist U/P, nicht P/U.",
     "bild_svg": null
   },
   {
@@ -13286,7 +13286,7 @@
       "4 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB606). Die als fachlich korrekt festgelegte Musterlösung lautet: „4 A.“.",
+    "erklaerung": "I = P/U = 48 W / 12 V = 4 A. Gegenprobe: P = U·I = 12 V · 4 A = 48 W. Die übrigen Optionen entstehen aus Verwechslungen mit anderen Aufgaben.",
     "bild_svg": null
   },
   {
