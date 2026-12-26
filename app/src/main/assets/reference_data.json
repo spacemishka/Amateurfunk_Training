@@ -1140,5 +1140,477 @@
       "klasse_e": "–",
       "klasse_n": "–"
     }
-  ]
+  ],
+  "rufzeichenplan":   {
+    "quelle": "Auszug aus der Amtsblatt-Verfügung 61/2024 (Amtsblatt 11/2024 vom 12.06.2024, S. 708 ff.) – Rufzeichenplan für den Amateurfunkdienst in Deutschland. Ersetzt die Verfügung Nr. 53/2024; in Kraft seit 24.06.2024 auf Grundlage von § 10 Absatz 3 AFuV (Änderungsverordnung vom 07.06.2024).",
+    "aufbau": "Deutsche Amateurfunk-Rufzeichen bestehen aus einem 2-buchstabigen Präfix (DA bis DR, ohne DE und DI), einer Ziffer (0 bis 9) und einem meist 2- oder 3-buchstabigen Suffix. Verwendet werden die Ziffern 0–9 und die 26 Buchstaben des Alphabets (ohne Ä, Ö, Ü und ß). Klubstationen gemäß § 2 Nr. 3 AFuV können auch 1-buchstabige oder 4- bis 7-stellige Suffixe haben; für Kurzzeitzulassungen ausländischer Funkamateure gilt Nr. 5.",
+    "sections": [
+      {
+        "titel": "Nr. 1 · Rufzeichen mit 2- oder 3-buchstabigen Suffixen",
+        "text": "Soweit nicht anders angegeben, ist bei den nachstehenden Rufzeichenreihen das Suffix von AA bis ZZZ betroffen. Die Rufzeichenreihe DP ist für Rufzeichen mit exterritorialem Standort vorgesehen. Für Angehörige der Gaststreitkräfte werden keine speziellen Rufzeichenreihen vorgesehen.",
+        "spalten": [
+          "Reihe",
+          "Verwendung",
+          "Klasse"
+        ],
+        "zeilen": [
+          [
+            "DA0",
+            "KS",
+            "A"
+          ],
+          [
+            "DA1",
+            "PZ",
+            "A"
+          ],
+          [
+            "DA2",
+            "PZ",
+            "A"
+          ],
+          [
+            "DA4",
+            "SZ",
+            "E"
+          ],
+          [
+            "DA5",
+            "SZ",
+            "A"
+          ],
+          [
+            "DA6",
+            "PZ",
+            "E"
+          ],
+          [
+            "DA7",
+            "KS",
+            "E"
+          ],
+          [
+            "DA8",
+            "KS",
+            "N"
+          ],
+          [
+            "DB0",
+            "RL / FB, (KS auslaufend)",
+            "A"
+          ],
+          [
+            "DB1 – DB9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DC0 – DC9",
+            "PZ, (KS auslaufend)",
+            "A"
+          ],
+          [
+            "DD0 – DD9",
+            "PZ, (KS auslaufend)",
+            "A"
+          ],
+          [
+            "DF0",
+            "KS, (RL / FB auslaufend)",
+            "A"
+          ],
+          [
+            "DF1 – DF9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DG0 – DG9",
+            "PZ, (KS auslaufend)",
+            "A"
+          ],
+          [
+            "DH0 – DH9",
+            "PZ, (KS auslaufend)",
+            "A"
+          ],
+          [
+            "DJ0 – DJ9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DK0",
+            "KS, (RL / FB auslaufend)",
+            "A"
+          ],
+          [
+            "DK1 – DK9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DL0",
+            "KS, (RL / FB auslaufend)",
+            "A"
+          ],
+          [
+            "DL1 – DL9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DM0",
+            "RL / FB",
+            "A"
+          ],
+          [
+            "DM1 – DM9",
+            "PZ",
+            "A"
+          ],
+          [
+            "DN0",
+            "KS (auslaufend)",
+            "E"
+          ],
+          [
+            "DN1 – DN6",
+            "AB (auslaufend)",
+            "A"
+          ],
+          [
+            "DN7 – DN8",
+            "AB (auslaufend)",
+            "E"
+          ],
+          [
+            "DN9",
+            "PZ",
+            "N"
+          ],
+          [
+            "DO0",
+            "RL / FB, (KS auslaufend)",
+            "E"
+          ],
+          [
+            "DO1 – DO9",
+            "PZ",
+            "E"
+          ],
+          [
+            "DP0 – DP1",
+            "KS, RL / FB, SZ",
+            "A"
+          ],
+          [
+            "DP2",
+            "KS, RL / FB, SZ",
+            "E"
+          ],
+          [
+            "DP8",
+            "KS, RL / FB, SZ",
+            "N"
+          ],
+          [
+            "DR1",
+            "KSB",
+            "A"
+          ],
+          [
+            "DR2",
+            "KSB",
+            "E"
+          ],
+          [
+            "DR3",
+            "KSB",
+            "N"
+          ],
+          [
+            "DR4",
+            "KSO",
+            "A"
+          ],
+          [
+            "DR5",
+            "KSO",
+            "E"
+          ],
+          [
+            "DR6",
+            "KSO",
+            "N"
+          ]
+        ]
+      },
+      {
+        "titel": "Abkürzungen",
+        "text": "",
+        "spalten": [
+          "Kürzel",
+          "Bedeutung"
+        ],
+        "zeilen": [
+          [
+            "PZ",
+            "Personengebundene Rufzeichenzuteilung(en) gemäß § 3 Absatz 1 und § 3 Absatz 3 Nr. 1 AFuG"
+          ],
+          [
+            "KS",
+            "Rufzeichenzuteilungen für Klubstationen"
+          ],
+          [
+            "RL",
+            "Rufzeichenzuteilungen für Relaisfunkstellen"
+          ],
+          [
+            "FB",
+            "Rufzeichenzuteilungen für Funkbaken"
+          ],
+          [
+            "SZ",
+            "Rufzeichenzuteilungen für besondere experimentelle Studien nach § 16 Absatz 2 AFuV"
+          ],
+          [
+            "AB",
+            "Ausbildungsrufzeichen gültig bis 31.12.2028, Neuzuteilungen nur bis zum 23.06.2025"
+          ],
+          [
+            "KSB",
+            "Klubstationsrufzeichen für BOS-Berechtigte (Digitalfunkrichtlinie BOS bzw. Funkrichtlinie Funkanwendungen BOS)"
+          ],
+          [
+            "KSO",
+            "Klubstationsrufzeichen für Notfunkgruppen privatrechtlicher Organisationen"
+          ]
+        ]
+      },
+      {
+        "titel": "Nr. 2 · Klubstationen mit 1-buchstabigem Suffix",
+        "text": "Soweit nicht anders angegeben, ist bei den nachstehenden Rufzeichenreihen das Suffix A bis Z betroffen. Abkürzungen wie bei Nr. 1.",
+        "spalten": [
+          "Reihe",
+          "Verwendung",
+          "Klasse"
+        ],
+        "zeilen": [
+          [
+            "DA0",
+            "KS",
+            "A"
+          ],
+          [
+            "DA1",
+            "KS",
+            "A"
+          ],
+          [
+            "DA2 – DA3",
+            "KS",
+            "A"
+          ],
+          [
+            "DA4",
+            "SZ (als Klubstationen)",
+            "E"
+          ],
+          [
+            "DA5",
+            "SZ (als Klubstationen)",
+            "A"
+          ],
+          [
+            "DA6",
+            "KS",
+            "E"
+          ],
+          [
+            "DA7",
+            "KS",
+            "E"
+          ],
+          [
+            "DA8",
+            "KS",
+            "N"
+          ],
+          [
+            "DA9",
+            "KS",
+            "E"
+          ],
+          [
+            "DB0 – DD9",
+            "KS",
+            "A"
+          ],
+          [
+            "DF0 – DH9",
+            "KS",
+            "A"
+          ],
+          [
+            "DJ0 – DM9",
+            "KS",
+            "A"
+          ],
+          [
+            "DN0",
+            "KS",
+            "E"
+          ],
+          [
+            "DO0 – DO9",
+            "KS",
+            "E"
+          ],
+          [
+            "DP0 – DP1",
+            "KS (mit exterritorialem Standort)",
+            "A"
+          ],
+          [
+            "DP2",
+            "KS (mit exterritorialem Standort)",
+            "E"
+          ],
+          [
+            "DP3 – DP7",
+            "KS",
+            "A"
+          ],
+          [
+            "DP8",
+            "KS (mit exterritorialem Standort)",
+            "N"
+          ],
+          [
+            "DP9",
+            "KS",
+            "A"
+          ],
+          [
+            "DQ0 – DR9",
+            "KS",
+            "A"
+          ]
+        ]
+      },
+      {
+        "titel": "Nr. 3 · Klubstationen mit 4- bis 7-stelligem Suffix",
+        "text": "Klubstationen kann ein Suffix aus 4 bis 7 Zeichen zugeteilt werden, wobei das letzte Zeichen ein Buchstabe ist (z. B. DR0XYZA). Zulässige Anlässe (Auswahlfälle):\na) Ereignisse, Jubiläen oder Turniere auf dem Gebiet des Amateurfunks oder auf anderen Gebieten\nb) Fieldday-Veranstaltungen\nc) Wettbewerbe mit mindestens drei Funkamateuren\nd) öffentliche sportliche, kulturelle, künstlerische, technische, wissenschaftliche oder literarische Veranstaltungen\ne) Nachwuchsförderung auf dem Gebiet des Amateurfunks\nDas Rufzeichen darf nicht der guten Sitten widersprechen, darf nicht politisch sein und nicht kommerziell verwertbar sein. Höchste Zuteildauer: 1 Jahr (siehe Nr. 8).",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 4 · BOS und Notfunkgruppen",
+        "text": "DR1AA bis DR3ZZZ: ausschließlich für BOS-Berechtigte (Digitalfunkrichtlinie BOS bzw. Funkrichtlinie Funkanwendungen BOS) für Sonderereignisse auf dem Gebiet des BOS, ausschließlich für den Verkehr in Fällen von Notfall- und Katastrophenhilfe.\nDR4AA bis DR6ZZZ: ausschließlich für Notfunkgruppen privatrechtlicher Organisationen (z. B. THW, Malteser, DLRG, Johanniter).\nDie Befugnis ist dem Prüfungsausschuss auf Antrag nachzuweisen (Mitgliedschaft, Funktion oder entsprechende amtliche Mitteilungen).",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 5 · Kurzzeitzulassungen",
+        "text": "Ausländische Funkamateure nichtdeutscher Staatsangehörigkeit mit Wohnsitz (ordentlicher Wohnsitz) in Deutschland erhalten für Kurzzeitzulassungen ihr Heimatrufzeichen mit vorangestelltem „DL“ (Klasse A) bzw. vorangestelltem „DO“ (Klasse E).",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 6 · Leistungsschwache Sender (Peilung)",
+        "text": "Zu Peilzwecken (z. B. für das Prüfungs- und Übungsfeld des DARC) zugeteilte leistungsschwache Sender führen die Rufzeichen MO, MOE, MOI, MOS, MOH sowie MO5 (§ 11 Absatz 2 AFuV).",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 7 · Nicht zulässige Rufzeichen",
+        "text": "Nicht zulässig sind Rufzeichen, die im Sinne der Zwecke des § 2 Nummern 1 und 2 AFuG widersprüchlich oder irreführend erscheinen. Beispiele: SOS, XXX, TTT, YYY, DDD, JJJ, MAYDAY oder PAN sowie die Q-Gruppen QOA bis QUZ. Ebenso unzulässig: Rufzeichen verfassungswidriger Organisationen, Rufzeichen, die der guten Sitte widersprechen, sowie Rufzeichen, die kommerziellen Zwecken dienen.",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 8 · Befristungen der Rufzeichenzuteilungen",
+        "text": "",
+        "spalten": [
+          "Rufzeichenzuteilung",
+          "Befristung"
+        ],
+        "zeilen": [
+          [
+            "RL, FB und SZ",
+            "bis zu 5 Jahren"
+          ],
+          [
+            "KS mit 1-buchstabigem Suffix",
+            "bis zu 5 Jahren"
+          ],
+          [
+            "KS mit 4- bis 7-stelligem Suffix",
+            "maximal 1 Jahr (nicht verlängerbar)"
+          ],
+          [
+            "Rufzeichenzuteilungen für Gaststreitkräfte",
+            "bis zu 5 Jahren"
+          ],
+          [
+            "PZ für Kurzzeitzulassungen für ausländische Funkamateure ohne Wohnsitz in Deutschland",
+            "3 Monate"
+          ],
+          [
+            "Rufzeichenzuteilungen für nichtdeutsche Staatsangehörige (außer EU-/EWR-Bürger) mit Wohnsitz in Deutschland",
+            "maximal bis zum Ende der Gültigkeitsdauer der Aufenthaltserlaubnis; bei unbegrenzter Aufenthaltserlaubnis wie bei deutschen Staatsangehörigen"
+          ]
+        ]
+      },
+      {
+        "titel": "Nr. 9 · Rufzeichenzusätze",
+        "text": "",
+        "spalten": [
+          "Zeichen",
+          "Sprechfunk",
+          "Betrieb"
+        ],
+        "zeilen": [
+          [
+            "/m",
+            "mobil",
+            "Amateurfunkstelle in einem Landfahrzeug oder an Bord eines Wasserfahrzeugs auf Binnengewässern"
+          ],
+          [
+            "/mm",
+            "maritim mobil",
+            "Amateurfunkstelle an Bord eines Wasserfahrzeuges auf See"
+          ],
+          [
+            "/am",
+            "aeronautisch mobil",
+            "Amateurfunkstelle an Bord eines Luftfahrzeugs"
+          ],
+          [
+            "/p",
+            "portabel",
+            "tragbare oder vorübergehend ortsfest betriebene Amateurfunkstelle"
+          ],
+          [
+            "betriebliche Zusätze",
+            "–",
+            "vom Rufzeichen mit Bindestrich „-“ oder Schrägstrich „/“ getrennt (z. B. /p)"
+          ]
+        ]
+      },
+      {
+        "titel": "Nr. 10 · Ausbildungsfunkbetrieb",
+        "text": "Zum Ausbildungsfunkbetrieb wird das Rufzeichen um den Zusatz /T ergänzt – verpflichtend, wenn der Inhaber der Rufzeichenzuteilung sich zum Zeitpunkt des Betriebs in der Ausbildung befindet (Sprechfunk: „Trainee“). Die bisherigen Ausbildungsrufzeichen DN1AA bis DN8ZZZ wurden ab dem 23.06.2025 nicht mehr zugeteilt und sind bis zum 31.12.2028 gültig (§ 12 Absatz 3 AFuV).",
+        "spalten": [],
+        "zeilen": []
+      },
+      {
+        "titel": "Nr. 11 · Remotebetrieb",
+        "text": "Zum Remotebetrieb kann das Rufzeichen um den Zusatz /R ergänzt werden (Sprechfunk: „Remote“) – freiwillig. Wird gleichzeitig Ausbildungs- und Remotebetrieb betrieben, werden die Zusätze zu /TR kombiniert.",
+        "spalten": [],
+        "zeilen": []
+      }
+    ]
+  }
 }

@@ -12,6 +12,7 @@ import com.spacemishka.app.amateurfunktraining.core.model.PhoneticEntry
 import com.spacemishka.app.amateurfunktraining.core.model.QGroup
 import com.spacemishka.app.amateurfunktraining.core.model.ReferenceDataDto
 import com.spacemishka.app.amateurfunktraining.core.model.RegulationItem
+import com.spacemishka.app.amateurfunktraining.core.model.RufzeichenPlanDto
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -30,6 +31,7 @@ interface ReferenceRepository {
     suspend fun getFrequenzPlan(): List<FrequenzPlanEntry>
     suspend fun getRegulations(): List<RegulationItem>
     suspend fun getItuAlphabet(): List<PhoneticEntry>
+    suspend fun getRufzeichenPlan(): RufzeichenPlanDto?
 }
 
 class AssetReferenceRepository(
@@ -126,6 +128,10 @@ class AssetReferenceRepository(
 
     override suspend fun getItuAlphabet(): List<PhoneticEntry> = withContext(ioDispatcher) {
         getReferenceData().ituAlphabet
+    }
+
+    override suspend fun getRufzeichenPlan(): RufzeichenPlanDto? = withContext(ioDispatcher) {
+        getReferenceData().rufzeichenPlan
     }
 
     private fun loadFormulas(): List<Formula> {

@@ -26,6 +26,15 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.11",
+            title = "Rufzeichenplan & Formelsammlung",
+            features = listOf(
+                "Neues Hilfsmittel: Der offizielle Rufzeichenplan (Amtsblatt-Verfügung 61/2024) mit allen Zuteilungsregeln – erscheint automatisch bei Rufzeichen-Fragen.",
+                "Neues Hilfsmittel: Die komplette Formelsammlung mit 25 Formeln, Beispielrechnungen und Prüfungstipps – erscheint automatisch bei Rechenaufgaben.",
+                "Im Fragenkatalog wird der passende Hilfsmittel-Tab jetzt auch für Technik- und Rufzeichen-Themen vorgeschlagen."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.10",
             title = "Frequenzplan erweitert",
             features = listOf(

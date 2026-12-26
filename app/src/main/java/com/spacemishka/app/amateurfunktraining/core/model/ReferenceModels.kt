@@ -4,6 +4,7 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 enum class FormulaCategory(val displayName: String) {
+    GRUNDLAGEN("Grundlagen"),
     GLEICHSTROM("Gleichstromtechnik"),
     HF_WECHSELSTROM("Wechselstrom & HF"),
     PEGEL_DAEMPFUNG("Pegel & Dämpfung"),
@@ -132,6 +133,23 @@ data class FrequenzPlanEntry(
     @SerialName("bemerkung") val bemerkung: String = ""
 )
 
+/** Ein Abschnitt des Rufzeichenplans: Freitext und/oder eine generische Tabelle. */
+@Serializable
+data class RufzeichenSectionDto(
+    @SerialName("titel") val titel: String,
+    @SerialName("text") val text: String = "",
+    @SerialName("spalten") val spalten: List<String> = emptyList(),
+    @SerialName("zeilen") val zeilen: List<List<String>> = emptyList()
+)
+
+/** Der offizielle Rufzeichenplan (Amtsblatt-Verfügung 61/2024) als Datenobjet. */
+@Serializable
+data class RufzeichenPlanDto(
+    @SerialName("quelle") val quelle: String = "",
+    @SerialName("aufbau") val aufbau: String = "",
+    @SerialName("sections") val sections: List<RufzeichenSectionDto> = emptyList()
+)
+
 @Serializable
 data class ReferenceDataDto(
     @SerialName("q_gruppen") val qGruppen: List<QGroup> = emptyList(),
@@ -140,5 +158,6 @@ data class ReferenceDataDto(
     @SerialName("gesetze_und_vorschriften") val gesetzeUndVorschriften: List<RegulationItem> = emptyList(),
     @SerialName("itu_alphabet") val ituAlphabet: List<PhoneticEntry> = emptyList(),
     @SerialName("bandplan_iaru_region1") val bandplanIaruRegion1: List<IaruBand> = emptyList(),
-    @SerialName("frequenzplan_afuv") val frequenzPlanAfuv: List<FrequenzPlanEntry> = emptyList()
+    @SerialName("frequenzplan_afuv") val frequenzPlanAfuv: List<FrequenzPlanEntry> = emptyList(),
+    @SerialName("rufzeichenplan") val rufzeichenPlan: RufzeichenPlanDto? = null
 )

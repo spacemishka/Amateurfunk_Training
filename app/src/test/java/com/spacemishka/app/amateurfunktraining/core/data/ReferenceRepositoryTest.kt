@@ -81,4 +81,42 @@ class ReferenceRepositoryTest {
         assertFalse("Vorschriften dürfen nicht leer sein", regs.isEmpty())
         assertTrue("AFuG muss vorkommen", regs.any { it.titel.contains("AFuG") })
     }
+
+    @Test
+    fun testRufzeichenPlanLoaded() = runTest(testDispatcher) {
+        val repo = createRepository()
+        val plan = repo.getRufzeichenPlan()
+        assertNotNull("Rufzeichenplan muss im Katalog stehen", plan)
+        val p = plan!!
+        assertTrue("Mindestens 10 Abschnitte", p.sections.size >= 10)
+        assertTrue(
+            "Nr.-1-Tabelle muss alle 38 Reihen enthalten",
+            p.sections.any { it.titel.startsWith("Nr. 1") && it.zeilen.size == 38 }
+        )
+        assertTrue(
+            "Abkürzungen (z. B. PZ) müssen erklärt sein",
+            p.sections.any { s -> s.titel.contains("Abkürzungen") && s.zeilen.any { z -> z[0] == "PZ" } }
+        )
+        assertTrue(
+            "Zusätze /m und /p müssen erklärt sein",
+            p.sections.any { s -> s.zeilen.any { z -> z[0] == "/m" } } &&
+                p.sections.any { s -> s.zeilen.any { z -> z[0] == "/p" } }
+        )
+    }
+
+    @Test
+    fun testNewFormulasLoaded() = runTest(testDispatcher) {
+        val repo = createRepository()
+        val all = repo.getAllFormulas()
+        assertTrue("Mindestens 25 Formeln", all.size >= 25)
+        for (id in listOf(
+            "formel_prefixe", "formel_swr", "formel_farbcode",
+            "formel_feldstaerke", "formel_dbm_dbw"
+        )) {
+            assertTrue("$id muss vorhanden sein", all.any { it.id == id })
+        }
+        val grundlagen = repo.searchFormulas("", FormulaCategory.GRUNDLAGEN)
+        assertTrue("GRUNDLAGEN-Kategorie muss Formeln enthalten", grundlagen.isNotEmpty())
+        assertTrue(grundlagen.all { it.category == FormulaCategory.GRUNDLAGEN })
+    }
 }

@@ -218,5 +218,348 @@
     ],
     "beispiel": "Ein 5 W Sender an einer Antenne mit 3 dBi Gewinn (Faktor 2) und 0 dB Kabelverlust erzeugt EIRP = 5 W · 2 = 10 W EIRP.",
     "pruefungs_tipp": "Ab 10 Watt EIRP ist in Deutschland eine Standortbescheinigung (BNetzA) erforderlich."
+  },
+  {
+    "id": "formel_prefixe",
+    "kategorie": "GRUNDLAGEN",
+    "titel": "Metrische Präfixe (Zehnerpotenzen)",
+    "formel": "Piko p = 10⁻¹² · Nano n = 10⁻⁹ · Mikro µ = 10⁻⁶ · Milli m = 10⁻³ · Zenti c = 10⁻² · Dezi d = 10⁻¹ · Deka da = 10¹ · Hekto h = 10² · Kilo k = 10³ · Mega M = 10⁶ · Giga G = 10⁹ · Tera T = 10¹²",
+    "beschreibung": "Einheitenpräfixe als Zehnerpotenzen. Achtung bei der Unterscheidung: m (Milli, 10⁻³) gegen M (Mega, 10⁶), µ (Mikro) gegen m (Milli) und n (Nano) gegen m (Milli).",
+    "variablen": [],
+    "umstellungen": [],
+    "beispiel": "1 kHz = 1.000 Hz; 1 MHz = 1.000.000 Hz; 5 W = 5.000 mW; 0,1 µF = 100 nF.",
+    "pruefungs_tipp": "Groß-/Kleinschreibung beachten: M = Mega (10⁶) aber m = Milli (10⁻³) – Differenz 10⁹!"
+  },
+  {
+    "id": "formel_zweierpotenzen",
+    "kategorie": "GRUNDLAGEN",
+    "titel": "Zweierpotenzen (Binärgößen)",
+    "formel": "2⁰ = 1 · 2¹ = 2 · 2² = 4 · 2³ = 8 · 2⁴ = 16 · 2⁵ = 32 · 2⁶ = 64 · 2⁷ = 128 · 2⁸ = 256 · 2⁹ = 512 · 2¹⁰ = 1024 · 2¹¹ = 2048 · 2¹² = 4096",
+    "beschreibung": "Binäre Zehnerpotenzen für Bit-Bezugsgößen. Jede Zweierpotenz entspricht einer Bit-Position (2ⁿ = Bitstelle n, gezählt ab Bit 0).",
+    "variablen": [],
+    "umstellungen": [],
+    "beispiel": "1 Byte = 8 Bit = 2⁸ = 256 Wertekombinationen; ein 10-Bit-Wandler hat 2¹⁰ = 1024 Abtaststufen.",
+    "pruefungs_tipp": "2¹⁰ = 1024 ≈ 1000 (Kilo) – deshalb wird „Kilo“ im binären Sinne manchmal 1024 bedeuten."
+  },
+  {
+    "id": "formel_innenwiderstand",
+    "kategorie": "GLEICHSTROM",
+    "titel": "Innenwiderstand einer Quelle",
+    "formel": "Rᵢ = ΔU / ΔI",
+    "beschreibung": "Die Klemmspannung einer Quelle (z. B. eines Netzgeräts) fällt mit steigendem Strom – die Steigung dieser Kennlinie ist der Innenwiderstand. ΔU ist die Spannungsänderung, ΔI die zugehörige Stromänderung.",
+    "variablen": [
+      {
+        "symbol": "Rᵢ",
+        "name": "Innenwiderstand",
+        "einheit": "Ω"
+      },
+      {
+        "symbol": "ΔU",
+        "name": "Spannungsänderung",
+        "einheit": "V"
+      },
+      {
+        "symbol": "ΔI",
+        "name": "Stromänderung",
+        "einheit": "A"
+      }
+    ],
+    "umstellungen": [],
+    "beispiel": "Die Klemmspannung fällt bei steigendem Strom von 2 A auf 4 A von 12,6 V auf 12,4 V: Rᵢ = 0,2 V / 2 A = 0,1 Ω.",
+    "pruefungs_tipp": "Die ideale Spannungsquelle hat Rᵢ = 0; je größer Rᵢ, desto stärker der Spannungsabfall unter Last."
+  },
+  {
+    "id": "formel_drahtwiderstand",
+    "kategorie": "GLEICHSTROM",
+    "titel": "Widerstand eines Drahtes",
+    "formel": "R = ρ · l / A    (A_cu = d² · π / 4 = r² · π)",
+    "beschreibung": "Der Widerstand eines gleichförmigen Leiters hängt vom Material (spezifischer Widerstand ρ), von der Länge l und vom Querschnitt A ab. Bei runden Drähten gilt A = π·d²/4 = π·r².",
+    "variablen": [
+      {
+        "symbol": "R",
+        "name": "Widerstand",
+        "einheit": "Ω"
+      },
+      {
+        "symbol": "ρ",
+        "name": "spezifischer Widerstand",
+        "einheit": "Ω·mm²/m"
+      },
+      {
+        "symbol": "l",
+        "name": "Länge",
+        "einheit": "m"
+      },
+      {
+        "symbol": "A",
+        "name": "Querschnitt",
+        "einheit": "mm²"
+      },
+      {
+        "symbol": "d",
+        "name": "Durchmesser",
+        "einheit": "mm"
+      },
+      {
+        "symbol": "r",
+        "name": "Radius",
+        "einheit": "mm"
+      }
+    ],
+    "umstellungen": [
+      "ρ = R · A / l",
+      "l = R · A / ρ",
+      "A = ρ · l / R"
+    ],
+    "beispiel": "Kupferdraht (ρ = 0,018 Ω·mm²/m), Länge 100 m, Durchmesser 1 mm: A = 0,785 mm² → R = 0,018 · 100 / 0,785 ≈ 2,3 Ω.",
+    "pruefungs_tipp": "Der Querschnitt wirkt quadratisch: Verdopplung des Durchmessers vervierfacht A und viertelt den Widerstand."
+  },
+  {
+    "id": "formel_spezifischer_widerstand",
+    "kategorie": "GLEICHSTROM",
+    "titel": "Spezifischer Widerstand (Materialwerte)",
+    "formel": "ρ = R · A / l",
+    "beschreibung": "Der spezifische Widerstand ρ ist eine Materialkonstante. Werte gängiger Leiterwerkstoffe (Ω·mm²/m): Kupfer 0,018 · Aluminium 0,028 · Gold 0,022 · Silber 0,016 · Zinn 0,11 · Eisen 0,1 · Messing 0,07. (Berichtigung der offiziellen Formelsammlung: Zinn statt Zink.)",
+    "variablen": [
+      {
+        "symbol": "ρ",
+        "name": "spezifischer Widerstand",
+        "einheit": "Ω·mm²/m"
+      },
+      {
+        "symbol": "R",
+        "name": "Widerstand",
+        "einheit": "Ω"
+      },
+      {
+        "symbol": "A",
+        "name": "Querschnitt",
+        "einheit": "mm²"
+      },
+      {
+        "symbol": "l",
+        "name": "Länge",
+        "einheit": "m"
+      }
+    ],
+    "umstellungen": [
+      "R = ρ · l / A",
+      "A = ρ · l / R",
+      "l = R · A / ρ"
+    ],
+    "beispiel": "Silber (ρ = 0,016) leitet besser als Kupfer (ρ = 0,018) – Kupfer bleibt wegen der Kosten der günstigere Werkstoff für Litzen.",
+    "pruefungs_tipp": "Silber ist der beste Leiter aller aufgeführten Werkstoffe (kleinstes ρ); Zinn der schlechteste (0,11)."
+  },
+  {
+    "id": "formel_farbcode",
+    "kategorie": "BAUELEMENTE",
+    "titel": "Widerstands-Farbcode",
+    "formel": "Schwarz 0 · Braun 1 · Rot 2 · Orange 3 · Gelb 4 · Grün 5 · Blau 6 · Violett 7 · Grau 8 · Weiß 9",
+    "beschreibung": "4-Band-Code: 1. und 2. Band = Ziffern, 3. Band = Multiplikator (10ⁿ), 4. Band = Toleranz. Toleranzen: Braun ±1 % · Rot ±2 % · Grün ±0,5 % · Blau ±0,25 % · Violett ±0,1 % · Gold ±5 % · Silber ±10 % · ohne Färbung ±20 %.",
+    "variablen": [],
+    "umstellungen": [],
+    "beispiel": "Braun-Rot-Orange = 12 · 10³ Ω = 12 kΩ; Gelb-Violett-Braun = 47 · 10¹ Ω = 470 Ω; Rot-Rot-Braun-Rot = 22 · 10² Ω = 2,2 kΩ ±2 %.",
+    "pruefungs_tipp": "Die ersten beiden Bänder sind stets Ziffern; das letzte Band (Gold/Silber) ist die Toleranz."
+  },
+  {
+    "id": "formel_dbm_dbw",
+    "kategorie": "PEGEL_DAEMPFUNG",
+    "titel": "Pegel in dBm, dBW und dBu",
+    "formel": "p [dBm] = 10 · lg(P / 1 mW) · p [dBW] = 10 · lg(P / 1 W) · u [dBu] = 20 · lg(U / 0,775 V)",
+    "beschreibung": "Absolute Leistungs- und Spannungspegel mit Bezug auf 1 mW (dBm), 1 W (dBW) bzw. 0,775 V (dBu, Bezug für 1 mW auf 600 Ω). Bei dBu/fließt eine Spannung ein, daher der Faktor 20 statt 10.",
+    "variablen": [
+      {
+        "symbol": "p",
+        "name": "Pegel",
+        "einheit": "dBm / dBW"
+      },
+      {
+        "symbol": "u",
+        "name": "Spannungspegel",
+        "einheit": "dBu"
+      },
+      {
+        "symbol": "P",
+        "name": "Leistung",
+        "einheit": "W"
+      },
+      {
+        "symbol": "U",
+        "name": "Spannung",
+        "einheit": "V"
+      }
+    ],
+    "umstellungen": [
+      "P = 1 mW · 10^(p/10)",
+      "P [dBm] = P [dBW] + 30"
+    ],
+    "beispiel": "10 W = 10.000 mW → p = 10 · lg(10.000) = 40 dBm = 10 dBW. 0 dBm = 1 mW; 30 dBm = 1 W.",
+    "pruefungs_tipp": "Zwischen dBm und dBW besteht immer 30 dB Differenz – denn 1 W = 1.000 mW."
+  },
+  {
+    "id": "formel_db_merkwerte",
+    "kategorie": "PEGEL_DAEMPFUNG",
+    "titel": "dB-Merkwerte (Verhältniswerte)",
+    "formel": "Leistung: 3 dB = ×2 · 6 dB = ×4 · 10 dB = ×10 · 20 dB = ×100 — Spannung: 3 dB = ×1,41 · 6 dB = ×2 · 10 dB = ×3,16 · 20 dB = ×10",
+    "beschreibung": "Handliche Bezugswerte zur Umrechnung von dB-Verhältnissen in Leistungs-/SpannungsVerhältnisse. 3 dB entspricht etwa einer Leistungsdopplung (10·lg 2 ≈ 3,01), 10 dB exakt dem Zehnfachen.",
+    "variablen": [],
+    "umstellungen": [],
+    "beispiel": "100 W um 10 dB gedämpft = 10 W; Leistung verdreifacht ≈ +4,8 dB; Spannung verdoppelt = +6 dB.",
+    "pruefungs_tipp": "Für Leistung 10·lg, für Spannung 20·lg verwenden – der Faktor 20 gilt nur bei gleichem Wellenwiderstand."
+  },
+  {
+    "id": "formel_swr",
+    "kategorie": "HF_WECHSELSTROM",
+    "titel": "Stehwellenverhältnis (SWR) und Reflexionsfaktor",
+    "formel": "s = U_max / U_min = (1 + |r|) / (1 − |r|)    |r| = (s − 1) / (s + 1)",
+    "beschreibung": "s = Stehwellenverhältnis (auch VSWR/SWR), r = Reflexionsfaktor, Z = Wellenwiderstand der Leitung, R₂ = Abschlusswiderstand. Dazu: s = R₂/Z (falls R₂ > Z) und s = Z/R₂ (falls R₂ < Z). Refleksierte Leistung Pᵣ = P_vorwärts · |r|², abgegebene Leistung P_ab = P_vorwärts · (1 − |r|²).",
+    "variablen": [
+      {
+        "symbol": "s",
+        "name": "Stehwellenverhältnis",
+        "einheit": "–"
+      },
+      {
+        "symbol": "r",
+        "name": "Reflexionsfaktor",
+        "einheit": "–"
+      },
+      {
+        "symbol": "U_max",
+        "name": "Spannungsmaximum",
+        "einheit": "V"
+      },
+      {
+        "symbol": "U_min",
+        "name": "Spannungsminimum",
+        "einheit": "V"
+      },
+      {
+        "symbol": "Z",
+        "name": "Wellenwiderstand",
+        "einheit": "Ω"
+      },
+      {
+        "symbol": "R₂",
+        "name": "Abschlusswiderstand",
+        "einheit": "Ω"
+      }
+    ],
+    "umstellungen": [
+      "|r| = (s − 1) / (s + 1)",
+      "s = (1 + |r|) / (1 − |r|)",
+      "s = R₂ / Z (R₂ > Z)",
+      "s = Z / R₂ (R₂ < Z)"
+    ],
+    "beispiel": "s = 2 → |r| = 1/3 ≈ 0,33; refleksierte Leistung Pᵣ ≈ 11 % der Vorlaufleistung. Perfekte Anpassung: s = 1, |r| = 0.",
+    "pruefungs_tipp": "s = 1 bedeutet perfekte Anpassung (keine refleksierte Leistung). Diese Fassung ist die durch die Berichtigung korrigierte Formularfassung der offiziellen Formelsammlung."
+  },
+  {
+    "id": "formel_wellenwiderstand",
+    "kategorie": "HF_WECHSELSTROM",
+    "titel": "Wellenwiderstand von HF-Leitungen",
+    "formel": "Z = √(L′/C′) · Koax: Z = (60/√εᵣ) · ln(D/d) · Zweipleitung: Z = (120/√εᵣ) · ln(2a/d)",
+    "beschreibung": "L′ = Induktivität je Längeneinheit, C′ = Kapazität je Längeneinheit. Koaxialleitung: D = Innendurchmesser des Außenleiters, d = Außendurchmesser des Innenleiters. Symmetrische Zweipleitung: a = Mittenabstand, d = Leiterdurchmesser (Abstand ≥ 2,5·d empfohlen). Verkürzungsfaktor: kᵥ = 1/√εᵣ – die elektrische Länge ist länger als die mechanische.",
+    "variablen": [
+      {
+        "symbol": "Z",
+        "name": "Wellenwiderstand",
+        "einheit": "Ω"
+      },
+      {
+        "symbol": "εᵣ",
+        "name": "Dielektrizitätszahl",
+        "einheit": "–"
+      },
+      {
+        "symbol": "D",
+        "name": "Innendurchmesser Außenleiter",
+        "einheit": "mm"
+      },
+      {
+        "symbol": "d",
+        "name": "Außendurchmesser Innenleiter",
+        "einheit": "mm"
+      },
+      {
+        "symbol": "a",
+        "name": "Mittenabstand",
+        "einheit": "mm"
+      }
+    ],
+    "umstellungen": [
+      "Viertelwellentransformator: Z′ = √(Z₀ · Z_L)"
+    ],
+    "beispiel": "Koax mit Voll-PE (εᵣ = 2,29) und D/d = 3,3: Z = (60/1,51) · ln(3,3) ≈ 47 Ω – nahe am Standardwert 50 Ω.",
+    "pruefungs_tipp": "Der Wellenwiderstand hängt nur von Geometrie und Dielektrikum ab – nicht von der Länge der Leitung!"
+  },
+  {
+    "id": "formel_antennengewinn",
+    "kategorie": "ANTENNEN_EMV",
+    "titel": "Antennengewinn (Referenzantennen und Parabolspiegel)",
+    "formel": "G₀ (Halbwellendipol) = 1,64 (2,15 dB) · G₀ (λ/4-Vertikal mit Bodenreflexion) = 3,28 (5,15 dB) · G₀ (Parabolspiegel) = 10 · lg[(π · d / λ)² · η] dB",
+    "beschreibung": "Gewinn bezogen auf Halbwellendipol (dBd) bzw. isotropen Strahler. Parabolspiegel: d = Spiegeldurchmesser, λ = Wellenlänge, η = Aperturenwirkungsgrad. ERP → EIRP: EIRP = ERP + 2,15 dB (Faktor 1,64). Diese Parabolspiegel-Formel ist die durch die Berichtigung korrigierte Fassung der offiziellen Formelsammlung.",
+    "variablen": [
+      {
+        "symbol": "G₀",
+        "name": "Antennengewinn",
+        "einheit": "– / dB"
+      },
+      {
+        "symbol": "d",
+        "name": "Spiegeldurchmesser",
+        "einheit": "m"
+      },
+      {
+        "symbol": "λ",
+        "name": "Wellenlänge",
+        "einheit": "m"
+      },
+      {
+        "symbol": "η",
+        "name": "Aperturenwirkungsgrad",
+        "einheit": "–"
+      }
+    ],
+    "umstellungen": [
+      "EIRP [dB] = ERP [dB] + 2,15 dB"
+    ],
+    "beispiel": "Parabolspiegel d = 1 m bei λ = 0,05 m, η = 0,6: G₀ = 10 · lg[(π·1/0,05)² · 0,6] = 10 · lg(2369) ≈ 33,7 dB.",
+    "pruefungs_tipp": "Der Gewinn von Parabolspiegeln wächst mit (d/λ)² – Verdopplung von d/λ bringt +6 dB."
+  },
+  {
+    "id": "formel_feldstaerke",
+    "kategorie": "ANTENNEN_EMV",
+    "titel": "Feldstärke im Fernfeld",
+    "formel": "E = √(30 · P · G) / d",
+    "beschreibung": "E = Feldstärke, P = in die Antenne eingekoppelte Leistung (W), G = Antennengewinn (Bezug Halbwellendipol), d = Entfernung (m). Gilt für die Freiraumausbreitung im Fernfeld ab d > λ/(2π).",
+    "variablen": [
+      {
+        "symbol": "E",
+        "name": "Feldstärke",
+        "einheit": "V/m"
+      },
+      {
+        "symbol": "P",
+        "name": "Abgestrahlte Leistung",
+        "einheit": "W"
+      },
+      {
+        "symbol": "G",
+        "name": "Antennengewinn",
+        "einheit": "–"
+      },
+      {
+        "symbol": "d",
+        "name": "Entfernung",
+        "einheit": "m"
+      }
+    ],
+    "umstellungen": [
+      "P = (E · d)² / (30 · G)",
+      "d = √(30 · P · G) / E"
+    ],
+    "beispiel": "P = 100 W, G = 1,64, d = 1 km: E = √(30 · 100 · 1,64) / 1000 = √4920 / 1000 ≈ 70 mV/m.",
+    "pruefungs_tipp": "Im Fernfeld fällt die Feldstärke umgekehrt proportional mit der Entfernung (1/d) – Verdopplung der Entfernung halbiert E."
   }
 ]
