@@ -73,6 +73,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.spacemishka.app.amateurfunktraining.BuildConfig
 import com.spacemishka.app.amateurfunktraining.core.data.FontScaleOption
 import com.spacemishka.app.amateurfunktraining.core.data.ThemeMode
 import com.spacemishka.app.amateurfunktraining.core.model.BackupSummary
@@ -531,7 +532,7 @@ fun SettingsScreen(
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
-                            text = "Version 1.6.0 (MVP 6) • Datenportabilität & Wasm-Ready • 1034 BNetzA-Prüfungsfragen",
+                            text = "Version ${BuildConfig.VERSION_NAME} • Datenportabilität & Wasm-Ready • 1034 BNetzA-Prüfungsfragen",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

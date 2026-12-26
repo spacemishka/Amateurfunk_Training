@@ -5,6 +5,31 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
+// ---------------------------------------------------------------------------
+// Versionsableitung aus dem Git-Tag
+// ---------------------------------------------------------------------------
+// Lokale/Debug-Builds sollen die reale Version melden statt eines veralteten
+// Hartwerts: Das neueste erreichbare Git-Tag (z.B. "v1.0.7") liefert den
+// versionName, die Commit-Anzahl (wie im CI) den versionCode.
+// Die CI ueberschreibt beides per -PversionName / -PversionCode. Faellt git
+// fehl (Build ohne .git-Historie), greifen die Fallbacks 20 / "1.0".
+val repoDir = rootDir
+// providers.exec() wird vom Configuration Cache getrackt - im Gegensatz zu
+// rohem ProcessBuilder/Runtime.exec, was das Abspeichern des Configuration
+// Cache bricht ("external process started").
+val gitOutputLine: (List<String>) -> String? = { args ->
+    runCatching {
+        providers.exec {
+            commandLine(listOf("git") + args)
+            workingDir(repoDir)
+        }.standardOutput.asText.get().trim()
+    }.getOrNull()?.takeIf { it.isNotEmpty() }
+}
+val gitVersionName = gitOutputLine(listOf("describe", "--tags", "--abbrev=0"))
+    ?.removePrefix("v")
+    ?.takeIf { it.isNotBlank() }
+val gitVersionCode = gitOutputLine(listOf("rev-list", "--count", "HEAD"))?.toIntOrNull()
+
 android {
     namespace = "com.spacemishka.app.amateurfunktraining"
     compileSdk {
@@ -17,9 +42,11 @@ android {
         targetSdk = 37
         manifestPlaceholders["app_name_flavor"] = "Amateurfunk Training"
         // versionCode und versionName werden im CI durch `-PversionCode` / `-PversionName` überschrieben.
-        // Lokal wird ein sicherer Standardwert verwendet.
-        versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 20
-        versionName = (project.findProperty("versionName") as String?) ?: "1.0"
+        // Lokal wird die Version aus dem neuesten Git-Tag abgeleitet (Fallback: 20 / "1.0").
+        versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull()
+            ?: gitVersionCode ?: 20
+        versionName = (project.findProperty("versionName") as String?)
+            ?: gitVersionName ?: "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
