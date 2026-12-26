@@ -483,7 +483,7 @@ private fun ExamAndReferencePage() {
                 color = MaterialTheme.colorScheme.onSurface
             )
             Text(
-                text = "Praxisnahe Vorbereitung auf den Prüfungstag und nützliche Tools für den Funkbetrieb.",
+                text = "Praxisnahe Vorbereitung auf den Prüfungstag, Lernen mit Lernkarten und nützliche Tools für den Funkbetrieb.",
                 style = MaterialTheme.typography.bodyMedium,
                 textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -501,16 +501,16 @@ private fun ExamAndReferencePage() {
                 description = "75 zufällige Fragen (Technik, Betrieb, Vorschriften) mit 150-Minuten-Timer und 73 % Bestehensgrenze."
             )
             OnboardingFeatureCard(
-                icon = Icons.Default.Functions,
+                icon = Icons.AutoMirrored.Filled.MenuBook,
                 iconTint = CategoryBetrieb,
-                title = "Formelsammlung & Buchstabiertafel",
-                description = "Schneller Zugriff auf alle BNetzA-Formeln, Frequenzbänder, Landeskenner und das ICAO-Alphabet."
+                title = "Themenlexikon & Nachschlagen",
+                description = "79 Lernkarten mit „Kurz erklärt“ – dazu Formeln, Q-Codes, Frequenzbänder und Landeskenner."
             )
             OnboardingFeatureCard(
                 icon = Icons.Default.Calculate,
                 iconTint = CategoryTechnik,
-                title = "Integrierter Funkrechner",
-                description = "Wissenschaftlicher Taschenrechner direkt in den Fragen für dB-, Resonanz- und Wellenlängen-Berechnungen."
+                title = "Trainer, Rechner & Suche",
+                description = "Länderkenner- und Buchstabier-Trainer, Funkrechner und die volle Fragen-Suche."
             )
         }
     }

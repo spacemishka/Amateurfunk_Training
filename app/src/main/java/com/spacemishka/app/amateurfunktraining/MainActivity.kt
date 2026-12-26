@@ -29,8 +29,10 @@ import com.spacemishka.app.amateurfunktraining.core.data.SharedPrefSettingsRepos
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
+import com.spacemishka.app.amateurfunktraining.core.update.ChangelogEntry
 import com.spacemishka.app.amateurfunktraining.core.update.GitHubRelease
 import com.spacemishka.app.amateurfunktraining.core.update.UpdateCheckManager
+import com.spacemishka.app.amateurfunktraining.core.update.WhatsNewManager
 import com.spacemishka.app.amateurfunktraining.core.model.ExamResult
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorScreen
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorViewModel
@@ -57,6 +59,7 @@ import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsViewMode
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicDetailScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconScreen
 import com.spacemishka.app.amateurfunktraining.feature.update.UpdateAvailableDialog
+import com.spacemishka.app.amateurfunktraining.feature.update.WhatsNewDialog
 import com.spacemishka.app.amateurfunktraining.feature.morse.MorseContainerScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconViewModel
 import com.spacemishka.app.amateurfunktraining.ui.theme.AmateurfunkTrainingTheme
@@ -209,6 +212,24 @@ fun AmateurfunkApp(
     var availableUpdate by remember { mutableStateOf<GitHubRelease?>(null) }
     LaunchedEffect(Unit) {
         availableUpdate = updateCheckManager.checkForUpdate()
+    }
+
+    // "Was ist neu" nach einer Aktualisierung: Changelog-Eintraege, die neuer
+    // als die zuletzt gesehene Version sind, dem Nutzer zeigen.
+    val whatsNewManager = remember(appContext) { WhatsNewManager(appContext) }
+    var showWhatsNewDialog by remember { mutableStateOf(false) }
+    var whatsNewReleases by remember { mutableStateOf<List<ChangelogEntry>>(emptyList()) }
+    LaunchedEffect(settings.isOnboardingCompleted) {
+        // Bei der Erst-Installation hat das Onboarding Vorrang. Sobald es
+        // abgeschlossen ist (also ein Update statt Neuzinstallation), werden
+        // die neuen Funktionen gezeigt.
+        if (settings.isOnboardingCompleted && !showWhatsNewDialog) {
+            val unseen = whatsNewManager.getUnseenReleases()
+            if (unseen.isNotEmpty()) {
+                whatsNewReleases = unseen
+                showWhatsNewDialog = true
+            }
+        }
     }
     val settingsViewModel = viewModel {
         SettingsViewModel(
@@ -461,6 +482,14 @@ fun AmateurfunkApp(
                 },
                 onOpenOnboarding = {
                     showOnboardingDialog = true
+                },
+                onOpenWhatsNew = {
+                    val releases = whatsNewManager.getUnseenReleases()
+                        .ifEmpty { listOfNotNull(whatsNewManager.getLatestRelease()) }
+                    if (releases.isNotEmpty()) {
+                        whatsNewReleases = releases
+                        showWhatsNewDialog = true
+                    }
                 }
             )
         }
@@ -503,6 +532,9 @@ fun AmateurfunkApp(
         OnboardingDialog(
             onDismiss = {
                 showOnboardingDialog = false
+                // Erst-Installation: Neuerungen als gesehen markieren, damit der
+                // "Was ist neu"-Dialog erst nach dem naechsten Update erscheint.
+                whatsNewManager.markSeen()
                 settingsRepository.setOnboardingCompleted(true)
             }
         )
@@ -510,7 +542,7 @@ fun AmateurfunkApp(
 
     // Hinweis auf neue GitHub-Version (nur auf dem Home-Bildschirm, max. 1x pro Tag geprueft)
     val update = availableUpdate
-    if (update != null && currentScreen == Screen.Home && !showOnboardingDialog) {
+    if (update != null && currentScreen == Screen.Home && !showOnboardingDialog && !showWhatsNewDialog) {
         UpdateAvailableDialog(
             release = update,
             currentVersion = UpdateCheckManager.installedVersion(),
@@ -522,6 +554,17 @@ fun AmateurfunkApp(
             onDismiss = {
                 updateCheckManager.dismiss(update.tagName)
                 availableUpdate = null
+            }
+        )
+    }
+
+    // "Was ist neu" nach Aktualisierung (hat Vorrang vor dem Update-Hinweis).
+    if (showWhatsNewDialog && whatsNewReleases.isNotEmpty() && !showOnboardingDialog) {
+        WhatsNewDialog(
+            releases = whatsNewReleases,
+            onDismiss = {
+                showWhatsNewDialog = false
+                whatsNewManager.markSeen()
             }
         )
     }

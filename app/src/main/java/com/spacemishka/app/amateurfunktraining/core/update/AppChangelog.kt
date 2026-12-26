@@ -1,0 +1,52 @@
+package com.spacemishka.app.amateurfunktraining.core.update
+
+/**
+ * Ein Abschnitt des Changelogs: die benutzerrelevanten Neuerungen einer Version.
+ *
+ * [version] erwartet das Schema "X.Y.Z" ohne "v"-Praefix, damit [WhatsNewManager]
+ * sie mit der installierten Version vergleichen kann.
+ */
+data class ChangelogEntry(
+    val version: String,
+    val title: String,
+    val features: List<String>
+)
+
+/**
+ * Statische Changelog-Inhalte fuer den "Was ist neu"-Hinweis.
+ *
+ * Pro oeffentlichem Release ein Eintrag, abgeleitet aus der Release-Historie
+ * (Git-Tags) und manuell gepflegt. Neuester Eintrag zuerst.
+ *
+ * Wartung: Bei jedem neuen Release hier einen Eintrag VORN anhaengen.
+ * [WhatsNewManager] zeigt dem Nutzer danach die noch ungesehenen Aenderungen an.
+ */
+object AppChangelog {
+
+    /** Neuester Eintrag zuerst. */
+    val entries: List<ChangelogEntry> = listOf(
+        ChangelogEntry(
+            version = "1.0.10",
+            title = "Frequenzplan erweitert",
+            features = listOf(
+                "Im Frequenzplan siehst du jetzt die maximal belegte Bandbreite je Bereich (AFuV Anlage 1)."
+            )
+        ),
+        ChangelogEntry(
+            version = "1.0.9",
+            title = "Stabilität",
+            features = listOf(
+                "Der aktuelle Bildschirm bleibt jetzt auch bei Drehung des Geräts erhalten."
+            )
+        ),
+        ChangelogEntry(
+            version = "1.0.8",
+            title = "Hilfsmittel & Katalog-Pflege",
+            features = listOf(
+                "Neue Hilfsmittel: IARU-R1-Bandplan und AFuV-Frequenzplan kontextsensitiv im Fragenkatalog.",
+                "Katalog-Pflege: abgeschnittene Antwortoptionen, Umlaute und weitere Fehler behoben.",
+                "Neuer Hinweis-Dialog, sobald eine App-Version auf GitHub erschienen ist."
+            )
+        )
+    )
+}
