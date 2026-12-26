@@ -1,11 +1,14 @@
 package com.spacemishka.app.amateurfunktraining
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -26,6 +29,8 @@ import com.spacemishka.app.amateurfunktraining.core.data.SharedPrefSettingsRepos
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
+import com.spacemishka.app.amateurfunktraining.core.update.GitHubRelease
+import com.spacemishka.app.amateurfunktraining.core.update.UpdateCheckManager
 import com.spacemishka.app.amateurfunktraining.core.model.ExamResult
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorScreen
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorViewModel
@@ -51,6 +56,7 @@ import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsScreen
 import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsViewModel
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicDetailScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconScreen
+import com.spacemishka.app.amateurfunktraining.feature.update.UpdateAvailableDialog
 import com.spacemishka.app.amateurfunktraining.feature.morse.MorseContainerScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconViewModel
 import com.spacemishka.app.amateurfunktraining.ui.theme.AmateurfunkTrainingTheme
@@ -199,6 +205,11 @@ fun AmateurfunkApp(
     }
 
     val appContext = LocalContext.current.applicationContext
+    val updateCheckManager = remember(appContext) { UpdateCheckManager(appContext) }
+    var availableUpdate by remember { mutableStateOf<GitHubRelease?>(null) }
+    LaunchedEffect(Unit) {
+        availableUpdate = updateCheckManager.checkForUpdate()
+    }
     val settingsViewModel = viewModel {
         SettingsViewModel(
             settingsRepository = settingsRepository,
@@ -493,6 +504,24 @@ fun AmateurfunkApp(
             onDismiss = {
                 showOnboardingDialog = false
                 settingsRepository.setOnboardingCompleted(true)
+            }
+        )
+    }
+
+    // Hinweis auf neue GitHub-Version (nur auf dem Home-Bildschirm, max. 1x pro Tag geprueft)
+    val update = availableUpdate
+    if (update != null && currentScreen == Screen.Home && !showOnboardingDialog) {
+        UpdateAvailableDialog(
+            release = update,
+            currentVersion = UpdateCheckManager.installedVersion(),
+            onOpenRelease = {
+                val intent = Intent(Intent.ACTION_VIEW, Uri.parse(update.htmlUrl))
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                appContext.startActivity(intent)
+            },
+            onDismiss = {
+                updateCheckManager.dismiss(update.tagName)
+                availableUpdate = null
             }
         )
     }
