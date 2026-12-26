@@ -238,7 +238,7 @@ private fun FrequenzPlanContent(entries: List<FrequenzPlanEntry>?) {
         item {
             Text(
                 text = "Anlage 1 zur Amateurfunk-verordnung (AFuV), Tabelle A: " +
-                        "Frequenzbereiche und Höchstleistung je Klasse. " +
+                        "Frequenzbereiche, Höchstleistung und max. belegte Bandbreite je Klasse. " +
                         "Klasse E = Einstiegsberechtigung; 6,1 W ERP ≈ 10 W EIRP.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -292,6 +292,14 @@ private fun FrequenzPlanRow(entry: FrequenzPlanEntry) {
                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
                     )
                 }
+            }
+            if (entry.maxBandbreite.isNotEmpty()) {
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = "Max. belegte Bandbreite: ${entry.maxBandbreite}",
+                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                    color = MaterialTheme.colorScheme.primary
+                )
             }
             Spacer(modifier = Modifier.height(4.dp))
             Text(
