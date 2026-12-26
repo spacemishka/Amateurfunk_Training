@@ -6731,7 +6731,7 @@
       "775 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB511). Die als fachlich korrekt festgelegte Musterlösung lautet: „775 V“.",
+    "erklaerung": "Maßgeblich ist die Belastbarkeit (6 W), nicht die Spannungsfestigkeit (1000 V).\nRechnung: Aus P = U²/R folgt U = √(P · R) = √(6 W · 100 000 Ω) = √600 000 V² ≈ 774,6 V ≈ 775 V.\nProbe: P(775 V) = 775² / 100 000 ≈ 6,0 W (gerade an der Grenze); P(1000 V) = 1000² / 100 000 = 10 W > 6 W, der Widerstand wäre überlastet.\nDa 775 V unterhalb der Spannungsfestigkeit (1000 V) liegt, ist 775 V die maximal zulässige Gleichspannung. Allgemein gilt: U_max = √(P_max · R).",
     "bild_svg": null
   },
   {
