@@ -191,9 +191,9 @@
     {
       "band": "160m-Band",
       "frequenzbereich": "1810 – 2000 kHz",
-      "max_leistung_pep": "100 W (1810-1850 kHz) / 10 W (1850-2000 kHz)",
+      "max_leistung_pep": "100 W PEP (1810–1850 kHz) / 75 W PEP (1850–1890 kHz) / 10 W PEP (1890–2000 kHz)",
       "primaer_sekundaer": "Primär (1810-1850 kHz) / Sekundär (1850-2000 kHz)",
-      "bemerkung": "Klasse E: 100 W PEP bis 1850 kHz, danach Leistungsreduzierung auf 10 W PEP."
+      "bemerkung": "Klasse E: 100 W PEP bis 1850 kHz, 75 W PEP bis 1890 kHz, danach 10 W PEP. An Wochenenden (Sa/So) in 1850–2000 kHz: Klasse A 750 W PEP, Klasse E 100 W PEP; Contestbetrieb dann erlaubt."
     },
     {
       "band": "80m-Band",
@@ -221,14 +221,14 @@
       "frequenzbereich": "144,000 – 146,000 MHz",
       "max_leistung_pep": "75 W PEP",
       "primaer_sekundaer": "Primär (exklusiv)",
-      "bemerkung": "Klasse E: 144,000-144,150 CW; 144,200-144,400 SSB/Digi; 145,500 MHz FM-Mobil-Anruffrequenz; Relaisbetrieb 145,600-145,7875 MHz."
+      "bemerkung": "Klasse E: 144,025-144,150 MHz CW (144,050 MHz CW-Anruf); 144,150-144,400 MHz CW/SSB/Digi; 145,375 MHz DV-Anruf; 145,500 MHz FM-Anruffrequenz; Relaisbetrieb 145,600-145,7875 MHz."
     },
     {
       "band": "70cm-Band (UHF)",
       "frequenzbereich": "430,000 – 440,000 MHz",
       "max_leistung_pep": "75 W PEP",
-      "primaer_sekundaer": "Sekundär",
-      "bemerkung": "Klasse E: Sekundärstatus beachten (militärische Funkanwendungen haben Vorrang). Relaisausgaben 438,650-439,400 MHz."
+      "primaer_sekundaer": "Primär",
+      "bemerkung": "Klasse E: 75 W PEP (AFuV Anlage 1). Relaisausgaben 438,650-439,400 MHz."
     }
   ],
   "gesetze_und_vorschriften": [
@@ -285,5 +285,812 @@
     { "buchstabe": "X", "wort": "X-ray", "aussprache": "ECKS-RAY" },
     { "buchstabe": "Y", "wort": "Yankee", "aussprache": "YANG-KEY" },
     { "buchstabe": "Z", "wort": "Zulu", "aussprache": "ZOO-LOO" }
+  ]
+,
+  "bandplan_iaru_region1":   [
+    {
+      "band": "160 m",
+      "bereich": "1810–2000 kHz",
+      "hinweis": "Nachtband („Top Band“). Sendeart unterhalb 10 MHz: LSB.",
+      "segmente": [
+        {
+          "von": "1810",
+          "bis": "1838",
+          "nutzung": "CW — 1836 kHz: QRP-Aktivitätszentrum"
+        },
+        {
+          "von": "1838",
+          "bis": "1843",
+          "nutzung": "Digitale Betriebsarten — 1840 kHz: FT8"
+        },
+        {
+          "von": "1843",
+          "bis": "2000",
+          "nutzung": "Alle Betriebsarten (LSB)"
+        }
+      ]
+    },
+    {
+      "band": "80 m",
+      "bereich": "3500–3800 kHz",
+      "hinweis": "Europa-Abendband. LSB. Mitbenutzung des Seefunkdienstes.",
+      "segmente": [
+        {
+          "von": "3500",
+          "bis": "3570",
+          "nutzung": "CW — 3555 kHz: QRS, 3560 kHz: QRP, 3573 kHz: FT8"
+        },
+        {
+          "von": "3570",
+          "bis": "3600",
+          "nutzung": "Digitale Betriebsarten"
+        },
+        {
+          "von": "3600",
+          "bis": "3800",
+          "nutzung": "Alle Betriebsarten — 3630 kHz: DV, 3690 kHz: QRP, 3735 kHz: Bild, 3760 kHz: IARU-R1-Notrufzentrum"
+        }
+      ]
+    },
+    {
+      "band": "60 m",
+      "bereich": "5351,5–5366,5 kHz",
+      "hinweis": "Sekundärbereich, max. 15 W EIRP. Sendeart: USB.",
+      "segmente": [
+        {
+          "von": "5351,5",
+          "bis": "5354",
+          "nutzung": "Digitale Betriebsarten — 5357 kHz: FT8"
+        },
+        {
+          "von": "5354",
+          "bis": "5366,5",
+          "nutzung": "Alle Betriebsarten (USB)"
+        }
+      ]
+    },
+    {
+      "band": "40 m",
+      "bereich": "7000–7200 kHz",
+      "hinweis": "Tagsüber EU, nachts DX. LSB.",
+      "segmente": [
+        {
+          "von": "7000",
+          "bis": "7040",
+          "nutzung": "CW — 7030 kHz: QRP"
+        },
+        {
+          "von": "7040",
+          "bis": "7050",
+          "nutzung": "Digitale Betriebsarten — 7074 kHz: FT8"
+        },
+        {
+          "von": "7050",
+          "bis": "7200",
+          "nutzung": "Alle Betriebsarten — 7070 kHz: DV, 7090 kHz: QRP, 7110 kHz: IARU-R1-Notrufzentrum, 7165 kHz: Bild"
+        }
+      ]
+    },
+    {
+      "band": "30 m",
+      "bereich": "10100–10150 kHz",
+      "hinweis": "Sekundärbereich; nur CW und Digital (kein Telefon).",
+      "segmente": [
+        {
+          "von": "10100",
+          "bis": "10130",
+          "nutzung": "CW — 10116 kHz: QRP"
+        },
+        {
+          "von": "10130",
+          "bis": "10150",
+          "nutzung": "Digitale Betriebsarten — 10136 kHz: FT8"
+        }
+      ]
+    },
+    {
+      "band": "20 m",
+      "bereich": "14000–14350 kHz",
+      "hinweis": "Königsband des DX, rund um die Uhr offen. USB.",
+      "segmente": [
+        {
+          "von": "14000",
+          "bis": "14070",
+          "nutzung": "CW — 14055 kHz: QRS, 14060 kHz: QRP, 14074 kHz: FT8"
+        },
+        {
+          "von": "14070",
+          "bis": "14099",
+          "nutzung": "Digitale Betriebsarten"
+        },
+        {
+          "von": "14099",
+          "bis": "14101",
+          "nutzung": "Baken (International Beacon Programme)"
+        },
+        {
+          "von": "14101",
+          "bis": "14350",
+          "nutzung": "Alle Betriebsarten — 14130 kHz: DV, 14195 kHz: DXpedition, 14230 kHz: SSTV/Bild, 14285 kHz: QRP, 14300 kHz: weltweites Notruf-/Aktivitätszentrum"
+        }
+      ]
+    },
+    {
+      "band": "17 m",
+      "bereich": "18068–18168 kHz",
+      "hinweis": "WARC-Band, DX am Tag. USB.",
+      "segmente": [
+        {
+          "von": "18068",
+          "bis": "18095",
+          "nutzung": "CW — 18086 kHz: QRP"
+        },
+        {
+          "von": "18095",
+          "bis": "18109",
+          "nutzung": "Digitale Betriebsarten — 18100 kHz: FT8"
+        },
+        {
+          "von": "18109",
+          "bis": "18111",
+          "nutzung": "Baken"
+        },
+        {
+          "von": "18111",
+          "bis": "18168",
+          "nutzung": "Alle Betriebsarten — 18130 kHz: QRP, 18150 kHz: DV, 18160 kHz: IARU-R1-Notrufzentrum"
+        }
+      ]
+    },
+    {
+      "band": "15 m",
+      "bereich": "21000–21450 kHz",
+      "hinweis": "DX bei hoher Sonnenfleckenzahl (F2-Schicht). USB.",
+      "segmente": [
+        {
+          "von": "21000",
+          "bis": "21070",
+          "nutzung": "CW — 21055 kHz: QRS, 21060 kHz: QRP, 21074 kHz: FT8"
+        },
+        {
+          "von": "21070",
+          "bis": "21110",
+          "nutzung": "Digitale Betriebsarten"
+        },
+        {
+          "von": "21110",
+          "bis": "21450",
+          "nutzung": "Alle Betriebsarten — 21149–21151 kHz: Baken, 21180 kHz: DV, 21285 kHz: QRP, 21340 kHz: Bild, 21360 kHz: weltweites Notruf-/Aktivitätszentrum"
+        }
+      ]
+    },
+    {
+      "band": "12 m",
+      "bereich": "24890–24990 kHz",
+      "hinweis": "WARC-Band, DX bei guten Bedingungen. USB.",
+      "segmente": [
+        {
+          "von": "24890",
+          "bis": "24915",
+          "nutzung": "CW — 24906 kHz: QRP"
+        },
+        {
+          "von": "24915",
+          "bis": "24929",
+          "nutzung": "Digitale Betriebsarten — 24915 kHz: FT8"
+        },
+        {
+          "von": "24929",
+          "bis": "24931",
+          "nutzung": "Baken"
+        },
+        {
+          "von": "24931",
+          "bis": "24990",
+          "nutzung": "Alle Betriebsarten — 24950 kHz: QRP, 24960 kHz: DV"
+        }
+      ]
+    },
+    {
+      "band": "10 m",
+      "bereich": "28000–29700 kHz",
+      "hinweis": "Kann „explodieren“ (E-Schicht/Sonnenzyklus). USB.",
+      "segmente": [
+        {
+          "von": "28000",
+          "bis": "28070",
+          "nutzung": "CW — 28055 kHz: QRS, 28060 kHz: QRP, 28074 kHz: FT8"
+        },
+        {
+          "von": "28070",
+          "bis": "28190",
+          "nutzung": "Digitale Betriebsarten"
+        },
+        {
+          "von": "28190",
+          "bis": "28225",
+          "nutzung": "Baken (28190 kHz regional/28199 kHz weltweit geteilte Zeitsegmente, danach Dauersender)"
+        },
+        {
+          "von": "28225",
+          "bis": "29200",
+          "nutzung": "Alle Betriebsarten — 28330 kHz: DV, 28360 kHz: QRP, 28680 kHz: Bild"
+        },
+        {
+          "von": "29200",
+          "bis": "29300",
+          "nutzung": "FM"
+        },
+        {
+          "von": "29300",
+          "bis": "29510",
+          "nutzung": "Satelliten"
+        },
+        {
+          "von": "29510",
+          "bis": "29700",
+          "nutzung": "FM — 29600 kHz: FM-Anruffrequenz"
+        }
+      ]
+    },
+    {
+      "band": "6 m",
+      "bereich": "50,000–52,000 MHz",
+      "hinweis": "„Magic Band“ — Sporadic-E im Sommer.",
+      "segmente": [
+        {
+          "von": "50,000",
+          "bis": "50,030",
+          "nutzung": "Baken"
+        },
+        {
+          "von": "50,030",
+          "bis": "50,100",
+          "nutzung": "CW — 50,090 MHz: CW-Anruffrequenz"
+        },
+        {
+          "von": "50,100",
+          "bis": "50,500",
+          "nutzung": "Telefonie/alle Betriebsarten — 50,110 MHz: DX-Anruf, 50,313 MHz: FT8"
+        },
+        {
+          "von": "50,500",
+          "bis": "52,000",
+          "nutzung": "FM"
+        }
+      ]
+    },
+    {
+      "band": "2 m (VHF)",
+      "bereich": "144,000–146,000 MHz",
+      "hinweis": "Lokaler Verkehr, Tropo, Relais und Satelliten.",
+      "segmente": [
+        {
+          "von": "144,000",
+          "bis": "144,025",
+          "nutzung": "Satelliten-Downlinks"
+        },
+        {
+          "von": "144,025",
+          "bis": "144,100",
+          "nutzung": "CW — 144,050 MHz: CW-Aktivitätszentrum"
+        },
+        {
+          "von": "144,100",
+          "bis": "144,150",
+          "nutzung": "CW + schmalbandige digitale Betriebsarten (144,110–144,160 MHz: EME/Mondreflexion)"
+        },
+        {
+          "von": "144,150",
+          "bis": "144,400",
+          "nutzung": "CW/SSB/Digital — 144,170 MHz: FT4, 144,174 MHz: FT8, 144,300 MHz: SSB-Aktivitätszentrum"
+        },
+        {
+          "von": "144,400",
+          "bis": "144,490",
+          "nutzung": "Nur Baken"
+        },
+        {
+          "von": "144,491",
+          "bis": "144,493",
+          "nutzung": "Experimentelle Schwachsignal-Baken"
+        },
+        {
+          "von": "144,500",
+          "bis": "144,794",
+          "nutzung": "Alle Betriebsarten — 144,500 MHz: SSTV/Bild, 144,600 MHz: RTTY/Daten, 144,750 MHz: ATV-Rückkanal"
+        },
+        {
+          "von": "144,794",
+          "bis": "144,9625",
+          "nutzung": "Digitale Betriebsarten — 144,800 MHz: APRS, 144,8125–144,8625 MHz: DV-Internet-Gateways"
+        },
+        {
+          "von": "144,975",
+          "bis": "145,194",
+          "nutzung": "Relais-Eingänge (Ausgänge +600 kHz versetzt)"
+        },
+        {
+          "von": "145,194",
+          "bis": "145,206",
+          "nutzung": "Weltraumkommunikation"
+        },
+        {
+          "von": "145,206",
+          "bis": "145,5625",
+          "nutzung": "FM/DV-Simplex — 145,2375/145,2875/145,3375 MHz: FM-Internet-Gateways, 145,375 MHz: DV-Anruf, 145,500 MHz: FM-Anruf"
+        },
+        {
+          "von": "145,575",
+          "bis": "145,7935",
+          "nutzung": "Relais-Ausgänge"
+        },
+        {
+          "von": "145,794",
+          "bis": "145,806",
+          "nutzung": "Weltraumkommunikation"
+        },
+        {
+          "von": "145,806",
+          "bis": "146,000",
+          "nutzung": "Nur Satelliten"
+        }
+      ]
+    },
+    {
+      "band": "70 cm (UHF)",
+      "bereich": "430,000–440,000 MHz",
+      "hinweis": "Städtischer Verkehr, Relais, Satelliten.",
+      "segmente": [
+        {
+          "von": "430,000",
+          "bis": "430,375",
+          "nutzung": "Relais-Ausgänge (F/PA/ON, 1,6 MHz Shift)"
+        },
+        {
+          "von": "430,400",
+          "bis": "430,575",
+          "nutzung": "Digital-Verbindungsstrecken"
+        },
+        {
+          "von": "430,600",
+          "bis": "430,925",
+          "nutzung": "Digitale Relaiskanäle"
+        },
+        {
+          "von": "431,050",
+          "bis": "431,975",
+          "nutzung": "Relais-Eingänge (7,6 MHz Shift)"
+        },
+        {
+          "von": "432,000",
+          "bis": "432,100",
+          "nutzung": "CW — 432,050 MHz: CW-Aktivitätszentrum (EME)"
+        },
+        {
+          "von": "432,100",
+          "bis": "432,400",
+          "nutzung": "CW/SSB/Digital — 432,170 MHz: FT4, 432,174 MHz: FT8, 432,200 MHz: SSB-Aktivitätszentrum, 432,350 MHz: Mikrowellen-Talkback, 432,370 MHz: Meteorstreu-Zentrum"
+        },
+        {
+          "von": "432,400",
+          "bis": "432,490",
+          "nutzung": "Nur Baken"
+        },
+        {
+          "von": "432,491",
+          "bis": "432,493",
+          "nutzung": "Experimentelle Sender"
+        },
+        {
+          "von": "432,500",
+          "bis": "432,975",
+          "nutzung": "Alle Betriebsarten — 432,500 MHz: APRS, 432,600–432,975 MHz: Relais-Eingänge (2 MHz Shift)"
+        },
+        {
+          "von": "433,000",
+          "bis": "433,375",
+          "nutzung": "Relais-Eingänge (1,6 MHz Shift)"
+        },
+        {
+          "von": "433,400",
+          "bis": "433,575",
+          "nutzung": "FM-Simplex — 433,400 MHz: SSTV, 433,450 MHz: DV-Anruf, 433,500 MHz: FM-Anruf"
+        },
+        {
+          "von": "433,600",
+          "bis": "434,000",
+          "nutzung": "Alle Betriebsarten, Digitale Kanäle"
+        },
+        {
+          "von": "434,600",
+          "bis": "434,975",
+          "nutzung": "Relais-Ausgänge (−2,0 MHz von 432,600–432,975 MHz)"
+        },
+        {
+          "von": "435,000",
+          "bis": "438,000",
+          "nutzung": "Satelliten + ATV/DATV"
+        },
+        {
+          "von": "438,000",
+          "bis": "440,000",
+          "nutzung": "Alle Betriebsarten; Relais-Ausgänge (7,6 MHz Shift)"
+        }
+      ]
+    },
+    {
+      "band": "23 cm",
+      "bereich": "1240–1300 MHz",
+      "hinweis": "Alle Betriebsarten; Amateur-Satellitennutzung. Teilbereich 1247–1263 MHz: max. 5 W EIRP.",
+      "segmente": [
+        {
+          "von": "1240",
+          "bis": "1300",
+          "nutzung": "Alle Betriebsarten (Klasse E: 75 W PEP)"
+        }
+      ]
+    }
+  ],
+  "frequenzplan_afuv":   [
+    {
+      "nr": 1,
+      "bereich": "135,7–137,8 kHz",
+      "status": "sekundär",
+      "klasse_a": "1 W ERP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 2,
+      "bereich": "472–479 kHz",
+      "status": "sekundär",
+      "klasse_a": "1 W ERP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 3,
+      "bereich": "1810–1850 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "100 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 4,
+      "bereich": "1850–1890 kHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "–",
+      "bemerkung": "Wochenende (Sa/So): Klasse A 750 W PEP, Klasse E 100 W PEP; Contestbetrieb erlaubt."
+    },
+    {
+      "nr": 5,
+      "bereich": "1890–2000 kHz",
+      "status": "sekundär",
+      "klasse_a": "10 W PEP",
+      "klasse_e": "10 W PEP",
+      "klasse_n": "–",
+      "bemerkung": "Wochenende (Sa/So): Klasse A 750 W PEP, Klasse E 100 W PEP"
+    },
+    {
+      "nr": 6,
+      "bereich": "3500–3800 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "100 W PEP",
+      "klasse_n": "–",
+      "bemerkung": "Mitbenutzung mit dem Seefunkdienst"
+    },
+    {
+      "nr": 7,
+      "bereich": "5351,5–5366,5 kHz",
+      "status": "sekundär",
+      "klasse_a": "9,14 W ERP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 8,
+      "bereich": "7000–7200 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 9,
+      "bereich": "10100–10150 kHz",
+      "status": "sekundär",
+      "klasse_a": "150 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 10,
+      "bereich": "14000–14350 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 11,
+      "bereich": "18068–18168 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 12,
+      "bereich": "21000–21450 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "100 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 13,
+      "bereich": "24890–24990 kHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 14,
+      "bereich": "28–29,7 MHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "100 W PEP",
+      "klasse_n": "10 W ERP"
+    },
+    {
+      "nr": 15,
+      "bereich": "50–50,4 MHz",
+      "status": "sekundär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 16,
+      "bereich": "50,4–52 MHz",
+      "status": "sekundär",
+      "klasse_a": "25 W PEP",
+      "klasse_e": "–",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 17,
+      "bereich": "144–146 MHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "6,1 W ERP",
+      "bemerkung": "Klasse N: 10 W EIRP (6,1 W ERP ≈ 10 W EIRP)"
+    },
+    {
+      "nr": 18,
+      "bereich": "430–440 MHz",
+      "status": "primär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "6,1 W ERP",
+      "bemerkung": "Klasse N: 10 W EIRP · Teilbereich 433,05–434,79 MHz: sekundär auch für den ISM-Dienst"
+    },
+    {
+      "nr": 19,
+      "bereich": "1240–1250 MHz",
+      "status": "sekundär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "–",
+      "bemerkung": "Teilbereich 1247–1263 MHz: max. 5 W EIRP (= 3,05 W ERP)"
+    },
+    {
+      "nr": 20,
+      "bereich": "1250–1260 MHz",
+      "status": "sekundär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "–",
+      "bemerkung": "Teilbereich 1247–1263 MHz: max. 5 W EIRP (= 3,05 W ERP)"
+    },
+    {
+      "nr": 21,
+      "bereich": "1260–1300 MHz",
+      "status": "sekundär",
+      "klasse_a": "750 W PEP",
+      "klasse_e": "75 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 22,
+      "bereich": "2320–2400 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 23,
+      "bereich": "2400–2450 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 24,
+      "bereich": "3400–3475 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 25,
+      "bereich": "5650–5670 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 26,
+      "bereich": "5670–5725 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 27,
+      "bereich": "5725–5755 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 28,
+      "bereich": "5755–5830 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 29,
+      "bereich": "5830–5850 MHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 30,
+      "bereich": "10–10,4 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 31,
+      "bereich": "10,4–10,45 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 32,
+      "bereich": "10,45–10,5 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 33,
+      "bereich": "24–24,05 GHz",
+      "status": "primär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 34,
+      "bereich": "24,05–24,25 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 35,
+      "bereich": "47–47,2 GHz",
+      "status": "primär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 36,
+      "bereich": "76–77,5 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 37,
+      "bereich": "77,5–78 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 38,
+      "bereich": "78–79 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 39,
+      "bereich": "79–81 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 40,
+      "bereich": "122,25–123 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 41,
+      "bereich": "134–136 GHz",
+      "status": "primär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 42,
+      "bereich": "136–141 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 43,
+      "bereich": "241–248 GHz",
+      "status": "sekundär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 44,
+      "bereich": "248–250 GHz",
+      "status": "primär",
+      "klasse_a": "75 W PEP",
+      "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    }
   ]
 }

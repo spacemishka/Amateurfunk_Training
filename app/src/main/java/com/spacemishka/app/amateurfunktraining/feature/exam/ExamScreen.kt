@@ -29,6 +29,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.outlined.Star
 import androidx.compose.material3.AlertDialog
@@ -54,6 +55,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -67,6 +71,8 @@ import com.spacemishka.app.amateurfunktraining.core.exam.ExamTimerManager
 import com.spacemishka.app.amateurfunktraining.core.model.Category
 import com.spacemishka.app.amateurfunktraining.core.model.ExamResult
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.QuestionImageView
+import com.spacemishka.app.amateurfunktraining.feature.reference.HilfsmittelSheet
+import com.spacemishka.app.amateurfunktraining.feature.reference.hilfsmittelTabForQuestion
 import com.spacemishka.app.amateurfunktraining.ui.layout.isTabletLayout
 import com.spacemishka.app.amateurfunktraining.ui.theme.CategoryBetrieb
 import com.spacemishka.app.amateurfunktraining.ui.theme.CategoryTechnik
@@ -89,6 +95,7 @@ fun ExamScreen(
 ) {
     val state by viewModel.uiState.collectAsState()
     val isTablet = isTabletLayout()
+    var showHilfsmittelSheet by remember { mutableStateOf(false) }
 
     BackHandler {
         viewModel.setShowCancelDialog(true)
@@ -141,6 +148,18 @@ fun ExamScreen(
                     }
                 },
                 actions = {
+                    IconButton(
+                        onClick = { showHilfsmittelSheet = true },
+                        modifier = Modifier
+                            .size(48.dp)
+                            .semantics { contentDescription = "Hilfsmittel öffnen" }
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.MenuBook,
+                            contentDescription = null,
+                            tint = RadioBlue
+                        )
+                    }
                     Button(
                         onClick = { viewModel.setShowSubmitDialog(true) },
                         colors = radioBlueButtonColors(),
@@ -273,12 +292,19 @@ fun ExamScreen(
                                 .widthIn(max = 1300.dp),
                             horizontalArrangement = Arrangement.spacedBy(24.dp)
                         ) {
+                            val leftScrollState = rememberScrollState()
+                            val rightScrollState = rememberScrollState()
+                            LaunchedEffect(state.currentIndex) {
+                                leftScrollState.scrollTo(0)
+                                rightScrollState.scrollTo(0)
+                            }
+
                             // Left Pane: Fragekarte
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxHeight()
-                                    .verticalScroll(rememberScrollState()),
+                                    .verticalScroll(leftScrollState),
                                 verticalArrangement = Arrangement.spacedBy(14.dp)
                             ) {
                                 Card(
@@ -329,7 +355,7 @@ fun ExamScreen(
                                 modifier = Modifier
                                     .weight(1.05f)
                                     .fillMaxHeight()
-                                    .verticalScroll(rememberScrollState()),
+                                    .verticalScroll(rightScrollState),
                                 verticalArrangement = Arrangement.spacedBy(12.dp)
                             ) {
                                 val optionLetters = listOf("A", "B", "C", "D")
@@ -400,10 +426,12 @@ fun ExamScreen(
                         }
                     }
                 } else {
+                    val bodyScrollState = rememberScrollState()
+                    LaunchedEffect(state.currentIndex) { bodyScrollState.scrollTo(0) }
                     Column(
                         modifier = Modifier
                             .weight(1f)
-                            .verticalScroll(rememberScrollState())
+                            .verticalScroll(bodyScrollState)
                             .padding(horizontal = 16.dp, vertical = 8.dp),
                         verticalArrangement = Arrangement.spacedBy(14.dp)
                     ) {
@@ -632,6 +660,14 @@ fun ExamScreen(
                     Text("Fortsetzen")
                 }
             }
+        )
+    }
+
+    // Hilfsmittel-BottomSheet (IARU-Bandplan & AFuV-Frequenzplan)
+    if (showHilfsmittelSheet) {
+        HilfsmittelSheet(
+            initialTab = hilfsmittelTabForQuestion(state.currentQuestion?.topicId),
+            onDismissRequest = { showHilfsmittelSheet = false }
         )
     }
 }

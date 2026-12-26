@@ -47,6 +47,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -64,9 +65,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorBottomSheet
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorViewModel
+import com.spacemishka.app.amateurfunktraining.feature.reference.HilfsmittelSheet
+import com.spacemishka.app.amateurfunktraining.feature.reference.hilfsmittelTabForQuestion
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.AnswerItemVisualState
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.AnswerOptionItem
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.ExplanationBox
@@ -89,6 +93,7 @@ fun PracticeScreen(
     val isTablet = isTabletLayout()
     var showTopicSheet by remember { mutableStateOf(false) }
     var showCalculatorSheet by remember { mutableStateOf(false) }
+    var showHilfsmittelSheet by remember { mutableStateOf(false) }
     val calculatorViewModel: CalculatorViewModel = viewModel()
 
     Scaffold(
@@ -125,6 +130,19 @@ fun PracticeScreen(
                 },
                 actions = {
                     if (!state.isFinished && state.currentQuestion != null) {
+                        IconButton(
+                            onClick = { showHilfsmittelSheet = true },
+                            modifier = Modifier
+                                .size(48.dp)
+                                .semantics { contentDescription = "Hilfsmittel öffnen" }
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.MenuBook,
+                                contentDescription = null,
+                                tint = RadioBlue
+                            )
+                        }
+
                         IconButton(
                             onClick = { showCalculatorSheet = true },
                             modifier = Modifier
@@ -271,12 +289,19 @@ fun PracticeScreen(
                                         .widthIn(max = 1300.dp),
                                     horizontalArrangement = Arrangement.spacedBy(24.dp)
                                 ) {
+                                    val leftScroll = rememberScrollState()
+                                    val rightScroll = rememberScrollState()
+                                    LaunchedEffect(state.currentIndex) {
+                                        leftScroll.scrollTo(0)
+                                        rightScroll.scrollTo(0)
+                                    }
+
                                     // Left Pane: Frage, Erklärung & Themenwissen
                                     Column(
                                         modifier = Modifier
                                             .weight(1f)
                                             .fillMaxHeight()
-                                            .verticalScroll(rememberScrollState()),
+                                            .verticalScroll(leftScroll),
                                         verticalArrangement = Arrangement.spacedBy(14.dp)
                                     ) {
                                         QuestionCard(
@@ -330,7 +355,7 @@ fun PracticeScreen(
                                         modifier = Modifier
                                             .weight(1.05f)
                                             .fillMaxHeight()
-                                            .verticalScroll(rememberScrollState()),
+                                            .verticalScroll(rightScroll),
                                         verticalArrangement = Arrangement.spacedBy(12.dp)
                                     ) {
                                         question.answers.forEachIndexed { index, answerText ->
@@ -391,10 +416,12 @@ fun PracticeScreen(
                                 }
                             }
                         } else {
+                            val phoneScroll = rememberScrollState()
+                            LaunchedEffect(state.currentIndex) { phoneScroll.scrollTo(0) }
                             Column(
                                 modifier = Modifier
                                     .fillMaxSize()
-                                    .verticalScroll(rememberScrollState())
+                                    .verticalScroll(phoneScroll)
                                     .padding(vertical = 16.dp),
                                 verticalArrangement = Arrangement.spacedBy(14.dp)
                             ) {
@@ -483,6 +510,13 @@ fun PracticeScreen(
         CalculatorBottomSheet(
             viewModel = calculatorViewModel,
             onDismissRequest = { showCalculatorSheet = false }
+        )
+    }
+
+    if (showHilfsmittelSheet) {
+        HilfsmittelSheet(
+            initialTab = hilfsmittelTabForQuestion(state.currentQuestion?.topicId),
+            onDismissRequest = { showHilfsmittelSheet = false }
         )
     }
 }

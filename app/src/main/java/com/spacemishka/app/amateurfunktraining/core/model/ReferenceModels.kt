@@ -106,10 +106,38 @@ data class PhoneticEntry(
 )
 
 @Serializable
+data class IaruBandSegment(
+    @SerialName("von") val von: String,
+    @SerialName("bis") val bis: String,
+    @SerialName("nutzung") val nutzung: String
+)
+
+@Serializable
+data class IaruBand(
+    @SerialName("band") val band: String,
+    @SerialName("bereich") val bereich: String,
+    @SerialName("hinweis") val hinweis: String,
+    @SerialName("segmente") val segmente: List<IaruBandSegment> = emptyList()
+)
+
+@Serializable
+data class FrequenzPlanEntry(
+    @SerialName("nr") val nr: Int,
+    @SerialName("bereich") val bereich: String,
+    @SerialName("status") val status: String,
+    @SerialName("klasse_a") val klasseA: String,
+    @SerialName("klasse_e") val klasseE: String,
+    @SerialName("klasse_n") val klasseN: String,
+    @SerialName("bemerkung") val bemerkung: String = ""
+)
+
+@Serializable
 data class ReferenceDataDto(
     @SerialName("q_gruppen") val qGruppen: List<QGroup> = emptyList(),
     @SerialName("landeskenner") val landeskenner: List<CountryPrefix> = emptyList(),
     @SerialName("bandplan_klasse_e") val bandplanKlasseE: List<BandPlanEntry> = emptyList(),
     @SerialName("gesetze_und_vorschriften") val gesetzeUndVorschriften: List<RegulationItem> = emptyList(),
-    @SerialName("itu_alphabet") val ituAlphabet: List<PhoneticEntry> = emptyList()
+    @SerialName("itu_alphabet") val ituAlphabet: List<PhoneticEntry> = emptyList(),
+    @SerialName("bandplan_iaru_region1") val bandplanIaruRegion1: List<IaruBand> = emptyList(),
+    @SerialName("frequenzplan_afuv") val frequenzPlanAfuv: List<FrequenzPlanEntry> = emptyList()
 )

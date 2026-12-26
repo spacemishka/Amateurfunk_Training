@@ -26,6 +26,7 @@ import androidx.compose.material.icons.filled.FileDownload
 import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.FormatSize
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -43,6 +44,7 @@ import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -58,6 +60,9 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.core.content.ContextCompat
+import android.Manifest
+import android.content.pm.PackageManager
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -68,10 +73,12 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.spacemishka.app.amateurfunktraining.BuildConfig
 import com.spacemishka.app.amateurfunktraining.core.data.FontScaleOption
 import com.spacemishka.app.amateurfunktraining.core.data.ThemeMode
 import com.spacemishka.app.amateurfunktraining.core.model.BackupSummary
 import com.spacemishka.app.amateurfunktraining.core.model.ImportMode
+import com.spacemishka.app.amateurfunktraining.core.reminder.DailyReminderScheduler
 import com.spacemishka.app.amateurfunktraining.ui.theme.RadioBlue
 import com.spacemishka.app.amateurfunktraining.ui.theme.radioBlueButtonColors
 import kotlinx.coroutines.launch
@@ -133,6 +140,21 @@ fun SettingsScreen(
                 } catch (e: Exception) {
                     // Wird über viewModel.snackbarMessage gemeldet
                 }
+            }
+        }
+    }
+
+    // Freigabe fuer Benachrichtigungen (ab Android 13 noetig), bevor die Erinnerung aktiv wird.
+    val notificationPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) {
+            viewModel.setDailyReminderEnabled(true)
+        } else {
+            scope.launch {
+                snackbarHostState.showSnackbar(
+                    "Benachrichtigungen sind blockiert – die Erinnerung kann nicht erscheinen."
+                )
             }
         }
     }
@@ -264,6 +286,88 @@ fun SettingsScreen(
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
+                        }
+                    }
+                }
+            }
+
+            // Taegliche Lern-Erinnerung
+            item {
+                SettingsSectionCard(
+                    title = "Lern-Erinnerung",
+                    subtitle = "Tägliche Benachrichtigung ans Lernen – hier abschaltbar",
+                    icon = Icons.Default.Notifications
+                ) {
+                    val reminderTime = remember {
+                        "%02d:%02d".format(
+                            DailyReminderScheduler.REMINDER_TIME.hour,
+                            DailyReminderScheduler.REMINDER_TIME.minute
+                        )
+                    }
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(8.dp))
+                            .padding(vertical = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Tägliche Erinnerung",
+                                style = MaterialTheme.typography.bodyLarge.copy(
+                                    fontWeight = if (settings.dailyReminderEnabled) FontWeight.Bold else FontWeight.Normal
+                                ),
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                            Text(
+                                text = "Jeden Tag um $reminderTime Uhr – nur wenn du an dem Tag noch nicht gelernt hast.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        Switch(
+                            checked = settings.dailyReminderEnabled,
+                            onCheckedChange = { enabled ->
+                                if (!enabled) {
+                                    viewModel.setDailyReminderEnabled(false)
+                                } else {
+                                    val granted = ContextCompat.checkSelfPermission(
+                                        context,
+                                        Manifest.permission.POST_NOTIFICATIONS
+                                    ) == PackageManager.PERMISSION_GRANTED
+                                    if (granted) {
+                                        viewModel.setDailyReminderEnabled(true)
+                                    } else {
+                                        notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                    }
+                                }
+                            },
+                            modifier = Modifier.semantics {
+                                contentDescription = if (settings.dailyReminderEnabled) {
+                                    "Tägliche Lern-Erinnerung, eingeschaltet"
+                                } else {
+                                    "Tägliche Lern-Erinnerung, ausgeschaltet"
+                                }
+                            }
+                        )
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.Start
+                    ) {
+                        OutlinedButton(
+                            onClick = { viewModel.testDailyReminder() },
+                            shape = RoundedCornerShape(10.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.Notifications,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp)
+                            )
+                            Spacer(modifier = Modifier.width(8.dp))
+                            Text("Erinnerung jetzt testen")
                         }
                     }
                 }
@@ -428,7 +532,7 @@ fun SettingsScreen(
                             color = MaterialTheme.colorScheme.onSurface
                         )
                         Text(
-                            text = "Version 1.6.0 (MVP 6) • Datenportabilität & Wasm-Ready • 1034 BNetzA-Prüfungsfragen",
+                            text = "Version ${BuildConfig.VERSION_NAME} • Datenportabilität & Wasm-Ready • 1034 BNetzA-Prüfungsfragen",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

@@ -1,16 +1,20 @@
 package com.spacemishka.app.amateurfunktraining
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.spacemishka.app.amateurfunktraining.core.backup.BackupManager
 import com.spacemishka.app.amateurfunktraining.core.data.AssetQuestionRepository
@@ -20,10 +24,13 @@ import com.spacemishka.app.amateurfunktraining.core.data.ExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.ProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.ReferenceRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SettingsRepository
+import com.spacemishka.app.amateurfunktraining.core.reminder.DailyReminderScheduler
 import com.spacemishka.app.amateurfunktraining.core.data.SharedPrefSettingsRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
+import com.spacemishka.app.amateurfunktraining.core.update.GitHubRelease
+import com.spacemishka.app.amateurfunktraining.core.update.UpdateCheckManager
 import com.spacemishka.app.amateurfunktraining.core.model.ExamResult
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorScreen
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorViewModel
@@ -49,6 +56,7 @@ import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsScreen
 import com.spacemishka.app.amateurfunktraining.feature.settings.SettingsViewModel
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicDetailScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconScreen
+import com.spacemishka.app.amateurfunktraining.feature.update.UpdateAvailableDialog
 import com.spacemishka.app.amateurfunktraining.feature.morse.MorseContainerScreen
 import com.spacemishka.app.amateurfunktraining.feature.topic.TopicLexiconViewModel
 import com.spacemishka.app.amateurfunktraining.ui.theme.AmateurfunkTrainingTheme
@@ -107,6 +115,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        // Taegliche Lern-Erinnerung: Zustand aus den Einstellungen in WorkManager spiegeln.
+        DailyReminderScheduler.sync(applicationContext, settingsRepository.settingsFlow.value.dailyReminderEnabled)
 
         setContent {
             val settings by settingsRepository.settingsFlow.collectAsState()
@@ -193,10 +204,22 @@ fun AmateurfunkApp(
         CalculatorViewModel()
     }
 
+    val appContext = LocalContext.current.applicationContext
+    val updateCheckManager = remember(appContext) { UpdateCheckManager(appContext) }
+    var availableUpdate by remember { mutableStateOf<GitHubRelease?>(null) }
+    LaunchedEffect(Unit) {
+        availableUpdate = updateCheckManager.checkForUpdate()
+    }
     val settingsViewModel = viewModel {
         SettingsViewModel(
             settingsRepository = settingsRepository,
-            backupManager = backupManager
+            backupManager = backupManager,
+            onDailyReminderChanged = { enabled ->
+                DailyReminderScheduler.sync(appContext, enabled)
+            },
+            onTestDailyReminder = {
+                DailyReminderScheduler.runNow(appContext)
+            }
         )
     }
 
@@ -481,6 +504,24 @@ fun AmateurfunkApp(
             onDismiss = {
                 showOnboardingDialog = false
                 settingsRepository.setOnboardingCompleted(true)
+            }
+        )
+    }
+
+    // Hinweis auf neue GitHub-Version (nur auf dem Home-Bildschirm, max. 1x pro Tag geprueft)
+    val update = availableUpdate
+    if (update != null && currentScreen == Screen.Home && !showOnboardingDialog) {
+        UpdateAvailableDialog(
+            release = update,
+            currentVersion = UpdateCheckManager.installedVersion(),
+            onOpenRelease = {
+                val intent = Intent(Intent.ACTION_VIEW, Uri.parse(update.htmlUrl))
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                appContext.startActivity(intent)
+            },
+            onDismiss = {
+                updateCheckManager.dismiss(update.tagName)
+                availableUpdate = null
             }
         )
     }
