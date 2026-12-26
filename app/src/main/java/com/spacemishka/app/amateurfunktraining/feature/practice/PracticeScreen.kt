@@ -65,9 +65,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.material.icons.filled.Calculate
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorBottomSheet
 import com.spacemishka.app.amateurfunktraining.feature.calculator.CalculatorViewModel
+import com.spacemishka.app.amateurfunktraining.feature.reference.HilfsmittelSheet
+import com.spacemishka.app.amateurfunktraining.feature.reference.hilfsmittelTabForQuestion
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.AnswerItemVisualState
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.AnswerOptionItem
 import com.spacemishka.app.amateurfunktraining.feature.practice.components.ExplanationBox
@@ -90,6 +93,7 @@ fun PracticeScreen(
     val isTablet = isTabletLayout()
     var showTopicSheet by remember { mutableStateOf(false) }
     var showCalculatorSheet by remember { mutableStateOf(false) }
+    var showHilfsmittelSheet by remember { mutableStateOf(false) }
     val calculatorViewModel: CalculatorViewModel = viewModel()
 
     Scaffold(
@@ -126,6 +130,19 @@ fun PracticeScreen(
                 },
                 actions = {
                     if (!state.isFinished && state.currentQuestion != null) {
+                        IconButton(
+                            onClick = { showHilfsmittelSheet = true },
+                            modifier = Modifier
+                                .size(48.dp)
+                                .semantics { contentDescription = "Hilfsmittel öffnen" }
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.MenuBook,
+                                contentDescription = null,
+                                tint = RadioBlue
+                            )
+                        }
+
                         IconButton(
                             onClick = { showCalculatorSheet = true },
                             modifier = Modifier
@@ -493,6 +510,13 @@ fun PracticeScreen(
         CalculatorBottomSheet(
             viewModel = calculatorViewModel,
             onDismissRequest = { showCalculatorSheet = false }
+        )
+    }
+
+    if (showHilfsmittelSheet) {
+        HilfsmittelSheet(
+            initialTab = hilfsmittelTabForQuestion(state.currentQuestion?.topicId),
+            onDismissRequest = { showHilfsmittelSheet = false }
         )
     }
 }

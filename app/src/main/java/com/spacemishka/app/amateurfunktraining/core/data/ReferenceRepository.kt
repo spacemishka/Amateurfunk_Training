@@ -3,9 +3,11 @@ package com.spacemishka.app.amateurfunktraining.core.data
 import android.content.Context
 import com.spacemishka.app.amateurfunktraining.core.model.BandPlanEntry
 import com.spacemishka.app.amateurfunktraining.core.model.CountryPrefix
+import com.spacemishka.app.amateurfunktraining.core.model.FrequenzPlanEntry
 import com.spacemishka.app.amateurfunktraining.core.model.Formula
 import com.spacemishka.app.amateurfunktraining.core.model.FormulaCategory
 import com.spacemishka.app.amateurfunktraining.core.model.FormulaDto
+import com.spacemishka.app.amateurfunktraining.core.model.IaruBand
 import com.spacemishka.app.amateurfunktraining.core.model.PhoneticEntry
 import com.spacemishka.app.amateurfunktraining.core.model.QGroup
 import com.spacemishka.app.amateurfunktraining.core.model.ReferenceDataDto
@@ -24,6 +26,8 @@ interface ReferenceRepository {
     suspend fun getCountryPrefixes(): List<CountryPrefix>
     suspend fun searchCountryPrefixes(query: String): List<CountryPrefix>
     suspend fun getBandPlan(): List<BandPlanEntry>
+    suspend fun getIaruBandPlan(): List<IaruBand>
+    suspend fun getFrequenzPlan(): List<FrequenzPlanEntry>
     suspend fun getRegulations(): List<RegulationItem>
     suspend fun getItuAlphabet(): List<PhoneticEntry>
 }
@@ -106,6 +110,14 @@ class AssetReferenceRepository(
 
     override suspend fun getBandPlan(): List<BandPlanEntry> = withContext(ioDispatcher) {
         getReferenceData().bandplanKlasseE
+    }
+
+    override suspend fun getIaruBandPlan(): List<IaruBand> = withContext(ioDispatcher) {
+        getReferenceData().bandplanIaruRegion1
+    }
+
+    override suspend fun getFrequenzPlan(): List<FrequenzPlanEntry> = withContext(ioDispatcher) {
+        getReferenceData().frequenzPlanAfuv
     }
 
     override suspend fun getRegulations(): List<RegulationItem> = withContext(ioDispatcher) {
