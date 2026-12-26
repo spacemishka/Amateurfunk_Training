@@ -128,6 +128,7 @@ data class FrequenzPlanEntry(
     @SerialName("klasse_a") val klasseA: String,
     @SerialName("klasse_e") val klasseE: String,
     @SerialName("klasse_n") val klasseN: String,
+    @SerialName("max_bandbreite") val maxBandbreite: String = "",
     @SerialName("bemerkung") val bemerkung: String = ""
 )
 

@@ -732,14 +732,15 @@
       ]
     }
   ],
-  "frequenzplan_afuv":   [
+  "frequenzplan_afuv": [
     {
       "nr": 1,
       "bereich": "135,7–137,8 kHz",
       "status": "sekundär",
       "klasse_a": "1 W ERP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "800 Hz"
     },
     {
       "nr": 2,
@@ -747,7 +748,8 @@
       "status": "sekundär",
       "klasse_a": "1 W ERP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "800 Hz"
     },
     {
       "nr": 3,
@@ -755,7 +757,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 4,
@@ -764,6 +767,7 @@
       "klasse_a": "75 W PEP",
       "klasse_e": "75 W PEP",
       "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz",
       "bemerkung": "Wochenende (Sa/So): Klasse A 750 W PEP, Klasse E 100 W PEP; Contestbetrieb erlaubt."
     },
     {
@@ -773,6 +777,7 @@
       "klasse_a": "10 W PEP",
       "klasse_e": "10 W PEP",
       "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz",
       "bemerkung": "Wochenende (Sa/So): Klasse A 750 W PEP, Klasse E 100 W PEP"
     },
     {
@@ -782,6 +787,7 @@
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
       "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz",
       "bemerkung": "Mitbenutzung mit dem Seefunkdienst"
     },
     {
@@ -790,7 +796,8 @@
       "status": "sekundär",
       "klasse_a": "9,14 W ERP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 8,
@@ -798,7 +805,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 9,
@@ -806,7 +814,8 @@
       "status": "sekundär",
       "klasse_a": "150 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "800 Hz"
     },
     {
       "nr": 10,
@@ -814,7 +823,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 11,
@@ -822,7 +832,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 12,
@@ -830,7 +841,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 13,
@@ -838,7 +850,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2,7 kHz"
     },
     {
       "nr": 14,
@@ -846,7 +859,8 @@
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
-      "klasse_n": "10 W ERP"
+      "klasse_n": "10 W ERP",
+      "max_bandbreite": "unterhalb 29 MHz: 7 kHz, oberhalb 29 MHz: 40 kHz"
     },
     {
       "nr": 15,
@@ -854,7 +868,8 @@
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "12 kHz"
     },
     {
       "nr": 16,
@@ -862,7 +877,8 @@
       "status": "sekundär",
       "klasse_a": "25 W PEP",
       "klasse_e": "–",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "12 kHz"
     },
     {
       "nr": 17,
@@ -871,6 +887,7 @@
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
       "klasse_n": "6,1 W ERP",
+      "max_bandbreite": "40 kHz",
       "bemerkung": "Klasse N: 10 W EIRP (6,1 W ERP ≈ 10 W EIRP)"
     },
     {
@@ -880,6 +897,7 @@
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
       "klasse_n": "6,1 W ERP",
+      "max_bandbreite": "2 MHz; beim AM-Fernsehen: 7 MHz",
       "bemerkung": "Klasse N: 10 W EIRP · Teilbereich 433,05–434,79 MHz: sekundär auch für den ISM-Dienst"
     },
     {
@@ -889,6 +907,7 @@
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
       "klasse_n": "–",
+      "max_bandbreite": "2 MHz; bei AM-/digitalem Fernsehen: 7 MHz, bei FM-Fernsehen: 18 MHz",
       "bemerkung": "Teilbereich 1247–1263 MHz: max. 5 W EIRP (= 3,05 W ERP)"
     },
     {
@@ -898,6 +917,7 @@
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
       "klasse_n": "–",
+      "max_bandbreite": "2 MHz; bei AM-/digitalem Fernsehen: 7 MHz, bei FM-Fernsehen: 18 MHz",
       "bemerkung": "Teilbereich 1247–1263 MHz: max. 5 W EIRP (= 3,05 W ERP)"
     },
     {
@@ -906,7 +926,8 @@
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "2 MHz; bei AM-/digitalem Fernsehen: 7 MHz, bei FM-Fernsehen: 18 MHz"
     },
     {
       "nr": 22,
@@ -914,7 +935,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 23,
@@ -922,7 +944,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 24,
@@ -930,7 +953,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 25,
@@ -938,7 +962,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 26,
@@ -946,7 +971,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 27,
@@ -954,7 +980,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 28,
@@ -962,7 +989,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 29,
@@ -970,7 +998,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 30,
@@ -978,7 +1007,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 31,
@@ -986,7 +1016,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 32,
@@ -994,7 +1025,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 33,
@@ -1010,7 +1042,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 35,
@@ -1026,7 +1059,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 37,
@@ -1034,7 +1068,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 38,
@@ -1042,7 +1077,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 39,
@@ -1050,7 +1086,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 40,
@@ -1058,7 +1095,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 41,
@@ -1066,7 +1104,8 @@
       "status": "primär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 42,
@@ -1074,7 +1113,8 @@
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
-      "klasse_n": "–"
+      "klasse_n": "–",
+      "max_bandbreite": "10 MHz; beim Fernsehen: 20 MHz"
     },
     {
       "nr": 43,
@@ -1090,6 +1130,14 @@
       "status": "primär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
+      "klasse_n": "–"
+    },
+    {
+      "nr": 45,
+      "bereich": "> 275 GHz",
+      "status": "–",
+      "klasse_a": "–",
+      "klasse_e": "–",
       "klasse_n": "–"
     }
   ]
