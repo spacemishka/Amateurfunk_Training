@@ -460,7 +460,7 @@ private fun MistakeDetailCard(
                 }
             }
 
-            if (question.explanation.isNotBlank()) {
+            if (question.hasSubstantiveExplanation) {
                 Surface(
                     shape = RoundedCornerShape(8.dp),
                     color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f)

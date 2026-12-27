@@ -64,4 +64,41 @@ class QuestionJsonParsingTest {
         assertTrue("Betrieb must have at least 5 questions", (categoryCounts[Category.BETRIEB] ?: 0) >= 5)
         assertTrue("Vorschriften must have at least 5 questions", (categoryCounts[Category.VORSCHRIFTEN] ?: 0) >= 5)
     }
+
+    @Test
+    fun testPlaceholderExplanationsAreNotSubstantive() {
+        val assetFile = File("src/main/assets/questions_klasse_e.json")
+        val dtoList = json.decodeFromString<List<QuestionDto>>(assetFile.readText())
+
+        val placeholders = dtoList.filter {
+            it.erklaerung.startsWith("Offizielle BNetzA-Prüfungsfrage")
+        }
+        assertTrue("Catalog must contain placeholder explanations", placeholders.isNotEmpty())
+        for (dto in placeholders) {
+            assertFalse(
+                "Placeholder explanation of ${dto.id} must not be substantive",
+                dto.toDomain().hasSubstantiveExplanation
+            )
+        }
+
+        val eb511 = dtoList.first { it.id == "EB511" }
+        assertTrue(
+            "EB511 must have a substantive explanation",
+            eb511.toDomain().hasSubstantiveExplanation
+        )
+
+        val blank = QuestionDto(
+            id = "TEST001",
+            kategorie = "Technik",
+            topicId = "top_technik_ec3",
+            frageText = "Testfrage?",
+            antworten = listOf("a", "b", "c", "d"),
+            richtigeAntwort = 0,
+            erklaerung = ""
+        )
+        assertFalse(
+            "Blank explanation must not be substantive",
+            blank.toDomain().hasSubstantiveExplanation
+        )
+    }
 }

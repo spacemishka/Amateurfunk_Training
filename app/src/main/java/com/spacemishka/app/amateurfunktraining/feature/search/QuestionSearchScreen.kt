@@ -681,8 +681,8 @@ private fun SearchResultQuestionCard(
                         }
                     }
 
-                    // Explanation Box
-                    if (q.explanation.isNotBlank()) {
+                    // Explanation Box (nur bei inhaltlicher Erklaerung, nicht bei Platzhalter)
+                    if (q.hasSubstantiveExplanation) {
                         ExplanationBox(
                             explanation = q.explanation,
                             visible = true

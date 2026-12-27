@@ -45,4 +45,17 @@ data class Question(
     val correctAnswerIndex: Int,
     val explanation: String,
     val imageSvg: String? = null
-)
+) {
+    /**
+     * True nur wenn die Erklaerung inhaltlichen Wert hat. Die Mehrheit des Katalogs
+     * enthaelt im Feld erklaerung nur einen Platzhalter-Satz, der die Loesung
+     * wiederholt — fuer diese Fragen wird die Erklaerung-Box bewusst ausgeblendet.
+     */
+    val hasSubstantiveExplanation: Boolean
+        get() = explanation.isNotBlank() &&
+            !explanation.startsWith(PLACEHOLDER_EXPLANATION_PREFIX)
+
+    companion object {
+        const val PLACEHOLDER_EXPLANATION_PREFIX = "Offizielle BNetzA-Prüfungsfrage"
+    }
+}
