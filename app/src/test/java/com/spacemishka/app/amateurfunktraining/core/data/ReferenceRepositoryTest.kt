@@ -119,4 +119,36 @@ class ReferenceRepositoryTest {
         assertTrue("GRUNDLAGEN-Kategorie muss Formeln enthalten", grundlagen.isNotEmpty())
         assertTrue(grundlagen.all { it.category == FormulaCategory.GRUNDLAGEN })
     }
+
+    @Test
+    fun testFreqPlanBandNames() = runTest(testDispatcher) {
+        val repo = createRepository()
+        val plan = repo.getFrequenzPlan()
+        val bands = plan.mapNotNull { it.band }.distinct()
+        assertTrue(
+            "AFuV-Einträge müssen Bandnamen tragen",
+            bands.containsAll(
+                listOf("13 cm", "23 cm", "70 cm", "9 cm", "6 cm", "3 cm", "2 m", "10 m")
+            )
+        )
+
+        fun combined(band: String): String {
+            val list = plan.filter { it.band == band }
+            assertTrue("Band $band muss Einträge haben", list.isNotEmpty())
+            val start = list.first().bereich.substringBefore('–').trim()
+            val endPart = list.last().bereich.substringAfter('–').trim()
+            val end = endPart.substringBefore(' ').trim()
+            return "$start–$end"
+        }
+
+        // Offizielle Prüfungsantworten: VD720 (70 cm), VD721 (23 cm), VD722 (13 cm)
+        assertEquals("430–440", combined("70 cm"))
+        assertEquals("1240–1300", combined("23 cm"))
+        assertEquals("2320–2450", combined("13 cm"))
+        assertEquals("3400–3475", combined("9 cm"))
+        assertEquals("5650–5850", combined("6 cm"))
+        assertEquals("10–10,5", combined("3 cm"))
+        assertEquals("144–146", combined("2 m"))
+        assertEquals("28–29,7", combined("10 m"))
+    }
 }

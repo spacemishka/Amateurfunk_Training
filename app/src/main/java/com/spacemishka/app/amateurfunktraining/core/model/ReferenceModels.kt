@@ -125,6 +125,8 @@ data class IaruBand(
 data class FrequenzPlanEntry(
     @SerialName("nr") val nr: Int,
     @SerialName("bereich") val bereich: String,
+    /** Bandname (z. B. "13 cm"); null bei unbenannten Bereichen. */
+    @SerialName("band") val band: String? = null,
     @SerialName("status") val status: String,
     @SerialName("klasse_a") val klasseA: String,
     @SerialName("klasse_e") val klasseE: String,

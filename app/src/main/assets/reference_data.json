@@ -736,6 +736,7 @@
     {
       "nr": 1,
       "bereich": "135,7–137,8 kHz",
+      "band": "2200 m",
       "status": "sekundär",
       "klasse_a": "1 W ERP",
       "klasse_e": "–",
@@ -745,6 +746,7 @@
     {
       "nr": 2,
       "bereich": "472–479 kHz",
+      "band": "630 m",
       "status": "sekundär",
       "klasse_a": "1 W ERP",
       "klasse_e": "–",
@@ -754,6 +756,7 @@
     {
       "nr": 3,
       "bereich": "1810–1850 kHz",
+      "band": "160 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
@@ -763,6 +766,7 @@
     {
       "nr": 4,
       "bereich": "1850–1890 kHz",
+      "band": "160 m",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "75 W PEP",
@@ -773,6 +777,7 @@
     {
       "nr": 5,
       "bereich": "1890–2000 kHz",
+      "band": "160 m",
       "status": "sekundär",
       "klasse_a": "10 W PEP",
       "klasse_e": "10 W PEP",
@@ -783,6 +788,7 @@
     {
       "nr": 6,
       "bereich": "3500–3800 kHz",
+      "band": "80 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
@@ -793,6 +799,7 @@
     {
       "nr": 7,
       "bereich": "5351,5–5366,5 kHz",
+      "band": "60 m",
       "status": "sekundär",
       "klasse_a": "9,14 W ERP",
       "klasse_e": "–",
@@ -802,6 +809,7 @@
     {
       "nr": 8,
       "bereich": "7000–7200 kHz",
+      "band": "40 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
@@ -811,6 +819,7 @@
     {
       "nr": 9,
       "bereich": "10100–10150 kHz",
+      "band": "30 m",
       "status": "sekundär",
       "klasse_a": "150 W PEP",
       "klasse_e": "–",
@@ -820,6 +829,7 @@
     {
       "nr": 10,
       "bereich": "14000–14350 kHz",
+      "band": "20 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
@@ -829,6 +839,7 @@
     {
       "nr": 11,
       "bereich": "18068–18168 kHz",
+      "band": "17 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
@@ -838,6 +849,7 @@
     {
       "nr": 12,
       "bereich": "21000–21450 kHz",
+      "band": "15 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
@@ -847,6 +859,7 @@
     {
       "nr": 13,
       "bereich": "24890–24990 kHz",
+      "band": "12 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
@@ -856,6 +869,7 @@
     {
       "nr": 14,
       "bereich": "28–29,7 MHz",
+      "band": "10 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "100 W PEP",
@@ -865,6 +879,7 @@
     {
       "nr": 15,
       "bereich": "50–50,4 MHz",
+      "band": "6 m",
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "–",
@@ -874,6 +889,7 @@
     {
       "nr": 16,
       "bereich": "50,4–52 MHz",
+      "band": "6 m",
       "status": "sekundär",
       "klasse_a": "25 W PEP",
       "klasse_e": "–",
@@ -883,6 +899,7 @@
     {
       "nr": 17,
       "bereich": "144–146 MHz",
+      "band": "2 m",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
@@ -893,6 +910,7 @@
     {
       "nr": 18,
       "bereich": "430–440 MHz",
+      "band": "70 cm",
       "status": "primär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
@@ -903,6 +921,7 @@
     {
       "nr": 19,
       "bereich": "1240–1250 MHz",
+      "band": "23 cm",
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
@@ -913,6 +932,7 @@
     {
       "nr": 20,
       "bereich": "1250–1260 MHz",
+      "band": "23 cm",
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
@@ -923,6 +943,7 @@
     {
       "nr": 21,
       "bereich": "1260–1300 MHz",
+      "band": "23 cm",
       "status": "sekundär",
       "klasse_a": "750 W PEP",
       "klasse_e": "75 W PEP",
@@ -932,6 +953,7 @@
     {
       "nr": 22,
       "bereich": "2320–2400 MHz",
+      "band": "13 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -941,6 +963,7 @@
     {
       "nr": 23,
       "bereich": "2400–2450 MHz",
+      "band": "13 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -950,6 +973,7 @@
     {
       "nr": 24,
       "bereich": "3400–3475 MHz",
+      "band": "9 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -959,6 +983,7 @@
     {
       "nr": 25,
       "bereich": "5650–5670 MHz",
+      "band": "6 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -968,6 +993,7 @@
     {
       "nr": 26,
       "bereich": "5670–5725 MHz",
+      "band": "6 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -977,6 +1003,7 @@
     {
       "nr": 27,
       "bereich": "5725–5755 MHz",
+      "band": "6 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -986,6 +1013,7 @@
     {
       "nr": 28,
       "bereich": "5755–5830 MHz",
+      "band": "6 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -995,6 +1023,7 @@
     {
       "nr": 29,
       "bereich": "5830–5850 MHz",
+      "band": "6 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -1004,6 +1033,7 @@
     {
       "nr": 30,
       "bereich": "10–10,4 GHz",
+      "band": "3 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -1013,6 +1043,7 @@
     {
       "nr": 31,
       "bereich": "10,4–10,45 GHz",
+      "band": "3 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",
@@ -1022,6 +1053,7 @@
     {
       "nr": 32,
       "bereich": "10,45–10,5 GHz",
+      "band": "3 cm",
       "status": "sekundär",
       "klasse_a": "75 W PEP",
       "klasse_e": "5 W PEP",

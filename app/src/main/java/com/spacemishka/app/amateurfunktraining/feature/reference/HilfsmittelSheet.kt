@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
@@ -266,6 +267,9 @@ private fun FrequenzPlanContent(entries: List<FrequenzPlanEntry>?) {
                 modifier = Modifier.padding(bottom = 2.dp)
             )
         }
+        item {
+            BandUebersichtCard(entries)
+        }
         items(entries) { entry ->
             FrequenzPlanRow(entry)
         }
@@ -287,6 +291,20 @@ private fun FrequenzPlanRow(entry: FrequenzPlanEntry) {
             .fillMaxWidth()
             .padding(12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
+                if (!entry.band.isNullOrBlank()) {
+                    Surface(
+                        shape = RoundedCornerShape(6.dp),
+                        color = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.16f)
+                    ) {
+                        Text(
+                            text = entry.band,
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                            color = MaterialTheme.colorScheme.tertiary,
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                        )
+                    }
+                    Spacer(modifier = Modifier.size(8.dp))
+                }
                 Text(
                     text = entry.bereich,
                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
@@ -338,6 +356,75 @@ private fun FrequenzPlanRow(entry: FrequenzPlanEntry) {
             }
         }
     }
+}
+
+/**
+ * Schnellübersicht der benannten Bänder: gruppiert die AFuV-Frequenzplan-Einträge
+ * nach Bandname und zeigt je Band die zusammengefasste Anfangs- und Endfrequenz.
+ * Damit lassen sich Bandgrenzen-Fragen (z. B. "13 cm-Band") direkt beantworten.
+ */
+@Composable
+private fun BandUebersichtCard(entries: List<FrequenzPlanEntry>) {
+    val groups = linkedMapOf<String, MutableList<FrequenzPlanEntry>>()
+    for (e in entries) {
+        val b = e.band
+        if (!b.isNullOrBlank()) {
+            groups.getOrPut(b) { mutableListOf() }.add(e)
+        }
+    }
+    if (groups.isEmpty()) return
+    Card(
+        shape = RoundedCornerShape(12.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.25f)
+        )
+    ) {
+        Column(modifier = Modifier.fillMaxWidth().padding(12.dp)) {
+            Text(
+                text = "Bänder im Überblick",
+                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                color = MaterialTheme.colorScheme.onSurface
+            )
+            Spacer(modifier = Modifier.height(2.dp))
+            Text(
+                text = "Zusammengefasste Anfangs- und Endfrequenz je Band " +
+                        "(aus den Einzelbereichen der AFuV-Tabelle darunter).",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+            for ((band, list) in groups) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = band,
+                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.tertiary,
+                        modifier = Modifier.width(72.dp)
+                    )
+                    Text(
+                        text = combinedRange(list),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** Zusammengefasste Anfangs- bis Endfrequenz aller Einträge eines Bands (z. B. "2320–2450 MHz"). */
+private fun combinedRange(list: List<FrequenzPlanEntry>): String {
+    val first = list.first().bereich
+    val last = list.last().bereich
+    if ('\u2013' !in first || '\u2013' !in last) return first
+    val start = first.substringBefore('\u2013').trim()
+    val endPart = last.substringAfter('\u2013').trim()
+    val end = endPart.substringBefore(' ').trim()
+    val unit = endPart.substringAfter(' ', "").trim()
+    return "$start\u2013$end $unit".trim()
 }
 
 @Composable
