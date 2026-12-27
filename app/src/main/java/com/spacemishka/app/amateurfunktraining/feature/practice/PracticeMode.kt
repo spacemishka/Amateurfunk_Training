@@ -5,6 +5,23 @@ import com.spacemishka.app.amateurfunktraining.core.model.Category
 sealed interface PracticeMode {
     val title: String
 
+    /**
+     * Stabiler Schluessel fuer die Session-Persistenz: Eine gespeicherte
+     * Uebungssession wird nur fuer denselben Themenblock/Modus fortgesetzt.
+     * Dynamische Sätze (Pruefungsfehler, Suche) fuehren ihren Inhalt im
+     * Schluessel, damit verschiedene Laeufe sich nicht verwechseln.
+     */
+    val sessionKey: String
+        get() = when (this) {
+            is CategoryMode -> "CATEGORY:${category.idKey}"
+            is DueLeitner -> "DUE_LEITNER"
+            is Bookmarks -> "BOOKMARKS"
+            is ProblemQuestions -> "PROBLEM_QUESTIONS"
+            is ExamMistakes -> "EXAM_MISTAKES:${questionIds.hashCode()}"
+            is TopicQuestions -> "TOPIC:$topicId"
+            is SearchResults -> "SEARCH:$query"
+        }
+
     data class CategoryMode(val category: Category) : PracticeMode {
         override val title: String = category.displayName
     }

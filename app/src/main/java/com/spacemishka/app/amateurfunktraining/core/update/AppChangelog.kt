@@ -27,10 +27,11 @@ object AppChangelog {
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
             version = "1.0.12",
-            title = "Bänder im Frequenzplan benannt",
+            title = "Bandnamen & Übungsfortschritt",
             features = listOf(
                 "Jeder Eintrag im AFuV-Frequenzplan zeigt jetzt den Bandnamen – zum Beispiel 13 cm für 2320–2450 MHz.",
-                "Neue Band-Übersicht: zusammengefasste Anfangs- und Endfrequenz je Band – Fragen zu Bandgrenzen sind damit direkt beantwortbar."
+                "Neue Band-Übersicht: zusammengefasste Anfangs- und Endfrequenz je Band – Fragen zu Bandgrenzen sind damit direkt beantwortbar.",
+                "Übungsfortschritt übersteht App-Neustarts: Begonnene Themenblöcke werden an deiner Stelle fortgesetzt statt neu gemischt – mit „Neu starten“-Knopf für bewussten Neustart."
             )
         ),
         ChangelogEntry(

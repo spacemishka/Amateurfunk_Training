@@ -1,9 +1,11 @@
 package com.spacemishka.app.amateurfunktraining
 
+import com.spacemishka.app.amateurfunktraining.core.data.InMemoryPracticeSessionStore
 import com.spacemishka.app.amateurfunktraining.core.data.InMemoryProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.QuestionRepository
 import com.spacemishka.app.amateurfunktraining.core.model.Category
 import com.spacemishka.app.amateurfunktraining.core.model.Question
+import com.spacemishka.app.amateurfunktraining.core.model.SavedPracticeSession
 import com.spacemishka.app.amateurfunktraining.feature.practice.PracticeMode
 import com.spacemishka.app.amateurfunktraining.feature.practice.PracticeViewModel
 import kotlinx.coroutines.Dispatchers
@@ -207,5 +209,61 @@ class PracticeViewModelTest {
         assertTrue(state.isFinished)
         assertEquals(2, state.correctCount)
         assertEquals(0, state.wrongCount)
+    }
+
+    @Test
+    fun testPracticeSessionResumeAfterAppRestart() = runTest(testDispatcher) {
+        val store = InMemoryPracticeSessionStore()
+
+        // Laufende Session: Q1 richtig beantworten, zu Q2 weiterschalten.
+        val viewModel1 = PracticeViewModel(fakeRepository, progressRepository, sessionStore = store)
+        viewModel1.startPractice(Category.TECHNIK, shuffle = false)
+        advanceUntilIdle()
+        viewModel1.selectAnswer(0)
+        advanceUntilIdle()
+        viewModel1.nextQuestion()
+        advanceUntilIdle()
+
+        // "App-Neustart": neuer ViewModel, der Store ueberlebt den Prozess.
+        val viewModel2 = PracticeViewModel(fakeRepository, progressRepository, sessionStore = store)
+        viewModel2.startPractice(Category.TECHNIK, shuffle = false)
+        advanceUntilIdle()
+
+        val state = viewModel2.uiState.value
+        assertTrue(state.resumedFromSave)
+        assertEquals(1, state.currentIndex)
+        assertEquals("Q2", state.currentQuestion?.id)
+        assertEquals(1, state.correctCount)
+        assertEquals(0, state.wrongCount)
+
+        // Block abschliessen -> gespeicherte Session wird geleert.
+        viewModel2.selectAnswer(1)
+        advanceUntilIdle()
+        viewModel2.nextQuestion()
+        advanceUntilIdle()
+        assertTrue(viewModel2.uiState.value.isFinished)
+        assertNull(store.load("CATEGORY:Technik"))
+    }
+
+    @Test
+    fun testPracticeSessionNotResumedForOtherMode() = runTest(testDispatcher) {
+        val store = InMemoryPracticeSessionStore()
+        store.save(
+            SavedPracticeSession(
+                modeKey = "CATEGORY:Technik",
+                questionIds = listOf("Q1", "Q2"),
+                currentIndex = 1,
+                correctCount = 1,
+                wrongCount = 0
+            )
+        )
+
+        val viewModel = PracticeViewModel(fakeRepository, progressRepository, sessionStore = store)
+        viewModel.startPractice(Category.BETRIEB, shuffle = false)
+        advanceUntilIdle()
+
+        val state = viewModel.uiState.value
+        assertFalse(state.resumedFromSave)
+        assertEquals(0, state.currentIndex)
     }
 }

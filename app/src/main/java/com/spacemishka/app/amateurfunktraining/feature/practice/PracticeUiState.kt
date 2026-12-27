@@ -14,6 +14,7 @@ data class PracticeUiState(
     val isCorrect: Boolean? = null,
     val correctCount: Int = 0,
     val wrongCount: Int = 0,
+    val resumedFromSave: Boolean = false,
     val isFinished: Boolean = false,
     val errorMessage: String? = null,
     val isBookmarked: Boolean = false,

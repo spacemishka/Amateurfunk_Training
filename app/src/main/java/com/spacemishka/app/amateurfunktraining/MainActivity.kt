@@ -26,6 +26,7 @@ import com.spacemishka.app.amateurfunktraining.core.data.ReferenceRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SettingsRepository
 import com.spacemishka.app.amateurfunktraining.core.reminder.DailyReminderScheduler
 import com.spacemishka.app.amateurfunktraining.core.data.SharedPrefSettingsRepository
+import com.spacemishka.app.amateurfunktraining.core.data.SharedPreferencesPracticeSessionStore
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteExamRepository
 import com.spacemishka.app.amateurfunktraining.core.data.SqliteProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
@@ -157,6 +158,8 @@ fun AmateurfunkApp(
     var showOnboardingDialog by remember { mutableStateOf(!settings.isOnboardingCompleted) }
     var currentScreen by remember { mutableStateOf<Screen>(Screen.Home) }
 
+    val appContext = LocalContext.current.applicationContext
+
     val homeViewModel = viewModel {
         HomeViewModel(
             questionRepository = questionRepository,
@@ -169,7 +172,8 @@ fun AmateurfunkApp(
         PracticeViewModel(
             questionRepository = questionRepository,
             progressRepository = progressRepository,
-            topicRepository = topicRepository
+            topicRepository = topicRepository,
+            sessionStore = SharedPreferencesPracticeSessionStore(appContext)
         )
     }
 
@@ -207,7 +211,6 @@ fun AmateurfunkApp(
         CalculatorViewModel()
     }
 
-    val appContext = LocalContext.current.applicationContext
     val updateCheckManager = remember(appContext) { UpdateCheckManager(appContext) }
     var availableUpdate by remember { mutableStateOf<GitHubRelease?>(null) }
     LaunchedEffect(Unit) {

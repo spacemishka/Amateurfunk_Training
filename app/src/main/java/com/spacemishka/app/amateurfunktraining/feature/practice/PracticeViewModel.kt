@@ -2,12 +2,14 @@ package com.spacemishka.app.amateurfunktraining.feature.practice
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.spacemishka.app.amateurfunktraining.core.data.PracticeSessionStore
 import com.spacemishka.app.amateurfunktraining.core.data.ProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.QuestionRepository
 import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
 import com.spacemishka.app.amateurfunktraining.core.leitner.LeitnerCalculator
 import com.spacemishka.app.amateurfunktraining.core.model.Category
 import com.spacemishka.app.amateurfunktraining.core.model.Question
+import com.spacemishka.app.amateurfunktraining.core.model.SavedPracticeSession
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -17,7 +19,8 @@ import kotlinx.coroutines.launch
 class PracticeViewModel(
     private val questionRepository: QuestionRepository,
     private val progressRepository: ProgressRepository,
-    private val topicRepository: TopicRepository? = null
+    private val sessionStore: PracticeSessionStore? = null,
+    private val topicRepository: TopicRepository? = null,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(PracticeUiState())
@@ -33,6 +36,10 @@ class PracticeViewModel(
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true, practiceMode = mode, errorMessage = null) }
             try {
+                // Gespeicherte Session fortsetzen (z. B. nach App-Neustart),
+                // statt einen neuen Mischlauf zu beginnen.
+                if (restoreSavedSession(mode)) return@launch
+
                 val allQuestions = questionRepository.getAllQuestions()
                 val loadedQuestions = when (mode) {
                     is PracticeMode.CategoryMode -> questionRepository.getQuestionsByCategory(mode.category)
@@ -92,6 +99,7 @@ class PracticeViewModel(
                         correctCount = 0,
                         wrongCount = 0,
                         isFinished = false,
+                        resumedFromSave = false,
                         isBookmarked = firstProgress?.isBookmarked ?: false,
                         currentLeitnerBox = firstProgress?.leitnerBox ?: 1,
                         currentErrorCount = firstProgress?.errorCount ?: 0,
@@ -135,6 +143,7 @@ class PracticeViewModel(
                     currentErrorCount = updatedProgress?.errorCount ?: if (!isCorrect) it.currentErrorCount + 1 else it.currentErrorCount
                 )
             }
+            saveCurrentSession()
         }
     }
 
@@ -167,6 +176,7 @@ class PracticeViewModel(
                         currentTopic = nextTopic
                     )
                 }
+                saveCurrentSession()
             }
         } else {
             _uiState.update {
@@ -176,6 +186,9 @@ class PracticeViewModel(
                     isAnswerConfirmed = false
                 )
             }
+            // Block abgeschlossen: gespeicherte Session wird nicht mehr gebraucht.
+            val modeKey = _uiState.value.practiceMode?.sessionKey
+            if (modeKey != null) sessionStore?.clear(modeKey)
         }
     }
 
@@ -205,7 +218,82 @@ class PracticeViewModel(
                     currentTopic = firstTopic
                 )
             }
+            saveCurrentSession()
         }
+    }
+
+    /**
+     * Stellt eine gespeicherte Uebungssession fuer [mode] wieder her, wenn
+     * eine passende existiert. Gibt true zurueck, wenn fortgesetzt wurde —
+     * sonst laeuft der normale (neue) Startpfad weiter.
+     */
+    private suspend fun restoreSavedSession(mode: PracticeMode): Boolean {
+        val store = sessionStore ?: return false
+        val saved = store.load(mode.sessionKey) ?: return false
+        if (saved.questionIds.isEmpty()) return false
+
+        val allQuestions = questionRepository.getAllQuestions()
+        val byId = allQuestions.associateBy { it.id }
+        // Katalogaenderungen abfedern: Fragen, die es nicht mehr gibt,
+        // werden ignoriert; der Index wird geklemmt.
+        val questions = saved.questionIds.mapNotNull { byId[it] }
+        if (questions.isEmpty()) {
+            store.clear(mode.sessionKey)
+            return false
+        }
+
+        val index = saved.currentIndex.coerceIn(0, questions.size - 1)
+        val question = questions[index]
+        val progress = progressRepository.getProgressForQuestion(question.id)
+        val topic = topicRepository?.getTopicById(question.topicId)
+
+        _uiState.update {
+            it.copy(
+                isLoading = false,
+                questions = questions,
+                currentIndex = index,
+                selectedAnswerIndex = saved.selectedAnswerIndex,
+                isAnswerConfirmed = saved.isAnswerConfirmed,
+                isCorrect = saved.isCorrect,
+                correctCount = saved.correctCount,
+                wrongCount = saved.wrongCount,
+                isFinished = false,
+                resumedFromSave = true,
+                isBookmarked = progress?.isBookmarked ?: false,
+                currentLeitnerBox = progress?.leitnerBox ?: 1,
+                currentErrorCount = progress?.errorCount ?: 0,
+                currentTopic = topic
+            )
+        }
+        return true
+    }
+
+    /** Sichert den aktuellen Stand der laufenden Uebungssession. */
+    private fun saveCurrentSession() {
+        val store = sessionStore ?: return
+        val state = _uiState.value
+        val mode = state.practiceMode ?: return
+        if (state.questions.isEmpty()) return
+        store.save(
+            SavedPracticeSession(
+                modeKey = mode.sessionKey,
+                questionIds = state.questions.map { it.id },
+                currentIndex = state.currentIndex,
+                correctCount = state.correctCount,
+                wrongCount = state.wrongCount,
+                selectedAnswerIndex = state.selectedAnswerIndex,
+                isAnswerConfirmed = state.isAnswerConfirmed,
+                isCorrect = state.isCorrect,
+                savedAt = System.currentTimeMillis()
+            )
+        )
+    }
+
+    /** Bricht die fortgesetzte Session ab und startet einen neuen Lauf. */
+    fun restartPractice() {
+        val mode = _uiState.value.practiceMode ?: return
+        sessionStore?.clear(mode.sessionKey)
+        startPractice(mode)
     }
 
     fun markTopicAsViewed(topicId: String) {

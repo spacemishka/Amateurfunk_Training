@@ -44,6 +44,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -232,6 +233,35 @@ fun PracticeScreen(
                     color = RadioBlue,
                     trackColor = MaterialTheme.colorScheme.surfaceVariant
                 )
+
+                // Sichtbarer Hinweis, dass eine gespeicherte Session fortgesetzt
+                // wurde — plus expliziter Fluchtweg zum neuen Mischlauf.
+                if (state.resumedFromSave) {
+                    Surface(
+                        color = MaterialTheme.colorScheme.tertiaryContainer,
+                        shape = RoundedCornerShape(8.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp, vertical = 6.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(start = 12.dp, end = 4.dp, top = 2.dp, bottom = 2.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = "Fortsetzung ab Frage ${state.currentIndex + 1}",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onTertiaryContainer,
+                                modifier = Modifier.weight(1f)
+                            )
+                            TextButton(onClick = { viewModel.restartPractice() }) {
+                                Text("Neu starten", fontSize = 12.sp)
+                            }
+                        }
+                    }
+                }
             }
 
             Box(
