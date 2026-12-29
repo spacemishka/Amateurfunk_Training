@@ -4,6 +4,7 @@ import android.graphics.BitmapFactory
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
@@ -42,6 +43,17 @@ fun QuestionImageView(
     }
 
     if (bitmap != null) {
+        // Hohe Grafiken (z. B. NI103: vier Schaltungen untereinander) duerfen nicht
+        // auf 260 dp gestaucht werden - sonst ist die Skizze unlesbar. Solche Grafiken
+        // laufen ueber die volle Breite und behalten ihr Seitenverhaeltnis; der
+        // Fragentext-Bereich ist scrollbar, man scrollt also durch die Grafik.
+        val aspect = if (bitmap.width > 0) {
+            bitmap.height.toFloat() / bitmap.width.toFloat()
+        } else {
+            1f
+        }
+        val isTallImage = QuestionImageLayout.isTallImage(bitmap.width, bitmap.height)
+
         Surface(
             modifier = modifier
                 .fillMaxWidth()
@@ -62,7 +74,13 @@ fun QuestionImageView(
                     contentDescription = "Schaltskizze oder Abbildung zur Prüfungsfrage $questionId",
                     modifier = Modifier
                         .fillMaxWidth()
-                        .heightIn(min = 90.dp, max = 260.dp),
+                        .then(
+                            if (isTallImage) {
+                                Modifier.aspectRatio(1f / aspect)
+                            } else {
+                                Modifier.heightIn(min = 90.dp, max = 260.dp)
+                            }
+                        ),
                     contentScale = ContentScale.Fit
                 )
             }
