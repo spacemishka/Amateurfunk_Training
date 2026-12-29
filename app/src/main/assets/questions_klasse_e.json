@@ -15347,7 +15347,7 @@
   {
     "id": "NK301",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_ek1",
     "frage_text": "Ab welcher Höhe kann das Berühren elektrischer Wechselspannung (AC) und elektrischer Gleichspannung (DC) für den erwachsenen Menschen lebensgefährlich sein?",
     "antworten": [
       "50 V (AC), 120 V (DC)",
@@ -15362,7 +15362,7 @@
   {
     "id": "NK302",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_ek1",
     "frage_text": "Die größten Gefährdungen durch elektrischen Strom sind insbesondere ...",
     "antworten": [
       "Stromunfälle, Spannungsabfälle, Unfälle durch Erschrecken",
@@ -15377,7 +15377,7 @@
   {
     "id": "NK303",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_ek1",
     "frage_text": "Welche gefährlichen Folgen kann eine Körperdurchströmung mit elektrischem Strom verursachen?",
     "antworten": [
       "Verbrühungen, Muskelkater, Atembeschwerden",
@@ -15392,7 +15392,7 @@
   {
     "id": "NK304",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_ek1",
     "frage_text": "Welche Maßnahme ist nach einem Elektrounfall mit Körperdurchströmung (Stromschlag) zu ergreifen?",
     "antworten": [
       "Bei Stromschlag mit Wechselstrom (AC) ist ein Arzt aufzusuchen, bei Stromschlag mit Gleichstrom (DC) ist kein Arzt erforderlich.",
@@ -15437,7 +15437,7 @@
   {
     "id": "NK307",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_nk3",
     "frage_text": "Welche Gefahren können beim unsachgemäßen Anschließen eines Funkgerätes an die 12 V-Batterie in einem Kraftfahrzeug entstehen?",
     "antworten": [
       "Keine, da 12 V-Gleichspannung aus der Kfz-Batterie für den Menschen ungefährlich ist",
@@ -15452,7 +15452,7 @@
   {
     "id": "NK308",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_nk3",
     "frage_text": "Damit die Zulassung eines Kraftfahrzeugs nicht ungültig wird, sind vor dem Einbau einer mobilen Sende-/Empfangseinrichtung grundsätzlich die Anweisungen ...",
     "antworten": [
       "des Kfz-Herstellers zu beachten.",
@@ -15467,7 +15467,7 @@
   {
     "id": "NK309",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_nk3",
     "frage_text": "Um eine Beeinflussung der Elektronik des Kraftfahrzeugs zu verhindern, sollte das Antennenkabel ...",
     "antworten": [
       "nicht parallel und möglichst weit von der Fahrzeugverkabelung entfernt verlegt werden.",
@@ -15482,7 +15482,7 @@
   {
     "id": "NK310",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ek2",
+    "topic_id": "top_technik_nk3",
     "frage_text": "Wo sollte aus funktechnischer Sicht eine mobile VHF-Antenne an einem PKW vorzugsweise installiert werden?",
     "antworten": [
       "Auf dem vorderen Kotflügel",

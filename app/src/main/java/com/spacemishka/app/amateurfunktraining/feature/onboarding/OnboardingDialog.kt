@@ -504,7 +504,7 @@ private fun ExamAndReferencePage() {
                 icon = Icons.AutoMirrored.Filled.MenuBook,
                 iconTint = CategoryBetrieb,
                 title = "Themenlexikon & Nachschlagen",
-                description = "80 Lernkarten mit „Kurz erklärt“ – dazu Formeln, Q-Codes, Frequenzbänder und Landeskenner."
+                description = "81 Lernkarten mit „Kurz erklärt“ – dazu Formeln, Q-Codes, Frequenzbänder und Landeskenner."
             )
             OnboardingFeatureCard(
                 icon = Icons.Default.Calculate,

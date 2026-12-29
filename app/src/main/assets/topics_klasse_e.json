@@ -634,6 +634,21 @@
     ]
   },
   {
+    "topic_id": "top_technik_nk3",
+    "kategorie": "Technik",
+    "titel": "Mobilbetrieb & Fahrzeugeinbau",
+    "kernaussage": "Mobile Anlagen brauchen kurze Zuleitungen, saubere Masse am Karosserieteil und einen Antennenplatz mit gutem Erdplanenspiegel – sonst leiden Reichweite und Fahrzeug-Elektronik.",
+    "erklaerung": "Vor dem Einbau einer mobilen Sende-/Empfangseinrichtung gelten grundsätzlich die Anweisungen des Kfz-Herstellers, damit die Betriebserlaubnis (Zulassung) des Fahrzeugs erhalten bleibt. Die Pluszuleitung zur 12-V-Batterie sollte kurz und mit Feinsicherung ausgeführt sein; lange, ungesicherte Leitungen verursachen Spannungsabfälle, Funken und Störgeräusche. Das Antennenkabel wird möglichst weit von Fahrzeugverkabelung und Zündungsleitung verlegt und nicht parallel dazu geführt, weil sonst kapazitive und induktive Einkopplungen Störungen einschleppen. Aus funktechnischer Sicht ist die Mitte des Metalldaches der beste Antennenplatz: ausgedehnter, symmetrischer Erdplanenspiegel, gleichmäßiges Abstrahlungsdiagramm in alle Richtungen und kaum Abschattung. Kotflügel, Stoßstange und Armaturenbrett liefern einen ungleich großen, teilweise isolierten Erdplanenspiegel und erzeugen keulenförmige Diagramme. Magnetmount-Antennen benötigen zudem eine saubere, korrosionsfreie Metalloberfläche als Gegengewicht.",
+    "formel": "Kfz-Antenne: Mitte des Metalldaches (symmetrischer Erdplanenspiegel);  +Zuleitung kurz und mit Feinsicherung;  Antennenkabel nicht parallel zur Fahrzeugverkabelung",
+    "merksatz": "Mobil einbauen heißt: Herstelleranweisungen beachten, kurze gesicherte Zuleitung, Antenne in der Dachmitte – und Koax weit vom Kabelbaum weg.",
+    "verwandte_themen": [
+      "top_technik_eg1",
+      "top_technik_ej1",
+      "top_technik_ek2",
+      "top_technik_eg3"
+    ]
+  },
+  {
     "topic_id": "top_betrieb_ba1",
     "kategorie": "Betrieb",
     "titel": "Internationales Buchstabieralphabet",
