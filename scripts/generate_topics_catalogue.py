@@ -475,9 +475,9 @@ TOPICS = [
         "kategorie": "Technik",
         "titel": "Anlagensicherheit, Erdung & Blitzschutz",
         "kernaussage": "Antennenmaste und Koaxialkabel müssen nach VDE 0855 blitzstromtragfähig in den Gebäude-Potentialausgleich eingebunden werden.",
-        "erklaerung": "Außenantennen unterliegen der VDE 0855-300. Antennenstandrohre müssen mit mindestens 16 mm² Kupferdraht (oder 25 mm² Aluminium / 50 mm² Stahl) auf kürzestem Weg mit der Blitzschutz- oder Erdungsanlage verbunden werden. Alle Koaxialschirme werden über Erdungsschienen am Gebäudeeintritt in den Potentialausgleich einbezogen. Bei aufziehendem Gewitter: Antennenstecker ziehen und mit Abstand zur Wand ablegen!",
-        "formel": "Mindestquerschnitt Blitzschutzerdung: 16 mm² Cu, 25 mm² Al oder 50 mm² Stahl",
-        "merksatz": "Ein Antennenmast auf dem Dach ohne Erdung ist eine Einladung für den Blitz!",
+        "erklaerung": "Außenantennen unterliegen der VDE 0855-300. Antennenstandrohre müssen mit mindestens 16 mm² Kupferdraht (oder 25 mm² Aluminium / 50 mm² Stahl) auf kürzestem Weg mit der Blitzschutz- oder Erdungsanlage verbunden werden. Alle Koaxialschirme werden über Erdungsschienen am Gebäudeeintritt in den Potentialausgleich einbezogen. Bei aufziehendem Gewitter: Antennenstecker ziehen und mit Abstand zur Wand ablegen! In der Hausinstallation verbindet der Schutzkontakt des Schuko-Steckers das Gerätegehäuse mit dem PE-Leiter (Schutzleiter, Aderfarbe grün/gelb) der Steckdose; über ihn fließt im Fehlerfall der Ableitstrom, wodurch FI-Schutzschalter oder Sicherungen auslösen. Der PE-Leiter ist kein Arbeitsleiter und darf nicht mit dem Neutralleiter N (blau) verwechselt werden.",
+        "formel": "Mindestquerschnitt Blitzschutzerdung: 16 mm² Cu, 25 mm² Al oder 50 mm² Stahl;  Schutzkontakt = PE (grün/gelb), nie mit N (blau) verwechseln",
+        "merksatz": "Ein Antennenmast auf dem Dach ohne Erdung ist eine Einladung für den Blitz – und der Schutzkontakt gehört auf den PE-Leiter, nicht auf N!",
         "verwandte_themen": ["top_technik_ek1", "top_vorschriften_ve5", "top_vorschriften_ve6"]
     },
 

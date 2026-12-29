@@ -37,8 +37,10 @@ QUESTIONS = ROOT / "app/src/main/assets/questions_klasse_e.json"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_topics_catalogue import TOPICS as CATALOGUE  # noqa: E402
 
-NEW_TOPIC_IDS = ["top_technik_nf1", "top_technik_nk3"]
-NEW_TOPICS = [t for t in CATALOGUE if t["topic_id"] in NEW_TOPIC_IDS]
+# Karten, die dieses Skript im Themenkatalog verwaltet: fehlende werden
+# eingefuegt, vorhandene aus dem Katalog-Generator nachgezogen (Textaenderungen).
+MANAGED_TOPIC_IDS = ["top_technik_nf1", "top_technik_nk3", "top_technik_ek2"]
+NEW_TOPICS = [t for t in CATALOGUE if t["topic_id"] in MANAGED_TOPIC_IDS]
 
 # Zielzuordnung pro Gruppe.
 REMAP_GROUPS = {
@@ -50,6 +52,8 @@ REMAP_GROUPS = {
     "top_technik_nk3": ["NK307", "NK308", "NK309", "NK310"],
     # Personenschutz: Koerperdurchstroemung, Folgen, Ersthilfe.
     "top_technik_ek1": ["NK301", "NK302", "NK303", "NK304"],
+    # Erdung/Anlagensicherheit: Schutzkontakt (PE) in der Hausinstallation.
+    "top_technik_ek2": ["ND109"],
 }
 REMAP = {qid: tid for tid, qids in REMAP_GROUPS.items() for qid in qids}
 
@@ -64,6 +68,13 @@ def insert_missing_topics(topics: list) -> list:
     added = []
     for topic in NEW_TOPICS:
         if topic["topic_id"] in existing:
+            # Vorhandene Karte aus dem Katalog aktualisieren (Textaenderungen),
+            # Position bleibt erhalten.
+            for i, t in enumerate(topics):
+                if t["topic_id"] == topic["topic_id"] and t != topic:
+                    topics[i] = topic
+                    print(f'Themenkarte {topic["topic_id"]} aus dem Katalog '
+                          f'aktualisiert ("{topic["titel"]}").')
             continue
         # Nach der letzten Technik-Karte einsortieren, damit die Reihenfolge
         # wie im Themenlexikon bleibt.
