@@ -261,6 +261,16 @@ TOPICS = [
         "verwandte_themen": ["top_technik_ed4", "top_technik_ed5", "top_technik_ef4", "top_technik_ej2"]
     },
     {
+        "topic_id": "top_technik_nf1",
+        "kategorie": "Technik",
+        "titel": "Transceiver-Display, Bedienung & Schnittstellen",
+        "kernaussage": "Die Anzeige eines Transceivers bündelt Frequenz, Signalverlauf und Betriebszustand – Waterfall, S-Meter und RIT richtig zu lesen ist Grundlage für jeden Funkbetrieb.",
+        "erklaerung": "Ein Transceiver-Display zeigt mehrere Informationen gleichzeitig: die Betriebsfrequenz, das Spektrum mit Frequenzskala, das S-Meter (empfangene Signalstärke) sowie das Wasserfalldiagramm. Im Waterfall sind Frequenz und Zeit die Achsen, die Signalstärke erscheint als Farbton und/oder Helligkeit – dadurch erkennt man auch schwache Signale in starkem Störgeräusch (QRM/QRN) und kann Störungen zeitlich zuordnen. Wichtige Bedienelemente und Anschlüsse: PTT (Push-To-Talk, Tastung über das Mikrofon), VOX (Sprachsteuerung, sendet bei Stimme selbsttätig), RIT/Delta-Frequency (feine Frequenzkorrektur beim Empfang), CAT-Schnittstelle (Computersteuerung über RS-232/USB) sowie DATA-/PIN-Buchsen für digitale Betriebsarten. Ein Transceiver darf nie ohne angepasste Antenne oder Dummy Load getastet werden, weil sonst die hohe Reflexionsleistung die Endstufe zerstören kann.",
+        "formel": "Waterfall: x = Frequenz, y = Zeit, Farbe/Helligkeit = Signalstärke;  Sender nur mit SWR ≈ 1 (angepasste Antenne oder Dummy Load) tasten",
+        "merksatz": "Waterfall lesen heißt: Frequenz und Zeit auf den Achsen, Signalstärke als Farbe – und ohne Dummy Load nicht senden!",
+        "verwandte_themen": ["top_technik_ef3", "top_technik_ef6", "top_betrieb_be1", "top_technik_ei3"]
+    },
+    {
         "topic_id": "top_technik_ef4",
         "kategorie": "Technik",
         "titel": "Sendeendstufen & Linearität",

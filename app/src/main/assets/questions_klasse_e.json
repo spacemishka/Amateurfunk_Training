@@ -14192,8 +14192,8 @@
   {
     "id": "NF101",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Sendebetrieb. Wie wird die Anzeige 1 bezeichnet? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Sendebetrieb. Wie wird die Anzeige 1 bezeichnet?",
     "antworten": [
       "Amplitudenspektrum",
       "SWR-Meter",
@@ -14207,8 +14207,8 @@
   {
     "id": "NF102",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 2 im Sendebetrieb bezeichnet? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 2 im Sendebetrieb bezeichnet?",
     "antworten": [
       "Wasserfalldiagramm",
       "Amplitudenspektrum",
@@ -14222,8 +14222,8 @@
   {
     "id": "NF103",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Empfangsbetrieb. Wie wird die Anzeige 2 bezeichnet? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers im Empfangsbetrieb. Wie wird die Anzeige 2 bezeichnet?",
     "antworten": [
       "Amplitudenspektrum",
       "Wasserfalldiagramm",
@@ -14237,8 +14237,8 @@
   {
     "id": "NF104",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 3 bezeichnet? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 3 bezeichnet?",
     "antworten": [
       "Wasserfalldiagramm",
       "Power-Meter",
@@ -14252,8 +14252,8 @@
   {
     "id": "NF105",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 4 bezeichnet? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Wie wird die Anzeige 4 bezeichnet?",
     "antworten": [
       "Wasserfalldiagramm",
       "Power-Meter",
@@ -14267,8 +14267,8 @@
   {
     "id": "NF106",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
-    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Was wird im Wasserfalldiagramm dargestellt und wie erfolgt die Darstellung? ∞",
+    "topic_id": "top_technik_nf1",
+    "frage_text": "Die Darstellung zeigt das Display eines Transceivers. Was wird im Wasserfalldiagramm dargestellt und wie erfolgt die Darstellung?",
     "antworten": [
       "Frequenz und Signalstärke auf den Achsen und Zeit als Farbton und/oder Helligkeit.",
       "Frequenz und Zeit auf den Achsen und Signalstärke als Farbton und/oder Helligkeit.",
@@ -14282,7 +14282,7 @@
   {
     "id": "NF107",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Warum sollte ein Sender nie ohne angepasste Antenne oder Dummy Load betrieben werden?",
     "antworten": [
       "Durch die fehlende Last wird die Versorgungsspannung hochgeregelt, was zu Überspannungen führen kann.",
@@ -14297,7 +14297,7 @@
   {
     "id": "NF108",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Wie wird die Taste am Mikrofon bezeichnet, mit der man einen Transceiver auf Sendung schalten kann?",
     "antworten": [
       "RIT",
@@ -14312,7 +14312,7 @@
   {
     "id": "NF109",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Wie wird die Einstellung bezeichnet, bei der man einen Transceiver durch die Stimme auf Sendung schalten kann?",
     "antworten": [
       "PTT",
@@ -14327,7 +14327,7 @@
   {
     "id": "NF110",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Ihr Transceiver schaltet automatisch auf Sendung. Was kann die Ursache sein?",
     "antworten": [
       "Relaisablage ist aktiviert.",
@@ -14342,7 +14342,7 @@
   {
     "id": "NF111",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Die Gegenstation antwortet Ihrem Anruf in SSB-Sprechfunk auf einer geringfügig abweichenden Frequenz. Was sollten Sie tun, um die Empfangsfrequenz Ihres Transceivers anzupassen, ohne dabei die Sendefrequenz zu verstellen?",
     "antworten": [
       "Notchfilter einschalten",
@@ -14357,7 +14357,7 @@
   {
     "id": "NF112",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Ihr QSO-Partner meldet bei einem SSB-QSO im 2 m-Band: „Sie senden nicht exakt auf meiner Frequenz“. Was könnte die Ursache sein?",
     "antworten": [
       "CW-Filter ist aktiviert.",
@@ -14372,7 +14372,7 @@
   {
     "id": "NF113",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Warum befinden sich bei Satellitenbetrieb Upund Downlink in der Regel nicht im gleichen Frequenzband? Man benutzt unterschiedliche Frequenzbänder, weil ...",
     "antworten": [
       "man damit den Dopplereffekt vermindert.",
@@ -14387,7 +14387,7 @@
   {
     "id": "NF114",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Wie kann eine Verbindung zwischen Funkgerät und Computer für digitale Übertragungsverfahren (z. B. FT8 oder WSPR) hergestellt werden?",
     "antworten": [
       "Es wird ein Software-Modem installiert und der ALC-Anschluss des Funkgeräts direkt mit dem Computer verbunden (ggf. auch mittels Adapter).",
@@ -14402,7 +14402,7 @@
   {
     "id": "NF115",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Manche FM-Transceiver verfügen über einen analogen Datenanschluss (z. B. mit DATA beschriftet oder als 9600-Port bezeichnet). Dieser dient im Wesentlichen dazu, ...",
     "antworten": [
       "durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.",
@@ -14417,7 +14417,7 @@
   {
     "id": "NF116",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Manche Transceiver verfügen über eine sogenannte CAT-Schnittstelle. Dieser Anschluss dient dazu, ...",
     "antworten": [
       "durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.",
@@ -14432,7 +14432,7 @@
   {
     "id": "NF117",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Welcher unerwünschte Effekt kann eintreten, wenn ein Funkgerät mittels Computer gesteuert wird?",
     "antworten": [
       "Der Vorverstärker ist außer Funktion, wodurch Nachbarkanäle und Frequenzen in anderen Bändern gestört werden könnten.",
@@ -14447,7 +14447,7 @@
   {
     "id": "NF118",
     "kategorie": "Technik",
-    "topic_id": "top_technik_ef3",
+    "topic_id": "top_technik_nf1",
     "frage_text": "Was wird unter einem Digipeater verstanden?",
     "antworten": [
       "Ein integrierter Schaltkreis, der digitale Signale für die Modulation im Funkgerät vorbereitet. Hierbei wird das Rufzeichen der Station regelmäßig in den Datenstrom eingefügt.",
@@ -14883,7 +14883,7 @@
     "id": "NG302",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg4",
-    "frage_text": "Worauf deutet die dargestellte Anzeige des SWR-Meters hin? ∞",
+    "frage_text": "Worauf deutet die dargestellte Anzeige des SWR-Meters hin?",
     "antworten": [
       "Eine zu hohe Sendeleistung",
       "Eine gut angepasste Antenne",
