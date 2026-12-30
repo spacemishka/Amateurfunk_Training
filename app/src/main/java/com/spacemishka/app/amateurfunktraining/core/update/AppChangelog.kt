@@ -26,6 +26,17 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.16",
+            title = "Grafiken zoomen, Q-Gruppen auf einen Blick",
+            features = listOf(
+                "Grafiken lassen sich jetzt antippen und im Vollbild vergrößern: mit zwei Fingern zoomen, per Doppeltipp zwischen 1-fach und 2,5-fach wechseln, durch Ziehen verschieben. Dichte Diagramme wie das Kabeldämpfungsdiagramm (EG312–EG316) sind damit vollständig lesbar.",
+                "Solche dichten Diagramme werden außerdem gleich in der Fragekarte über die volle Breite dargestellt statt auf 260 dp Höhe gestaucht, und das Kabeldämpfungsdiagramm wurde mit vierfacher Auflösung neu aus dem Prüfungs-PDF gerendert.",
+                "Im Bereich Q-Codes steht ganz oben eine aufklappbare Übersicht aller 20 Q-Gruppen – Code und Bedeutung, nach Bereichen sortiert (Betrieb, Station, Signal, Technik, Telegrafie).",
+                "Die Themenlexikon-Kachel auf der Startseite zeigt jetzt die tatsächliche Kartenzahl aus dem Katalog (81) statt eines fest eingetragenen Werts.",
+                "Die Erklärungen zu den Oszilloskop-Fragen EB406 und EB411 erklären nun, wie man das Schirmbild abliest (Teilungen zählen, passende Achse wählen); die Themenkarte „Sinusförmige Signale & Wechselgrößen“ enthält dieselbe Anleitung."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.15",
             title = "Grafiken vollständig",
             features = listOf(
