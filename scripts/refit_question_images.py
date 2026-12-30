@@ -78,7 +78,9 @@ def column_bounds(page, left):
         x1 = (min(w[0] for w in right_words) - 3) if right_words else page.rect.x1 - 20
         return x0, x1
     x0 = (max(w[2] for w in left_words) + 3) if left_words else COL_SPLIT
-    x1 = min(page.rect.x1 - 20, max([w[2] for w in right_words], default=550) + 30)
+    # rechte Spalte: bis zum Seitenrand, nicht bis zum Textende — Zeichnungen duerfen
+    # weiter nach rechts reichen als der Text (NF403: Linie bis x=522, Text nur bis 490)
+    x1 = page.rect.x1 - 18
     return x0, x1
 
 
@@ -136,14 +138,18 @@ def compute_clip(page, q_bbox, qid):
         q_bottom = q_bbox.y1
     top = q_bottom + 1.5
     words = page.get_text('words')
+    # Beschriftungen duerfen unmittelbar unter der Fragezeile beginnen und dabei ein
+    # wenig in deren Zeilenbox hineinragen (EB103: „Metallbeläge" beginnt auf der
+    # Grundlinie der letzten Fragezeile).
     band_words = [fitz.Rect(w[:4]) for w in words
                   if w[0] >= cx0 - 2 and w[2] <= cx1 + 2
-                  and w[1] >= top - 1 and w[3] <= bottom + 1]
+                  and w[1] >= q_bottom - 3 and w[3] <= bottom + 1]
     if not band_draw:
         return None
     els = band_draw + band_words
     x0 = max(cx0, min(e.x0 for e in els) - PAD)
-    y0 = max(top, min(e.y0 for e in els) - PAD)
+    # oben hoechstens bis knapp an die Fragezeile heran (kein Fragetext im Bild)
+    y0 = max(q_bottom - 0.5, min(e.y0 for e in els) - PAD)
     x1 = min(cx1, max(e.x1 for e in els) + PAD)
     y1 = min(bottom, max(e.y1 for e in els) + PAD)
     return fitz.Rect(x0, y0, x1, y1)
