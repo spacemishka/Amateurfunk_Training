@@ -164,7 +164,8 @@ fun AmateurfunkApp(
         HomeViewModel(
             questionRepository = questionRepository,
             progressRepository = progressRepository,
-            examRepository = examRepository
+            examRepository = examRepository,
+            topicRepository = topicRepository
         )
     }
 

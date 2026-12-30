@@ -311,7 +311,10 @@ fun HomeScreen(
                             }
 
                             item {
-                                ThemenlexikonCard(onOpenLexicon = onOpenLexicon)
+                                ThemenlexikonCard(
+                                    onOpenLexicon = onOpenLexicon,
+                                    cardCount = state.lexiconCardCount
+                                )
                             }
 
                             item {
@@ -390,7 +393,10 @@ fun HomeScreen(
 
                     // Themenlexikon & Nachschlagewerk (MVP 4)
                     item {
-                        ThemenlexikonCard(onOpenLexicon = onOpenLexicon)
+                        ThemenlexikonCard(
+                            onOpenLexicon = onOpenLexicon,
+                            cardCount = state.lexiconCardCount
+                        )
                     }
 
                     // Formelsammlung & Nachschlagewerk (MVP 5)
@@ -1126,14 +1132,18 @@ private fun ExamSimulationCard(
 @Composable
 private fun ThemenlexikonCard(
     onOpenLexicon: () -> Unit,
+    cardCount: Int = 0,
     modifier: Modifier = Modifier
 ) {
+    // Zahl kommt aus dem Themenkatalog (vorher stand hier die hartkodierte 79, obwohl
+    // der Katalog 81 Karten hat); solange nichts geladen ist, bleibt der Text allgemein.
+    val kartenText = if (cardCount > 0) "$cardCount Wissenskarten" else "Wissenskarten"
     Card(
         modifier = modifier
             .fillMaxWidth()
             .clickable(onClick = onOpenLexicon)
             .semantics {
-                contentDescription = "Themenlexikon: 79 Wissenskarten mit Kernaussage, Formeln und Eselsbrücken öffnen"
+                contentDescription = "Themenlexikon: $kartenText mit Kernaussage, Formeln und Eselsbrücken öffnen"
             },
         shape = RoundedCornerShape(16.dp),
         colors = CardDefaults.cardColors(
@@ -1189,7 +1199,7 @@ private fun ThemenlexikonCard(
                 }
 
                 Text(
-                    text = "79 Wissenskarten mit Kernaussagen, Formeln & Eselsbrücken nachschlagen.",
+                    text = "$kartenText mit Kernaussagen, Formeln & Eselsbrücken nachschlagen.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     lineHeight = 16.sp

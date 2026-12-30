@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.spacemishka.app.amateurfunktraining.core.data.ProgressRepository
 import com.spacemishka.app.amateurfunktraining.core.data.QuestionRepository
+import com.spacemishka.app.amateurfunktraining.core.data.TopicRepository
 import com.spacemishka.app.amateurfunktraining.core.model.Category
 import com.spacemishka.app.amateurfunktraining.core.model.CategoryProgress
 import com.spacemishka.app.amateurfunktraining.core.model.ProgressStatus
@@ -31,13 +32,18 @@ data class HomeUiState(
     val examReadiness: ExamReadiness? = null,
     val lastExamEntry: ExamHistoryEntry? = null,
     val latestExamMistakeIds: List<String> = emptyList(),
+    /** Anzahl der Wissenskarten im Themenlexikon (0 = noch nicht geladen). */
+    val lexiconCardCount: Int = 0,
     val errorMessage: String? = null
 )
 
 class HomeViewModel(
     private val questionRepository: QuestionRepository,
     private val progressRepository: ProgressRepository,
-    private val examRepository: ExamRepository? = null
+    private val examRepository: ExamRepository? = null,
+    // Optional, damit bestehende Testaufrufe gueltig bleiben; liefert die Kartenzahl
+    // fuer die Lexikon-Kachel (vorher stand dort die hartkodierte Zahl 79).
+    private val topicRepository: TopicRepository? = null
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(HomeUiState())
@@ -84,6 +90,7 @@ class HomeViewModel(
                 val readiness = examRepository?.getReadiness()
                 val recentHistory = examRepository?.getRecentExamResults(1)
                 val mistakes = examRepository?.getLatestWrongQuestionIds(50) ?: emptyList()
+                val lexiconCardCount = topicRepository?.getAllTopics()?.size ?: 0
 
                 _uiState.update {
                     it.copy(
@@ -94,7 +101,8 @@ class HomeViewModel(
                         problemCount = problemCount,
                         examReadiness = readiness,
                         lastExamEntry = recentHistory?.firstOrNull(),
-                        latestExamMistakeIds = mistakes
+                        latestExamMistakeIds = mistakes,
+                        lexiconCardCount = lexiconCardCount
                     )
                 }
 
