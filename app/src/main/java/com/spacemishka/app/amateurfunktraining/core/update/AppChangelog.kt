@@ -26,6 +26,16 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.13",
+            title = "Erklärungen für alle 1034 Fragen",
+            features = listOf(
+                "Alle 1034 Prüfungsfragen haben jetzt eine ausformulierte Erklärung: Rechenweg mit Zahlen, der physikalische oder rechtliche Zusammenhang und die typischen Fallstricke der falschen Antworten.",
+                "Rechenaufgaben rechnen Schritt für Schritt vor – Formel, eingesetzte Werte, Ergebnis, dazu eine Gegenprobe.",
+                "Bandgrenzen, Bandplan-Frequenzen, Leistungsgrenzen und Bandbreiten nennen ihre Quelle (AFuV Anlage 1, IARU-Region-1-Bandplan) und eine Merkhilfe wie die Wellenlängen-Kontrolle.",
+                "Dazu Korrekturen: fehlende Schaltzeichen-Grafik bei NC301 ergänzt, hohe Fragengrafiken vollständig lesbar, passendere Themenkarten für Mobilbetrieb, Personenschutz, Transceiver-Bedienung und Erdung."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.12",
             title = "Bandnamen & Übungsfortschritt",
             features = listOf(
