@@ -26,6 +26,14 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.14",
+            title = "Schnellerer Update-Hinweis",
+            features = listOf(
+                "Der Hinweis auf eine neue Version erscheint jetzt spätestens eine Stunde nach der Veröffentlichung – vorher konnten bis zu 24 Stunden vergehen, weil der Update-Check nur einmal am Tag bei GitHub nachfragte.",
+                "Release-APKs werden ab dieser Version mit dem festen Projektschlüssel signiert. Künftige Releases lassen sich damit direkt über die Vorgängerversion installieren; für den Wechsel von 1.0.13 auf 1.0.14 ist einmalig eine Neuinstallation nötig."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.13",
             title = "Erklärungen für alle 1034 Fragen",
             features = listOf(

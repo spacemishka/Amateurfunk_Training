@@ -26,9 +26,12 @@ private data class LatestReleaseDto(
 /**
  * Prueft die GitHub-Releases nach einer neueren App-Version.
  *
- * Der Netzwerk-Check ist auf 24 Stunden gedrosselt; Ergebnis und bereits
+ * Der Netzwerk-Check ist auf eine Stunde gedrosselt; Ergebnis und bereits
  * wegklickbare Version werden in SharedPreferences zwischengespeichert,
- * damit der Hinweis nicht bei jedem App-Start erneut erscheint.
+ * damit der Hinweis nicht bei jedem App-Start erscheint. Ein neues Release
+ * wird dadurch spaetestens eine Stunde nach der Veroeffentlichung gemeldet
+ * (vorher 24 Stunden, wodurch ein frisch veroeffentlichtes Release einen
+ * ganzen Tag lang unbemerkt blieb).
  */
 class UpdateCheckManager(private val context: Context) {
 
@@ -104,7 +107,7 @@ class UpdateCheckManager(private val context: Context) {
         private const val KEY_LAST_CHECK = "last_check_ms"
         private const val KEY_LAST_NEWER_TAG = "last_newer_tag"
         private const val KEY_DISMISSED_TAG = "dismissed_tag"
-        private const val CHECK_INTERVAL_MS = 24L * 60 * 60 * 1000
+        private const val CHECK_INTERVAL_MS = 60L * 60 * 1000
         private const val CONNECT_TIMEOUT_MS = 10_000
         private const val READ_TIMEOUT_MS = 10_000
         private const val API_URL =
