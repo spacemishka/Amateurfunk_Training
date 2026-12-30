@@ -5066,7 +5066,7 @@
       "Ich rufe zwischen 14 290 und 14 300 kHz und höre auf 14 205 kHz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE311). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich rufe zwischen 14 290 und 14 300 kHz und höre auf 14 205 kHz.“.",
+    "erklaerung": "Rechnung: Die Gegenstation sendet auf 14 205 kHz und weist mit „tuning 290 to 300 up“ auf ihren Hörbereich hin: 14 290 kHz bis 14 300 kHz, also 85 bis 95 kHz oberhalb ihrer Sendefrequenz — noch innerhalb des 20-m-Bandes (14 000–14 350 kHz). Sie rufen daher irgendwo zwischen 14 290 und 14 300 kHz und hören auf 14 205 kHz, wo die Gegenstation sendet.\n\nDer Split-Betrieb trennt Sende- und Empfangsfrequenz: die Gegenstation hört in einem freien Bereich abseits ihrer CQ-Frequenz, damit der Anrufverkehr die Ruf-Frequenz nicht belegt. Senden und Hören sind dabei immer gegenläufig.\n\nFallstricke: „Ich rufe auf 14 205 kHz und höre zwischen 14 290 und 14 300 kHz“ dreht die Richtungen um; „rufe und höre zwischen 14 290 und 14 300 kHz“ lässt die Sendefrequenz der Gegenstation außer Acht; „rufe auf 14 290 und höre auf 14 300“ teilt den Bereich willkürlich auf.",
     "bild_svg": null
   },
   {
@@ -6326,7 +6326,7 @@
       "316 m"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB311). Die als fachlich korrekt festgelegte Musterlösung lautet: „163 m“.",
+    "erklaerung": "Rechnung: λ = c / f = 300 / f[MHz] m. Mit f = 1,84 MHz: λ = 300 / 1,84 ≈ 163 m. Alternative Rechnung über die Lichtgeschwindigkeit: λ = 3·10⁸ m/s / 1,84·10⁶ Hz ≈ 163 m.\n\nDie Wellenlänge ist der Weg, den die Welle in einer Periodendauer zurücklegt; im Freiraum gilt λ = c/f, mit c ≈ 300 000 km/s.\n\nFallstricke: 61,3 m vertauscht f und λ (300/4,9); 6,13 m und 316 m sind Zehnerpotenz-Fehler bei der Umrechnung kHz ↔ MHz.",
     "bild_svg": null
   },
   {
@@ -6341,7 +6341,7 @@
       "7,15 m"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB312). Die als fachlich korrekt festgelegte Musterlösung lautet: „14,29 m“.",
+    "erklaerung": "Rechnung: λ = 300 / f[MHz] = 300 / 21 ≈ 14,29 m.\n\nIm Freiraum gilt λ = c/f mit c ≈ 3·10⁸ m/s; für f in MHz liefert 300/f die Wellenlänge in Metern.\n\nFallstricke: 12,86 m und 6,43 m entstehen durch Vertauschen von f und λ; 7,15 m ist die Hälfte des richtigen Werts (Halbwellenlänge statt Wellenlänge).",
     "bild_svg": null
   },
   {
@@ -6356,7 +6356,7 @@
       "10,5 m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB313). Die als fachlich korrekt festgelegte Musterlösung lautet: „10,5 m“.",
+    "erklaerung": "Rechnung: λ = 300 / 28,5 ≈ 10,5 m.\n\nλ = c/f; mit f in MHz ergibt 300/f die Wellenlänge in Metern. Das 10-m-Band trägt seinen Namen genau deshalb: 28,5 MHz liegt mitten im Band.\n\nFallstricke: 15,0 m gehört zu 20 MHz; 9,49 m und 9,49 cm sind Rechenfehler bzw. ein Einheitenfehler (m statt cm).",
     "bild_svg": null
   },
   {
@@ -7031,7 +7031,7 @@
       "22,3 kΩ"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC117). Die als fachlich korrekt festgelegte Musterlösung lautet: „22 kΩ“.",
+    "erklaerung": "Rechnung: Der SMD-Code 223 bedeutet: erste zwei Ziffern 22, dritte Ziffer = Anzahl der Nullen → 22 · 10³ = 22000 Ω = 22 kΩ.\n\nBei dreistelligen SMD-Kennzeichnungen stehen die ersten beiden Ziffern für den Wert und die dritte für den Exponenten (Zehnerpotenz).\n\nFallstricke: 223 Ω liest den Code direkt als Zahl; 220 Ω setzt nur eine Null an; 22,3 kΩ deutet die dritte Ziffer als Dezimalstelle.",
     "bild_svg": null
   },
   {
@@ -9896,7 +9896,7 @@
       "2,08 m"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG109). Die als fachlich korrekt festgelegte Musterlösung lautet: „6,58 m“.",
+    "erklaerung": "Rechnung: Zuerst die Wellenlänge: λ = 300 / 28,5 ≈ 10,53 m. Ein 5/8-λ-Strahler ist also 5/8 · 10,53 m ≈ 6,58 m lang.\n\nDie elektrische Länge eines Vertikalstrahlers wird immer als Anteil der Wellenlänge angegeben; 5/8 λ ist ein Kompromiss zwischen flachem Abstrahlwinkel und guter Anpassung.\n\nFallstricke: 5,26 m ist die Halbwellenlänge (λ/2); 3,29 m eine Viertelwelle (λ/4); 2,08 m eine 1/5-Welle — jeweils λ = 10,53 m zugrunde gelegt.",
     "bild_svg": null
   },
   {
@@ -12386,7 +12386,7 @@
       "160 m-Band: 25,5 m, 80 m-Band: 12,7 m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK106). Die als fachlich korrekt festgelegte Musterlösung lautet: „160 m-Band: 25,5 m, 80 m-Band: 12,7 m“.",
+    "erklaerung": "Rechnung: Die Fernfeld-Näherung setzt einen Abstand von mehr als λ/(2π) voraus. Mit λ = 300/f: 160-m-Band (f ≈ 1,87 MHz) → λ ≈ 160 m → λ/(2π) ≈ 25,5 m; 80-m-Band (f ≈ 3,76 MHz) → λ ≈ 80 m → λ/(2π) ≈ 12,7 m.\n\nDie Näherungsformel für den Personenschutz-Sicherheitsabstand unterstellt eine ebene Welle (Fernfeld). Liegt das Ergebnis unterhalb von etwa λ/(2π), befindet man sich im Nahfeld, wo diese Annahme nicht mehr gilt und die Berechnung ungültig wird.\n\nFallstricke: 51,0 m / 25,4 m verdoppeln die Grenze; 12,8 m / 6,4 m und 640 m / 320 m sind Zehnerpotenz- bzw. Faktorfehler.",
     "bild_svg": null
   },
   {
@@ -12416,7 +12416,7 @@
       "20,7 m"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK108). Die als fachlich korrekt festgelegte Musterlösung lautet: „5,0 m“.",
+    "erklaerung": "Rechnung: Zuerst die Leistung am Antennenfußpunkt: 100 W abzüglich 1,5 dB Kabeldämpfung → 100 W / 10^(1,5/10) = 100 / 1,41 ≈ 70,8 W. Der Antennengewinn von 7,5 dBd entspricht 7,5 + 2,15 = 9,65 dBi → 10^(9,65/10) ≈ 9,2-fach, also EIRP = 70,8 W · 9,2 ≈ 652 W. Damit: s = √(30 · EIRP) / E = √(30 · 652) / 28 = √19560 / 28 ≈ 139,9 / 28 ≈ 5,0 m.\n\nIm Fernfeld fällt die Feldstärke mit 1/r ab; der Sicherheitsabstand ist der Abstand, in dem der Grenzwert 28 V/m erreicht wird. Kabelverluste vor der Antenne verringern die abgestrahlte Leistung, der Antennengewinn erhöht sie.\n\nFallstricke: 3,9 m entsteht, wenn man 7,5 dBd als dBi einsetzt (2,15 dB zu wenig); 2,5 m und 20,7 m sind Faktor- bzw. Zehnerpotenzfehler.",
     "bild_svg": null
   },
   {
@@ -12596,7 +12596,7 @@
       "13,33 m und 6,67 m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA101). Die als fachlich korrekt festgelegte Musterlösung lautet: „13,33 m und 6,67 m“.",
+    "erklaerung": "Rechnung: 2/3 von 20 m = 20 · 2/3 ≈ 13,33 m; das Reststück ist 20 − 13,33 = 6,67 m (also 1/3 von 20 m).\n\nDie Bruchangabe bezieht sich auf die Gesamtlänge; die beiden Teilstücke ergänzen sich immer zur Ausgangslänge.\n\nFallstricke: 11,11 m / 8,89 m entsprechen 5/9 und 4/9; 12,22 m / 7,78 m und 14,44 m / 5,56 m entstehen durch falsche Bruchrechnung.",
     "bild_svg": null
   },
   {
@@ -12626,7 +12626,7 @@
       "26,2 m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA103). Die als fachlich korrekt festgelegte Musterlösung lautet: „26,2 m“.",
+    "erklaerung": "Rechnung: 210 g entsprechen 100 m, also 2,1 g pro Meter. Für 55 g gilt: L = 55 g / 2,1 g/m ≈ 26,2 m (Dreisatz: 55 · 100 / 210).\n\nMasse und Länge sind bei gleichem Material und Querschnitt proportional; der Quotient aus Masse und Masse pro Meter ergibt die Länge.\n\nFallstricke: 115 m und 382 m sind Rechenfehler (55 · 2,1 bzw. 210/0,55); 38,2 m verschiebt das Komma.",
     "bild_svg": null
   },
   {
