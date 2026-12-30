@@ -5741,7 +5741,7 @@
       "1,5 dB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA107). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 dB“.",
+    "erklaerung": "Rechnung: 10·log₁₀(P₂/P₁) = 10·log₁₀(2) = 10·0,301 ≈ 3 dB — eine Verdopplung der Leistung entspricht 3 dB. Falle: 6 dB wären die Verdopplung der Spannung (20·log) oder eine Vervierachlung der Leistung.",
     "bild_svg": null
   },
   {
@@ -5756,7 +5756,7 @@
       "420 ⋅10−5 A."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA108). Die als fachlich korrekt festgelegte Musterlösung lautet: „420 ⋅10−6 A.“.",
+    "erklaerung": "Rechnung: 0,00042 A = 4,2·10⁻⁴ A = 420·10⁻⁶ A = 420 µA — das Komma rutscht um zwei Stellen von 10⁻⁴ auf 10⁻⁶, daher 420 (nicht 42) µA.",
     "bild_svg": null
   },
   {
@@ -5771,7 +5771,7 @@
       "42 ⋅10−3 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA109). Die als fachlich korrekt festgelegte Musterlösung lautet: „42 ⋅10−3 A.“.",
+    "erklaerung": "Rechnung: 0,042 A = 4,2·10⁻² A = 42·10⁻³ A = 42 mA. Falle: 0,42 mA wäre 0,00042 A, also eine Zehnerpotenz daneben.",
     "bild_svg": null
   },
   {
@@ -5786,7 +5786,7 @@
       "42 ⋅106 Hz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA110). Die als fachlich korrekt festgelegte Musterlösung lautet: „4, 2 ⋅106 Hz.“.",
+    "erklaerung": "Rechnung: 4 200 000 Hz = 4,2·10⁶ Hz. Die Zahl 4,2 bleibt gleich; nur der Exponent ändert sich (10⁶ = eine Million).",
     "bild_svg": null
   },
   {
@@ -5801,7 +5801,7 @@
       "10 ⋅10−6 V."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA111). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 ⋅10−6 V.“.",
+    "erklaerung": "Rechnung: 0,01 mV = 0,01·10⁻³ V = 0,00001 V = 10 µV (1 mV = 1000 µV). Falle: 0,01 mV ist nicht 0,01 V.",
     "bild_svg": null
   },
   {
@@ -5816,7 +5816,7 @@
       "2 ⋅103Ω."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA112). Die als fachlich korrekt festgelegte Musterlösung lautet: „2 ⋅103Ω.“.",
+    "erklaerung": "Rechnung: 0,002 MΩ = 0,002·10⁶ Ω = 2000 Ω = 2 kΩ. Falle: Mega ist 10⁶, nicht 10³.",
     "bild_svg": null
   },
   {
@@ -5831,7 +5831,7 @@
       "0,2 µW."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA113). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,2 µW.“.",
+    "erklaerung": "Rechnung: 2·10⁻⁷ W = 0,2·10⁻⁶ W = 0,2 µW.",
     "bild_svg": null
   },
   {
@@ -5846,7 +5846,7 @@
       "−5 W."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA114). Die als fachlich korrekt festgelegte Musterlösung lautet: „500 mW.“.",
+    "erklaerung": "Rechnung: 5·10⁻¹ W = 0,5 W = 500 mW.",
     "bild_svg": null
   },
   {
@@ -5861,7 +5861,7 @@
       "220 nF."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA115). Die als fachlich korrekt festgelegte Musterlösung lautet: „220 nF.“.",
+    "erklaerung": "Rechnung: 0,22 µF = 0,22·10⁻⁶ F = 220·10⁻⁹ F = 220 nF — von µ auf n sind es drei Zehnerpotenzen, also die Zahl um drei Stellen verschieben.",
     "bild_svg": null
   },
   {
@@ -5876,7 +5876,7 @@
       "3,750 MHz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA116). Die als fachlich korrekt festgelegte Musterlösung lautet: „3,750 MHz.“.",
+    "erklaerung": "Rechnung: 3750 kHz = 3750/1000 MHz = 3,75 MHz = 3 750 000 Hz.",
     "bild_svg": null
   },
   {
@@ -6026,7 +6026,7 @@
       "1500 V/m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB102). Die als fachlich korrekt festgelegte Musterlösung lautet: „1500 V/m“.",
+    "erklaerung": "Rechnung: E = U/d = 9 V / 0,006 m = 1500 V/m (0,6 cm = 0,006 m). Die Feldstaerke im Kondensator ist die Spannung pro Plattenabstand.",
     "bild_svg": null
   },
   {
@@ -6041,7 +6041,7 @@
       "200 V/m"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB103). Die als fachlich korrekt festgelegte Musterlösung lautet: „2000 kV/m“.",
+    "erklaerung": "Rechnung: E = U/d = 300 V / 0,00015 m = 2·10⁶ V/m = 2000 kV/m (0,15 mm = 0,00015 m).",
     "bild_svg": "question_images/EB103.png"
   },
   {
@@ -6056,7 +6056,7 @@
       "60 kV"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB104). Die als fachlich korrekt festgelegte Musterlösung lautet: „6 kV“.",
+    "erklaerung": "Rechnung: U = E·d = 400 kV/cm · 0,015 cm = 6 kV (0,15 mm = 0,015 cm). Dielektrische Festigkeit mal Folienstärke ergibt die maximale Spannung.",
     "bild_svg": null
   },
   {
@@ -6371,7 +6371,7 @@
       "3,75 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB314). Die als fachlich korrekt festgelegte Musterlösung lautet: „3,75 MHz“.",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 80 m = 3,75·10⁶ Hz = 3,75 MHz.",
     "bild_svg": null
   },
   {
@@ -6386,7 +6386,7 @@
       "1 GHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB315). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 GHz“.",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,03 m = 10¹⁰ Hz = 10 GHz (30 mm = 0,03 m).",
     "bild_svg": null
   },
   {
@@ -6401,7 +6401,7 @@
       "3 MHz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB316). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 GHz.“.",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,1 m = 3·10⁹ Hz = 3 GHz (10 cm = 0,1 m).",
     "bild_svg": null
   },
   {
@@ -6416,7 +6416,7 @@
       "460 V."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB401). Die als fachlich korrekt festgelegte Musterlösung lautet: „325 V.“.",
+    "erklaerung": "Rechnung: U_Scheitel = √2 · U_eff = 1,414 · 230 V ≈ 325 V.",
     "bild_svg": null
   },
   {
@@ -6431,7 +6431,7 @@
       "651 V."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB402). Die als fachlich korrekt festgelegte Musterlösung lautet: „651 V.“.",
+    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 325 V ≈ 651 V — der Scheitelwert (325 V) wird doppelt gezählt.",
     "bild_svg": null
   },
   {
@@ -6446,7 +6446,7 @@
       "24 V"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB403). Die als fachlich korrekt festgelegte Musterlösung lautet: „34 V“.",
+    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 1,414 · 12 V ≈ 33,9 V ≈ 34 V.",
     "bild_svg": null
   },
   {
@@ -6461,7 +6461,7 @@
       "8,5 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB404). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,5 V“.",
+    "erklaerung": "Rechnung: U_eff = U_Scheitel/√2 = 12 V / 1,414 ≈ 8,49 V ≈ 8,5 V.",
     "bild_svg": null
   },
   {
@@ -6521,7 +6521,7 @@
       "20 kHz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB408). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 kHz.“.",
+    "erklaerung": "Rechnung: f = 1/T = 1/(50·10⁻⁶ s) = 20 000 Hz = 20 kHz.",
     "bild_svg": null
   },
   {
@@ -7241,7 +7241,7 @@
       "Die Induktivität steigt auf 24 µH."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC307). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Induktivität steigt auf 48 µH.“.",
+    "erklaerung": "Rechnung: Bei gleicher Wickellänge gilt L ∝ N² (Induktivität proportional zum Quadrat der Windungszahl). Verdoppelung: L2 = L1 · 2² = 12 µH · 4 = 48 µH.",
     "bild_svg": "question_images/EC307.png"
   },
   {
@@ -7541,7 +7541,7 @@
       "70 Ω/0,06 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC516). Die als fachlich korrekt festgelegte Musterlösung lautet: „150 Ω/0,1 W“.",
+    "erklaerung": "Rechnung: Spannung am Vorwiderstand U_R = 5,5 V − 1,75 V = 3,75 V. R = U_R / I = 3,75 V / 0,025 A = 150 Ω. Leistung U_R · I = 3,75 V · 0,025 A ≈ 0,09 W ≈ 0,1 W.",
     "bild_svg": "question_images/EC516.png"
   },
   {
@@ -7901,7 +7901,7 @@
       "3,0 V"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED103). Die als fachlich korrekt festgelegte Musterlösung lautet: „6,0 V“.",
+    "erklaerung": "Rechnung: Spannungsteiler U₂ = U·R₂/(R₁+R₂) = 9 V · 20 kΩ/(10 kΩ+20 kΩ) = 9 V · 2/3 = 6,0 V. Falle: U₁ = 9 V · 1/3 = 3,0 V wäre der Anteil am Vorwiderstand.",
     "bild_svg": "question_images/ED103.png"
   },
   {
@@ -7916,7 +7916,7 @@
       "500 Ω"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED104). Die als fachlich korrekt festgelegte Musterlösung lautet: „80 Ω“.",
+    "erklaerung": "Rechnung: Parallelschaltung R = (R₁·R₂)/(R₁+R₂) = (100·400)/(100+400) Ω = 40 000/500 Ω = 80 Ω.",
     "bild_svg": null
   },
   {
@@ -7931,7 +7931,7 @@
       "150 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED105). Die als fachlich korrekt festgelegte Musterlösung lautet: „40 Ω“.",
+    "erklaerung": "Rechnung: Parallelschaltung R = (R₁·R₂)/(R₁+R₂) = (50·200)/(50+200) Ω = 10 000/250 Ω = 40 Ω.",
     "bild_svg": null
   },
   {
@@ -7946,7 +7946,7 @@
       "2,7 kΩ"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED106). Die als fachlich korrekt festgelegte Musterlösung lautet: „5,1 kΩ“.",
+    "erklaerung": "Rechnung: Bei n gleichen Widerständen in Parallelschaltung gilt R_ges = R/n, also R = n·R_ges = 3 · 1,7 kΩ = 5,1 kΩ.",
     "bild_svg": null
   },
   {
@@ -7961,7 +7961,7 @@
       "1 W bei Parallel- und bei Reihenschaltung."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED107). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 W bei Parallel- und bei Reihenschaltung.“.",
+    "erklaerung": "Rechnung: In Reihe teilt sich die Spannung gleichmäßig, jeder Widerstand nimmt 1 W auf → Gesamtleistung 3·1 W = 3 W. In Parallelschaltung liegt die gleiche Spannung an, jeder kann 1 W abführen → ebenfalls 3 W. Voraussetzung: exakt gleiche Widerstände.",
     "bild_svg": null
   },
   {
@@ -8111,7 +8111,7 @@
       "0,027 µF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED117). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,3 µF“.",
+    "erklaerung": "Rechnung: Einheit angleichen: C1 = 0,1 µF, C2 = 150 nF = 0,15 µF, C3 = 50 000 pF = 0,05 µF. Parallelschaltung: C_Ges = 0,1 + 0,15 + 0,05 = 0,3 µF.",
     "bild_svg": null
   },
   {
@@ -8126,7 +8126,7 @@
       "7021 pF"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED118). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,070 µF“.",
+    "erklaerung": "Rechnung: Angleichen: C1 = 22 nF, C2 = 0,033 µF = 33 nF, C3 = 15 000 pF = 15 nF. Parallelschaltung: C_Ges = 22 + 33 + 15 = 70 nF = 0,070 µF.",
     "bild_svg": null
   },
   {
@@ -8141,7 +8141,7 @@
       "0,990 µF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED119). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,110 µF“.",
+    "erklaerung": "Rechnung: n gleiche Kondensatoren in Reihe: C_Ges = C/n = 0,33 µF / 3 = 0,110 µF.",
     "bild_svg": null
   },
   {
@@ -8156,7 +8156,7 @@
       "50 µF"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED120). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 µF“.",
+    "erklaerung": "Rechnung: Angleichen: C2 = 200 000 nF = 200 µF. Reihe: 1/C_Ges = 1/100 + 1/200 + 1/200 = 0,01 + 0,005 + 0,005 = 0,02 → C_Ges = 1/0,02 = 50 µF.",
     "bild_svg": null
   },
   {
@@ -8726,7 +8726,7 @@
       "21,250 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE203). Die als fachlich korrekt festgelegte Musterlösung lautet: „21,251 MHz“.",
+    "erklaerung": "Rechnung: Beim oberen Seitenband (USB) wird die NF-Frequenz zur Traegerfrequenz addiert: 21,250 MHz + 0,001 MHz = 21,251 MHz.",
     "bild_svg": null
   },
   {
@@ -8741,7 +8741,7 @@
       "3,652 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE204). Die als fachlich korrekt festgelegte Musterlösung lautet: „3,648 MHz“.",
+    "erklaerung": "Rechnung: Beim unteren Seitenband (LSB) wird die NF-Frequenz von der Traegerfrequenz subtrahiert: 3,650 MHz − 0,002 MHz = 3,648 MHz.",
     "bild_svg": null
   },
   {
@@ -8921,7 +8921,7 @@
       "25 Hz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE403). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 Hz“.",
+    "erklaerung": "Rechnung: Bei SSB wird nur ein Seitenband gesendet, die HF-Bandbreite entspricht genau der NF-Bandbreite: B_HF = B_VF = 50 Hz. (Im Gegensatz zu AM/DSB, wo das Doppelte der NF-Bandbreite übertragen wird.)",
     "bild_svg": null
   },
   {
@@ -9161,7 +9161,7 @@
       "56 MHz und 77,4 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF202). Die als fachlich korrekt festgelegte Musterlösung lautet: „10,7 MHz und 66,7 MHz“.",
+    "erklaerung": "Rechnung: Mischer liefert Summen- und Differenzfrequenz: 38,7 − 28,0 = 10,7 MHz (Differenz) und 38,7 + 28,0 = 66,7 MHz (Summe).",
     "bild_svg": null
   },
   {
@@ -9191,7 +9191,7 @@
       "272 MHz und 290 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF204). Die als fachlich korrekt festgelegte Musterlösung lautet: „9 MHz und 281 MHz“.",
+    "erklaerung": "Rechnung: Differenzfrequenz = 145 MHz − 136 MHz = 9 MHz; Summenfrequenz = 145 MHz + 136 MHz = 281 MHz. Das sind die beiden interessanten Mischprodukte.",
     "bild_svg": null
   },
   {
@@ -9206,7 +9206,7 @@
       "9 MHz und 281 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF205). Die als fachlich korrekt festgelegte Musterlösung lautet: „9 MHz und 281 MHz“.",
+    "erklaerung": "Rechnung: Der Mischer erzeugt Summen- und Differenzfrequenz: 145 MHz + 136 MHz = 281 MHz und 145 MHz − 136 MHz = 9 MHz — das sind die gesuchten Mischprodukte.",
     "bild_svg": null
   },
   {
@@ -9431,7 +9431,7 @@
       "24,2 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF301). Die als fachlich korrekt festgelegte Musterlösung lautet: „12,1 MHz“.",
+    "erklaerung": "Rechnung: Die Vervielfacherkette ist ×2 · ×3 · ×2 = ×12; der Quarzoszillator muss deshalb 145,200 MHz / 12 = 12,1 MHz schwingen.",
     "bild_svg": "question_images/EF301.png"
   },
   {
@@ -9446,7 +9446,7 @@
       "5,340 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF302). Die als fachlich korrekt festgelegte Musterlösung lautet: „3,560 MHz“.",
+    "erklaerung": "Rechnung: Ausgang a liegt hinter den Stufen ×2 und ×3 (= ×6); der VFO muss daher 21,360 MHz / 6 = 3,560 MHz laufen.",
     "bild_svg": "question_images/EF302.png"
   },
   {
@@ -9461,7 +9461,7 @@
       "21,06 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF303). Die als fachlich korrekt festgelegte Musterlösung lautet: „14,04 MHz“.",
+    "erklaerung": "Rechnung: Ausgang a liegt hinter zwei ×2-Stufen (= ×4); aus den eingestellten 3,51 MHz werden 3,51 MHz · 4 = 14,04 MHz.",
     "bild_svg": "question_images/EF303.png"
   },
   {
@@ -10286,7 +10286,7 @@
       "5 dBi"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG221). Die als fachlich korrekt festgelegte Musterlösung lautet: „7,15 dBi“.",
+    "erklaerung": "Rechnung: G_dBi = G_dBd + 2,15 = 5 dBd + 2,15 dB = 7,15 dBi. Umrechnung von der Dipol-(dBd)- zur Isotrop-(dBi)-Bezugsebene: +2,15 dB.",
     "bild_svg": null
   },
   {
@@ -10436,7 +10436,7 @@
       "−3 dB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG308). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 dB“.",
+    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(P₁/P₂) = 10·log₁₀(100/50) = 10·log₁₀(2) ≈ 3 dB.",
     "bild_svg": null
   },
   {
@@ -10451,7 +10451,7 @@
       "3 dB"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG309). Die als fachlich korrekt festgelegte Musterlösung lautet: „6 dB“.",
+    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(4) = 10·0,602 ≈ 6 dB — ein Viertel-Leistungsverhältnis sind 6 dB.",
     "bild_svg": null
   },
   {
@@ -10466,7 +10466,7 @@
       "16 dB"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG310). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 dB“.",
+    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(10) = 10·1 = 10 dB.",
     "bild_svg": null
   },
   {
@@ -10481,7 +10481,7 @@
       "4 dB"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG311). Die als fachlich korrekt festgelegte Musterlösung lautet: „4 dB“.",
+    "erklaerung": "Rechnung: Die Dämpfung ist der Kabellänge proportional: 20 dB · (20 m/100 m) = 4 dB.",
     "bild_svg": null
   },
   {
@@ -10571,7 +10571,7 @@
       "50 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG401). Die als fachlich korrekt festgelegte Musterlösung lautet: „25 W“.",
+    "erklaerung": "Rechnung: Reflexionsgrad Γ = (S−1)/(S+1) = (3−1)/(3+1) = 0,5; die reflektierte Leistung P_ref = Γ²·P_fwd = 0,25·100 W = 25 W.",
     "bild_svg": null
   },
   {
@@ -10586,7 +10586,7 @@
       "33 %"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG402). Die als fachlich korrekt festgelegte Musterlösung lautet: „25 %“.",
+    "erklaerung": "Rechnung: Γ = (S−1)/(S+1) = (3−1)/(3+1) = 0,5; der reflektierte Leistungsanteil ist Γ² = 0,25, also 25 % der Sendeleistung.",
     "bild_svg": null
   },
   {
@@ -10601,7 +10601,7 @@
       "29 %"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG403). Die als fachlich korrekt festgelegte Musterlösung lautet: „75 %“.",
+    "erklaerung": "Rechnung: Der abgestrahlte Anteil ist 1 − Γ² = 1 − 0,25 = 0,75, also 75 % — die restlichen 25 % werden reflektiert und erreichen die Antenne nicht.",
     "bild_svg": null
   },
   {
@@ -10721,7 +10721,7 @@
       "3,4 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG503). Die als fachlich korrekt festgelegte Musterlösung lautet: „100 W“.",
+    "erklaerung": "Rechnung: P_EIRP = P · 10^(G/10) = 0,25 W · 10^(26/10) = 0,25 W · 398 ≈ 99,5 W ≈ 100 W.",
     "bild_svg": null
   },
   {
@@ -10736,7 +10736,7 @@
       "20 000 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG504). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 000 W“.",
+    "erklaerung": "Rechnung: P_EIRP = 5 W · 10^(36/10) = 5 W · 3981 ≈ 19 905 W ≈ 20 000 W.",
     "bild_svg": null
   },
   {
@@ -10751,7 +10751,7 @@
       "1000 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG505). Die als fachlich korrekt festgelegte Musterlösung lautet: „1000 W“.",
+    "erklaerung": "Rechnung: Zuerst der Kabelschwund: P_ant = 100 W · 10^(−1/10) = 79,4 W; dann der Antennengewinn: P_EIRP = 79,4 W · 10^(11/10) = 79,4 W · 12,6 ≈ 1000 W.",
     "bild_svg": null
   },
   {
@@ -10766,7 +10766,7 @@
       "123 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG506). Die als fachlich korrekt festgelegte Musterlösung lautet: „75 W“.",
+    "erklaerung": "Rechnung: Der Kabelverlust von 2,15 dB (= Faktor 1,64) senkt 75 W auf 45,7 W; der Dipol hat selbst einen Gewinn von 1,64 (2,15 dBi), also P_EIRP = 45,7 W · 1,64 = 75 W — Kabelverlust und Dipolgewinn heben sich auf.",
     "bild_svg": null
   },
   {
@@ -10781,7 +10781,7 @@
       "10 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG507). Die als fachlich korrekt festgelegte Musterlösung lautet: „16,4 W“.",
+    "erklaerung": "Rechnung: Der Kabelverlust von 10 dB (= Faktor 10) senkt 100 W auf 10 W; der Dipolgewinn beträgt 1,64 → P_EIRP = 10 W · 1,64 ≈ 16,4 W.",
     "bild_svg": null
   },
   {
@@ -10796,7 +10796,7 @@
       "9,98 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG508). Die als fachlich korrekt festgelegte Musterlösung lautet: „16,4 W“.",
+    "erklaerung": "Rechnung: Der Kabelverlust von 2 dB senkt 5 W auf 3,15 W; die Richtantenne mit 5 dBd hat 5 + 2,15 = 7,15 dBi = Faktor 5,19 → P_EIRP = 3,15 W · 5,19 ≈ 16,4 W.",
     "bild_svg": null
   },
   {
@@ -10811,7 +10811,7 @@
       "9,8 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG509). Die als fachlich korrekt festgelegte Musterlösung lautet: „9,8 W“.",
+    "erklaerung": "Rechnung: Der Kabelverlust von 1 dB senkt 0,6 W auf 0,477 W; die Richtantenne mit 11 dBd hat 11 + 2,15 = 13,15 dBi = Faktor 20,6 → P_EIRP = 0,477 W · 20,6 ≈ 9,8 W.",
     "bild_svg": null
   },
   {
@@ -10826,7 +10826,7 @@
       "6,0 W"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG510). Die als fachlich korrekt festgelegte Musterlösung lautet: „9,9 W“.",
+    "erklaerung": "Rechnung: 0 dBd = 2,15 dBi. Nettogewinn = 2,15 dB − 1,5 dB (Kabelverlust) = 0,65 dB. EIRP = 8,5 W · 10^(0,65/10) = 8,5 W · 1,16 ≈ 9,9 W.",
     "bild_svg": null
   },
   {
@@ -10841,7 +10841,7 @@
       "2 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG511). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 W“.",
+    "erklaerung": "Rechnung: Antennenfaktor 10^(5,15/10) = 3,27. Maximale Sendeleistung P = 10 W / 3,27 ≈ 3 W, damit die EIRP-Grenze von 10 W nicht überschritten wird.",
     "bild_svg": null
   },
   {
@@ -11651,7 +11651,7 @@
       "14,5625 MHz."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EI504). Die als fachlich korrekt festgelegte Musterlösung lautet: „145,625 MHz.“.",
+    "erklaerung": "Rechnung: Der 10:1-Teiler zählt nur zehntel; echte Frequenz = 10 · 14,5625 MHz = 145,625 MHz.",
     "bild_svg": null
   },
   {
@@ -12746,7 +12746,7 @@
       "4200 mV"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA208). Die als fachlich korrekt festgelegte Musterlösung lautet: „4200 mV“.",
+    "erklaerung": "Rechnung: 4,2 V = 4,2·1000 mV = 4200 mV.",
     "bild_svg": null
   },
   {
@@ -12761,7 +12761,7 @@
       "0,042 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA209). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,042 A.“.",
+    "erklaerung": "Rechnung: 42 mA = 42·10⁻³ A = 0,042 A.",
     "bild_svg": null
   },
   {
@@ -12776,7 +12776,7 @@
       "1000 nW"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA210). Die als fachlich korrekt festgelegte Musterlösung lautet: „1000 mW“.",
+    "erklaerung": "Rechnung: 1 W = 1·1000 mW = 1000 mW.",
     "bild_svg": null
   },
   {
@@ -12791,7 +12791,7 @@
       "10 mW"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA211). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 mW“.",
+    "erklaerung": "Rechnung: 0,010 W = 0,010·1000 mW = 10 mW.",
     "bild_svg": null
   },
   {
@@ -12806,7 +12806,7 @@
       "1,44 GHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA212). Die als fachlich korrekt festgelegte Musterlösung lautet: „144 MHz“.",
+    "erklaerung": "Rechnung: 144 000 000 Hz = 144·10⁶ Hz = 144 MHz.",
     "bild_svg": null
   },
   {
@@ -12821,7 +12821,7 @@
       "Ihre Periodendauer beträgt 145 µs."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA213). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ihre Frequenz beträgt 145 MHz.“.",
+    "erklaerung": "Rechnung: 145 000 000 Perioden pro Sekunde ist die Definition der Frequenz: 145·10⁶ Hz = 145 MHz.",
     "bild_svg": null
   },
   {
@@ -13001,7 +13001,7 @@
       "30 000 km/s."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB301). Die als fachlich korrekt festgelegte Musterlösung lautet: „300 000 km/s.“.",
+    "erklaerung": "Rechnung: c = 3·10⁸ m/s. Umrechnung: 3·10⁸ m/s = 3·10⁸ / 1000 km/s = 3·10⁵ km/s = 300 000 km/s.",
     "bild_svg": null
   },
   {
@@ -13016,7 +13016,7 @@
       "433 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB302). Die als fachlich korrekt festgelegte Musterlösung lautet: „144 MHz“.",
+    "erklaerung": "Rechnung: f = c/λ = (3,0·10⁸ m/s)/(2,08 m) ≈ 144,2 MHz ≈ 144 MHz.",
     "bild_svg": null
   },
   {
@@ -13031,7 +13031,7 @@
       "198 cm"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB303). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,69 m“.",
+    "erklaerung": "Rechnung: λ = c/f = (3,0·10⁸ m/s)/(433,5·10⁶ Hz) ≈ 0,692 m ≈ 0,69 m.",
     "bild_svg": null
   },
   {
@@ -13391,7 +13391,7 @@
       "27 kΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC104). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,7 kΩ.“.",
+    "erklaerung": "Rechnung: Farbringcode rot = 2, violett = 7, rot als Multiplikator = 10². R = 27 · 10² Ω = 2700 Ω = 2,7 kΩ.",
     "bild_svg": null
   },
   {
@@ -13406,7 +13406,7 @@
       "47 kΩ."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC105). Die als fachlich korrekt festgelegte Musterlösung lautet: „4,7 kΩ.“.",
+    "erklaerung": "Rechnung: Farbringcode gelb = 4, violett = 7, rot als Multiplikator = 10². R = 47 · 10² Ω = 4700 Ω = 4,7 kΩ.",
     "bild_svg": null
   },
   {
@@ -13421,7 +13421,7 @@
       "270 kΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC106). Die als fachlich korrekt festgelegte Musterlösung lautet: „27 kΩ.“.",
+    "erklaerung": "Rechnung: Farbringcode rot = 2, violett = 7, orange als Multiplikator = 10³. R = 27 · 10³ Ω = 27 000 Ω = 27 kΩ.",
     "bild_svg": null
   },
   {
@@ -13436,7 +13436,7 @@
       "4,7 MΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC107). Die als fachlich korrekt festgelegte Musterlösung lautet: „47 kΩ.“.",
+    "erklaerung": "Rechnung: Farbringcode gelb = 4, violett = 7, orange als Multiplikator = 10³. R = 47 · 10³ Ω = 47 000 Ω = 47 kΩ.",
     "bild_svg": null
   },
   {
@@ -14021,7 +14021,7 @@
       "immer 1 W"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE304). Die als fachlich korrekt festgelegte Musterlösung lautet: „immer 2 W“.",
+    "erklaerung": "Erklärung: Bei FM bleibt die Amplitude der Trägerwelle konstant — nur die Frequenz ändert sich. Der Sender zeigt deshalb immer dieselbe Träger-leistung: 2 W, egal ob Sprache laut oder leise ist.",
     "bild_svg": null
   },
   {
@@ -14036,7 +14036,7 @@
       "7,5 kHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE305). Die als fachlich korrekt festgelegte Musterlösung lautet: „7,5 kHz“.",
+    "erklaerung": "Rechnung: Die Sendebandbreite von 15 kHz teilt sich symmetrisch um die Mittelfrequenz: 15 kHz / 2 = 7,5 kHz. Die Mittelfrequenz muss also mind. 7,5 kHz vom Bandrand entfernt liegen.",
     "bild_svg": null
   },
   {
@@ -15026,7 +15026,7 @@
       "15 % weiter."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH301). Die als fachlich korrekt festgelegte Musterlösung lautet: „15 % weiter.“.",
+    "erklaerung": "Erklärung: Durch die Brechung werden Funkwellen leicht nach unten gebeugt, der Funkhorizont liegt dadurch etwa 15 % weiter als der geometrische Horizont (Näherung: effektiver Erdradius 4/3 · R_E).",
     "bild_svg": null
   },
   {
