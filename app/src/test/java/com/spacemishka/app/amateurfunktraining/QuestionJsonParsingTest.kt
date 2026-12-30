@@ -70,16 +70,32 @@ class QuestionJsonParsingTest {
         val assetFile = File("src/main/assets/questions_klasse_e.json")
         val dtoList = json.decodeFromString<List<QuestionDto>>(assetFile.readText())
 
+        // Der Katalog ist vollstaendig erklaert: kein Eintrag traegt mehr den Platzhalter-Praefix.
         val placeholders = dtoList.filter {
             it.erklaerung.startsWith("Offizielle BNetzA-Prüfungsfrage")
         }
-        assertTrue("Catalog must contain placeholder explanations", placeholders.isNotEmpty())
-        for (dto in placeholders) {
-            assertFalse(
-                "Placeholder explanation of ${dto.id} must not be substantive",
-                dto.toDomain().hasSubstantiveExplanation
-            )
-        }
+        assertTrue(
+            "Catalog must not contain placeholder explanations any more, found ${placeholders.size} " +
+                "(ids: ${placeholders.take(5).joinToString { it.id }})",
+            placeholders.isEmpty()
+        )
+
+        // Das Gate selbst bleibt getestet: Platzhaltertext gilt weiterhin als nicht substanziell,
+        // leerer Text ebenfalls (siehe unten), echte Erklaerungen schon.
+        val synthetischerPlatzhalter = QuestionDto(
+            id = "TEST002",
+            kategorie = "Technik",
+            topicId = "top_technik_ec3",
+            frageText = "Testfrage?",
+            antworten = listOf("a", "b", "c", "d"),
+            richtigeAntwort = 0,
+            erklaerung = "Offizielle BNetzA-Prüfungsfrage (TEST002) aus dem Fragenkatalog. " +
+                "Musterlösung lautet: „a“."
+        )
+        assertFalse(
+            "Placeholder explanation must not be substantive",
+            synthetischerPlatzhalter.toDomain().hasSubstantiveExplanation
+        )
 
         val eb511 = dtoList.first { it.id == "EB511" }
         assertTrue(
@@ -99,6 +115,19 @@ class QuestionJsonParsingTest {
         assertFalse(
             "Blank explanation must not be substantive",
             blank.toDomain().hasSubstantiveExplanation
+        )
+    }
+
+    @Test
+    fun testEveryQuestionHasSubstantiveExplanation() {
+        val assetFile = File("src/main/assets/questions_klasse_e.json")
+        val dtoList = json.decodeFromString<List<QuestionDto>>(assetFile.readText())
+
+        val ohneErklaerung = dtoList.filter { !it.toDomain().hasSubstantiveExplanation }
+        assertTrue(
+            "Every question must have a substantive explanation, missing ${ohneErklaerung.size} " +
+                "(ids: ${ohneErklaerung.take(5).joinToString { it.id }})",
+            ohneErklaerung.isEmpty()
         )
     }
 }
