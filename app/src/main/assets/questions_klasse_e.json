@@ -3551,7 +3551,7 @@
       "Sie sind für unbesetzte und automatisch arbeitende Amateurfunkstellen amtlich vorgeschrieben."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie sind eine Empfehlung. Ihre Einhaltung soll allen Funkamateuren zugute kommen.“.",
+    "erklaerung": "Richtig ist: Sie sind eine Empfehlung. Ihre Einhaltung soll allen Funkamateuren zugute kommen.\n\nDer IARU-Bandplan ist die gemeinsame Selbstverpflichtung der Funkamateure in Region 1 und kein Amtsrecht; verbindlich sind in Deutschland die Frequenzbereiche und Bandbreiten der AFuV-Anlage 1. Wer die Empfehlungen einhält, hält die Bänder für alle nutzbar.\n\nFallstricke: Eine Bindung an hohe Stationsdichte, an internationalen Funkverkehr oder an unbesetzte und automatisch arbeitende Stationen ist keine Rechtsgrundlage — der Bandplan gilt für alle, bleibt aber Empfehlung.",
     "bild_svg": null
   },
   {
@@ -3566,7 +3566,7 @@
       "Im 80 m-Band wird das untere Seitenband benutzt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Im 80 m-Band wird das untere Seitenband benutzt.“.",
+    "erklaerung": "Richtig ist: Im 80 m-Band wird das untere Seitenband benutzt.\n\nMerksatz: In SSB-Telefonie wird unterhalb von 10 MHz das untere Seitenband benutzt, oberhalb von 10 MHz das obere — also LSB auf 160, 80 und 40 m, USB auf 20, 15 und 10 m. Der IARU-Bandplan nennt für 80 m ausdrücklich LSB.\n\nFallstricke: Die Begründung mit der relativ niedrigen Sendefrequenz ist erfunden. Der Wechsel nach Europaverkehr oder nach Bandhälfte — unten unteres, oben oberes Seitenband — gilt nicht; maßgeblich ist die 10-MHz-Grenze, nicht die Lage im Band.",
     "bild_svg": null
   },
   {
@@ -3581,7 +3581,7 @@
       "Im Europaverkehr wird das untere, ansonsten das obere Seitenband benutzt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC203). Die als fachlich korrekt festgelegte Musterlösung lautet: „Im 20 m-Band wird das obere Seitenband benutzt.“.",
+    "erklaerung": "Richtig ist: Im 20 m-Band wird das obere Seitenband benutzt.\n\nMerksatz: Oberhalb von 10 MHz wird in SSB-Telefonie das obere Seitenband benutzt, unterhalb das untere. Das 20-m-Band liegt mit 14 MHz darüber, gehört zu den DX-Bändern und wird im Bandplan mit USB geführt.\n\nFallstricke: Der angebliche Nachteil der relativ niedrigen Sendefrequenz ist keine Begründung, und das untere Seitenband wäre auf 20 m falsch. Ebenso falsch sind ein Seitenbandwechsel nach Europaverkehr oder eine Teilung nach Bandhälften.",
     "bild_svg": null
   },
   {
@@ -3596,7 +3596,7 @@
       "In der Bandmitte"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC204). Die als fachlich korrekt festgelegte Musterlösung lautet: „Am Bandanfang“.",
+    "erklaerung": "Richtig ist: Am Bandanfang.\n\nDer IARU-Region-1-Bandplan ordnet die schmalbandigsten Betriebsarten an den unteren Bandrand: auf 80 m 3500–3570 kHz, auf 20 m 14000–14070 kHz für CW, darüber die digitalen Betriebsarten und erst danach Telefonie. Merksatz: CW unten, Telefonie oben.\n\nFallstricke: Am Bandende, in der Bandmitte oder eine Aufteilung, die unterhalb 10 MHz den Bandanfang und oberhalb das Bandende vorsieht, entsprechen nicht dem Bandplan.",
     "bild_svg": null
   },
   {
@@ -3731,7 +3731,7 @@
       "in diesem Bereich maximal 500 Hz Bandbreite zu belegen, damit der Bereich besser genutzt werden kann."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC213). Die als fachlich korrekt festgelegte Musterlösung lautet: „diesen Bereich bevorzugt für Morsetelegrafie zu nutzen.“.",
+    "erklaerung": "Richtig ist: diesen Bereich bevorzugt für Morsetelegrafie zu nutzen.\n\nDer Bandplan weist im 2-m-Band das Segment 144,025–144,100 MHz der Morsetelegrafie zu, Aktivitätszentrum 144,050 MHz. Breitbandige digitale Verfahren gehören in die dafür vorgesehenen Bereiche, etwa 144,100–144,150 MHz für CW und schmalbandige digitale Betriebsarten oder 144,174 MHz für FT8.\n\nFallstricke: Computer zur Signalerzeugung sind zugelassen, digitale Verfahren sind nicht erst oberhalb von 430 MHz zu betreiben, und eine Belegung von höchstens 500 Hz ist keine Vorgabe dieses Segments.",
     "bild_svg": null
   },
   {
@@ -3746,7 +3746,7 @@
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC214). Die als fachlich korrekt festgelegte Musterlösung lautet: „Morsetelegrafie und schmalbandige digitale Übertragungsverfahren.“.",
+    "erklaerung": "Richtig ist: Morsetelegrafie und schmalbandige digitale Übertragungsverfahren.\n\n144,125 MHz liegt im Segment 144,100–144,150 MHz, das der IARU-Bandplan für CW und schmalbandige digitale Betriebsarten vorhält; hier liegt auch der Bereich für EME/Mondreflexion. FM-Telefonie belegt ein Vielfaches dieser Bandbreite und stört die empfindlichen schmalbandigen Betriebsarten.\n\nFallstricke: Repeater liegen auf 2 m bei 144,975–145,194 MHz (Eingänge) und 145,575–145,7935 MHz (Ausgänge), Baken bei 144,400–144,490 MHz, Weltraumkommunikation bei 145,194–145,206 MHz und 145,794–145,806 MHz.",
     "bild_svg": null
   },
   {
@@ -3761,7 +3761,7 @@
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren vor."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC215). Die als fachlich korrekt festgelegte Musterlösung lautet: „Baken vor.“.",
+    "erklaerung": "Richtig ist: Baken vor.\n\nDer Bandplan sieht das Segment 144,400–144,490 MHz exklusiv für Baken vor, direkt anschließend 144,491–144,493 MHz für experimentelle Schwachsignal-Baken. Eine FM-Direktverbindung im Nachbarort würde diese Bake-Kanäle belegen und den Bakebetrieb unbrauchbar machen.\n\nFallstricke: Repeater arbeiten auf 2 m mit 600 kHz Versatz bei 144,975–145,194 MHz und 145,575–145,7935 MHz; Weltraumkommunikation liegt bei 145,194–145,206 MHz und 145,794–145,806 MHz; CW und schmalbandige digitale Verfahren bei 144,100–144,150 MHz.",
     "bild_svg": null
   },
   {
@@ -3776,7 +3776,7 @@
       "ein Kanalraster von 5 kHz einzuhalten."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC216). Die als fachlich korrekt festgelegte Musterlösung lautet: „in diesem Frequenzbereich nicht mehr als 12 kHz Bandbreite zu belegen.“.",
+    "erklaerung": "Richtig ist: in diesem Frequenzbereich nicht mehr als 12 kHz Bandbreite zu belegen.\n\n145,525 MHz liegt im FM-Simplex-Abschnitt 145,206–145,5625 MHz. Dort empfiehlt der Bandplan Schmalband-FM mit höchstens 12 kHz belegter Bandbreite, damit die Kanäle dicht benachbart bleiben und ein schmales Gerät keine Nachbarkanäle mitreißt. Die AFuV lässt auf 2 m zwar bis 40 kHz Bandbreite zu, die Bandplan-Empfehlung ist enger.\n\nFallstricke: 25 kHz Bandbreite entspricht Breitband-FM und ist hier zu viel; ein Kanalabstand von 50 kHz und ein Kanalraster von 5 kHz sind keine Vorgaben dieses Segments.",
     "bild_svg": null
   },
   {
@@ -3791,7 +3791,7 @@
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC217). Die als fachlich korrekt festgelegte Musterlösung lautet: „Repeater.“.",
+    "erklaerung": "Richtig ist: Repeater.\n\n145,600 MHz liegt im Bereich 145,575–145,7935 MHz, den der IARU-Bandplan den Relais-Ausgängen zuweist. 2-m-Relais arbeiten mit 600 kHz Versatz, ihre Eingänge liegen bei 144,975–145,194 MHz. Eine Direktverbindung auf der Ausgabefrequenz würde den Relaiskanal blockieren.\n\nFallstricke: Baken liegen bei 144,400–144,490 MHz, Weltraumkommunikation bei 145,194–145,206 MHz und 145,794–145,806 MHz, CW und schmalbandige digitale Verfahren bei 144,100–144,150 MHz.",
     "bild_svg": null
   },
   {
@@ -3806,7 +3806,7 @@
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC218). Die als fachlich korrekt festgelegte Musterlösung lautet: „Weltraumkommunikation.“.",
+    "erklaerung": "Richtig ist: Weltraumkommunikation.\n\nDer Bandplan weist 145,794–145,806 MHz der Weltraumkommunikation zu, das spiegelt der Bereich 145,194–145,206 MHz auf der Eingabeseite. Satellitenverbindungen sind dort auf eng begrenzte Fenster angewiesen, in denen keine terrestrische FM-Telefonie stören soll.\n\nFallstricke: Relais-Ausgänge enden bei 145,7935 MHz, Baken liegen bei 144,400–144,490 MHz, CW und schmalbandige digitale Verfahren bei 144,100–144,150 MHz — alle drei sind hier nicht gemeint.",
     "bild_svg": null
   },
   {
@@ -3821,7 +3821,7 @@
       "Morsetelegrafie und schmalbandige digitale Übertragungsverfahren."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC219). Die als fachlich korrekt festgelegte Musterlösung lautet: „Morsetelegrafie und schmalbandige digitale Übertragungsverfahren.“.",
+    "erklaerung": "Richtig ist: Morsetelegrafie und schmalbandige digitale Übertragungsverfahren.\n\n432,040 MHz liegt im CW-Segment 432,000–432,100 MHz des 70-cm-Bandplans, Aktivitätszentrum 432,050 MHz für EME. Direkt darüber schließt sich 432,100–432,400 MHz für CW, SSB und schmalbandige digitale Betriebsarten an.\n\nFallstricke: Satellitenfunk liegt auf 435,000–438,000 MHz, Baken auf 432,400–432,490 MHz; Weltraumkommunikation ist eine Zuordnung des 2-m-Bandes (145,194–145,206 MHz und 145,794–145,806 MHz) und keine des 70-cm-Bereichs um 432 MHz.",
     "bild_svg": null
   },
   {
@@ -3836,7 +3836,7 @@
       "Repeater."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC220). Die als fachlich korrekt festgelegte Musterlösung lautet: „Baken.“.",
+    "erklaerung": "Richtig ist: Baken.\n\nDer Bandplan sieht 432,400–432,490 MHz exklusiv für Baken vor, anschließend 432,491–432,493 MHz für experimentelle Sender. Bake-Kanäle müssen dauerhaft frei von terrestrischer FM-Telefonie bleiben, damit die Ausbreitungsbeobachtung funktioniert.\n\nFallstricke: Satellitenfunk liegt bei 435,000–438,000 MHz, CW und schmalbandige digitale Verfahren bei 432,000–432,400 MHz, Repeater-Eingänge unter anderem bei 433,000–433,375 MHz und Relais-Ausgänge bei 430,000–430,375 MHz.",
     "bild_svg": null
   },
   {
@@ -3851,7 +3851,7 @@
       "Repeater."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC221). Die als fachlich korrekt festgelegte Musterlösung lautet: „Satellitenfunk.“.",
+    "erklaerung": "Richtig ist: Satellitenfunk.\n\nDer Bereich 435,000–438,000 MHz ist im 70-cm-Bandplan für Satelliten sowie ATV/DATV vorgesehen. Satelliten-Downlinks sind schwach und benötigen freie Kanäle, deshalb soll dort keine terrestrische FM-Direktverbindung stattfinden.\n\nFallstricke: Baken liegen bei 432,400–432,490 MHz, CW und schmalbandige digitale Verfahren bei 432,000–432,400 MHz, Relais-Ausgänge unter anderem bei 438,000–440,000 MHz und 430,000–430,375 MHz.",
     "bild_svg": null
   },
   {
@@ -3866,7 +3866,7 @@
       "Repeater."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC222). Die als fachlich korrekt festgelegte Musterlösung lautet: „Repeater.“.",
+    "erklaerung": "Richtig ist: Repeater.\n\n439,200 MHz liegt im Abschnitt 438,000–440,000 MHz, den der 70-cm-Bandplan für alle Betriebsarten und insbesondere Relais-Ausgänge mit 7,6 MHz Versatz vorsieht. Wer dort simplex sendet, blockiert einen Relaiskanal.\n\nFallstricke: Satellitenfunk liegt bei 435,000–438,000 MHz, Baken bei 432,400–432,490 MHz, CW und schmalbandige digitale Verfahren bei 432,000–432,400 MHz.",
     "bild_svg": null
   },
   {
@@ -4016,7 +4016,7 @@
       "arbeitet mit geringer Leistung."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD201). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird an Bord eines Luftfahrzeugs betrieben.“.",
+    "erklaerung": "Richtig ist: wird an Bord eines Luftfahrzeugs betrieben.\n\nDie Zusätze beschreiben den Betriebsort: /p steht für portabel oder vorübergehend ortsfest, /m für mobil in einem Landfahrzeug oder auf Binnengewässern, /mm für maritim mobil auf See, /am für aeronautisch mobil. Merkhilfe: am wie air mobile, mm wie maritim mobil.\n\nFallstricke: Ein Wasserfahrzeug wäre /mm; Amplitudenmodulation ist eine Modulationsart und hat mit dem Rufzeichenzusatz nichts zu tun; geringe Leistung wird durch diese Zusätze nicht ausgedrückt.",
     "bild_svg": null
   },
   {
@@ -4031,7 +4031,7 @@
       "Es handelt sich um eine kanadische Amateurfunkstelle, die in der Modulationsart AM betrieben wird."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es handelt sich um eine Amateurfunkstelle mit einem kanadischen Rufzeichen, die in einem Luftfahrzeug betrieben wird.“.",
+    "erklaerung": "Richtig ist: Es handelt sich um eine Amateurfunkstelle mit einem kanadischen Rufzeichen, die in einem Luftfahrzeug betrieben wird.\n\nDas Präfix VE gehört zu Kanada, der Zusatz /am kennzeichnet nach dem Rufzeichenplan aeronautisch mobil, also Betrieb an Bord eines Luftfahrzeugs.\n\nFallstricke: Vorübergehender Betrieb in den USA müsste durch ein Landespräfix wie W oder K vor dem Heimatrufzeichen erkennbar sein; eine Pactor-Mailbox hat mit /am nichts zu tun; AM wäre eine Modulationsart und kein Betriebsort.",
     "bild_svg": null
   },
   {
@@ -4046,7 +4046,7 @@
       "vorübergehend ortsfest betrieben wird oder tragbar ist."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD203). Die als fachlich korrekt festgelegte Musterlösung lautet: „beweglich ist und sich in einem Landfahrzeug befindet.“.",
+    "erklaerung": "Richtig ist: beweglich ist und sich in einem Landfahrzeug befindet.\n\nDer Zusatz /m steht für mobil: Betrieb in einem Landfahrzeug oder an Bord eines Wasserfahrzeugs auf Binnengewässern. Auf See gilt dagegen /mm.\n\nFallstricke: Minimale Leistung ist kein Inhalt dieses Zusatzes; ein Wasserfahrzeug auf See wäre /mm; vorübergehend ortsfest oder tragbar wird mit /p gekennzeichnet.",
     "bild_svg": null
   },
   {
@@ -4061,7 +4061,7 @@
       "an Bord eines Wasserfahrzeugs betrieben wird, das sich auf See befindet."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD204). Die als fachlich korrekt festgelegte Musterlösung lautet: „sich an Bord eines Wasserfahrzeugs auf Binnengewässern befindet.“.",
+    "erklaerung": "Richtig ist: sich an Bord eines Wasserfahrzeugs auf Binnengewässern befindet.\n\n/m bedeutet mobil und umfasst nach dem Rufzeichenplan zwei Fälle: Landfahrzeug sowie Wasserfahrzeug auf Binnengewässern. Die klare Trennung zur See erfolgt über /mm.\n\nFallstricke: Auf See lautet der Zusatz /mm, nicht /m; vorübergehend ortsfest oder tragbar wäre /p; eine Aussage über minimale Leistung enthält der Zusatz nicht.",
     "bild_svg": null
   },
   {
@@ -4076,7 +4076,7 @@
       "wird an Bord eines Schiffes als eine mobile Station des See- und Binnenschifffahrtsfunks betrieben."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD205). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird an Bord eines Wasserfahrzeugs betrieben, das sich auf See befindet.“.",
+    "erklaerung": "Richtig ist: wird an Bord eines Wasserfahrzeugs betrieben, das sich auf See befindet.\n\nDC4LW ist ein deutsches Rufzeichen, /mm bedeutet maritim mobil und damit Betrieb an Bord eines Wasserfahrzeugs auf See. Auf Binnengewässern wäre der Zusatz /m der richtige.\n\nFallstricke: Ein Schiff auf einem Binnengewässer fällt unter /m; ein Wunsch nach Kontakt zu anderen maritim mobilen Stationen ist keine Bedeutung des Zusatzes; der See- und Binnenschifffahrtsfunk ist ein anderer Funkdienst und nicht der Amateurfunkdienst.",
     "bild_svg": null
   },
   {
@@ -4091,7 +4091,7 @@
       "vorübergehend exterritorial betrieben wird."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD206). Die als fachlich korrekt festgelegte Musterlösung lautet: „vorübergehend ortsfest betrieben wird oder tragbar ist.“.",
+    "erklaerung": "Richtig ist: vorübergehend ortsfest betrieben wird oder tragbar ist.\n\n/p steht für portabel: Die Amateurfunkstelle wird vorübergehend an einem nicht gemeldeten Ort ortsfest betrieben oder ist tragbar mitgeführt.\n\nFallstricke: Ein Landfahrzeug in Bewegung wäre /m; ein Wasserfahrzeug auf See wäre /mm; ein vorübergehend exterritorialer Betrieb ist damit nicht gemeint und hat einen eigenen Rufzeichenbereich.",
     "bild_svg": null
   },
   {
@@ -4106,7 +4106,7 @@
       "Ja, damit die BNetzA erkennen kann, dass die Amateurfunkstelle nicht am gemeldeten Standort betrieben wird."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, er kann zur weiteren Information verwendet werden.“.",
+    "erklaerung": "Richtig ist: Nein, er kann zur weiteren Information verwendet werden.\n\nIn Deutschland ist der Zusatz /p freiwillig; er dient nur der Information der Gegenstation über die Betriebsart. Freiwillig ist auch /R für Remotebetrieb, während der Zusatz /T beim Ausbildungsfunkbetrieb verpflichtend ergänzt wird.\n\nFallstricke: Die Radio Regulations (RR) schreiben /p nicht vor; die Staatsangehörigkeit der Station spielt keine Rolle; die BNetzA braucht den Zusatz nicht, um einen Betrieb abseits des gemeldeten Standorts zu erkennen.",
     "bild_svg": null
   },
   {
@@ -4121,7 +4121,7 @@
       "/FB bzw. /Fernbedient"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD208). Die als fachlich korrekt festgelegte Musterlösung lautet: „/R bzw. /Remote“.",
+    "erklaerung": "Richtig ist: /R bzw. /Remote.\n\nDer Rufzeichenplan sieht für den Remotebetrieb den freiwilligen Zusatz /R vor, im Sprechfunk Remote gesprochen. Wird gleichzeitig Ausbildungsfunkbetrieb durchgeführt, werden die Zusätze zu /TR kombiniert.\n\nFallstricke: /RB, /F, /FB sowie die ausgeschriebenen Formen /Remotebetrieb, /Fern und /Fernbedient sind keine vorgesehenen Zusätze und damit keine gültige Kennzeichnung.",
     "bild_svg": null
   },
   {
@@ -4136,7 +4136,7 @@
       "DL1PZ/Ausbildung"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD209). Die als fachlich korrekt festgelegte Musterlösung lautet: „DL1PZ/Trainee“.",
+    "erklaerung": "Richtig ist: DL1PZ/Trainee\n\nBeim Ausbildungsfunkbetrieb wird das Rufzeichen um den Zusatz /T ergänzt; im Sprechfunk wird dafür Trainee gesprochen. Der Zusatz tritt immer hinter das Rufzeichen, nie davor.\n\nFallstricke: Ausbildung/DL1PZ und Trainee/DL1PZ stellen den Zusatz voran und sind nicht vorgesehen; DL1PZ/Ausbildung verwendet die falsche gesprochene Form statt Trainee.",
     "bild_svg": null
   },
   {
@@ -4151,7 +4151,7 @@
       "Nein, es ist das persönliche Rufzeichen des Ausbilders zu verwenden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD210). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, wenn DL0MOL/T bzw. DL0MOL/Trainee verwendet wird.“.",
+    "erklaerung": "Richtig ist: Ja, wenn DL0MOL/T bzw. DL0MOL/Trainee verwendet wird.\n\nAusbildungsfunkbetrieb ist an Klubstationen zulässig. Der Auszubildende verwendet das Rufzeichen der Klubstation und hängt den Zusatz /T an, im Sprechfunk Trainee.\n\nFallstricke: Ein Ausbildungsverbot an Klubstationen besteht nicht; T/DL0MOL und Trainee/DL0MOL setzen den Zusatz fälschlich vor das Rufzeichen; das persönliche Rufzeichen des Ausbilders ist nicht vorgeschrieben.",
     "bild_svg": null
   },
   {
@@ -4166,7 +4166,7 @@
       "A/DG2RON"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD211). Die als fachlich korrekt festgelegte Musterlösung lautet: „DG2RON/T“.",
+    "erklaerung": "Richtig ist: DG2RON/T\n\nBei Morsetelegrafie und digitalen Übertragungsverfahren wird der Zusatz /T direkt an das Rufzeichen gehängt. Die gesprochene Form Trainee gehört zum Sprechfunk.\n\nFallstricke: DG2RON/A und A/DG2RON verwenden ein A, das für den Ausbildungsfunkbetrieb nicht vorgesehen ist; T/DG2RON stellt den Zusatz vor das Rufzeichen.",
     "bild_svg": null
   },
   {
@@ -4181,7 +4181,7 @@
       "Der englischen Station G3MM ist es aufgrund der CEPT-Empfehlungen gestattet, dauerhaft in Deutschland Amateurfunk auszuüben."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD212). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der englischen Station G3MM ist es aufgrund der CEPT-Empfehlungen gestattet, vorübergehend in Deutschland Amateurfunk auszuüben.“.",
+    "erklaerung": "Richtig ist: Der englischen Station G3MM ist es aufgrund der CEPT-Empfehlungen gestattet, vorübergehend in Deutschland Amateurfunk auszuüben.\n\nEin dem Heimatrufzeichen vorangestelltes Landespräfix — hier DL/ — kennzeichnet den Gastbetrieb. Die Grundlage ist die CEPT-Empfehlung, und der Betrieb ist auf einen vorübergehenden Aufenthalt begrenzt.\n\nFallstricke: Die Radio Regulations (RR) tragen diese Erlaubnis nicht; eine Gastzulassung ist von der CEPT-Regelung zu unterscheiden; ein dauerhafter Betrieb in Deutschland ist von der CEPT-Empfehlung nicht gedeckt.",
     "bild_svg": null
   },
   {
@@ -4196,7 +4196,7 @@
       "DO7PR/HB9"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD213). Die als fachlich korrekt festgelegte Musterlösung lautet: „HB3/DO7PR“.",
+    "erklaerung": "Richtig ist: HB3/DO7PR\n\nIm Gastland wird das dortige Präfix dem eigenen Rufzeichen vorangestellt, getrennt durch einen Schrägstrich. DO ist ein Klasse-E-Rufzeichen und entspricht der CEPT-Novice-Genehmigung; deren Präfix lautet in der Schweiz HB3.\n\nFallstricke: DO7PR/HB3 und DO7PR/HB9 stellen das Präfix hinten an; HB9/DO7PR würde zur vollwertigen CEPT-Genehmigung gehören und nicht zur Novice-Genehmigung.",
     "bild_svg": null
   },
   {
@@ -4211,7 +4211,7 @@
       "DL9MJ/HB9"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD214). Die als fachlich korrekt festgelegte Musterlösung lautet: „HB9/DL9MJ“.",
+    "erklaerung": "Richtig ist: HB9/DL9MJ\n\nBei Betrieb unter der CEPT-Amateurfunkgenehmigung steht das Präfix des Gastlandes vorn. DL9MJ ist ein Klasse-A-Rufzeichen, und die Schweiz verwendet für diese Genehmigungsklasse HB9.\n\nFallstricke: DL9MJ/HB9 und DL9MJ/HB3 stellen das Präfix falsch hinten an; HB3/DL9MJ wäre das Novice-Präfix und passt nicht zur vollwertigen CEPT-Genehmigung.",
     "bild_svg": null
   },
   {
@@ -5111,7 +5111,7 @@
       "Die Relaisfunkstelle benutzt eine Eingabefrequenz zur Umsetzung des empfangenen Signals und die Ausgabefrequenz zur Fernsteuerung."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Relaisfunkstelle empfängt auf der Eingabefrequenz und sendet auf der Ausgabefrequenz.“.",
+    "erklaerung": "Richtig ist: Die Relaisfunkstelle empfängt auf der Eingabefrequenz und sendet auf der Ausgabefrequenz.\n\nEin Relais arbeitet im Duplexbetrieb: Eingabe und Ausgabe liegen auf verschiedenen Frequenzen, auf 2 m etwa 600 kHz auseinander. So kann die Aussendung des Relais die empfangende Gegenstation nicht überdecken.\n\nFallstricke: Zusätzliche Ausgabefrequenzen bei starker Belegung gibt es nicht; geöffnet wird über den Tonruf auf der Eingabefrequenz, nicht auf der Ausgabe; die Ausgabefrequenz dient nicht der Fernsteuerung, sondern der Aussendung des umgesetzten Signals.",
     "bild_svg": null
   },
   {
@@ -5156,7 +5156,7 @@
       "Durch Freihalten der Eingabefrequenz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE404). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch eine kurze Pause vor jedem Durchgang“.",
+    "erklaerung": "Richtig ist: Durch eine kurze Pause vor jedem Durchgang.\n\nEine kurze Pause zwischen den Durchgängen gibt Neuankömmlingen die Gelegenheit, sich kurz hereinzumelden. Ohne Pause läuft die Runde durch und ein weiterer Teilnehmer findet keinen Einstieg.\n\nFallstricke: Ein Auftastton ist ein technisches Signal und kein Meldeweg; das Freihalten der Ausgabe- oder Eingabefrequenz beschreibt das Unterlassen eigener Aussendung und nicht die Pause im Gesprächsablauf.",
     "bild_svg": null
   },
   {
@@ -5171,7 +5171,7 @@
       "Durch ordentliche Übergabe nach jedem Durchgang"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE405). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch ordentliche Übergabe nach jedem Durchgang“.",
+    "erklaerung": "Richtig ist: Durch ordentliche Übergabe nach jedem Durchgang.\n\nWer nach seinem Durchgang bewusst abgibt und dem nächsten den Vortritt lässt, verhindert gleichzeitiges Sprechen. Auf einem Relais ist Doppeln besonders störend, weil alle Teilnehmer nur das Summensignal des Relais hören.\n\nFallstricke: Ein Sendezeitbegrenzer begrenzt nur die Dauer, nicht das Doppeln; eine Verstimmung der Sendefrequenz verschlechtert die Modulation; größere Sendeleistung verstärkt die Störung, statt sie zu vermeiden.",
     "bild_svg": null
   },
   {
@@ -5186,7 +5186,7 @@
       "Nach der Amateurfunkverordnung darf ein Durchgang höchstens 60 Sekunden betragen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE406). Die als fachlich korrekt festgelegte Musterlösung lautet: „Damit es besonders Mobil- und Portabelstationen leichter möglich ist, die Relaisfunkstelle zu nutzen.“.",
+    "erklaerung": "Richtig ist: Damit es besonders Mobil- und Portabelstationen leichter möglich ist, die Relaisfunkstelle zu nutzen.\n\nKurze Durchgänge halten das Relais frei, sodass auch schwache, mobile oder portable Stationen schnell einen freien Kanal zum Hereingeben finden. Lange Monologe sperren das Relais für alle anderen.\n\nFallstricke: Sprachspeicher sind hier nicht der Grund; Simplex-Verkehr wird dadurch nicht ermöglicht; eine Begrenzung auf 60 Sekunden je Durchgang steht nicht in der Amateurfunkverordnung.",
     "bild_svg": null
   },
   {
@@ -5201,7 +5201,7 @@
       "zu starke Oberwellen entstehen können und Funkdienste auf anderen Bändern durch Spiegelfrequenzen gestört werden könnten."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE407). Die als fachlich korrekt festgelegte Musterlösung lautet: „Repeater-Eingaben auf benachbarten Frequenzen gestört werden können und der verwendete Repeater das Signal verzerrt ausgeben könnte.“.",
+    "erklaerung": "Richtig ist: Repeater-Eingaben auf benachbarten Frequenzen gestört werden können und der verwendete Repeater das Signal verzerrt ausgeben könnte.\n\nBreites FM belegt deutlich mehr Bandbreite als der Kanal im Relaisraster vorsieht. Die Modulation greift damit in benachbarte Eingabekanäle ein, und der Repeater gibt ein übersteuertes Signal verzerrt wieder.\n\nFallstricke: Ein Ausfall des Vorverstärkers durch Überlastung, eine übermäßige Belastung der Notstromversorgung und Spiegelfrequenzen auf anderen Bändern sind keine Folgen zu breiter Modulation im Relaiskanal.",
     "bild_svg": null
   },
   {
@@ -5216,7 +5216,7 @@
       "Es wird nur die Lesbarkeit „R“ beurteilt, weil sich die Signalstärke „S“ auf die Relaisfunkstelle bezieht."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE408). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es wird nur die Lesbarkeit „R“ beurteilt, weil sich die Signalstärke „S“ auf die Relaisfunkstelle bezieht.“.",
+    "erklaerung": "Richtig ist: Es wird nur die Lesbarkeit „R“ beurteilt, weil sich die Signalstärke „S“ auf die Relaisfunkstelle bezieht.\n\nEin Rapport beschreibt immer die Strecke, die Sie selbst empfangen. Beim Relais bewerten Sie also die Lesbarkeit des Signals, das vom Relais kommt; eine Signalstärke der Gegenstation könnten Sie nur direkt messen.\n\nFallstricke: Ein vollständiger Rapport aus R und S gehört zum Direktverkehr; die Lesbarkeit ist beim Relais nicht immer gleich gut; rein verbale Aussagen ersetzen keinen Rapport.",
     "bild_svg": null
   },
   {
@@ -5231,7 +5231,7 @@
       "ionisieren die D-Region der Atmosphäre."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE409). Die als fachlich korrekt festgelegte Musterlösung lautet: „helfen bei der Beobachtung der Ausbreitungsbedingungen.“.",
+    "erklaerung": "Richtig ist: helfen bei der Beobachtung der Ausbreitungsbedingungen.\n\nBaken sind automatische Sender auf festen Frequenzen, die dauernd Kennung und Standort ausstrahlen. Wer sie hört, erkennt offene Bänder, wer sie nicht hört, erkennt tote Bänder — die Bake liefert damit eine verlässliche Bezugsgröße.\n\nFallstricke: Frequenzen werden durch Baken nicht reserviert; Empfangsberichte ins Internet stellt ein DX-Cluster ein, nicht die Bake; die D-Region der Atmosphäre wird von Baken nicht ionisiert.",
     "bild_svg": null
   },
   {
@@ -5246,7 +5246,7 @@
       "Diese Frequenzbereiche sind nach der IARU-Empfehlung für HAMNET vorgesehen und sollen für die Beobachtung dieser Sendungen freigehalten werden."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE410). Die als fachlich korrekt festgelegte Musterlösung lautet: „Diese Frequenzen sind nach der IARU-Empfehlung für das Internationale Bakenprojekt (IBP) vorgesehen und sind für die Beobachtung der Ausbreitungsbedingungen anhand von Bakensignalen freizuhalten.“.",
+    "erklaerung": "Richtig ist: Diese Frequenzen sind nach der IARU-Empfehlung für das Internationale Bakenprojekt (IBP) vorgesehen und sind für die Beobachtung der Ausbreitungsbedingungen anhand von Bakensignalen freizuhalten.\n\nDer Bandplan weist auf 20, 17, 15, 12 und 10 m schmale Bakenfenster aus, etwa 14099–14101 kHz, 18109–18111 kHz oder 28190–28225 kHz. Diese Fenster leben davon, dass dort kein Eigenverkehr stattfindet.\n\nFallstricke: Zeitzeichen und Normalfrequenzen sind Sache eines anderen Funkdienstes; DX-Verkehr ist hier nicht gemeint, dafür sind andere Frequenzen vorgesehen; HAMNET ist ein Datenfunknetz und kein Bakenprojekt.",
     "bild_svg": null
   },
   {
@@ -5261,7 +5261,7 @@
       "Horizontaler Winkel der Antenne"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE411). Die als fachlich korrekt festgelegte Musterlösung lautet: „Senderichtung von der Erde zum Satelliten“.",
+    "erklaerung": "Richtig ist: Senderichtung von der Erde zum Satelliten.\n\nMerksatz: up heißt hinauf zum Satelliten. Die Bodenstation sendet auf dem Uplink und empfängt auf dem Downlink, die der Satellit umsetzt.\n\nFallstricke: Die Senderichtung vom Satelliten zur Erde ist der Downlink; der horizontale Winkel der Antenne heißt Azimut, der vertikale Winkel heißt Elevation.",
     "bild_svg": null
   },
   {
@@ -5276,7 +5276,7 @@
       "Vertikaler Winkel der Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE412). Die als fachlich korrekt festgelegte Musterlösung lautet: „Senderichtung vom Satelliten zur Erde“.",
+    "erklaerung": "Richtig ist: Senderichtung vom Satelliten zur Erde.\n\nMerksatz: down heißt herab zur Erde. Was der Satellit zurücksendet, kommt über den Downlink, während die Bodenstation auf dem Uplink sendet.\n\nFallstricke: Die Senderichtung von der Erde zum Satelliten ist der Uplink; horizontale und vertikale Antennenwinkel heißen Azimut und Elevation.",
     "bild_svg": null
   },
   {
@@ -5291,7 +5291,7 @@
       "Horizontaler Winkel der Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE413). Die als fachlich korrekt festgelegte Musterlösung lautet: „Horizontaler Winkel der Antenne“.",
+    "erklaerung": "Richtig ist: Horizontaler Winkel der Antenne.\n\nDer Azimut ist die Kompassrichtung, in die die Antenne zeigt, und wird zusammen mit dem Erhebungswinkel zur Ausrichtung auf einen Satelliten genutzt.\n\nFallstricke: Der vertikale Winkel der Antenne ist die Elevation; die Senderichtung vom Satelliten zur Erde heißt Downlink, die von der Erde zum Satelliten Uplink.",
     "bild_svg": null
   },
   {
@@ -5306,7 +5306,7 @@
       "Horizontaler Winkel der Antenne"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE414). Die als fachlich korrekt festgelegte Musterlösung lautet: „Vertikaler Winkel der Antenne“.",
+    "erklaerung": "Richtig ist: Vertikaler Winkel der Antenne.\n\nDie Elevation ist der Erhebungswinkel über dem Horizont. Zusammen mit dem Azimut beschreibt sie die Antennenrichtung, und sie bestimmt, wie lange ein Satellit in Sicht bleibt.\n\nFallstricke: Der horizontale Winkel der Antenne ist der Azimut; Senderichtung vom Satelliten zur Erde ist der Downlink, die Gegenrichtung der Uplink.",
     "bild_svg": null
   },
   {
@@ -5321,7 +5321,7 @@
       "Fahrzeug mit betriebsbereiter Amateurfunkstelle (Operational Station on a CAR)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE415). Die als fachlich korrekt festgelegte Musterlösung lautet: „Satellit mit Amateurfunkstelle (Orbiting Satellite Carrying Amateur Radio)“.",
+    "erklaerung": "Richtig ist: Satellit mit Amateurfunkstelle (Orbiting Satellite Carrying Amateur Radio).\n\nOSCAR ist die englische Sammelbezeichnung für Amateurfunksatelliten und wird mit fortlaufenden Nummern ergänzt. Der Name setzt sich aus den Anfangsbuchstaben der englischen Wörter für umlaufend, Satellit, tragend und Amateurfunk zusammen.\n\nFallstricke: Luftradarbetrieb, Schiff auf See mit Amateurfunkstelle und Fahrzeug mit betriebsbereiter Amateurfunkstelle sind frei erfundene Auflösungen und passen nicht zum Buchstabenbild von OSCAR.",
     "bild_svg": null
   },
   {
@@ -5336,7 +5336,7 @@
       "Dies ist ein Umsetzer an Bord eines Amateurfunksatelliten, der die aufgenommenen Signale in einen anderen Frequenzbereich umsetzt und wieder zur Erde sendet."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE416). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dies ist ein Umsetzer an Bord eines Amateurfunksatelliten, der die aufgenommenen Signale in einen anderen Frequenzbereich umsetzt und wieder zur Erde sendet.“.",
+    "erklaerung": "Richtig ist: Dies ist ein Umsetzer an Bord eines Amateurfunksatelliten, der die aufgenommenen Signale in einen anderen Frequenzbereich umsetzt und wieder zur Erde sendet.\n\nEin Transponder setzt nur um: Er verstärkt die empfangenen Signale und sendet sie in einem anderen Band zurück, häufig Uplink im 2-m-Band und Downlink im 70-cm-Band, ohne die Modulation zu verändern.\n\nFallstricke: Wetterbilder und Telemetrie sendet eine Bake oder Nutzlast, aber das ist kein Umsetzer; ein Bakensender dient der Ausbreitungsbeobachtung und setzt nicht um; ein Stratosphärenballon ist kein Satellit.",
     "bild_svg": null
   },
   {
@@ -5651,7 +5651,7 @@
       "Farad (F)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Farad (F)“.",
+    "erklaerung": "Richtig ist: Farad (F).\n\nDie Kapazität gibt an, wie viel Ladung ein Bauelement je Volt aufnimmt; das Farad ist als Coulomb pro Volt definiert. Praktische Kondensatoren sind meist viel kleiner, deshalb sind µF, nF und pF die geläufigen Angaben.\n\nFallstricke: Ohm (Ω) ist die Einheit des Widerstandes, Henry (H) die der Induktivität. Amperestunden (Ah) geben eine Ladungsmenge an, wie sie bei Akkus steht — das ist keine Kapazität im Sinne der Elektrotechnik.",
     "bild_svg": null
   },
   {
@@ -5666,7 +5666,7 @@
       "Henry (H)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Henry (H)“.",
+    "erklaerung": "Richtig ist: Henry (H).\n\nDie Induktivität einer Spule beschreibt, wie viel magnetischer Fluss je Strom entsteht; das Henry ist als Voltsekunde pro Ampere festgelegt. Auch hier sind die Praxiswerte klein, man rechnet mit µH, nH oder mH.\n\nFallstricke: Farad (F) gehört zur Kapazität des Kondensators, Ohm (Ω) zum Widerstand. Amperestunden (Ah) sind eine Ladungsangabe für Akkus und haben mit Induktivität nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -5681,7 +5681,7 @@
       "Watt pro Meter (W/m)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Volt pro Meter (V/m)“.",
+    "erklaerung": "Richtig ist: Volt pro Meter (V/m).\n\nDie elektrische Feldstärke ist die Spannung je Länge eines Feldraumes, also Volt pro Meter. Mit ihr beurteilt man Feldbelastungen und beschreibt das Nahfeld einer Sendeantenne.\n\nFallstricke: Ampere pro Meter (A/m) ist die magnetische Feldstärke; wer Spannung und Strom vertauscht, landet dort. Henry pro Meter (H/m) beschreibt eine bezogene Induktivität, Watt pro Meter (W/m) eine Leistung je Länge — beides sind keine Feldstärken.",
     "bild_svg": null
   },
   {
@@ -5696,7 +5696,7 @@
       "Ampere pro Meter (A/m)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ampere pro Meter (A/m)“.",
+    "erklaerung": "Richtig ist: Ampere pro Meter (A/m).\n\nDie magnetische Feldstärke wird in Ampere pro Meter angegeben und ist über den Strom definiert, der einen Leiter umfließt. Sie dient zur Beschreibung magnetischer Felder, etwa in Spulen oder in der Nähe von Leitern.\n\nFallstricke: Volt pro Meter (V/m) ist die elektrische Feldstärke — hier ist die Richtung vertauscht. Henry pro Meter (H/m) ist eine Werkstoffgröße für die magnetische Durchlässigkeit, Watt pro Meter (W/m) eine Leistung je Länge.",
     "bild_svg": null
   },
   {
@@ -5711,7 +5711,7 @@
       "Baud (Bd)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hertz (Hz)“.",
+    "erklaerung": "Richtig ist: Hertz (Hz).\n\nDie Bandbreite ist der von einem Signal belegte Frequenzbereich; als Differenz zweier Frequenzen wird sie wie die Frequenz in Hertz angegeben, bei schmalbandigen Aussendungen meist in kHz.\n\nFallstricke: Bit pro Sekunde (Bit/s) beschreibt die Datenübertragungsrate und ist keine Frequenz. Baud (Bd) zählt Symbolschritte je Sekunde. Dezibel (dB) ist ein logarithmisches Verhältnismaß für Pegel und trägt nicht die Einheit einer Frequenz.",
     "bild_svg": null
   },
   {
@@ -5726,7 +5726,7 @@
       "Baud (Bd)"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EA106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Bit pro Sekunde (Bit/s)“.",
+    "erklaerung": "Richtig ist: Bit pro Sekunde (Bit/s).\n\nDie Datenübertragungsrate zählt, wie viele Bit je Sekunde übertragen werden. In digitalen Betriebsarten ist sie neben der belegten Bandbreite die zweite Kenngröße einer Aussendung.\n\nFallstricke: Hertz (Hz) ist eine Frequenz und beschreibt bei einem Modem nur die Taktrate, nicht die Bitrate. Baud (Bd) zählt Symbolschritte je Sekunde — transportiert ein Symbol mehrere Bit, sind Bitrate und Baudrate nicht gleich. Dezibel (dB) ist ein Pegelmaß.",
     "bild_svg": null
   },
   {
@@ -6791,7 +6791,7 @@
       "Drahtwiderstände"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Drahtwiderstände“.",
+    "erklaerung": "Richtig ist: Drahtwiderstände.\n\nDrahtwiderstände bestehen aus einem gewickelten Widerstandsdraht und sind mechanisch und thermisch sehr robust; sie halten hohe Leistungen aus. Bei niedrigen Frequenzen wirkt die Wickelinduktivität noch kaum, deshalb sind sie dort als Hochlastwiderstände gut geeignet.\n\nFallstricke: LDR-Widerstände sind lichtabhängig und für Belastung ungeeignet. Metallschicht- und Metalloxidschichtwiderstände sind Schichtwiderstände und für deutlich geringere Leistungen gedacht.",
     "bild_svg": null
   },
   {
@@ -6806,7 +6806,7 @@
       "Drahtwiderstände"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Metallschichtwiderstände“.",
+    "erklaerung": "Richtig ist: Metallschichtwiderstände.\n\nMetallschichtwiderstände werden mit einem dünnen Metallfilm auf einem Keramikkörper gefertigt. Dieses Verfahren liefert enge Fertigungstoleranzen und einen kleinen Temperaturkoeffizienten, deshalb sind sie die typische Wahl für Präzisionswiderstände.\n\nFallstricke: LDR-Widerstände ändern ihren Wert mit der Beleuchtung. Drahtwiderstände halten viel Leistung aus, haben aber größere Toleranzen und einen höheren Temperaturgang. Metalloxidschichtwiderstände sind auf Belastbarkeit und Spannungsfestigkeit ausgelegt.",
     "bild_svg": null
   },
   {
@@ -6821,7 +6821,7 @@
       "Metallschichtwiderstände"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Metalloxidschichtwiderstände“.",
+    "erklaerung": "Richtig ist: Metalloxidschichtwiderstände.\n\nBei Frequenzen oberhalb von 30 MHz machen sich die Eigeninduktivität der Anschlüsse und die Wendelung eines Widerstands bemerkbar. Metalloxidschichtwiderstände sind induktionsarm und werden deshalb für HF-Anwendungen wie Dummy Loads bevorzugt.\n\nFallstricke: Drahtwiderstände haben durch ihre Wicklung eine große Induktivität und wirken hier wie eine Spule. LDR-Widerstände sind lichtabhängig und nicht für HF gedacht. Metallschichtwiderstände sind die Präzisionsbauform für Gleich- und Niederfrequenztechnik.",
     "bild_svg": null
   },
   {
@@ -6836,7 +6836,7 @@
       "geringen elektrischen und elektronischen Leitwert"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC104). Die als fachlich korrekt festgelegte Musterlösung lautet: „geringe Eigeninduktivität und Eigenkapazität“.",
+    "erklaerung": "Richtig ist: geringe Eigeninduktivität und Eigenkapazität.\n\nEine künstliche Antenne soll im HF-Bereich ein rein ohmscher Abschlusswiderstand sein. Jede Eigeninduktivität und jede Eigenkapazität des Bauteils erzeugt einen Blindanteil, der bei VHF und UHF die Anpassung verschlechtert und das Stehwellenverhältnis erhöht.\n\nFallstricke: Hohe Eigeninduktivität und Eigenkapazität wären genau das Gegenteil. Ein hoher oder geringer Leitwert beschreibt nur den Widerstandswert; für eine Dummy Load braucht man einen definierten Abschluss, nicht einen möglichst großen oder kleinen Leitwert.",
     "bild_svg": null
   },
   {
@@ -6881,7 +6881,7 @@
       "hochbelastbaren Drahtwiderständen bestehen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC107). Die als fachlich korrekt festgelegte Musterlösung lautet: „ungewendelten Metalloxidwiderständen bestehen.“.",
+    "erklaerung": "Richtig ist: Eine künstliche Antenne für den VHF-Bereich sollte für beste Eigenschaften beispielsweise aus ungewendelten Metalloxidwiderständen bestehen.\n\nEin ungewendelter Metalloxidwiderstand hat keine helixförmige Widerstandsbahn und damit kaum Eigeninduktivität. Zusammen mit der guten Temperaturbeständigkeit des Metalloxids eignet er sich für einen Dummy Load im VHF-Bereich, der die Sendeleistung in Wärme umsetzt.\n\nFallstricke: Temperaturfeste Blindwiderstände sind reine Reaktanzen und nehmen keine Wirkleistung auf. Aktiv gekühlte Heizwendeln sind keine HF-Abschlüsse. Hochbelastbare Drahtwiderstände sind gewendelt und durch ihre Induktivität im VHF-Bereich ungeeignet.",
     "bild_svg": null
   },
   {
@@ -6896,7 +6896,7 @@
       "NTC-Widerstände"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC108). Die als fachlich korrekt festgelegte Musterlösung lautet: „NTC-Widerstände“.",
+    "erklaerung": "Richtig ist: NTC-Widerstände.\n\nNTC bedeutet Negative Temperature Coefficient: Der Widerstand sinkt, wenn die Temperatur steigt. Weil diese Kennlinie reproduzierbar und gut ausgeprägt ist, verwendet man NTC-Widerstände als Temperaturfühler, etwa zur Überwachung von Endstufen oder Netzteilen.\n\nFallstricke: Metallschicht- und Drahtwiderstände werden gerade so gebaut, dass ihr Wert mit der Temperatur möglichst wenig schwankt. LDR-Widerstände reagieren auf Licht, nicht auf Temperatur.",
     "bild_svg": null
   },
   {
@@ -6911,7 +6911,7 @@
       "VDR"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC109). Die als fachlich korrekt festgelegte Musterlösung lautet: „NTC“.",
+    "erklaerung": "Richtig ist: NTC.\n\nDas Schaltzeichen zeigt das Widerstandsrechteck mit schräger Linie und dem Zeichen ϑ für die Temperatur. Entscheidend sind die beiden Pfeile: einer zeigt nach oben, der andere nach unten — der Widerstand kann also in beide Richtungen laufen, typisch für einen NTC mit sinkendem Wert bei steigender Temperatur.\n\nFallstricke: Beim PTC zeigen beide Pfeile nach oben, der Widerstand steigt mit der Temperatur. Der LDR hat Pfeile, die auf das Bauteil zeigen und Lichteinfall symbolisieren. Beim VDR steht ein U am Bauteil, weil er spannungsabhängig ist.",
     "bild_svg": "question_images/EC109.png"
   },
   {
@@ -6926,7 +6926,7 @@
       "Schaltzeichen C"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltzeichen A“.",
+    "erklaerung": "Richtig ist: Schaltzeichen A.\n\nBeim NTC sind die beiden Temperaturpfeile gegenläufig: einer nach oben, einer nach unten. Genau diese Anordnung zeigt Schaltzeichen A zusammen mit dem Zeichen ϑ. Der Widerstand sinkt bei steigender Temperatur, deshalb die gegenläufige Darstellung.\n\nFallstricke: Schaltzeichen B trägt zwei Pfeile nach oben und stellt damit einen PTC dar. Schaltzeichen C mit den Pfeilen auf das Rechteck ist ein LDR. Bei Schaltzeichen D steht ein U am Bauteil, das kennzeichnet einen spannungsabhängigen VDR.",
     "bild_svg": "question_images/EC110.png"
   },
   {
@@ -6941,7 +6941,7 @@
       "Option B"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC111). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A.\n\nDer PTC (Positive Temperature Coefficient) hat einen Widerstand, der mit der Temperatur steigt. Im Schaltzeichen stehen deshalb beide Pfeile nach oben, zusammen mit dem Zeichen ϑ. Diese Anordnung zeigt Option A.\n\nFallstricke: Option B mit gegenläufigen Pfeilen ist ein NTC. Option C mit den Pfeilen auf das Rechteck ist ein LDR. Option D mit dem U am Bauteil ist ein VDR.",
     "bild_svg": "question_images/EC111.png"
   },
   {
@@ -6986,7 +6986,7 @@
       "Auf dem Widerstand ist der Wert in Form von Farbringen aufgedruckt, wobei der letzte Farbring die Zehnerpotenz angibt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC114). Die als fachlich korrekt festgelegte Musterlösung lautet: „Auf dem Widerstand ist der Wert in Form von Zahlen abgedruckt, wobei die letzte Ziffer die Zehnerpotenz angibt.“.",
+    "erklaerung": "Richtig ist: Auf dem Widerstand ist der Wert in Form von Zahlen abgedruckt, wobei die letzte Ziffer die Zehnerpotenz angibt.\n\nSMD-Widerstände sind so klein, dass Farbringe nicht lesbar wären; deshalb wird der Wert als Zifferncode aufgedruckt. Bei dreistelligen Codes sind die ersten beiden Ziffern der Wert und die dritte die Zahl der Nullen, also die Zehnerpotenz: 472 bedeutet 47 mal 10 hoch 2, also 4,7 kΩ.\n\nFallstricke: Farbringe gehören zu bedrahteten Widerständen; die Aussage, der letzte Farbring gebe die Toleranz an, beschreibt genau diese Bauform. Die Annahme, die aufgedruckte Zahl entspreche unmittelbar dem Widerstandswert, führt bei Codes wie 472 zu groben Fehlern.",
     "bild_svg": null
   },
   {
@@ -7646,7 +7646,7 @@
       "Transistor"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC601). Die als fachlich korrekt festgelegte Musterlösung lautet: „Transistor“.",
+    "erklaerung": "Richtig ist: der Transistor — er kann als Schalter, als Verstärker und als steuerbarer Widerstand arbeiten.\n\nJe nach Arbeitspunkt nutzt man dasselbe Bauelement unterschiedlich: ganz durchgesteuert oder völlig gesperrt wirkt es als Schalter, im linearen Bereich als Verstärker, und mit einem Arbeitspunkt in der Kennlinienmitte als mit dem Steuerstrom einstellbarer Widerstand. Möglich wird das, weil ein Transistor ein Halbleiterbauelement mit einer kleinen Steuerstrecke ist.\n\nFallstricke: Der Kondensator speichert Ladung und stellt nur einen Blindwiderstand dar, die Diode leitet in einer Richtung und ein Transformator übersetzt Spannungen im Windungsverhältnis. Keines dieser Bauteile hat einen Steueranschluss, mit dem sich ein Stromfluss aktiv regeln lässt.",
     "bild_svg": null
   },
   {
@@ -7661,7 +7661,7 @@
       "ein Kaltleiterbauelement."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC602). Die als fachlich korrekt festgelegte Musterlösung lautet: „ein Halbleiterbauelement.“.",
+    "erklaerung": "Richtig ist: Ein Transistor ist ein Halbleiterbauelement.\n\nSeine Funktion beruht auf dotierten Schichten aus Silizium oder Germanium, zwischen denen sich Sperrschichten ausbilden. Über einen schwach dotierten, dünnen Bereich lässt sich der Stromfluss mit einer kleinen Steuergröße regeln — deshalb ist der Transistor das zentrale aktive Bauelement der Funktechnik.\n\nFallstricke: Ein Laserbauelement ist eine Lichtquelle (Halbleiterlaser) und kein Verstärker. Ein Nichtleiter ist ein Isolator und führt praktisch keinen Strom. Ein Kaltleiter ist ein temperaturabhängiger Widerstand (PTC) und damit ein passives Bauteil ohne Steueranschluss.",
     "bild_svg": null
   },
   {
@@ -7676,7 +7676,7 @@
       "Mit einem geringen Emitterstrom wird ein großer Kollektorstrom gesteuert."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC603). Die als fachlich korrekt festgelegte Musterlösung lautet: „Mit einem geringen Basisstrom wird ein großer Kollektorstrom gesteuert.“.",
+    "erklaerung": "Richtig ist: Mit einem geringen Basisstrom wird ein großer Kollektorstrom gesteuert.\n\nDie Stromverstärkung ist das Verhältnis von Kollektorstrom zu Basisstrom. Weil die Basiszone sehr dünn und schwach dotiert ist, genügt ein Bruchteil des Stromes, um den vielfachen Kollektorstrom zu steuern; die Verstärkung liegt bei Kleinsignaltransistoren im Bereich von etwa 50 bis 300.\n\nFallstricke: Die übrigen Optionen vertauschen die Anschlüsse oder die Richtung: Nicht der Emitterstrom steuert die Basis, und der Emitterstrom ist nie der kleine Steuerstrom. Ein geringer Kollektorstrom, der einen großen Emitterstrom steuert, ist ebenfalls verkehrt herum gedacht — der Kollektorstrom folgt dem Basisstrom, nicht umgekehrt.",
     "bild_svg": null
   },
   {
@@ -7691,7 +7691,7 @@
       "Isolierschicht-FETs"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC604). Die als fachlich korrekt festgelegte Musterlösung lautet: „NPN- und PNP-Transistoren“.",
+    "erklaerung": "Richtig ist: NPN- und PNP-Transistoren sind die bipolaren Transistortypen.\n\nBipolar heißt zweipolig im Wortsinn: Am Stromtransport sind beide Ladungsträgerarten beteiligt, Elektronen und Löcher. Der Aufbau ist eine Folge von drei dotierten Schichten (npn oder pnp), weshalb man von zwei Polaritäten spricht und die Anschlüsse Emitter, Basis und Kollektor heißen.\n\nFallstricke: Dual-Gate-MOS-FETs, Sperrschicht-FETs und Isolierschicht-FETs sind Feldeffekttransistoren. Dort wird der Kanal über ein elektrisches Feld am isolierten Gate gesteuert, und es leitet nur eine Ladungsträgerart — sie sind unipolar und haben die Anschlüsse Gate, Source und Drain.",
     "bild_svg": null
   },
   {
@@ -7706,7 +7706,7 @@
       "Schaltzeichen C"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC605). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltzeichen A“.",
+    "erklaerung": "Richtig ist: Schaltzeichen A.\n\nMethodik: Ein bipolarer Transistor wird mit einer senkrechten Schichtlinie für die Basis gezeichnet, an der zwei schräge Anschlüsse hängen — einer mit Pfeil für den Emitter, einer ohne Pfeil für den Kollektor. Genau diese Kombination aus Basisschicht, zwei stromführenden Anschlüssen und Emitterpfeil zeigt Schaltzeichen A.\n\nFallstricke: Ein Feldeffekttransistor trägt ein vom Kanal isoliertes Gate, eine Diode hat nur zwei Anschlüsse und ein Thyristor ein zusätzliches Gate am Sperrschichtsymbol. Wer Steuerstrecke und Stromstrecke verwechselt, landet bei B, C oder D.",
     "bild_svg": "question_images/EC605.png"
   },
   {
@@ -7721,7 +7721,7 @@
       "PNP-Transistor."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC606). Die als fachlich korrekt festgelegte Musterlösung lautet: „NPN-Transistor.“.",
+    "erklaerung": "Richtig ist: Bei diesem Bauelement handelt es sich um einen NPN-Transistor.\n\nMethodik: Entscheidend ist die Pfeilrichtung am Emitteranschluss. Der Pfeil liegt am Emitter und zeigt hier vom Bauteil weg nach außen — das Kennzeichen der npn-Anordnung, bei der Elektronen vom Emitter zur Basis laufen und der Basisstrom in den Transistor hineinfließt.\n\nFallstricke: Beim PNP-Transistor zeigt derselbe Pfeil zur Basisschicht hin, also nach innen. Ein N-Kanal-FET oder P-Kanal-FET hätte dagegen ein vom Kanal isoliertes Gate ohne Pfeil am Emitter; wer Pfeil und Gate verwechselt, wählt eine FET-Option.",
     "bild_svg": "question_images/EC606.png"
   },
   {
@@ -7736,7 +7736,7 @@
       "P-Kanal-FET."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC607). Die als fachlich korrekt festgelegte Musterlösung lautet: „PNP-Transistor.“.",
+    "erklaerung": "Richtig ist: Bei diesem Bauelement handelt es sich um einen PNP-Transistor.\n\nMethodik: Man liest den Pfeil am Emitteranschluss. Zeigt er zur Basisschicht hin, also in das Bauteil hinein, handelt es sich um einen pnp-Transistor; Basis und Kollektor liegen dann auf negativerem Potential als der Emitter.\n\nFallstricke: Der NPN-Transistor hat den umgekehrten Pfeil, nämlich vom Bauteil weg nach außen. N-Kanal-FET und P-Kanal-FET sind Feldeffekttransistoren mit isoliertem Gate und den Anschlüssen Gate, Source und Drain — sie tragen keinen Emitterpfeil, sondern einen Pfeil auf der Kanalleitung.",
     "bild_svg": "question_images/EC607.png"
   },
   {
@@ -7751,7 +7751,7 @@
       "Drain, Gate, Source"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC608). Die als fachlich korrekt festgelegte Musterlösung lautet: „Emitter, Basis, Kollektor“.",
+    "erklaerung": "Richtig ist: Emitter, Basis, Kollektor heißen die drei Anschlüsse des bipolaren Transistors.\n\nDie Basis ist die schmale Steuerschicht in der Mitte; Emitter und Kollektor liegen an den beiden äußeren Schichten. Der Emitter liefert die Ladungsträger (er ist stark dotiert), der Kollektor nimmt sie auf, und über die Basis steuert man den Stromfluss.\n\nFallstricke: Gate, Source und Drain gehören zum Feldeffekttransistor und nicht zum bipolaren Typ. Kombinationen wie Gate, Source, Kollektor oder Emitter, Drain, Source mischen beide Bauteilfamilien und sind deshalb falsch.",
     "bild_svg": null
   },
   {
@@ -7766,7 +7766,7 @@
       "1 = Kollektor, 2 = Basis, 3 = Emitter"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC609). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 = Kollektor, 2 = Basis, 3 = Emitter“.",
+    "erklaerung": "Richtig ist: 1 = Kollektor, 2 = Basis, 3 = Emitter.\n\nMethodik: Zuerst sucht man den Anschluss, der an der senkrechten Basisschicht liegt — das ist Anschluss 2, die Basis. Danach identifiziert man den Anschluss mit dem Pfeil: Der Pfeil sitzt am Emitter, hier also Anschluss 3. Der verbleibende Anschluss 1 ist der Kollektor.\n\nFallstricke: Wer Emitter und Kollektor vertauscht, erhält 1 = Emitter und 3 = Kollektor. Wer die Basis in die Mitte der Nummerierung legt, aber Pfeil und Kollektor verwechselt, landet bei den übrigen Zuordnungen — die Pfeilrichtung entscheidet, nicht die Nummernreihenfolge.",
     "bild_svg": "question_images/EC609.png"
   },
   {
@@ -7796,7 +7796,7 @@
       "Emitter"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC611). Die als fachlich korrekt festgelegte Musterlösung lautet: „Emitter“.",
+    "erklaerung": "Richtig ist: der Emitter — durch ihn fließt im leitenden Zustand der größte Strom.\n\nIm Emitter vereinigen sich Basisstrom und Kollektorstrom: Der Emitterstrom ist die Summe beider Teilströme und damit immer der größte der drei Anschlussströme. Bei einem Transistor mit hoher Stromverstärkung liegt er nur wenig über dem Kollektorstrom, aber stets darüber.\n\nFallstricke: Die Basis führt den kleinen Steuerstrom und ist deshalb der Anschluss mit dem geringsten Strom. Der Kollektor liegt knapp unter dem Emitterstrom, aber nicht darüber. Ein Gehäuse ist überhaupt kein elektrischer Anschluss.",
     "bild_svg": null
   },
   {
@@ -7811,7 +7811,7 @@
       "Schaltung C"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC612). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nMethodik: Ein Silizium-Transistor leitet, wenn die Basis-Emitter-Strecke in Durchlassrichtung gepolt ist, die Basis also um die Schleusenspannung positiver liegt als der Emitter, und zugleich die Kollektor-Basis-Strecke in Sperrrichtung, der Kollektor also positiver als die Basis. Nur bei Schaltung A passen die gegen Masse gemessenen Spannungen zu dieser Polung; dort ist der Transistor durchgesteuert, und es fließt Kollektorstrom.\n\nFallstricke: Bei den übrigen Schaltungen sind Basis und Emitter gleich gepolt oder die Basis negativer als der Emitter — die Strecke sperrt dann, und in Sperrrichtung fließt kein Kollektorstrom. Achten Sie auf die Vorzeichen gegenüber Masse, nicht auf die Beträge.",
     "bild_svg": "question_images/EC612.png"
   },
   {
@@ -7826,7 +7826,7 @@
       "Schaltung B"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC613). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nMethodik: Ein Silizium-Transistor leitet, wenn die Basis-Emitter-Strecke in Durchlassrichtung gepolt ist, die Basis also um die Schleusenspannung positiver liegt als der Emitter, und zugleich die Kollektor-Basis-Strecke in Sperrrichtung, der Kollektor also positiver als die Basis. Nur bei Schaltung A passen die gegen Masse gemessenen Spannungen zu dieser Polung; dort ist der Transistor durchgesteuert, und es fließt Kollektorstrom.\n\nFallstricke: In den Schaltungen B, C und D sperrt die Basis-Emitter-Strecke, weil die Basisspannung nicht über der des Emitters liegt oder das Vorzeichen gegen Masse vertauscht ist. Dann bleibt der Transistor gesperrt und der Kollektorstrom null.",
     "bild_svg": "question_images/EC613.png"
   },
   {
@@ -7841,7 +7841,7 @@
       "Schaltung A"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC614). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nMethodik: Ein Silizium-Transistor leitet, wenn die Basis-Emitter-Strecke in Durchlassrichtung gepolt ist, die Basis also um die Schleusenspannung positiver liegt als der Emitter, und zugleich die Kollektor-Basis-Strecke in Sperrrichtung, der Kollektor also positiver als die Basis. Nur bei Schaltung A passen die gegen Masse gemessenen Spannungen zu dieser Polung; dort ist der Transistor durchgesteuert, und es fließt Kollektorstrom.\n\nFallstricke: Bei C, B und D ist die Durchlassbedingung nicht erfüllt: Basis negativer als Emitter oder Kollektor nicht positiver als Basis. Verwechselt man Sperr- und Durchlassrichtung der Basis-Emitter-Strecke, wählt man eine dieser sperrenden Schaltungen.",
     "bild_svg": "question_images/EC614.png"
   },
   {
@@ -7856,7 +7856,7 @@
       "Schaltung A"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC615). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nMethodik: Ein Silizium-Transistor leitet, wenn die Basis-Emitter-Strecke in Durchlassrichtung gepolt ist, die Basis also um die Schleusenspannung positiver liegt als der Emitter, und zugleich die Kollektor-Basis-Strecke in Sperrrichtung, der Kollektor also positiver als die Basis. Nur bei Schaltung A passen die gegen Masse gemessenen Spannungen zu dieser Polung; dort ist der Transistor durchgesteuert, und es fließt Kollektorstrom.\n\nFallstricke: Bei B, D und C fehlt die Durchlasspolung der Basis-Emitter-Strecke beziehungsweise die Sperrpolung der Kollektor-Basis-Strecke. Wer die Spannungen nur der Größe nach vergleicht und die Vorzeichen gegenüber Masse übersieht, entscheidet sich falsch.",
     "bild_svg": "question_images/EC615.png"
   },
   {
@@ -8231,7 +8231,7 @@
       "Bandpass"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Tiefpass“.",
+    "erklaerung": "Richtig ist: Tiefpass.\n\nAufgetragen ist die Leistung über der Frequenz. Bis zur gestrichelt markierten Grenzfrequenz geht die Leistung praktisch ungehindert durch, oberhalb davon fällt die Kurve steil ab. Genau dieses Verhalten — tiefe Frequenzen durchlassen, hohe sperren — kennzeichnet ein Tiefpassfilter.\n\nFallstricke: Ein Hochpass hätte den spiegelbildlichen Verlauf und würde die tiefen Frequenzen sperren. Bandpass und Bandsperre erkennt man daran, dass zwei Grenzfrequenzen im Spiel sind: Der Bandpass lässt ein mittleres Frequenzband durch, die Bandsperre blendet ein solches Band aus. Hier gibt es aber nur eine einzige Kante.",
     "bild_svg": "question_images/ED201.png"
   },
   {
@@ -8246,7 +8246,7 @@
       "Hochpass"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hochpass“.",
+    "erklaerung": "Richtig ist: Hochpass.\n\nDie Leistung ist über der Frequenz aufgetragen. Unterhalb der gestrichelt markierten Grenzfrequenz ist sie praktisch null, oberhalb steigt die Kurve steil an und bleibt dann auf hohem Niveau. Tiefe Frequenzen werden also gesperrt, hohe durchgelassen — das ist die Charakteristik eines Hochpasses.\n\nFallstricke: Der Tiefpass verläuft genau umgekehrt, also links oben und rechts unten. Ein Bandpass hätte einen Glocken- oder Rechteckverlauf mit zwei Flanken und würde nur ein mittleres Band durchlassen. Die Bandsperre zeigt eine Kerbe in der Mitte und lässt tiefe wie hohe Frequenzen durch.",
     "bild_svg": "question_images/ED202.png"
   },
   {
@@ -8261,7 +8261,7 @@
       "Bandpass"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED203). Die als fachlich korrekt festgelegte Musterlösung lautet: „Bandpass“.",
+    "erklaerung": "Richtig ist: Bandpass.\n\nDie Kurve zeigt die Leistung über der Frequenz mit einem einzigen Durchlassbereich um die gestrichelt markierte Mittenfrequenz: Zu tiefen und zu hohen Frequenzen hin fällt die Leistung praktisch auf null ab. Nur ein begrenztes Frequenzband wird also durchgelassen — das ist ein Bandpass, wie er in Zwischenfrequenz- und Eingangsfilterstufen sitzt.\n\nFallstricke: Tiefpass und Hochpass haben nur eine einzige Grenzfrequenz und auf einer Seite praktisch volle Leistung; hier sind es zwei Flanken. Die Bandsperre ist das Gegenstück: Sie hat bei der markierten Frequenz eine tiefe Kerbe und lässt die Frequenzen daneben durch.",
     "bild_svg": "question_images/ED203.png"
   },
   {
@@ -8276,7 +8276,7 @@
       "Tiefpass"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED204). Die als fachlich korrekt festgelegte Musterlösung lautet: „Bandsperre“.",
+    "erklaerung": "Richtig ist: Bandsperre.\n\nDargestellt ist die Leistung über der Frequenz mit einer schmalen, tiefen Kerbe genau bei der gestrichelt markierten Frequenz. Tiefe und hohe Frequenzen laufen praktisch unbehindert durch, nur ein schmales Band um die Mittenfrequenz wird ausgeblendet. Dieses Verhalten kennzeichnet eine Bandsperre.\n\nFallstricke: Ein Bandpass hat an dieser Stelle einen Gipfel statt einer Kerbe. Tiefpass und Hochpass sperren nicht ein Band, sondern alles oberhalb beziehungsweise unterhalb einer einzigen Grenzfrequenz; ihre Kurve bleibt auf einer Seite dauerhaft unten.",
     "bild_svg": "question_images/ED204.png"
   },
   {
@@ -8291,7 +8291,7 @@
       "einen Serienschwingkreis."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED205). Die als fachlich korrekt festgelegte Musterlösung lautet: „einen Serienschwingkreis.“.",
+    "erklaerung": "Richtig ist: einen Serienschwingkreis.\n\nIm Diagramm ist der Betrag der Impedanz Z über der Frequenz aufgetragen; die Kurve hat bei der Resonanzfrequenz ein deutliches Minimum und steigt nach beiden Seiten steil an. Das ist das Kennzeichen eines Serienschwingkreises: Bei Resonanz heben sich induktiver und kapazitiver Widerstand auf, der Kreis wirkt niederohmig und nimmt hohen Strom auf.\n\nFallstricke: Eine Kapazität allein hätte eine mit steigender Frequenz fallende Impedanz, eine Induktivität eine steigende — beides ohne Minimum. Ein Parallelschwingkreis zeigt an der Resonanzstelle gerade ein Maximum, also die umgekehrte Kurve.",
     "bild_svg": "question_images/ED205.png"
   },
   {
@@ -8306,7 +8306,7 @@
       "eine Spule."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED206). Die als fachlich korrekt festgelegte Musterlösung lautet: „einen Parallelschwingkreis.“.",
+    "erklaerung": "Richtig ist: einen Parallelschwingkreis.\n\nÜber der Frequenz aufgetragen ist die Impedanz Z mit einem deutlichen Maximum bei der Resonanzfrequenz; zu beiden Seiten fällt die Kurve wieder ab. Genau so verhält sich ein Parallelschwingkreis: Bei Resonanz wird der Kreis für die angeschlossene Quelle sehr hochohmig und sperrt die Resonanzfrequenz.\n\nFallstricke: Ein Serienschwingkreis hätte an dieser Stelle ein Minimum. Ein Kondensator allein zeigt eine monoton fallende, eine Spule eine monoton steigende Impedanzkurve — ohne Gipfel und ohne den Abfall zu tiefen und hohen Frequenzen hin.",
     "bild_svg": "question_images/ED206.png"
   },
   {
@@ -8321,7 +8321,7 @@
       "Wie ein niederohmiger Widerstand."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wie ein hochohmiger Widerstand.“.",
+    "erklaerung": "Richtig ist: Wie ein hochohmiger Widerstand.\n\nBei der Resonanzfrequenz sind im Parallelschwingkreis die Ströme durch Spule und Kondensator entgegengesetzt gleich groß; der Blindstrom pendelt nur zwischen L und C hin und her. Von außen betrachtet fließt fast kein Strom, der Kreis wirkt deshalb wie ein hochohmiger Widerstand und sperrt die Resonanzfrequenz.\n\nFallstricke: Ein niederohmiger Widerstand wäre das Verhalten eines Serienschwingkreises bei Resonanz. Die Vorstellung, der Kreis wirke wie eine Spule mit sehr großer Induktivität oder ein Kondensator mit sehr kleiner Kapazität, verwechselt ihn mit einem einzelnen Blindwiderstand — L und C heben sich hier gerade auf.",
     "bild_svg": null
   },
   {
@@ -8336,7 +8336,7 @@
       "Bandpass"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED208). Die als fachlich korrekt festgelegte Musterlösung lautet: „Tiefpass“.",
+    "erklaerung": "Richtig ist: Tiefpass.\n\nDie Schaltung zeigt einen Widerstand im Längszweig und einen Kondensator im Querzweig zur unteren Leitung. Für tiefe Frequenzen ist der Kondensator hochohmig, die Ausgangsspannung folgt praktisch der Eingangsspannung; für hohe Frequenzen wird sein Blindwiderstand klein, er leitet das Signal ab und die Ausgangsspannung bricht ein. Dieses RC-Glied ist deshalb ein Tiefpass.\n\nFallstricke: Bei einem Hochpass müssten die beiden Bauteile vertauscht sein, also der Kondensator im Längszweig und der Widerstand im Querzweig. Ein Sperrkreis oder Bandpass verlangt einen Schwingkreis aus Spule und Kondensator; hier ist gar keine Spule vorhanden.",
     "bild_svg": "question_images/ED208.png"
   },
   {
@@ -8351,7 +8351,7 @@
       "Bandpass"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED209). Die als fachlich korrekt festgelegte Musterlösung lautet: „Tiefpass“.",
+    "erklaerung": "Richtig ist: Tiefpass.\n\nDargestellt ist eine Spule im Längszweig und ein Kondensator im Querzweig. Die Spule lässt tiefe Frequenzen mit geringem Widerstand passieren, während der Kondensator hohe Frequenzen nach unten ableitet und tiefe sperrt. Beides zusammen ergibt ein LC-Tiefpassfilter, wie es zur Oberwellenunterdrückung am Senderausgang dient.\n\nFallstricke: Ein Hochpass hätte den Kondensator längs und die Spule quer. Sperrkreis und Bandpass beruhen auf einer Parallel- oder Serienschaltung von L und C im selben Zweig; hier liegen die Bauteile in getrennten Zweigen und bilden ein einfaches Tiefpassfilter.",
     "bild_svg": "question_images/ED209.png"
   },
   {
@@ -8366,7 +8366,7 @@
       "Schaltung C"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED210). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nFür die Tiefpassfilterung in einem Mikrofonverstärker braucht man einen Widerstand im Längszweig und Kondensatoren, die hohe Frequenzen ableiten. Genau so ist Schaltung A aufgebaut: ein Widerstand in der Längsleitung, davor und dahinter je ein Kondensator gegen die untere Leitung. Dieses RC-Tiefpassfilter lässt die Sprache durch und dämpft Störgeräusche und Höhen.\n\nFallstricke: Schaltung B und C haben Kondensatoren in der Längsleitung und sperren deshalb tiefe Frequenzen, sie wirken als Hochpass. Schaltung D hat Spulen in den Querzweigen; Spulen sind bei tiefen Frequenzen niederohmig und würden das Nutzsignal kurzschließen — als Tiefpass im Niederfrequenzbereich ungeeignet.",
     "bild_svg": "question_images/ED210.png"
   },
   {
@@ -8381,7 +8381,7 @@
       "Hochpass"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED211). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hochpass“.",
+    "erklaerung": "Richtig ist: Hochpass.\n\nIn dieser Schaltung liegt ein Kondensator im Längszweig und ein Widerstand im Querzweig. Der Kondensator lässt hohe Frequenzen fast unbehindert durch und sperrt tiefe Frequenzen, sodass die Ausgangsspannung dem Eingangssignal erst oberhalb der Grenzfrequenz folgt. Ein solches RC-Glied ist der klassische Hochpass.\n\nFallstricke: Ein Tiefpass hätte den Widerstand längs und den Kondensator quer. Sperrkreis und Bandpass enthalten eine Spule zur Frequenzselektion; hier sind nur ein Kondensator und ein Widerstand vorhanden, was die Zuordnung eindeutig macht.",
     "bild_svg": "question_images/ED211.png"
   },
   {
@@ -8396,7 +8396,7 @@
       "Bandpass"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED212). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hochpass“.",
+    "erklaerung": "Richtig ist: Hochpass.\n\nHier liegt ein Kondensator im Längszweig und eine Spule im Querzweig. Der Kondensator sperrt tiefe Frequenzen, während die Spule für hohe Frequenzen hochohmig wird und sie deshalb nicht kurzschließt. Beide Bauteile wirken in dieselbe Richtung: tiefe Frequenzen werden unterdrückt, hohe weitergegeben — ein LC-Hochpass.\n\nFallstricke: Beim Tiefpass müssten die Rollen vertauscht sein, also Spule längs und Kondensator quer. Ein Sperrkreis oder Bandpass arbeitet mit einer Parallel- oder Serienschaltung von L und C im selben Zweig; hier liegen die Bauteile in getrennten Zweigen.",
     "bild_svg": "question_images/ED212.png"
   },
   {
@@ -8411,7 +8411,7 @@
       "Schaltung A"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED213). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A.\n\nEin Hochpassfilter erkennt man an den Kondensatoren im Längszweig und den Spulen in den Querzweigen: Der Kondensator sperrt tiefe Frequenzen, die Spule leitet sie zur unteren Leitung ab; für hohe Frequenzen ist der Kondensator niederohmig und die Spule hochohmig, das Signal läuft dann fast unbehindert zum Ausgang. Genau diese Anordnung zeigt Schaltung A.\n\nFallstricke: Schaltung B hat Spulen längs und Kondensatoren quer und ist damit das umgekehrte Tiefpassfilter. Schaltung C schaltet Spule und Kondensator parallel als Sperrkreis in den Längszweig. Schaltung D ist ein RC-Tiefpass mit Widerstand längs und Kondensator quer.",
     "bild_svg": "question_images/ED213.png"
   },
   {
@@ -8426,7 +8426,7 @@
       "Sperrkreis"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED214). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sperrkreis“.",
+    "erklaerung": "Richtig ist: Sperrkreis.\n\nIm Längszweig liegt eine Spule, parallel dazu ein Kondensator. Bei der Resonanzfrequenz heben sich die Ströme in beiden Bauteilen auf: Die Parallelschaltung wird sehr hochohmig und unterbricht den Signalweg gerade bei dieser Frequenz, während tiefe und hohe Frequenzen weiterlaufen. Ein solcher im Längszweig liegender Parallelschwingkreis heißt Sperrkreis.\n\nFallstricke: Ein Saugkreis sitzt im Querzweig und schließt die Resonanzfrequenz zur unteren Leitung kurz; dort ist die Spule in Reihe mit dem Kondensator geschaltet. Tiefpass und Bandpass haben keine Sperrkerbe bei einer einzelnen Frequenz, sondern eine Durchlassgrenze beziehungsweise ein Durchlassband.",
     "bild_svg": "question_images/ED214.png"
   },
   {
@@ -8441,7 +8441,7 @@
       "Sperrkreis"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED215). Die als fachlich korrekt festgelegte Musterlösung lautet: „Saugkreis“.",
+    "erklaerung": "Richtig ist: Saugkreis.\n\nHier liegen Spule und Kondensator in Reihe in einem Querzweig, der an beiden Leitungen angeschlossen ist. Bei der Resonanzfrequenz heben sich die entgegengesetzten Blindwiderstände auf, der Querzweig wird sehr niederohmig und saugt die Resonanzfrequenz ab; der Ausgang bleibt an dieser Stelle praktisch ohne Signal, während andere Frequenzen ungehindert passieren.\n\nFallstricke: Ein Sperrkreis enthält L und C parallel und liegt im Längszweig, sodass er die Resonanzfrequenz sperrt, statt sie abzuleiten. Tiefpass und Bandpass besitzen keine solche schmale Sperrkerbe, sondern eine breite Durchlass- oder Aufhaltgrenze.",
     "bild_svg": "question_images/ED215.png"
   },
   {
@@ -8456,7 +8456,7 @@
       "Tantal-Elektrolytkondensatoren"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED216). Die als fachlich korrekt festgelegte Musterlösung lautet: „Keramik- oder Luftkondensatoren“.",
+    "erklaerung": "Richtig ist: Keramik- oder Luftkondensatoren.\n\nIn HF-Filtern müssen die Kondensatoren auch bei hohen Frequenzen geringe Verluste und eine hohe Güte haben. Keramische Kondensatoren und Luftkondensatoren erfüllen das: Sie sind praktisch verlustarm, haben keinen Wickelaufbau und eine hohe Eigenresonanz, sodass sie ihre Kapazität bis in hohe Frequenzbereiche hinein sauber behalten.\n\nFallstricke: Aluminium-Elektrolyt- und Tantal-Elektrolytkondensatoren haben hohe Verluste und einen Wickelaufbau, der sie schon im unteren HF-Bereich induktiv werden lässt; sie sind für Sieb- und Koppelzwecke gedacht. Folienkondensatoren sind zwar besser, durch ihren Aufbau aber bei sehr hohen Frequenzen mit größerer Eigeninduktivität behaftet und damit nicht erste Wahl.",
     "bild_svg": null
   },
   {
@@ -8471,7 +8471,7 @@
       "Gleichspannungsquellen sollten bei Belastung eine niedrige Spannungskonstanz haben."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Gleichspannungsquellen sollten bei Belastung eine hohe Spannungskonstanz haben.“.",
+    "erklaerung": "Richtig ist: Gleichspannungsquellen sollten bei Belastung eine hohe Spannungskonstanz haben.\n\nVon einem Netzgerät erwartet man, dass die Ausgangsspannung auch bei stark wechselnder Stromaufnahme möglichst gleich bleibt. Maßgeblich ist der Innenwiderstand: Je kleiner er ist, desto weniger bricht die Spannung unter Last ein — hohe Spannungskonstanz heißt geringe Lastabhängigkeit der Spannung.\n\nFallstricke: Ein Wechselspannungsanteil auf der Versorgungsleitung ist gerade unerwünscht, er bringt Brumm und Störungen ins Funkgerät. Dass die Spannung bei Belastung ansteigt, widerspricht dem Verhalten realer Quellen. Eine niedrige Spannungskonstanz ist genau das Gegenteil der geforderten Eigenschaft.",
     "bild_svg": null
   },
   {
@@ -8486,7 +8486,7 @@
       "Hoher Wirkungsgrad, hohes Gewicht, geringes Volumen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hoher Wirkungsgrad, geringes Gewicht, geringes Volumen.“.",
+    "erklaerung": "Richtig ist: Hoher Wirkungsgrad, geringes Gewicht, geringes Volumen.\n\nEin Schaltnetzteil zerhackt die Netzwechselspannung mit hoher Frequenz und wandelt sie über einen kleinen Übertrager und Speicherdrosseln um. Weil bei hohen Frequenzen kleine magnetische Bauteile und kleine Siebkondensatoren genügen und die Schalttransistoren meist nur ganz ein- oder ausgeschaltet sind, ist der Wirkungsgrad hoch und der Aufbau leicht und kompakt.\n\nFallstricke: Die Varianten mit großem Volumen oder hohem Gewicht beschreiben das klassische Netzteil mit 50-Hz-Trafo und großem Ladekondensator. Ein niedriger Wirkungsgrad trifft ebenfalls nicht zu — gerade die Verlustarmut ist der Grund, weshalb Schaltnetzteile heute üblich sind.",
     "bild_svg": null
   },
   {
@@ -8501,7 +8501,7 @@
       "Ein Schaltnetzteil kann hochfrequente Störungen erzeugen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Schaltnetzteil kann hochfrequente Störungen erzeugen.“.",
+    "erklaerung": "Richtig ist: Ein Schaltnetzteil kann hochfrequente Störungen erzeugen.\n\nDie Schalttransistoren arbeiten mit steilen Flanken bei hohen Frequenzen. Diese Impulse gelangen über die Leitungen und über Streufelder der Drosseln nach außen und können im Funkempfänger als Störungen hörbar werden. Deshalb braucht ein Schaltnetzteil sorgfältige Entstörung, Abschirmung und gegebenenfalls einen Netzfilter.\n\nFallstricke: Ein niedriger Wirkungsgrad und hohe Verluste sind keine Eigenschaften von Schaltnetzteilen — sie sind gerade für ihren guten Wirkungsgrad bekannt. Auch die Aussage, ein Schaltnetzteil könne keine hohen Ströme abgeben, ist falsch; die Strombelastbarkeit hängt von der Auslegung ab.",
     "bild_svg": null
   },
   {
@@ -8516,7 +8516,7 @@
       "Option C"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A.\n\nMaßgeblich ist die Zuordnung der vier dargestellten Kurven: Option A zeigt positive Halbwellen, zwischen denen jeweils eine gleich lange Pause liegt, also nur eine Halbwelle pro Periode. Ein solcher Verlauf entsteht bei der Einweggleichrichtung, bei der eine einzige Diode nur eine Halbwelle durchlässt; die Spannung ist dann eine pulsierende Gleichspannung mit Lücken.\n\nFallstricke: Option B zeigt eine Halbwelle an jede Halbwelle anschließend, also die doppelte Pulsfrequenz — das wäre die Zweiweggleichrichtung. Option C hat negative Abschnitte und ist die unveränderte Wechselspannung. Option D zeigt eine nahezu glatte Gleichspannung mit kleiner Welligkeit, wie sie erst nach der Siebung entsteht.",
     "bild_svg": "question_images/ED304.png"
   },
   {
@@ -8696,7 +8696,7 @@
       "SSB beansprucht etwas mehr als die halbe Bandbreite der Modulationsart AM."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE201). Die als fachlich korrekt festgelegte Musterlösung lautet: „SSB beansprucht weniger als die halbe Bandbreite der Modulationsart AM.“.",
+    "erklaerung": "Richtig ist: SSB beansprucht weniger als die halbe Bandbreite der Modulationsart AM.\n\nBei AM wird der Träger mit beiden Seitenbändern ausgesendet; die HF-Bandbreite ist deshalb doppelt so groß wie die Bandbreite des NF-Signals. Bei SSB unterdrückt man Träger und eines der beiden Seitenbänder, gesendet wird nur ein einziges Seitenband — der Frequenzbedarf sinkt dadurch drastisch.\n\nFallstricke: Ein Viertel der AM-Bandbreite wäre deutlich zu günstig gerechnet, etwas mehr als die halbe Bandbreite zu ungünstig. Dass SSB und AM nicht vergleichbar seien, ist falsch: Beide sind Amplitudenmodulationsarten mit demselben NF-Signal.",
     "bild_svg": null
   },
   {
@@ -8711,7 +8711,7 @@
       "Sie entspricht der Bandbreite des NF-Signals."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie entspricht der Bandbreite des NF-Signals.“.",
+    "erklaerung": "Richtig ist: Sie entspricht der Bandbreite des NF-Signals.\n\nSSB ist eine lineare Umsetzung: Das NF-Spektrum wird lediglich um die Trägerfrequenz nach oben (USB) oder nach unten (LSB) verschoben und dabei nicht verdoppelt. Aus einem Sprachsignal von etwa 300 bis 2700 Hz wird daher ein HF-Signal von rund 2,4 kHz Breite.\n\nFallstricke: Die halbe NF-Bandbreite gibt es nicht, weil ein Seitenband das NF-Spektrum vollständig enthält. Die doppelte Bandbreite trifft für AM zu, wo Ober- und Unterseitenband nebeneinander liegen. Eine Bandbreite von Null wäre nur denkbar, wenn mit dem Träger auch die Information verschwände — unterdrückt wird aber nur der Träger.",
     "bild_svg": null
   },
   {
@@ -8756,7 +8756,7 @@
       "Erhöhen der NF-Bandbreite"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE205). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verringern der NF-Amplitude“.",
+    "erklaerung": "Richtig ist: Verringern der NF-Amplitude.\n\nSSB ist eine lineare Modulationsart: Der HF-Ausgang entsteht durch Mischen des Trägers mit dem NF-Signal, deshalb folgt die Sendeleistung unmittelbar dem Pegel des NF-Signals. Weniger NF-Amplitude heißt also weniger Ausgangsleistung, im Extremfall null, wenn nur der unterdrückte Träger übrig bleibt.\n\nFallstricke: Lauter ins Mikrofon sprechen erhöht die NF-Amplitude und damit die Leistung. Die Squelcheinstellung wirkt nur im Empfangszweig und hat mit der Sendeleistung nichts zu tun. Eine größere NF-Bandbreite verbreitert das Signal, hebt den Pegel aber nicht an.",
     "bild_svg": null
   },
   {
@@ -8771,7 +8771,7 @@
       "geringe Ausgangsleistung"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE206). Die als fachlich korrekt festgelegte Musterlösung lautet: „geringe Ausgangsleistung“.",
+    "erklaerung": "Richtig ist: geringe Ausgangsleistung.\n\nBei SSB bestimmt der NF-Pegel die Sendeleistung. Ist die Mikrofonverstärkung zu klein, bleibt der NF-Pegel niedrig und der Sender liefert trotz voller Treiberleistung nur wenig HF-Ausgangsleistung. Abhilfe schaffen eine höhere Mikrofonverstärkung oder ein geringerer Sprechabstand.\n\nFallstricke: Die Bandbreite wird von den Filtern im NF- und ZF-Zweig bestimmt, nicht von der Mikrofonverstärkung. Störungen auf anderen Bändern oder auf dicht benachbarten Frequenzen entstehen umgekehrt bei zu hoher Verstärkung durch Übersteuerung, nicht bei zu geringer.",
     "bild_svg": null
   },
   {
@@ -8786,7 +8786,7 @@
       "Die Bandbreite von CW ist größer als bei SSB, jedoch kleiner als bei AM."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE207). Die als fachlich korrekt festgelegte Musterlösung lautet: „In beiden Fällen weist CW eine kleinere Bandbreite auf.“.",
+    "erklaerung": "Richtig ist: In beiden Fällen weist CW eine kleinere Bandbreite auf.\n\nBei CW wird der Träger nur ein- und ausgeschaltet; es entstehen keine Seitenbänder, sondern nur ein schmales Spektrum von wenigen hundert Hertz um die Trägerfrequenz. Ein SSB-Sprachsignal belegt dagegen rund 2,4 kHz, AM mit beiden Seitenbändern etwa das Doppelte.\n\nFallstricke: CW als breiteste der drei Arten anzusehen, verwechselt die Modulationsart mit der Tastgeschwindigkeit. Die Aussagen, CW sei kleiner als SSB, aber größer als AM, beziehungsweise umgekehrt, vertauschen die Rangfolge der Bandbreiten.",
     "bild_svg": null
   },
   {
@@ -8801,7 +8801,7 @@
       "LSB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE301). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM“.",
+    "erklaerung": "Richtig ist: FM.\n\nBei der Frequenzmodulation bleibt die Amplitude des Trägers gleich — im Bild liegen alle Wellenzüge auf derselben Höhe —, während die Dichte der Nulldurchgänge rhythmisch wechselt. Diese Verbindung aus konstanter Hüllkurve und wechselnder Wellenlänge kennzeichnet das Verfahren.\n\nFallstricke: AM sowie die Seitenbandarten USB und LSB modulieren die Amplitude, dort wäre die Hüllkurve oben und unten verändert. Wer nur die dichteste Stelle betrachtet, verwechselt die Frequenzauslenkung mit einer Amplitudenschwankung.",
     "bild_svg": "question_images/EE301.png"
   },
   {
@@ -8816,7 +8816,7 @@
       "geringen Anforderungen an die Bandbreite."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE302). Die als fachlich korrekt festgelegte Musterlösung lautet: „geringeren Beeinflussung durch Amplitudenstörungen.“.",
+    "erklaerung": "Richtig ist: geringeren Beeinflussung durch Amplitudenstörungen.\n\nBei FM steckt die Information in der Frequenzauslenkung, nicht in der Amplitude. Störungen, die auf die Hüllkurve wirken wie Zündfunken oder Störnebel, lassen sich im Empfänger nach der Begrenzerstufe entfernen, ohne die Nutzinformation zu verlieren.\n\nFallstricke: Eine größere Entfernungsüberbrückung ist ein Vorteil von SSB, das die Leistung in eine kleine Bandbreite konzentriert. FM braucht umgekehrt mehr Bandbreite und sendet den Träger ständig, spart also ohne Modulation keine Leistungsaufnahme.",
     "bild_svg": null
   },
   {
@@ -8831,7 +8831,7 @@
       "AM"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE303). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM“.",
+    "erklaerung": "Richtig ist: FM.\n\nAmplitudenstörungen im Kraftfahrzeug kommen vor allem vom Zündsystem und anderen elektrischen Verbrauchern; sie verändern die Hüllkurve des empfangenen Signals. Der FM-Empfänger trennt die Amplitude über eine Begrenzerstufe ab und gewinnt die Information aus der Frequenz, dadurch bleibt er lesbar.\n\nFallstricke: AM trägt die Information ausgerechnet in der Amplitude und ist deshalb am empfindlichsten. DSB und SSB sind Amplitudenmodulationsarten; sie sparen Bandbreite, schützen aber nicht gegen Amplitudenstörungen.",
     "bild_svg": null
   },
   {
@@ -8846,7 +8846,7 @@
       "einer Erhöhung der Senderausgangsleistung."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE304). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer größeren HF-Bandbreite.“.",
+    "erklaerung": "Richtig ist: einer größeren HF-Bandbreite.\n\nDer Frequenzhub ist die Auslenkung der Trägerfrequenz durch das Modulationssignal. Nach der Faustformel für FM braucht man etwa die doppelte Summe aus Hub und Modulationsfrequenz als Bandbreite; größerer Hub bedeutet also ein breiteres Spektrum.\n\nFallstricke: Die Amplitude des Trägers bleibt bei FM konstant, Hub und Trägeramplitude haben nichts miteinander zu tun. Auch die Senderausgangsleistung ändert der Hub nicht — ein FM-Sender strahlt praktisch dauernd seine volle Leistung ab.",
     "bild_svg": null
   },
   {
@@ -8861,7 +8861,7 @@
       "HF-Begrenzung."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hubeinstellung.“.",
+    "erklaerung": "Richtig ist: Hubeinstellung.\n\nDie Bandbreite einer FM-Aussendung hängt vom Hub ab; wer den Hub verringert, macht die Aussendung schmaler. Bei Handfunkgeräten und Mobiltransceivern sitzt dafür ein Einstellregler im Mikrofonzweig, mit dem der Hub eingestellt wird.\n\nFallstricke: Die Trägerfrequenz bestimmt die Lage im Band, nicht die Breite. Die Vorspannungsreglereinstellung gehört zur Versorgung und hat mit Modulation nichts zu tun. Eine HF-Begrenzung wirkt auf die Amplitude, nicht auf die Frequenzauslenkung.",
     "bild_svg": null
   },
   {
@@ -8876,7 +8876,7 @@
       "Durch die Trägerfrequenzauslenkung."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EE306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch die Trägerfrequenzauslenkung.“.",
+    "erklaerung": "Richtig ist: Durch die Trägerfrequenzauslenkung.\n\nBei FM wird die Lautstärke als Betrag der Frequenzauslenkung übertragen: lautes Sprechen lenkt den Träger weiter aus, leises weniger. Die Tonhöhe steckt dagegen in der Schnelligkeit, mit der die Auslenkung wechselt.\n\nFallstricke: Die Häufigkeit der Trägerfrequenzänderung ist die Tonhöhe und nicht die Lautstärke. Die Amplitude des HF-Signals bleibt bei FM konstant und trägt keine Information. Die Häufigkeit des Frequenzhubes ist nur eine andere Formulierung der Tonhöhe.",
     "bild_svg": null
   },
   {
@@ -9221,7 +9221,7 @@
       "Sie sollte niederfrequent entkoppelt werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie sollte gut abgeschirmt sein.“.",
+    "erklaerung": "Richtig ist: Sie sollte gut abgeschirmt sein.\n\nIn einer Mischstufe entstehen neben dem gewünschten Produkt zahlreiche Mischprodukte und Oberwellen. Ist die Baugruppe hochfrequent abgeschirmt, können diese Anteile nicht aus dem Gerät austreten und als unerwünschte Abstrahlung andere Teilnehmer stören oder den eigenen Empfang beeinträchtigen.\n\nFallstricke: Eine möglichst lose Kopplung zum VFO beschreibt die Ansteuerung und nicht die Schirmung. Sie nicht zu erden ist das Gegenteil einer sauberen Abschirmung. Eine niederfrequente Entkopplung wirkt gegen Brumm- und Versorgungsstörungen, nicht gegen den Austritt von HF.",
     "bild_svg": null
   },
   {
@@ -9236,7 +9236,7 @@
       "Er sollte durch ein Metallgehäuse abgeschirmt werden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Er sollte durch ein Metallgehäuse abgeschirmt werden.“.",
+    "erklaerung": "Richtig ist: Er sollte durch ein Metallgehäuse abgeschirmt werden.\n\nEin Oszillator erzeugt eine hohe, unmodulierte HF, die bei unzureichender Schirmung austreten und als Störstrahlung in Erscheinung treten kann. Ein geschlossenes Metallgehäuse hält diese HF im Gerät zurück; nur definierte Wege wie die Versorgung und die Ankopplung an den Mischer dürfen herausführen.\n\nFallstricke: Eine ungesiebte Speisespannung bringt Stör- und Brummanteile auf die Oszillatorfrequenz und ist gerade verkehrt. Ihn nicht abzuschirmen lässt die HF ungehindert austreten. Eine niederohmige HF-Entkopplung betrifft die Zuführung und ersetzt keine Abschirmung des Oszillators selbst.",
     "bild_svg": null
   },
   {
@@ -9251,7 +9251,7 @@
       "Sie liegt bei der Zwischenfrequenz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF208). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie liegt in nächster Nähe zur Empfangsfrequenz.“.",
+    "erklaerung": "Richtig ist: Sie liegt in nächster Nähe zur Empfangsfrequenz.\n\nDer Direktüberlagerungsempfänger mischt das Empfangssignal unmittelbar mit der Oszillatorfrequenz, sodass als Mischergebnis direkt das NF-Signal entsteht. Der Abstand zwischen Oszillator- und Empfangsfrequenz entspricht deshalb der Nutzsignalfrequenz; beide Frequenzen liegen praktisch gleich hoch.\n\nFallstricke: Eine sehr weit über der Empfangsfrequenz liegende Oszillatorfrequenz erzeugt eine Zwischenfrequenz, wie sie für Überlagerungsempfänger mit hoher ZF typisch ist. Eine sehr viel tiefere Oszillatorfrequenz wäre ebenfalls ein ZF-Konzept. Die Zwischenfrequenz selbst kennzeichnet den Überlagerungsempfänger, nicht den Direktmischer.",
     "bild_svg": null
   },
   {
@@ -9266,7 +9266,7 @@
       "Zur Unterdrückung der Amplitudenüberlagerung"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF209). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zur Hilfsträgererzeugung, um CW- oder SSB-Signale hörbar zu machen“.",
+    "erklaerung": "Richtig ist: Zur Hilfsträgererzeugung, um CW- oder SSB-Signale hörbar zu machen.\n\nBei CW und SSB fehlt im ZF-Signal der Träger. Ohne ihn liefert ein Hüllkurvendemodulator nichts, deshalb setzt ein Oszillator im BFO einen eigenen Hilfsträger neben das Signal. Beim Abmischen entsteht im NF-Bereich eine hörbare Differenzfrequenz, und Sprache oder Tastzeichen werden auswertbar.\n\nFallstricke: Die Mischung mit dem Empfangssignal zur Erzeugung der ZF ist Aufgabe der Mischstufe mit dem Überlagerungsoszillator. FM-Signale zu unterdrücken ist nicht Aufgabe des BFO. Eine Amplitudenüberlagerung zu unterdrücken wäre Sache der automatischen Verstärkungsregelung.",
     "bild_svg": "question_images/EF209.png"
   },
   {
@@ -9281,7 +9281,7 @@
       "Niedrige Trennschärfe."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF210). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hohe Trennschärfe.“.",
+    "erklaerung": "Richtig ist: Hohe Trennschärfe.\n\nTrennschärfe bezeichnet die Fähigkeit, ein Nutzsignal gegen dicht benachbarte Signale zu trennen. Je schmaler die Empfängerbandbreite ist, desto weniger vom Spektrum der Nachbarkanäle wird durchgelassen, und umso besser lässt sich das gewünschte Signal herausfiltern.\n\nFallstricke: Die Spiegelfrequenzunterdrückung hängt von der Vorselektion und der Lage der Zwischenfrequenz ab, nicht von der Bandbreite des ZF-Filters. Eine niedrige Trennschärfe ist genau das Gegenteil des Effekts einer schmalen Bandbreite.",
     "bild_svg": null
   },
   {
@@ -9296,7 +9296,7 @@
       "NF-Vorspannungsregelung"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF211). Die als fachlich korrekt festgelegte Musterlösung lautet: „Automatische Verstärkungsregelung“.",
+    "erklaerung": "Richtig ist: Automatische Verstärkungsregelung.\n\nDie AGC leitet aus dem Empfangspegel eine Steuerspannung ab und führt sie der HF- oder ZF-Verstärkung zu. Wird das Eingangssignal stärker, sinkt die Verstärkung nach; bei schwachem Eingang steigt sie an. So bleibt der NF-Pegel und damit die Lautstärke im Kopfhörer annähernd gleich.\n\nFallstricke: NF-Filter begrenzen die Bandbreite des niederfrequenten Signals und gleichen keine Pegel aus. Ein NF-Störaustaster unterdrückt Störungen, nicht Pegelschwankungen. Eine NF-Vorspannungsregelung gehört zum NF-Teil und regelt keine HF-Verstärkung.",
     "bild_svg": null
   },
   {
@@ -9311,7 +9311,7 @@
       "Automatische Frequenzkorrektur"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF212). Die als fachlich korrekt festgelegte Musterlösung lautet: „Automatische Verstärkungsregelung“.",
+    "erklaerung": "Richtig ist: Automatische Verstärkungsregelung.\n\nDie Abkürzung AGC steht für Automatic Gain Control. Der Schalter erlaubt es, die Regelung ein- oder auszuschalten und meist auch ihre Zeitkonstante zu wählen — schnell für schwache Signale, langsam für ruhigeren Empfang bei starken Signalen.\n\nFallstricke: Ein automatischer Antennentuner ist ein Anpassungsgerät, oft als ATU bezeichnet. Automatische Gleichlaufsteuerung betrifft das gemeinsame Abstimmen mehrerer Kreise. Automatische Frequenzkorrektur wäre eine AFC, die die Abstimmung nachführt.",
     "bild_svg": null
   },
   {
@@ -9326,7 +9326,7 @@
       "Verringerung des Dynamikbereichs im ZF-Signal"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF213). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verringerung des Rauschanteils im Signal“.",
+    "erklaerung": "Richtig ist: Verringerung des Rauschanteils im Signal.\n\nDas Rauschunterdrückungsverfahren verarbeitet das NF-Signal und bewertet es spektral: Rauschähnliche Anteile werden erkannt und abgeschwächt, während die Sprachanteile möglichst unverändert bleiben. Der Nutzsignalpegel soll dabei erhalten bleiben.\n\nFallstricke: Rauschanteile in der Versorgungsspannung zu verringern ist Aufgabe der Siebung. Umgebungsgeräusche im Kopfhörer lassen sich mit diesem Verfahren nicht erfassen. Den Dynamikbereich des ZF-Signals zu verringern wäre eine Kompression und keine Rauschunterdrückung.",
     "bild_svg": null
   },
   {
@@ -9341,7 +9341,7 @@
       "Notch Filter"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF214). Die als fachlich korrekt festgelegte Musterlösung lautet: „Noise Blanker“.",
+    "erklaerung": "Richtig ist: Noise Blanker.\n\nEin Noise Blanker erkennt die kurzen, sehr steilen Spitzen impulsförmiger Störungen, etwa von Zündanlagen oder Schaltnetzteilen, und blendet den Signalweg für diese Momente kurz aus. Weil die Störung nur Millisekunden dauert, entsteht im Nutzsignal kaum ein hörbarer Ausfall, während das Knacken verschwindet.\n\nFallstricke: Ein Notch Filter wirkt auf schmale, dauerhafte Störträger und nicht auf Impulse. Passband Tuning verschiebt die Bandbegrenzung, um den Durchlass enger zuzuschneiden. Die Automatic Gain Control regelt die Verstärkung nach und kann impulsive Störungen nicht ausblenden.",
     "bild_svg": null
   },
   {
@@ -9356,7 +9356,7 @@
       "Notchfilter"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF215). Die als fachlich korrekt festgelegte Musterlösung lautet: „Notchfilter“.",
+    "erklaerung": "Richtig ist: Notchfilter.\n\nEin Notchfilter ist eine schmale Bandsperre: Es lässt den Durchlassbereich nahezu unverändert und senkt nur einen sehr engen Frequenzbereich stark ab. So lässt sich etwa ein störender Träger dicht neben dem Nutzsignal entfernen, ohne die Sprache insgesamt zu beschneiden.\n\nFallstricke: Hochpassfilter und Tiefpassfilter sperren alles oberhalb beziehungsweise unterhalb einer Grenzfrequenz und lassen keinen schmalen Ausschnitt offen. Ein Bandpassfilter lässt ein Band durch und sperrt die Umgebung — eine Störung innerhalb des Durchlassbereichs unterdrückt es nicht.",
     "bild_svg": null
   },
   {
@@ -9371,7 +9371,7 @@
       "Diagramm D"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF216). Die als fachlich korrekt festgelegte Musterlösung lautet: „Diagramm A“.",
+    "erklaerung": "Richtig ist: Diagramm A.\n\nDer Frequenzverlauf eines Notchfilters ist der einer schmalen Bandsperre: Außerhalb einer einzigen engen Stelle ist die Dämpfung praktisch null, an der Notchfrequenz bricht die Durchlasskurve scharf und tief ein. Genau dieses schmale Loch in einem sonst flachen Verlauf kennzeichnet den Notch.\n\nFallstricke: Ein breit sperrender Verlauf zeigt einen Bandpass- oder Bandsperrfilter mit weiter Dämpfung, ein sanft abfallender Kurvenzug einen Tiefpass oder Hochpass. Diese Formen haben keinen schmalen Einbruch und passen deshalb nicht zum Notchfilter.",
     "bild_svg": "question_images/EF216.png"
   },
   {
@@ -9386,7 +9386,7 @@
       "Rauschsperre"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF217). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dämpfungsglied“.",
+    "erklaerung": "Richtig ist: Dämpfungsglied.\n\nEin Dämpfungsglied setzt den Pegel des ankommenden Signals gleichmäßig herab, bevor es auf die folgenden Verstärkerstufen trifft. Bei starken Orts- oder Nachbarsignalen verhindert das die Übersteuerung des Empfängereingangs und die dabei entstehenden Mischprodukte.\n\nFallstricke: Ein ZF-Filter begrenzt die Bandbreite und verbessert die Trennschärfe, senkt aber nicht den Eingangspegel. Der Oszillator erzeugt die Überlagerungsfrequenz und hat mit dem Empfangspegel nichts zu tun. Eine Rauschsperre schaltet den NF-Zweig bei fehlendem Signal stumm und verhindert keine Übersteuerung.",
     "bild_svg": null
   },
   {
@@ -9401,7 +9401,7 @@
       "Möglichst direkt an der UHF-Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF218). Die als fachlich korrekt festgelegte Musterlösung lautet: „Möglichst direkt an der UHF-Antenne“.",
+    "erklaerung": "Richtig ist: Möglichst direkt an der UHF-Antenne.\n\nDas Rauschmaß der gesamten Anlage wird von der ersten Stufe und den Verlusten vor ihr bestimmt. Ein Vorverstärker unmittelbar am Antennenfußpunkt hebt das schwache Signal an, bevor das Kabel es dämpft; sein eigenes Rauschen fällt kaum ins Gewicht, und die Kabeldämpfung wirkt danach auf ein bereits verstärktes Signal.\n\nFallstricke: Knapp vor dem Empfängereingang nützt der Vorverstärker wenig, weil die Kabelverluste das Signal-Rausch-Verhältnis vorher schon verschlechtert haben. Zwischen Stehwellenmessgerät und Empfängereingang ist es ebenfalls zu spät. Zwischen Senderausgang und Antennenkabel gehören Senderfilter oder Endstufe, kein Empfangsvorverstärker.",
     "bild_svg": null
   },
   {
@@ -9416,7 +9416,7 @@
       "Punkt 2"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF219). Die als fachlich korrekt festgelegte Musterlösung lautet: „Punkt 4“.",
+    "erklaerung": "Richtig ist: Punkt 4.\n\nDer Datenanschluss mit der Bezeichnung DATA oder 9600 führt das Signal am Ausgang des FM-Demodulators heraus, also vor der Deemphase und vor den NF-Filtern. Nur dort steht die volle Bandbreite für 9600 Bit/s zur Verfügung, die die Sprachfilter abschneiden würden.\n\nFallstricke: Punkte im HF- oder ZF-Zweig führen die Trägerfrequenz und nicht das demodulierte Signal. Ein Abgriff nach den NF-Filtern oder nach der Deemphase liefert das auf Sprachbandbreite beschnittene Signal und damit nicht die Bandbreite, die der 9600-Port braucht.",
     "bild_svg": "question_images/EF219.png"
   },
   {
@@ -10331,7 +10331,7 @@
       "ist im HF-Bereich in etwa konstant und unabhängig vom Leitungsabschluss."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG301). Die als fachlich korrekt festgelegte Musterlösung lautet: „ist im HF-Bereich in etwa konstant und unabhängig vom Leitungsabschluss.“.",
+    "erklaerung": "Richtig ist: ist im HF-Bereich in etwa konstant und unabhängig vom Leitungsabschluss.\n\nDer Wellenwiderstand einer Leitung folgt aus ihrem Querschnitt: Leiterdurchmesser, Abstand und Isolierstoff bestimmen ihn, nicht die Länge. Bei Koaxialkabeln sind Werte um 50 Ω, 60 Ω und 75 Ω gebräuchlich, und sie gelten über weite Frequenzbereiche.\n\nFallstricke: Der Abschluss am Leitungsende beeinflusst das Stehwellenverhältnis und die Impedanz am Eingang, nicht aber den Wellenwiderstand der Leitung. Die Leitungslänge spielt ebenfalls keine Rolle. Völlig frequenzunabhängig ist er nicht — erst im HF-Bereich ist er in etwa konstant.",
     "bild_svg": null
   },
   {
@@ -10346,7 +10346,7 @@
       "Hochwertige abgeschirmte Netzanschlusskabel"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hochwertige Koaxialkabel“.",
+    "erklaerung": "Richtig ist: Hochwertige Koaxialkabel.\n\nKoaxialkabel führen Hin- und Rückstrom dicht beieinander in einem Schirm; das Feld bleibt geführt und das Kabel strahlt kaum ab. Für Verbindungen zwischen Funkgerät, Messgerät und Anpassgerät sind deshalb hochwertige Koaxialkabel die richtige Wahl.\n\nFallstricke: Symmetrische Feederleitungen und unabgestimmte Speiseleitungen können Mantelwellen führen und strahlen ab, wenn sie nicht sauber geführt sind; innerhalb der Station sind sie ungeeignet. Netzanschlusskabel sind für 50 Hz gedacht und bieten für HF keine definierte Führung.",
     "bild_svg": null
   },
   {
@@ -10361,7 +10361,7 @@
       "SMA-Stecker"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG303). Die als fachlich korrekt festgelegte Musterlösung lautet: „N-Stecker“.",
+    "erklaerung": "Richtig ist: N-Stecker.\n\nDer N-Stecker hat Schraubgewinde, einen definierten Wellenwiderstand von 50 Ω bis in den GHz-Bereich und die größte Spannungsfestigkeit der hier genannten Systeme. Deshalb ist er die Wahl für hohe Frequenzen und hohe Leistungen.\n\nFallstricke: Der UHF-Stecker, also die PL-Ausführung, hat keinen definierten Wellenwiderstand und ist nur für niedrigere Frequenzen brauchbar. Der BNC-Stecker ist ein Bajonettstecker mit geringerer Spannungsfestigkeit. Der SMA-Stecker ist elektrisch gut, mechanisch aber klein und für hohe Leistungen zu zart.",
     "bild_svg": null
   },
   {
@@ -10376,7 +10376,7 @@
       "Wenn sie außerhalb ihrer Resonanzfrequenz betrieben wird."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wenn die beiden Leiter unterschiedlich geformt sind, z. B. Koaxialkabel.“.",
+    "erklaerung": "Richtig ist: Wenn die beiden Leiter unterschiedlich geformt sind, z. B. Koaxialkabel.\n\nSymmetrisch heißt eine Speiseleitung, wenn beide Leiter dieselbe Form und Lage im Raum haben und gegen die Umgebung gleich belastet sind. Beim Koaxialkabel liegt der Außenleiter als Schirm rund um den Innenleiter — die Leiter sind also unterschiedlich geformt, deshalb ist es unsymmetrisch.\n\nFallstricke: Länge oder Betrieb außerhalb der Resonanz ändern an der Bauform nichts; eine Leitung bleibt symmetrisch oder unsymmetrisch. Dass hin- und zurücklaufende Leistung verschieden sind, beschreibt Rückfluss durch Fehlanpassung, nicht die Symmetrie.",
     "bild_svg": null
   },
   {
@@ -10391,7 +10391,7 @@
       "Sie erlaubt leichtere Kontrolle des Wellenwiderstandes durch Verschieben der Spreizer."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie hat geringere Dämpfung und hohe Spannungsfestigkeit.“.",
+    "erklaerung": "Richtig ist: Sie hat geringere Dämpfung und hohe Spannungsfestigkeit.\n\nBei einer Paralleldraht-Speiseleitung ist der Leiterabstand groß und das Feld liegt zum Teil in der Luft; dadurch sind die Verluste geringer als beim Koaxialkabel und die Spannungsfestigkeit höher. Fehlanpassungen verträgt sie ebenfalls besser.\n\nFallstricke: Blitzschutz bietet eine Speiseleitung nicht. Mantelwellen entstehen gerade aus der Abschirmung eines Koaxialkabels; die offene Leitung vermeidet sie nur bei symmetrischem Betrieb, nicht durch Wegfall der Abschirmung. Der Abstand der Leiter bestimmt den Wellenwiderstand; Spreizer halten ihn fest und werden nicht im Betrieb verschoben.",
     "bild_svg": null
   },
   {
@@ -10406,7 +10406,7 @@
       "Zwischen den nebeneinander liegenden HF-und Netzkabeln kann es zu Spannungsüberschlägen kommen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die nebeneinander liegenden HF- und Netzkabel können Einkopplungen in das Versorgungsnetz hervorrufen.“.",
+    "erklaerung": "Richtig ist: Die nebeneinander liegenden HF- und Netzkabel können Einkopplungen in das Versorgungsnetz hervorrufen.\n\nIn einem Kabelkanal liegen sich HF-Speiseleitungen und Netzanschlusskabel auf langer Strecke dicht nebeneinander. Über die Kapazitäten zwischen den Adern kann HF auf das Netz koppeln und von dort ins Hausnetz und in andere Geräte gelangen — Störungen sind die Folge.\n\nFallstricke: Eine 50 Hz-Modulation auf dem Koaxialkabel entsteht so nicht; das Netz führt 50 Hz, koppelt aber nicht als Modulation auf ein HF-Kabel. Dass gut isolierte Kabel sich nicht beeinflussen, ist falsch — entscheidend ist die Einkopplung, nicht ein Überschlag.",
     "bild_svg": null
   },
   {
@@ -12431,7 +12431,7 @@
       "Ein Aufenthalt im direkten Strahlengang von Sendeantennen ist zu vermeiden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Aufenthalt im direkten Strahlengang von Sendeantennen ist zu vermeiden.“.",
+    "erklaerung": "Richtig ist: Ein Aufenthalt im direkten Strahlengang von Sendeantennen ist zu vermeiden.\n\nMikrowellen werden vom Körper als Wärme aufgenommen; bei hoher Leistungsdichte sind vor allem Augen und Haut gefährdet, weil die Durchblutung dort die Wärme schlecht abführt. Der wirksame Schutz besteht deshalb darin, den Bereich vor der Antenne zu meiden und die Sendeleistung zu begrenzen — nicht in Ausrüstung am Körper.\n\nFallstricke: Der Duty-Cycle ist eine Senderbetriebsart und keine Personenschutzmaßnahme. Eine Kopfbedeckung aus Abschirmfolie schirmt nicht zuverlässig ab und kann sogar gefährliche Feldkonzentrationen erzeugen. EMV-Schutzkleidung dient der Störfestigkeit von Geräten, nicht dem Personenschutz.",
     "bild_svg": null
   },
   {
@@ -12446,7 +12446,7 @@
       "Keine, sofern die Antenne ordnungsgemäß über ein Blitzschutzsystem mit Erde verbunden ist."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verletzungen und Verbrennungen durch hochfrequente Spannungen.“.",
+    "erklaerung": "Richtig ist: Verletzungen und Verbrennungen durch hochfrequente Spannungen.\n\nAn einer im Sendebetrieb befindlichen Antenne stehen hohe Hochfrequenzspannungen gegen Erde, besonders an spannungsgespeisten Enden. Berührt man sie, fließt der HF-Strom wegen des Skin-Effekts oberflächlich durch das Gewebe und wirkt dort als Wärmequelle — das führt zu Verbrennungen, zu Gewebeschäden und bei Berührung im Strahlengang auch zu Verletzungen.\n\nFallstricke: Die Gleichspannung der Endstufe liegt nicht direkt am Antennenausgang, sondern wird abgeblockt beziehungsweise über Anpassung und Balun geführt. Der Skin-Effekt verhindert keinen Stromfluss durch den Körper, sondern begünstigt die oberflächliche Verbrennung. Ein Blitzschutzsystem erdet nicht gegen HF-Spannungen am Antennenanschluss.",
     "bild_svg": null
   },
   {
@@ -12461,7 +12461,7 @@
       "Keine Gefahr, da das Gerät vorher von der Stromversorgung getrennt worden ist."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK203). Die als fachlich korrekt festgelegte Musterlösung lautet: „Elektrischer Schlag durch aufgeladene Kondensatoren im Netzteil.“.",
+    "erklaerung": "Richtig ist: Elektrischer Schlag durch aufgeladene Kondensatoren im Netzteil.\n\nLadekondensatoren und Elkos im Netzteil bleiben auch nach dem Ziehen des Netzsteckers geladen, weil sie ihre Energie nur über die Schaltung oder einen Entladewiderstand verlieren. Die Spannung kann durchaus mehrere hundert Volt betragen und noch geraume Zeit anliegen — vor dem Öffnen entladen und die Spannung nachmessen.\n\nFallstricke: Ein Netztransformator speichert keine Ladung in diesem Sinne; gefährlich sind die Kondensatoren. Eine Ladedrossel speichert magnetische Energie und ist kein Ladungsspeicher für elektrischen Schlag. Die Aussage, es bestehe keine Gefahr, weil das Gerät vom Netz getrennt ist, ist die gefährlichste Fehlannahme.",
     "bild_svg": null
   },
   {
@@ -12476,7 +12476,7 @@
       "sollte eine Sicherung gleichen Stromwertes und gleicher Auslösecharakteristik eingesetzt werden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK204). Die als fachlich korrekt festgelegte Musterlösung lautet: „sollte eine Sicherung gleichen Stromwertes und gleicher Auslösecharakteristik eingesetzt werden.“.",
+    "erklaerung": "Richtig ist: Es sollte eine Sicherung gleichen Stromwertes und gleicher Auslösecharakteristik eingesetzt werden.\n\nDie Sicherung schützt Leiter und Gerät vor Überstrom. Nennstrom und Auslösecharakteristik sind auf den Kurzschlussstrom des Netzteils und den Einschaltstrom des Gerätes abgestimmt; nur ein typgleicher Ersatz stellt den ursprünglichen Schutz wieder her.\n\nFallstricke: Ein höherer Stromwert als 20 A lässt erst größere Ströme fließen und der Schaden entsteht am Leiter statt an der Sicherung. Eine träge oder mittelträge Sicherung löst später aus und schützt das Netzteil nicht mehr wie vorgesehen. Eine Drahtbrücke aus dünnem Kupferdraht ist ein Kurzschluss und birgt Brandgefahr.",
     "bild_svg": null
   },
   {
@@ -12491,7 +12491,7 @@
       "grüngelb, blau, braun oder schwarz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK205). Die als fachlich korrekt festgelegte Musterlösung lautet: „grüngelb, braun, blau“.",
+    "erklaerung": "Richtig ist: grüngelb, braun, blau — in dieser Reihenfolge für Schutzleiter, Außenleiter, Neutralleiter.\n\nDie Farben sind in der Norm festgelegt: grüngelb ist ausschließlich dem Schutzleiter (PE) vorbehalten, braun kennzeichnet den Außenleiter (L) und blau den Neutralleiter (N). Merken kann man sich die Reihenfolge als Schutz zuerst, dann die Phase, dann der Rückleiter.\n\nFallstricke: braun, grüngelb, blau vertauscht Schutzleiter und Außenleiter — lebensgefährlich. grau, schwarz, rot ist eine alte Farbfolge für Außenleiter beziehungsweise Steuerleitungen und enthält keinen Schutzleiter. grüngelb, blau, braun oder schwarz vertauscht Neutral- und Außenleiter.",
     "bild_svg": null
   },
   {
@@ -12506,7 +12506,7 @@
       "Bereits durch Regen oder Hagel kann es zu elektrischen Aufladungen der Antenne kommen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Bereits durch Regen oder Hagel kann es zu elektrischen Aufladungen der Antenne kommen.“.",
+    "erklaerung": "Richtig ist: Bereits durch Regen oder Hagel kann es zu elektrischen Aufladungen der Antenne kommen.\n\nEine ungeerdete Drahtantenne ist gegen Erde isoliert. Reibung von Niederschlagsteilchen und die Aufladung bei Gewitterluft laden die Antenne statisch auf, und die Ladung kann nicht abfließen. Berührt man dann einen Anschluss, entlädt sie sich über den Körper — deshalb unerwartete, kräftige Schläge.\n\nFallstricke: Hohe HF-Spannungen gegen Erde verlangen keine dickere Isolierung des Antennendrahtes; das ist ein anderer Aspekt. Sonnenstürme sind an dieser Stelle nicht die Ursache, die Aufladung entsteht durch Niederschlag und Reibung. Die Erwärmung eines Mittenisolators durch einen Strombauch hat mit statischer Aufladung nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -12521,7 +12521,7 @@
       "Das Einschleifen eines Anpassgerätes zwischen Transceiver und Antenne neutralisiert die Aufladungen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch hochohmige Ableitwiderstände zwischen den Anschlüssen an der Antenne und dem Erdanschluss der Amateurfunkstelle.“.",
+    "erklaerung": "Richtig ist: Durch hochohmige Ableitwiderstände zwischen den Anschlüssen an der Antenne und dem Erdanschluss der Amateurfunkstelle.\n\nEin hochohmiger Widerstand führt die statische Ladung langsam gegen Erde ab, ohne für Hochfrequenz eine nennenswerte Last darzustellen. Auf diese Weise bleibt die Antenne elektrisch so gut wie unbelastet, während sich statische Aufladungen nicht mehr aufbauen können.\n\nFallstricke: Niederohmige Ableitwiderstände würden Sendeleistung ableiten, die Anpassung und den Wirkungsgrad verschlechtern und je nach Wert die Antenne für HF praktisch kurzschließen. Abblockkondensatoren in einem Stehwellenmessgerät haben mit statischer Aufladung nichts zu tun. Ein eingeschleiftes Anpassgerät neutralisiert keine Aufladungen.",
     "bild_svg": null
   },
   {
@@ -12536,7 +12536,7 @@
       "Neben der Erdung des Antennenmastes sind keine weiteren Maßnahmen erforderlich."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK208). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Schirme aller Koaxialkabel von Antennen müssen miteinander und mit der Haupterdungsschiene verbunden werden.“.",
+    "erklaerung": "Richtig ist: Die Schirme aller Koaxialkabel von Antennen müssen miteinander und mit der Haupterdungsschiene verbunden werden.\n\nDer Schirm führt bei Blitzeinschlag und bei HF-Rückströmen das Potential. Sind die Schirme unterschiedlicher Kabel auf verschiedenem Potential, entstehen zwischen ihnen Spannungen, die man beim Anfassen überbrückt. Der Potentialausgleich über die Haupterdungsschiene verhindert genau diese Spannungsunterschiede — das ist Personenschutz.\n\nFallstricke: Ein Schirmungsmaß von 40 dB beschreibt die Schirmdämpfung gegen Störstrahlung und ist keine Schutzmaßnahme für Personen. Überspannungsableiter schützen das Gerät vor Spannungsspitzen, ersetzen aber den Potentialausgleich nicht. Mit der Erdung des Antennenmastes allein sind die Schirme noch nicht auf gleichem Potential.",
     "bild_svg": null
   },
   {
@@ -12551,7 +12551,7 @@
       "Wenn die Gebäudeerdung vom Prüf- und Messdienst der Bundesnetzagentur abgenommen wurde."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK209). Die als fachlich korrekt festgelegte Musterlösung lautet: „Jede Gebäudeerdungsanlage kann verwendet werden.“.",
+    "erklaerung": "Richtig ist: Jede Gebäudeerdungsanlage kann verwendet werden.\n\nDie Gebäudeerdungsanlage ist als Erdungsanlage für die Antennenanlage geeignet und wird mitbenutzt: Ein gemeinsamer Erder hält alle Potentiale auf einem Wert. Ein zusätzlicher, getrennter Antennenerder wäre sogar nachteilig, weil zwischen zwei Erdern Spannungsunterschiede auftreten können.\n\nFallstricke: Eine Bedingung, wonach die Antenne nicht über die von der Erdungsanlage eingeschlossene Fläche hinausragen darf, gibt es nicht. Ebenso wenig ist für jede Antenne eine separate Erdungsanlage aufzubauen — erstrebt ist der gemeinsame Potentialausgleich. Eine Abnahme der Gebäudeerdung durch den Prüf- und Messdienst der Bundesnetzagentur ist keine Voraussetzung.",
     "bild_svg": null
   },
   {
@@ -12566,7 +12566,7 @@
       "Einzelmassivdraht aus Kupfer (16 mm2), Aluminium (25 mm2) oder Stahl (50 mm2)."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK210). Die als fachlich korrekt festgelegte Musterlösung lautet: „Einzelmassivdraht aus Kupfer (16 mm2), Aluminium (25 mm2) oder Stahl (50 mm2).“.",
+    "erklaerung": "Richtig ist: Einzelmassivdraht aus Kupfer (16 mm2), Aluminium (25 mm2) oder Stahl (50 mm2).\n\nDie Erdungsleitung muss Blitzstoßströme und Kurzschlussströme eine Zeit lang führen, ohne durchzuschmelzen. Weil Aluminium eine geringere Leitfähigkeit als Kupfer hat und Stahl eine deutlich geringere, steigt der geforderte Querschnitt entsprechend: 16 mm2 bei Kupfer, 25 mm2 bei Aluminium und 50 mm2 bei Stahl. Ausgeführt wird die Leitung als massiver Einzeldraht.\n\nFallstricke: Die Variante mit Stahl 25 mm2 nennt für Stahl einen zu kleinen Querschnitt. Die ein- oder mehrdrähtigen Ausführungen mit Kupfer 4 mm2 oder 10 mm2 und Aluminium 10 mm2 oder 16 mm2 sind für die Erdungsleitung zwischen Standrohr und Erdungsanlage zu dünn.",
     "bild_svg": null
   },
   {
@@ -12581,7 +12581,7 @@
       "Nach den geltenden Vorschriften muss das Standrohr der Amateurfunkantenne mit einem Gebäudeblitzschutzsystem verbunden werden."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK211). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wenn eine Blitzschutz-Fachkraft die Verbindung des Standrohres der Amateurfunkantenne mit dem Blitzschutzsystem im Blitzschutzkonzept vorsieht.“.",
+    "erklaerung": "Richtig ist: Wenn eine Blitzschutz-Fachkraft die Verbindung des Standrohres der Amateurfunkantenne mit dem Blitzschutzsystem im Blitzschutzkonzept vorsieht.\n\nOb und wie eine Antenne in das Blitzschutzsystem eingebunden wird, ist Teil der Blitzschutzplanung. Nur eine Fachkraft kann beurteilen, ob die Antenne einbezogen und das Standrohr verbunden wird oder ob die Anlage getrennt bleibt — festgelegt wird das im Blitzschutzkonzept.\n\nFallstricke: Ein ausreichend großer Querschnitt der Verbindungsleitung allein genügt nicht, denn die Einbindung muss geplant sein. Ebenso falsch ist die Behauptung, es müsse immer ein getrenntes Blitzschutzsystem aufgebaut werden. Auch die Umkehrung, das Standrohr müsse generell mit dem Gebäudeblitzschutz verbunden werden, ist zu pauschal.",
     "bild_svg": null
   },
   {
@@ -12611,7 +12611,7 @@
       "14"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA102). Die als fachlich korrekt festgelegte Musterlösung lautet: „13“.",
+    "erklaerung": "Rechnung: 250 m : 18,5 m = 13,51 ≈ 13. Es können maximal 13 Antennen hergestellt werden.\n\nEs zählen nur ganze Antennen, der errechnete Wert wird deshalb abgerundet. Die Probe bestätigt es: 13 × 18,5 m = 240,5 m, es bleiben 9,5 m Rest; für eine weitere Antenne fehlen 9,0 m.\n\nFallstricke: 14 entsteht durch Aufrunden, obwohl 14 × 18,5 m = 259 m über dem Vorrat liegen. 12 und 15 sind Nachbarwerte aus grobem Überschlagen und ohne sauberen Rechenweg.",
     "bild_svg": null
   },
   {
@@ -12641,7 +12641,7 @@
       "Amperestunden (Ah)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Volt (V)“.",
+    "erklaerung": "Richtig ist: Volt (V).\n\nDie elektrische Spannung ist der Unterschied der Ladungsenergie je Ladung zwischen zwei Punkten und wird in Volt angegeben. In der Stationspraxis begegnet sie Ihnen als 230 V aus dem Netz und als 13,8 V der Stromversorgung.\n\nFallstricke: Ampere (A) ist die Stromstärke, Ohm (Ω) der Widerstand. Amperestunden (Ah) beschreiben die Ladungsmenge eines Akkus, also Strom mal Zeit — sie sind eine Lade-, keine Spannungsangabe.",
     "bild_svg": null
   },
   {
@@ -12656,7 +12656,7 @@
       "Ampere (A)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ampere (A)“.",
+    "erklaerung": "Richtig ist: Ampere (A).\n\nDie elektrische Stromstärke zählt, wie viel Ladung je Sekunde durch einen Leiterquerschnitt fließt; ein Ampere entspricht einem Coulomb pro Sekunde. Sicherungen, Netzteile und Leitungen werden für bestimmte Ströme ausgelegt.\n\nFallstricke: Volt (V) ist die Spannung, Ohm (Ω) der Widerstand. Amperestunden (Ah) sind Strom mal Zeit, also eine Ladungsmenge für Akkus und keine Stromstärke.",
     "bild_svg": null
   },
   {
@@ -12671,7 +12671,7 @@
       "Ohm (Ω)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA203). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ohm (Ω)“.",
+    "erklaerung": "Richtig ist: Ohm (Ω).\n\nDer elektrische Widerstand ist der Quotient aus Spannung und Strom, R = U / I, und wird in Ohm angegeben. Neben den Bauteilwiderständen sind in der Amateurfunkstelle auch die Wellenwiderstände von 50 Ω ein Thema.\n\nFallstricke: Volt (V) und Ampere (A) sind Spannung und Strom, aus denen der Widerstand erst gebildet wird. Watt (W) ist die Leistung, sie entsteht als Produkt U · I.",
     "bild_svg": null
   },
   {
@@ -12686,7 +12686,7 @@
       "Amperestunden (Ah)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA204). Die als fachlich korrekt festgelegte Musterlösung lautet: „Watt (W)“.",
+    "erklaerung": "Richtig ist: Watt (W).\n\nDie elektrische Leistung ist das Produkt aus Spannung und Strom, P = U · I, und wird in Watt angegeben. Sendeleistungen und die in der AFuV genannten Leistungsgrenzen liest man in Watt oder Kilowatt.\n\nFallstricke: Joule (J) und Kilowattstunden (kWh) sind Energieeinheiten, also Leistung mal Zeit. Amperestunden (Ah) sind eine Ladungsmenge. Leistung und die über die Zeit aufsummierte Energie sind nicht dasselbe.",
     "bild_svg": null
   },
   {
@@ -12701,7 +12701,7 @@
       "Hertz (Hz)"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA205). Die als fachlich korrekt festgelegte Musterlösung lautet: „Meter (m)“.",
+    "erklaerung": "Richtig ist: Meter (m).\n\nDie Wellenlänge ist die Strecke, die eine Welle in einer Periodendauer zurücklegt; sie ist also eine Länge und wird in Meter angegeben. Die Faustformel λ = 300 / f mit f in MHz verknüpft sie direkt mit der Frequenz.\n\nFallstricke: Hertz (Hz) ist die Frequenz selbst, also eine Angabe je Sekunde. Meter pro Sekunde (m/s) ist eine Geschwindigkeit. Sekunde pro Meter (s/m) ist nur deren Kehrwert und passt nicht zu einer Länge.",
     "bild_svg": null
   },
   {
@@ -12716,7 +12716,7 @@
       "Sekunde pro Meter (s/m)"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hertz (Hz)“.",
+    "erklaerung": "Richtig ist: Hertz (Hz).\n\nDie Frequenz gibt die Anzahl der Schwingungen je Sekunde an; 1 Hz bedeutet eine Periode pro Sekunde. Bei Funkfrequenzen sind kHz, MHz und GHz die üblichen Vielfachen.\n\nFallstricke: Meter (m) ist die Wellenlänge, also eine Länge. Meter pro Sekunde (m/s) beschreibt eine Ausbreitungsgeschwindigkeit und Sekunde pro Meter (s/m) deren Kehrwert. Eine Frequenz trägt die Zeiteinheit im Nenner.",
     "bild_svg": null
   },
   {
@@ -12731,7 +12731,7 @@
       "Hz = s"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NA207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Hz = 1“.",
+    "erklaerung": "Richtig ist: Hz = 1/s.\n\nDie Frequenz ist eine Schwingungszahl je Zeit, also eins durch die Sekunde: 1 Hz bedeutet eine Periode in einer Sekunde. Das folgt schon aus der Definition als Kehrwert der Periodendauer, f = 1 / T.\n\nFallstricke: Hz = s vertauscht Zähler und Nenner und wäre eine Zeit. Hz = 1/s² und Hz = s2 entstehen, wenn man das Quadrat einer Sekunde mit einer Schwingungsdauer verwechselt — bei einer Frequenz steht die Sekunde im Nenner.",
     "bild_svg": null
   },
   {
@@ -12836,7 +12836,7 @@
       "Kupfer"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Kupfer“.",
+    "erklaerung": "Richtig ist: Kupfer.\n\nKupfer hat bei Raumtemperatur unter den genannten Metallen die höchste elektrische Leitfähigkeit. Deshalb bestehen Leitungen, Spulen und Leiterbahnen in der Regel aus Kupfer; nur Silber leitet noch besser, ist aber für normale Leiter zu teuer.\n\nFallstricke: Aluminium leitet deutlich schlechter als Kupfer und wird vor allem wegen seines geringen Gewichts verwendet. Zink und Wolfram sind Gebrauchs- und Glühmetalle mit wesentlich geringerer Leitfähigkeit.",
     "bild_svg": null
   },
   {
@@ -12851,7 +12851,7 @@
       "Gold"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Silber“.",
+    "erklaerung": "Richtig ist: Silber.\n\nSilber ist bei Raumtemperatur das Metall mit der höchsten elektrischen Leitfähigkeit überhaupt. Kupfer folgt direkt danach und wird wegen des Preises für Kabel und Spulen verwendet, während Silber in der Hochfrequenztechnik für Kontakte und Versilberungen dient.\n\nFallstricke: Kupfer ist gut, aber nur der zweitbeste Leiter. Gold wird wegen seiner Korrosionsbeständigkeit für Kontakte geschätzt, leitet aber schlechter als Silber und Kupfer. Zinn ist ein weiches Metall für Lote und deutlich schlechter.",
     "bild_svg": null
   },
   {
@@ -12866,7 +12866,7 @@
       "Zinn"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zinn“.",
+    "erklaerung": "Richtig ist: Zinn.\n\nZinn hat von den genannten Metallen bei Raumtemperatur die schlechteste elektrische Leitfähigkeit. Es wird vor allem als Lot und als Korrosionsschutz eingesetzt, nicht als Leiterwerkstoff für Stromwege.\n\nFallstricke: Kupfer und Aluminium sind gute Leiter. Gold leitet zwar etwas schlechter als Kupfer, aber immer noch deutlich besser als Zinn.",
     "bild_svg": null
   },
   {
@@ -12881,7 +12881,7 @@
       "Porzellan, Polyethylen (PE), Bronze"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Porzellan, Polyethylen (PE), Polystyrol (PS)“.",
+    "erklaerung": "Richtig ist: Porzellan, Polyethylen (PE), Polystyrol (PS).\n\nAlle drei Stoffe sind Nichtleiter: Porzellan ist eine Keramik und dient als Isolierkörper für hohe Spannungen und Antennenträger, Polyethylen und Polystyrol sind Kunststoffe für Kabelisolierungen und Dielektrika. Gemeinsam ist ihnen, dass sie keine freien Ladungsträger haben.\n\nFallstricke: Wolfram ist ein Metall und leitet, damit fällt die Gruppe mit PTFE und PVC durch. Messing und Bronze sind Legierungen und leiten ebenfalls, deshalb fallen die Gruppen mit Messing und Kork sowie mit Bronze durch.",
     "bild_svg": null
   },
   {
@@ -12896,7 +12896,7 @@
       "Diode"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Batterie“.",
+    "erklaerung": "Richtig ist: Batterie.\n\nDas Schaltzeichen zeigt zwei parallele Platten unterschiedlicher Länge: Die lange dünne Platte ist der Pluspol, die kurze dicke der Minuspol. Dieses Symbol steht für eine Zelle oder Batterie, also für eine Gleichspannungsquelle.\n\nFallstricke: Ein Widerstand wird als Rechteck gezeichnet, ein Kondensator als zwei gleich lange Platten mit einem Spalt dazwischen — hier sind die Platten bewusst ungleich lang und haben keinen Spalt. Eine Diode besteht aus einem Dreieck, dessen Spitze auf eine senkrechte Linie zugeht.",
     "bild_svg": "question_images/NB201.png"
   },
   {
@@ -12911,7 +12911,7 @@
       "Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB202). Die als fachlich korrekt festgelegte Musterlösung lautet: „Masse“.",
+    "erklaerung": "Richtig ist: Masse.\n\nDas Schaltzeichen besteht aus einer senkrechten Anschlussleitung und einem waagerechten Balken an ihrem unteren Ende. Es kennzeichnet den Bezugspunkt einer Schaltung, den Masse- oder Erdungspunkt, gegen den alle Spannungen gemessen werden.\n\nFallstricke: Eine Batterie wird mit zwei parallelen, ungleich langen Platten gezeichnet, ein Schalter mit einem unterbrochenen Leiter und einem beweglichen Kontakt. Eine Antenne stellt man als senkrechte Linie mit einem Querbalken an der Spitze dar — der Balken sitzt dort oben, nicht am unteren Ende der Leitung.",
     "bild_svg": "question_images/NB202.png"
   },
   {
@@ -12926,7 +12926,7 @@
       "1 = Plus-Pol; 2 = Minus-Pol"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB203). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 = Plus-Pol; 2 = Minus-Pol“.",
+    "erklaerung": "Richtig ist: 1 = Plus-Pol; 2 = Minus-Pol.\n\nIm Schaltsymbol wird der Pluspol als lange, dünne Platte gezeichnet, der Minuspol als kurze, dicke Platte. Beim vorliegenden Zeichen liegt die lange Platte an Anschluss 1 und die kurze dicke an Anschluss 2, also ist 1 der Plus-Pol und 2 der Minus-Pol.\n\nFallstricke: Die Zuordnung Minus-Pol zu 1 und Plus-Pol zu 2 wäre gerade vertauscht und führt beim Anschließen zur Verpolung. Nord-Pol und Süd-Pol sind Begriffe aus dem Magnetismus, etwa bei einer Kompassnadel, und haben an einer Gleichspannungsquelle nichts zu suchen.",
     "bild_svg": "question_images/NB203.png"
   },
   {
@@ -12986,7 +12986,7 @@
       "Nein, weil kein geschlossener Stromkreis vorhanden ist."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, weil kein geschlossener Stromkreis vorhanden ist.“.",
+    "erklaerung": "Richtig ist: Nein, weil kein geschlossener Stromkreis vorhanden ist.\n\nStrom kann nur in einem geschlossenen Kreis fließen: Der Weg muss vom einen Pol der Quelle über den Verbraucher zurück zum anderen Pol führen. In der gezeigten Anordnung zweier gleicher Spannungsquellen fehlt dieser Rückweg — es gibt keinen geschlossenen Stromkreis, deshalb fließt kein Strom.\n\nFallstricke: Dass zwei Quellen nie exakt identisch sind, würde nur in einem geschlossenen Kreis eine Ausgleichsströmung erklären und ist hier kein Grund. Der Hinweis auf den verbundenen Plus- und Minuspol beschreibt keinen Stromweg. Die Aussage, das sei nur bei verschiedenen Spannungsquellen möglich, geht an der Sache vorbei — entscheidend ist der fehlende geschlossene Kreis.",
     "bild_svg": "question_images/NB207.png"
   },
   {
@@ -13346,7 +13346,7 @@
       "Widerstand"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Widerstand“.",
+    "erklaerung": "Richtig ist: Widerstand.\n\nDas Rechteck mit den beiden Anschlusslinien ist das genormte Schaltzeichen für einen Widerstand. Es gilt für alle Bauformen und wird bei NTC, PTC, LDR oder VDR nur durch zusätzliche Pfeile und Zeichen ergänzt.\n\nFallstricke: Ein Kondensator wird durch zwei parallele Platten dargestellt. Eine Diode zeigt ein Dreieck mit Sperrstrich, eine Spule wird mit einer Reihe von Halbkreisen gezeichnet.",
     "bild_svg": "question_images/NC101.png"
   },
   {
@@ -13361,7 +13361,7 @@
       "100 000"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC102). Die als fachlich korrekt festgelegte Musterlösung lautet: „100 000“.",
+    "erklaerung": "Richtig ist: 100 000.\n\nDer dritte Ring eines Widerstands mit vier Farbringen ist der Multiplikator, also die Zehnerpotenz. Grün steht für 10 hoch 5, der Wert wird damit mit 100 000 multipliziert. Gelb wäre 10 000, Blau 1 000 000, Violett 10 000 000.\n\nFallstricke: 10 000 gehört zum gelben Ring, 1 000 000 zum blauen und 10 000 000 zum violetten. Wer die Farbreihenfolge um eine Stufe verschiebt, landet bei diesen falschen Zahlen.",
     "bild_svg": null
   },
   {
@@ -13376,7 +13376,7 @@
       "Rot, orange, braun"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Braun, rot, rot“.",
+    "erklaerung": "Richtig ist: Braun, rot, rot.\n\nBei vier Farbringen geben die ersten beiden Ringe die Ziffern an, der dritte den Multiplikator. Für 1,2 kΩ gleich 1200 Ω heißt das: Braun für 1, Rot für 2, dann Rot als Faktor 100 — also 12 mal 100 = 1200 Ω.\n\nFallstricke: Rot, braun, rot ergibt 21 mal 100 = 2,1 kΩ. Braun, rot, orange ergibt 12 mal 1000 = 12 kΩ, also eine Zehnerpotenz zu viel. Rot, orange, braun ergibt 23 mal 10 = 230 Ω.",
     "bild_svg": null
   },
   {
@@ -13586,7 +13586,7 @@
       "Diode"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC501). Die als fachlich korrekt festgelegte Musterlösung lautet: „Transistor“.",
+    "erklaerung": "Richtig ist: Transistor.\n\nMethodik: Das Schaltzeichen zeigt eine senkrechte Schichtlinie mit zwei schrägen Anschlüssen, von denen einer einen Pfeil trägt. Diese Kombination aus Steuerstrecke (Basis) und stromführender Strecke mit Emitterpfeil kennzeichnet einen bipolaren Transistor.\n\nFallstricke: Die Spule wird als Folge von Schleifen oder Windungen gezeichnet, der Kondensator als zwei parallele Platten mit Abstand, die Diode als Dreieck mit Sperrlinie und nur zwei Anschlüssen. Fehlt einer dieser typischen Züge und ist ein dritter Anschluss vorhanden, liegt ein Transistor vor.",
     "bild_svg": "question_images/NC501.png"
   },
   {
@@ -13601,7 +13601,7 @@
       "Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz.“.",
+    "erklaerung": "Richtig ist: Erzeugung einer Gleichspannung aus dem 230 V Wechselspannungsnetz.\n\nEin Funkgerät braucht an seinen Versorgungsbuchsen eine saubere Gleichspannung, üblich sind 13,8 V. Das Netzgerät transformiert die Netzspannung herunter, richtet sie gleich und siebt die Restwelligkeit aus. Seine Aufgabe ist also die Umwandlung der 230 V Wechselspannung aus der Steckdose in eine geregelte Gleichspannung.\n\nFallstricke: Eine Wechselspannung aus einer Gleichspannung zu erzeugen wäre die umgekehrte Richtung, dafür bräuchte man einen Wechselrichter. Die 230 V Wechselspannung selbst zu stabilisieren ist nicht Aufgabe des Netzgeräts. Eine Internetverbindung hat mit der Spannungsversorgung nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -13631,7 +13631,7 @@
       "Der Strom fließt aus beiden Leitern heraus und über die Erde zum Netzteil zurück."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Strom fließt in einem Leiter hin und im anderen Leiter wieder zurück.“.",
+    "erklaerung": "Richtig ist: Der Strom fließt in einem Leiter hin und im anderen Leiter wieder zurück.\n\nJede Versorgungsleitung braucht Hin- und Rückleitung: Der Strom verlässt das Netzteil auf einem Pol, durchläuft das Funkgerät und muss über den zweiten Leiter zum anderen Pol zurückkehren, sonst ist der Stromkreis nicht geschlossen. Die Zweipoligkeit folgt also daraus, dass der Strom immer einen geschlossenen Weg braucht.\n\nFallstricke: Die Vorstellung, der Strom fließe in beide Leiter hinein oder aus beiden heraus und kehre über die Erde zurück, beschreibt einen Erdschluss-Stromkreis; bei einer zweipoligen Gleichspannungsleitung wird die Erde dafür nicht benutzt. Dass dadurch insgesamt mehr Strom fließen kann, ist falsch — die Strombelastbarkeit hängt vom Leiterquerschnitt ab.",
     "bild_svg": null
   },
   {
@@ -13646,7 +13646,7 @@
       "Damit der Stromkreis über den Transceiver geschlossen werden kann."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Damit der Stromkreis über den Transceiver geschlossen werden kann.“.",
+    "erklaerung": "Richtig ist: Damit der Stromkreis über den Transceiver geschlossen werden kann.\n\nDas Netzteil liefert Gleichspannung zwischen zwei Polen. Erst wenn beide Pole mit dem Funkgerät verbunden sind, entsteht ein geschlossener Stromkreis, in dem Strom vom Netzteil durch das Gerät und zurück fließen kann. Deshalb ist die Versorgungsleitung zweipolig ausgeführt.\n\nFallstricke: Bei einer zweipoligen Leitung dient der eine Leiter nicht der Erdung — das wäre eine einpolige Versorgung mit Rückstrom über die Erde. Dass der Strom von beiden Polen zugleich zum Transceiver fließt, beschreibt keinen Kreis, denn der Strom muss auch zurückkehren. Eine Spannungsreduzierung entsteht durch den Leitungswiderstand und hat mit der Zahl der Pole nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -13661,7 +13661,7 @@
       "Pluspol schwarz, Minuspol grüngelb"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Pluspol rot, Minuspol schwarz“.",
+    "erklaerung": "Richtig ist: Pluspol rot, Minuspol schwarz.\n\nBei Gleichspannungsversorgungen und den Anschlussleitungen von Funkgeräten ist der Pluspol rot und der Minuspol schwarz gekennzeichnet. An dieser Farbgebung orientiert man sich beim Anschließen, damit die Polarität stimmt und das Gerät nicht verpolt betrieben wird.\n\nFallstricke: Blau als Pluspol und Rot als Minuspol passen nicht zur üblichen Kennzeichnung. Braun und Grüngelb sind Farben der Netzinstallation; Grüngelb ist dem Schutzleiter vorbehalten und gehört an keinen Gleichspannungspol. Auch Schwarz als Pluspol mit Grüngelb als Minuspol ist falsch: Schwarz ist der Minuspol.",
     "bild_svg": null
   },
   {
@@ -13676,7 +13676,7 @@
       "Richtige Polung des Schutzkontaktsteckers"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Polungsrichtiger Anschluss der Stromversorgungsleitung zum Transceiver“.",
+    "erklaerung": "Richtig ist: Polungsrichtiger Anschluss der Stromversorgungsleitung zum Transceiver.\n\nPlus muss an Plus und Minus an Minus. Deshalb prüft man vor dem Anschließen die Kennzeichnung von Klemmen und Leitungsadern und legt die Spannung erst dann an. Ein polungsrichtiger Anschluss schützt die Elektronik des Funkgeräts, die auf Verpolung sehr empfindlich reagiert.\n\nFallstricke: Die Verbindung zur Antenne und das SWR-Meter gehören nicht zur Gleichspannungsversorgung; eine falsche Polung des SWR-Meters ist hier nicht gemeint. Der Schutzkontaktstecker auf der Netzseite hat eine feste Polung und lässt sich gar nicht verpolt einstecken — dort ist die Polung keine Anschlussfrage.",
     "bild_svg": null
   },
   {
@@ -13691,7 +13691,7 @@
       "Verzerrung des Sendesignals"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beschädigung des Funkgeräts“.",
+    "erklaerung": "Richtig ist: Beschädigung des Funkgeräts.\n\nBei einer Verpolung liegen an den Versorgungsbuchsen des Transceivers statt der vorgesehenen positiven nun negative Spannung und umgekehrt. Halbleiter und Elektrolytkondensatoren im Gerät vertragen das nicht; es kann zu hohen Strömen und zur Zerstörung von Bauteilen kommen.\n\nFallstricke: Ein Ausfall der Backup-Batterie hat mit der Versorgungspolarität nichts zu tun. Verzerrungen des Empfangs- oder Sendesignals sind Störungen der Signalverarbeitung; eine Verpolung der Versorgungsleitung zerstört die Elektronik, statt sie nur zu verzerren.",
     "bild_svg": null
   },
   {
@@ -13706,7 +13706,7 @@
       "Überspannungsreduzierung auf maximalen Kurzschlussstrom"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Kurzschlussstrombegrenzung und thermische Abschaltung“.",
+    "erklaerung": "Richtig ist: Kurzschlussstrombegrenzung und thermische Abschaltung.\n\nHochwertige Gleichspannungsnetzgeräte sichern sich in zwei Stufen: Eine Strombegrenzung hält den Ausgangsstrom bei Kurzschluss oder Überlast auf einem zulässigen Wert, und ein Temperaturwächter schaltet das Gerät ab, bevor die Bauteile durch Überhitzung leiden. Beide Einrichtungen zusammen schützen Netzteil und Funkgerät.\n\nFallstricke: Eine Spannungsstabilisierung im Kurzschlussfall ist keine Schutzfunktion, sondern eine widersprüchliche Formulierung — bei Kurzschluss bricht die Spannung zusammen. Eine automatische Erdung des Ausganges im Kurzschlussfall gibt es nicht. Eine Überspannungsreduzierung auf einen maximalen Kurzschlussstrom beschreibt nichts Sinnvolles, weil Kurzschlussstrom und Überspannung verschiedene Größen sind.",
     "bild_svg": null
   },
   {
@@ -13721,7 +13721,7 @@
       "Verbindung zum PE-Leiter der Steckdose"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbindung zum PE-Leiter der Steckdose“.",
+    "erklaerung": "Richtig ist: Der Schutzkontakt stellt die Verbindung zum PE-Leiter der Steckdose her.\n\nSchuko-Stecker und -Kupplung haben zwei Hauptstifte für Außenleiter und Neutralleiter sowie die Schutzkontakte, die mit dem Schutzleiter der Installation verbunden sind. Der Schutzkontakt wird beim Einstecken sogar frühzeitig verbunden und beim Ziehen zuletzt getrennt, damit der Schutzleiter immer zuerst liegt.\n\nFallstricke: Der N-Leiter wird über einen der beiden Hauptstifte geführt und ist nicht der Schutzleiter. Der L-Leiter hat ebenfalls einen Hauptstift. Eine Verbindung zwischen PE- und N-Leiter in der Steckdose ist ein Installationsfehler: Sie würde den Schutzleiter stromführend machen und den Fehlerstromschutz unwirksam machen.",
     "bild_svg": null
   },
   {
@@ -13736,7 +13736,7 @@
       "Ein Kurzschluss ist zu vermeiden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Kurzschluss ist zu vermeiden.“.",
+    "erklaerung": "Richtig ist: Ein Kurzschluss ist zu vermeiden.\n\nAkkus und Batterien können sehr hohe Ströme liefern. Wird der Plus- mit dem Minuspol leitend verbunden, fließt ein Kurzschlussstrom, der die Zelle schlagartig erhitzt; es besteht Brand- und Explosionsgefahr, außerdem kann auslaufender Elektrolyt ätzend wirken. Deshalb achtet man auf isolierte Klemmen, unbeschädigte Isolierungen und richtige Polung.\n\nFallstricke: Batterien müssen nicht paarweise verwendet werden — paarweise gilt nur beim Wechseln von Zellen eines Batteriesatzes. Dass Akkus stets vollkommen entladen werden sollen, ist bei modernen Zellen falsch und bei Lithium-Zellen sogar schädlich. Einen Mindestentladestrom als Betriebsvorschrift gibt es nicht; ein zu hoher Entladestrom dagegen schadet.",
     "bild_svg": null
   },
   {
@@ -13796,7 +13796,7 @@
       "Durch Änderung der Trägerfrequenz in diskreten Stufen"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch Ein- und Ausschalten eines HF-Trägers“.",
+    "erklaerung": "Richtig ist: Durch Ein- und Ausschalten eines HF-Trägers.\n\nCW ist die ursprünglichste Telegrafie-Modulationsart: Es gibt kein modulierendes Signal, sondern eine Taste schaltet den Träger ein und aus. Die Information steckt allein in der Dauer der Ein- und Ausschaltvorgänge.\n\nFallstricke: Einen Subträger zu modulieren beschreibt ein anderes Verfahren. Eine diskrete Phasenmodulation würde die Phase des Trägers in Stufen verändern, und eine Änderung der Trägerfrequenz in diskreten Stufen ist die Frequenzumtastung — beides sind digitale Modulationsarten und nicht CW.",
     "bild_svg": null
   },
   {
@@ -13811,7 +13811,7 @@
       "werden nacheinander Amplitude und Frequenz des Trägers beeinflusst."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE202). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird die Amplitude des Trägers beeinflusst. Die Frequenz des Trägers bleibt dabei konstant.“.",
+    "erklaerung": "Richtig ist: wird die Amplitude des Trägers beeinflusst. Die Frequenz des Trägers bleibt dabei konstant.\n\nBei der Amplitudenmodulation bildet das NF-Signal die Hüllkurve des Trägers; dessen Frequenz wird davon nicht berührt. Erst dadurch entstehen die beiden Seitenbänder symmetrisch zur unveränderten Trägerfrequenz.\n\nFallstricke: Werden Amplitude und Frequenz gleichzeitig oder nacheinander beeinflusst, beschreibt das eine kombinierte Modulationsart. Eine Beeinflussung der Frequenz bei konstanter Amplitude ist die Frequenzmodulation und damit eine Winkelmodulation.",
     "bild_svg": null
   },
   {
@@ -13826,7 +13826,7 @@
       "AM hat keinen Träger und zwei Seitenbänder, SSB arbeitet mit Träger und nur einem Seitenband."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE203). Die als fachlich korrekt festgelegte Musterlösung lautet: „AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.“.",
+    "erklaerung": "Richtig ist: AM hat einen Träger und zwei Seitenbänder, SSB arbeitet mit Trägerunterdrückung und nur einem Seitenband.\n\nBeide Verfahren sind Amplitudenmodulation. Bei AM wird der Träger mitgesendet; er trägt keine Information, verbraucht aber den größten Teil der Leistung. Bei SSB unterdrückt man Träger und ein Seitenband, weil jedes Seitenband für sich bereits die gesamte Information enthält.\n\nFallstricke: Die Aussage, AM habe keinen Träger, verwechselt AM mit SSB. Ein Seitenband bei AM und zwei Seitenbänder bei SSB vertauscht die Zuordnung. Die Kombination aus trägerlosem AM und SSB mit Träger stellt den Sachverhalt genau auf den Kopf.",
     "bild_svg": null
   },
   {
@@ -13841,7 +13841,7 @@
       "LSB arbeitet mit Träger und zwei Seitenbändern, USB arbeitet mit Trägerunterdrückung und einem Seitenband."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE204). Die als fachlich korrekt festgelegte Musterlösung lautet: „LSB arbeitet mit Trägerunterdrückung und dem unteren Seitenband, USB arbeitet mit Trägerunterdrückung und dem oberen Seitenband.“.",
+    "erklaerung": "Richtig ist: LSB arbeitet mit Trägerunterdrückung und dem unteren Seitenband, USB arbeitet mit Trägerunterdrückung und dem oberen Seitenband.\n\nLSB steht für Lower Sideband, USB für Upper Sideband: Beide sind Einseitenbandarten, bei denen Träger und das jeweils andere Seitenband unterdrückt werden. Merkhilfe: lower ist das untere, upper das obere Seitenband.\n\nFallstricke: LSB mit Träger und USB mit Trägerunterdrückung zu beschreiben widerspricht dem Prinzip von SSB. LSB mit zwei Seitenbändern gleichzusetzen ist AM. Eine Formulierung, die linkes und unteres Seitenband gegenüberstellt, lässt das obere Seitenband für USB vermissen — entscheidend ist oben gegen unten.",
     "bild_svg": null
   },
   {
@@ -13856,7 +13856,7 @@
       "a = USB; b = LSB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE205). Die als fachlich korrekt festgelegte Musterlösung lautet: „a = LSB; b = USB“.",
+    "erklaerung": "Richtig ist: a = LSB; b = USB.\n\nIm Spektrum einer AM-Darstellung mit dem Träger in der Mitte liegt unterhalb des Trägers das untere Seitenband (Lower Sideband) und oberhalb das obere Seitenband (Upper Sideband). Die Lage relativ zur Trägerfrequenz entscheidet also über die Zuordnung von a und b.\n\nFallstricke: a = NF und b = HF verwechselt die Modulationsebene mit dem HF-Spektrum. DSB und SSB sind Modulationsarten und keine Seitenbandbezeichnungen. a = USB und b = LSB vertauscht die Richtung, denn oberhalb der Trägerfrequenz liegt das obere Seitenband.",
     "bild_svg": "question_images/NE205.png"
   },
   {
@@ -13871,7 +13871,7 @@
       "Option C"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE206). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A.\n\nBei AM entsteht das HF-Spektrum aus dem NF-Spektrum, das um die Trägerfrequenz gespiegelt wird: Der Träger bleibt in der Mitte erhalten, und beidseitig entstehen zwei zueinander spiegelbildliche Seitenbänder. Das untere Seitenband ist gegenüber dem NF-Spektrum umgekehrt, das obere läuft gleichsinnig.\n\nFallstricke: Die übrigen Diagramme zeigen entweder keinen Träger oder nur ein einziges Seitenband. Beides kennzeichnet SSB-Darstellungen und nicht die Modulationsart AM mit Träger und zwei Seitenbändern.",
     "bild_svg": "question_images/NE206.png"
   },
   {
@@ -13886,7 +13886,7 @@
       "Option D"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A.\n\nBei USB bleibt vom NF-Spektrum das obere Seitenband übrig, der Träger wird unterdrückt. Im Spektrum steht das Signal nur oberhalb der Trägerfrequenz, und die Frequenzfolge bleibt gleichsinnig: niedrige Töne liegen nahe am unterdrückten Träger, hohe Töne weiter davon entfernt.\n\nFallstricke: Diagramme mit sichtbarem Träger zeigen AM. Ein gespiegelter Verlauf mit hohen Tönen dicht unterhalb der Trägerfrequenz gehört zu LSB, nicht zu USB; Spiegelung und Seitenbandlage werden leicht verwechselt.",
     "bild_svg": "question_images/NE207.png"
   },
   {
@@ -13901,7 +13901,7 @@
       "Option A"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE208). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A.\n\nBei LSB wird der Träger unterdrückt und nur das untere Seitenband gesendet. Das Spektrum liegt vollständig unterhalb der Trägerfrequenz und ist gegenüber dem NF-Spektrum gespiegelt: Der höchste NF-Ton liegt am nächsten an der Trägerfrequenz, der tiefste am weitesten darunter.\n\nFallstricke: Ein Träger in der Mitte kennzeichnet AM und nicht SSB. Eine gleichsinnige, nicht gespiegelte Darstellung oberhalb der Trägerfrequenz ist USB; die Richtung von Spiegelung und Seitenbandlage wird häufig vertauscht.",
     "bild_svg": "question_images/NE208.png"
   },
   {
@@ -13916,7 +13916,7 @@
       "Der Transceiver empfängt in der Modulationsart SSB im unteren Seitenband."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE209). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Transceiver empfängt in der Modulationsart SSB im oberen Seitenband.“.",
+    "erklaerung": "Richtig ist: Der Transceiver empfängt in der Modulationsart SSB im oberen Seitenband.\n\nDie Anzeige im Display benennt die Betriebsart des Empfängers. USB steht für Upper Sideband, also Einseitenband im oberen Seitenband; der Träger und das untere Seitenband gehören bei dieser Einstellung nicht zum empfangenen Signal.\n\nFallstricke: Eine Unterspannung der Batterie und ein unterer Schmalband-Betrieb sind frei erfundene Deutungen der Buchstabenfolge, die es in einer Betriebsartenanzeige nicht gibt. Das untere Seitenband wird als LSB angezeigt, nicht als USB.",
     "bild_svg": "question_images/NE209.png"
   },
   {
@@ -13931,7 +13931,7 @@
       "LSB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE210). Die als fachlich korrekt festgelegte Musterlösung lautet: „USB“.",
+    "erklaerung": "Richtig ist: USB.\n\nDas obere Seitenband ist die Einseitenband-Betriebsart USB. Für UKW-Bänder wie das 2-m-Band ist SSB in USB üblich, deshalb muss die Betriebsart auf USB stehen. Als Merkhilfe für die Bandlage dient die 10-MHz-Grenze: darunter wird LSB verwendet, darüber USB — und das 2-m-Band liegt mit etwa 145 MHz weit darüber.\n\nFallstricke: FM ist eine Winkelmodulation und hat mit der Seitenbandlage nichts zu tun. CW wäre Telegrafie. Mit LSB würden die Sprachfrequenzen gespiegelt und damit unverständlich.",
     "bild_svg": null
   },
   {
@@ -13946,7 +13946,7 @@
       "USB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE211). Die als fachlich korrekt festgelegte Musterlösung lautet: „LSB“.",
+    "erklaerung": "Richtig ist: LSB.\n\nDas untere Seitenband heißt auf der Betriebsartenanzeige LSB. Das 80-m-Band liegt mit etwa 3,6 MHz unterhalb der üblichen 10-MHz-Grenze, oberhalb derer USB verwendet wird; dort ist LSB die übliche Einstellung für Sprache in SSB. Der Empfänger muss auf diese Betriebsart gestellt werden, weil die Seitenbandlage des Signals sonst nicht passt.\n\nFallstricke: SSB ist der Sammelbegriff für beide Seitenbandarten und keine eigenständige Betriebsarteneinstellung. AM wäre eine andere Modulationsart mit Träger. Mit USB würden die Sprachfrequenzen umgekehrt und die Stimme unverständlich.",
     "bild_svg": null
   },
   {
@@ -13961,7 +13961,7 @@
       "Sie kontrollieren die Seitenbandeinstellung und drehen am VFO-Knopf."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE212). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie kontrollieren die Seitenbandeinstellung und drehen am VFO-Knopf.“.",
+    "erklaerung": "Richtig ist: Sie kontrollieren die Seitenbandeinstellung und drehen am VFO-Knopf.\n\nBei SSB fehlt der Träger, der beim Abstimmen eine Verstimmung hörbar macht. Ist das falsche Seitenband eingestellt oder liegt man nur wenige hundert Hertz neben der Sollfrequenz, bleibt die Sprache unverständlich oder klingt entenartig. Deshalb zuerst LSB gegen USB prüfen und danach mit dem VFO sauber nachstimmen.\n\nFallstricke: Der Wechsel in die Modulationsart AM hilft nicht, weil ein SSB-Signal dort nicht verständlicher wird. Am RIT-Knopf zu drehen und die PTT zu drücken betrifft eine kleine Ablagekorrektur und den Sendebetrieb. Die TUNE-Taste dient der Anpassungsabstimmung des Senders, nicht dem Empfang.",
     "bild_svg": null
   },
   {
@@ -13976,7 +13976,7 @@
       "werden gleichzeitig Frequenz und Amplitude des Trägers beeinflusst."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE301). Die als fachlich korrekt festgelegte Musterlösung lautet: „wird die Frequenz des Trägers beeinflusst. Die Amplitude des Trägers bleibt dabei konstant.“.",
+    "erklaerung": "Richtig ist: wird die Frequenz des Trägers beeinflusst. Die Amplitude des Trägers bleibt dabei konstant.\n\nDas ist die Definition der Frequenzmodulation: das Nutzsignal lenkt die Trägerfrequenz aus, während die Hüllkurve unverändert bleibt. Aus dieser Unabhängigkeit von der Amplitude erklärt sich der Störabstandsvorteil gegenüber amplitudenmodulierten Verfahren.\n\nFallstricke: Dass die Amplitude beeinflusst wird und die Frequenz konstant bleibt, beschreibt die Amplitudenmodulation. Eine gleichzeitige oder zeitlich gestufte Beeinflussung beider Größen wäre eine Mischform und keine reine FM.",
     "bild_svg": null
   },
   {
@@ -13991,7 +13991,7 @@
       "Die Amplitude eines Trägersignals wird anhand eines zu übertragenden Signals verändert."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Frequenz eines Trägersignals wird anhand eines zu übertragenden Signals verändert.“.",
+    "erklaerung": "Richtig ist: Die Frequenz eines Trägersignals wird anhand eines zu übertragenden Signals verändert.\n\nDer Träger ist ein unmoduliertes HF-Signal fester Frequenz; das niederfrequente Nutzsignal lenkt diese Frequenz laufend nach oben und unten aus. Die Stärke der Auslenkung entspricht der Lautstärke, ihre Schnelligkeit dem Ton.\n\nFallstricke: Die Amplitude zu verändern ist die Amplitudenmodulation. Polarisation und Richtung eines Sendesignals sind Eigenschaften der Antenne und werden nicht moduliert; diese Antworten sind Wortspiele mit dem Begriff Träger.",
     "bild_svg": null
   },
   {
@@ -14006,7 +14006,7 @@
       "Idealerweise entspricht die Amplitude des Sendesignals der Amplitude des Modulationssignals."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.“.",
+    "erklaerung": "Richtig ist: Idealerweise hat das Modulationssignal keine Auswirkung auf die Amplitude des Sendesignals.\n\nBei FM ist die Hüllkurve konstant: die Information sitzt in der Frequenzauslenkung. In der Praxis begrenzt man die Amplitude zusätzlich, damit der Sender im linearen Bereich arbeitet und keine Nebenaussendungen entstehen.\n\nFallstricke: Eine mit dem Modulationssignal wachsende Sendeamplitude wäre AM. Auch eine schnellere Schwingung des Modulationssignals vergrößert bei FM nicht die Amplitude, sondern die Tonhöhe. Dass Sendeamplitude und Modulationsamplitude gleich sind, gilt für keine dieser Modulationsarten.",
     "bild_svg": null
   },
   {
@@ -14051,7 +14051,7 @@
       "Leiser ins Mikrofon sprechen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leiser ins Mikrofon sprechen“.",
+    "erklaerung": "Richtig ist: Leiser ins Mikrofon sprechen.\n\nDer Hub folgt dem Pegel des Mikrofonsignals; wer zu laut spricht, lenkt den Träger zu weit aus und belegt eine unnötig große Bandbreite. Leiseres Sprechen bringt die Aussendung wieder in den zulässigen Bereich, bei Geräten mit Regler zusätzlich die Hubeinstellung.\n\nFallstricke: Sendeleistung und Hub sind verschiedene Größen; mehr oder weniger Leistung ändert die Bandbreite nicht. Lauter ins Mikrofon zu sprechen verschlimmert das Problem sogar.",
     "bild_svg": null
   },
   {
@@ -14066,7 +14066,7 @@
       "SSB-Sprechfunk, DMR, RTTY"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE307). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM-Sprechfunk, DMR, D-STAR“.",
+    "erklaerung": "Richtig ist: FM-Sprechfunk, DMR, D-STAR.\n\nVHF/UHF-Handfunkgeräte arbeiten für Sprache im klassischen FM-Sprechfunk; für digitalen Sprechfunk sind DMR und D-STAR die verbreiteten Systeme. Alle drei nutzen die Bänder um 2 m und 70 cm.\n\nFallstricke: FT8 und RTTY sind schmalbandige Digitalbetriebsarten der Kurzwelle, CW-Morsetelegrafie ist ebenfalls kein Sprachverfahren auf UKW. SSB- und AM-Sprechfunk sind auf VHF/UHF nicht üblich.",
     "bild_svg": null
   },
   {
@@ -14081,7 +14081,7 @@
       "FM-Sprechfunk, DMR, D-STAR"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE308). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM-Sprechfunk, DMR, D-STAR“.",
+    "erklaerung": "Richtig ist: FM-Sprechfunk, DMR, D-STAR.\n\nRelaisfunkstellen auf VHF/UHF übertragen Sprache im FM-Sprechfunk; für digitalen Sprechfunk sind DMR und D-STAR verbreitet. Das Relais nimmt auf der Eingabefrequenz auf und gibt auf der Ausgabefrequenz weiter.\n\nFallstricke: Die anderen Listen enthalten mit FT8 und RTTY schmalbandige Kurzwellen-Betriebsarten und mit CW-Morsetelegrafie ein Nicht-Sprachverfahren. SSB- und AM-Sprechfunk sind auf UKW-Relais nicht üblich.",
     "bild_svg": null
   },
   {
@@ -14096,7 +14096,7 @@
       "SSB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE309). Die als fachlich korrekt festgelegte Musterlösung lautet: „FM“.",
+    "erklaerung": "Richtig ist: FM.\n\nAnaloge Relaisfunkstellen auf VHF/UHF arbeiten für Sprache mit Frequenzmodulation. FM ist dort Standard, weil sie unempfindlich gegen Amplitudenstörungen ist und sich mit einfachen Handfunkgeräten sauber übertragen und begrenzen lässt.\n\nFallstricke: SSB und AM sind amplitudenmodulierte Analogarten und auf UKW-Relais unüblich. DMR ist auf Relais verbreitet, aber digital und damit keine analoge Modulationsart — gefragt ist das analoge Verfahren.",
     "bild_svg": null
   },
   {
@@ -14111,7 +14111,7 @@
       "Sie sind auf der Ausgabe abwechselnd zu empfangen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NE310). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie stören sich gegenseitig bis zur Unlesbarkeit.“.",
+    "erklaerung": "Richtig ist: Sie stören sich gegenseitig bis zur Unlesbarkeit.\n\nEin FM-Empfänger begrenzt die Amplitude und wertet die Frequenz aus. Treffen zwei etwa gleich starke Träger gleichzeitig ein, entsteht ein verzerrtes Gemisch, das keine der beiden Stationen sauber wiedergibt — beide werden unlesbar.\n\nFallstricke: Der Gleichwelleneffekt des FM-Empfängers unterdrückt nur den deutlich schwächeren Sender; bei gleich starken Signalen greift er nicht, und halbe Lautstärke für beide gibt es bei FM nicht. Dass die zuerst sendende Station allein hörbar bleibt oder sich beide abwechseln, trifft nicht zu.",
     "bild_svg": null
   },
   {
@@ -14201,7 +14201,7 @@
       "Wasserfalldiagramm"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF101). Die als fachlich korrekt festgelegte Musterlösung lautet: „SWR-Meter“.",
+    "erklaerung": "Richtig ist: SWR-Meter.\n\nDie Anzeige 1 ist die kleine Balkenskala mit den Marken 1, 2, 3 und ∞. Sie zeigt das Stehwellenverhältnis an, also das Verhältnis von vorlaufender zu rücklaufender Leistung auf der Speiseleitung. Bei 1 ist die Antenne angepasst; je weiter der Balken gegen ∞ läuft, desto mehr Leistung wird reflektiert.\n\nFallstricke: Das S-Meter ist die linke Skala mit den S-Stufen und den Zusatzmarken +20 und +40 dB und zeigt die Signalstärke. Amplitudenspektrum und Wasserfalldiagramm sind die grafischen Felder der unteren Displayhälfte, keine Zeigerinstrumente.",
     "bild_svg": "question_images/NF101.png"
   },
   {
@@ -14216,7 +14216,7 @@
       "Power-Meter"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Power-Meter“.",
+    "erklaerung": "Richtig ist: Power-Meter.\n\nDie mit 2 markierte Balkenanzeige zeigt im Sendebetrieb die abgegebene Sendeleistung an. Dass gerade gesendet wird, erkennt man zusätzlich an der Anzeige TX im Display; im Empfangsbetrieb dient dasselbe Feld als S-Meter für die Empfangsfeldstärke.\n\nFallstricke: SWR-Meter ist die Anzeige 1 mit der Skala 1 bis ∞, sie bewertet die Antennenanpassung. Amplitudenspektrum und Wasserfalldiagramm sind die Auswertungen des Signals in der unteren Displayhälfte.",
     "bild_svg": "question_images/NF102.png"
   },
   {
@@ -14231,7 +14231,7 @@
       "SWR-Meter"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF103). Die als fachlich korrekt festgelegte Musterlösung lautet: „S-Meter“.",
+    "erklaerung": "Richtig ist: S-Meter.\n\nIm Empfangsbetrieb zeigt die mit 2 markierte Balkenanzeige die Empfangsfeldstärke an. Die obere Skala ist in S-Stufen von 1 bis 9 geteilt und um die Zusatzmarken +20 und +40 dB ergänzt, damit man auch sehr starke Signale noch sinnvoll angeben kann.\n\nFallstricke: Das SWR-Meter ist die Anzeige 1 mit der Skala 1 bis ∞ und wird im Sendebetrieb abgelesen. Amplitudenspektrum und Wasserfalldiagramm sind die grafischen Darstellungen in der unteren Displayhälfte, keine Feldstärkeanzeige.",
     "bild_svg": "question_images/NF103.png"
   },
   {
@@ -14246,7 +14246,7 @@
       "S-Meter"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amplitudenspektrum“.",
+    "erklaerung": "Richtig ist: Amplitudenspektrum.\n\nAnzeige 3 ist die Kurve in der Mitte des Displays: Auf der waagerechten Achse liegt die Frequenz, auf der senkrechten die Amplitude. Träger und Seitenbänder erscheinen als Berge über der Rauschlinie; so erkennt man Bandbreite und Spektrum der Aussendung auf einen Blick.\n\nFallstricke: Das Wasserfalldiagramm ist die Fläche darunter (Anzeige 4), die den zeitlichen Verlauf zeigt. S-Meter und Power-Meter sind die Balkenanzeigen, nicht die Kurvendarstellung.",
     "bild_svg": "question_images/NF104.png"
   },
   {
@@ -14261,7 +14261,7 @@
       "Regenbogendiagramm"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Wasserfalldiagramm“.",
+    "erklaerung": "Richtig ist: Wasserfalldiagramm.\n\nAnzeige 4 ist die Fläche am unteren Displayrand. Sie zeigt denselben Inhalt wie das Amplitudenspektrum, aber über die Zeit: Ein Signal hinterlässt eine senkrechte Spur, deren Helligkeit und Farbton die Stärke angibt. So erkennt man Dauerträger und kurzzeitige Aussendungen gut.\n\nFallstricke: Power-Meter und SWR-Meter sind die Balkenanzeigen der oberen Displayhälfte. Ein Regenbogendiagramm ist kein Begriff der Funkmesstechnik; gemeint ist immer das Wasserfalldiagramm.",
     "bild_svg": "question_images/NF105.png"
   },
   {
@@ -14276,7 +14276,7 @@
       "Signalstärke und Phase auf den Achsen und Zeit als Farbton und/oder Helligkeit."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Frequenz und Zeit auf den Achsen und Signalstärke als Farbton und/oder Helligkeit.“.",
+    "erklaerung": "Richtig ist: Frequenz und Zeit auf den Achsen und Signalstärke als Farbton und/oder Helligkeit.\n\nEin Wasserfalldiagramm ist ein Spektrumverlauf über die Zeit: waagerecht die Frequenz, senkrecht die Zeit. Die Amplitude wird nicht als Höhe gezeichnet, sondern in die Fläche kodiert — stärkere Signale erscheinen heller oder in kräftigerem Farbton.\n\nFallstricke: Die Vertauschung von Zeit und Signalstärke würde ein gewöhnliches Amplitudenspektrum beschreiben. Signalstärke und Phase auf den Achsen mit Zeit als Helligkeit ergibt keinen Sinn, weil die Zeit in dieser Darstellung immer eine Achse ist.",
     "bild_svg": "question_images/NF106.png"
   },
   {
@@ -14291,7 +14291,7 @@
       "Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden.“.",
+    "erklaerung": "Richtig ist: Durch die reflektierte Welle könnte die Senderendstufe beschädigt werden.\n\nOhne angepasste Last wird ein Teil der Sendeleistung zur Endstufe zurückgeworfen. Bei großer Fehlanpassung entstehen dort hohe Spannungen und zusätzliche Verlustwärme; der Endstufentransistor kann überlastet oder zerstört werden. Eine Dummy Load nimmt die Leistung auf und schützt die Endstufe.\n\nFallstricke: Die Versorgungsspannung wird nicht hochgeregelt, das Netzteil regelt konstant. Nicht das Netzteil leidet, sondern die Endstufe unter der reflektierten Leistung. Ein Schaden am Stehwellenmessgerät ist nicht der Grund für dieses Betriebsverbot.",
     "bild_svg": null
   },
   {
@@ -14306,7 +14306,7 @@
       "PTT"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF108). Die als fachlich korrekt festgelegte Musterlösung lautet: „PTT“.",
+    "erklaerung": "Richtig ist: PTT.\n\nPTT steht für Push To Talk: Solange die Taste gedrückt wird, sendet der Transceiver. Man nennt sie deshalb auch die Sendetaste am Handmikrofon.\n\nFallstricke: RIT ist die Empfangs-Feinverstimmung. SSB ist eine Modulationsart und keine Taste. VOX schaltet den Sender ohne Taste allein durch die Sprache.",
     "bild_svg": null
   },
   {
@@ -14321,7 +14321,7 @@
       "SSB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF109). Die als fachlich korrekt festgelegte Musterlösung lautet: „VOX“.",
+    "erklaerung": "Richtig ist: VOX.\n\nVOX (Voice Operated Transmit) schaltet den Transceiver auf Sendung, sobald der Sprachpegel am Mikrofon einen Schwellwert überschreitet, und danach selbsttätig wieder auf Empfang. Beim Betrieb mit Kopfhörer ist das praktisch, weil keine Hand für die Taste gebraucht wird.\n\nFallstricke: PTT ist die Taste, die man von Hand drückt. RIT verstimmt nur den Empfänger. SSB ist die Betriebsart Ein Seitenband und keine Sendeautomatik.",
     "bild_svg": null
   },
   {
@@ -14336,7 +14336,7 @@
       "PTT ist unterbrochen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF110). Die als fachlich korrekt festgelegte Musterlösung lautet: „VOX ist aktiviert.“.",
+    "erklaerung": "Richtig ist: VOX ist aktiviert.\n\nIst VOX eingeschaltet, löst jedes Geräusch am Mikrofon die Sendeautomatik aus — Husten, ein fallengelassenes Mikrofon oder die Raumakustik können den Sender unbeabsichtigt auf Sendung schalten. Abhilfe: VOX ausschalten oder die Ansprechschwelle höher stellen.\n\nFallstricke: Die Relaisablage verschiebt nur die Sendefrequenz für Relaisbetrieb und schaltet nicht auf Sendung. Squelch ist die Rauschsperre des Empfängers. Eine unterbrochene PTT-Taste verhindert das Senden, statt es auszulösen.",
     "bild_svg": null
   },
   {
@@ -14351,7 +14351,7 @@
       "Passband-Tuning verstellen"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF111). Die als fachlich korrekt festgelegte Musterlösung lautet: „RIT-Einstellung ändern“.",
+    "erklaerung": "Richtig ist: RIT-Einstellung ändern.\n\nRIT (Receiver Incremental Tuning) verstimmt nur den Empfänger gegenüber der eingestellten Sendefrequenz. Damit stellen Sie die Gegenstation sauber ein, während Ihr Sender weiter auf der vereinbarten Frequenz bleibt.\n\nFallstricke: Das Notchfilter unterdrückt einen schmalen Störton, es verstimmt nichts. PTT schaltet auf Sendung. Passband-Tuning verschiebt die Durchlasslage im NF-Bereich und ändert die Frequenz ebenfalls nicht.",
     "bild_svg": null
   },
   {
@@ -14366,7 +14366,7 @@
       "RIT ist aktiviert."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF112). Die als fachlich korrekt festgelegte Musterlösung lautet: „RIT ist aktiviert.“.",
+    "erklaerung": "Richtig ist: RIT ist aktiviert.\n\nMit aktivem RIT empfangen Sie auf einer anderen Frequenz, als Sie senden. Die Gegenstation hört Sie dann neben ihrer eigenen Frequenz, obwohl beide dieselbe Sendefrequenz ablesen. RIT ausschalten oder auf Null stellen behebt den Versatz.\n\nFallstricke: Ein CW-Filter verändert nur die Bandbreite des Empfangs. Die Betriebsart Ein Seitenband verschiebt für sich noch keine Frequenz; im 2-m-Band ist SSB in USB üblich, und LSB allein erklärt den Versatz nicht.",
     "bild_svg": null
   },
   {
@@ -14381,7 +14381,7 @@
       "der Uplink durch die Ionosphäre stärker bedämpft wird als der Downlink."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF113). Die als fachlich korrekt festgelegte Musterlösung lautet: „dies eine einfachere Trennung von Sende- und Empfangssignal ermöglicht und die Baugröße von Filtern auf dem Satelliten reduziert wird.“.",
+    "erklaerung": "Richtig ist: Man nutzt unterschiedliche Bänder, weil dies eine einfachere Trennung von Sende- und Empfangssignal ermöglicht und die Baugröße von Filtern auf dem Satelliten reduziert wird.\n\nDer Transponder im Satelliten setzt den empfangenen Uplink auf den Downlink um. Lägen beide im selben Band, müssten Sende- und Empfangsweg mit aufwendigen Filtern direkt nebeneinander getrennt werden. Bei getrennten Bändern genügen einfache, kleine Weichen, was Masse und Volumen spart.\n\nFallstricke: Der Dopplereffekt tritt in beiden Richtungen auf und wird durch die Bandwahl nicht vermindert. Eine Aufteilung der Bandbreite auf zwei Bänder ist keine sinnvolle Begründung. Die Ionosphäre bedämpft niedrige Frequenzen und ist für Satellitenstrecken im UKW-Bereich nicht das Argument.",
     "bild_svg": null
   },
   {
@@ -14396,7 +14396,7 @@
       "Der ALC-Anschluss des Funkgeräts wird mittels eines Hardware-Modems mit Audio- oder Datenanschlüssen des Computers verbunden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF114). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Audioverbindung (NF-Signal oder digital z. B. per USB-Kabel) wird zwischen Computer und Funkgerät hergestellt oder es wird ein Hardware-Modem verwendet.“.",
+    "erklaerung": "Richtig ist: Eine Audioverbindung (NF-Signal oder digital z. B. per USB-Kabel) wird zwischen Computer und Funkgerät hergestellt oder es wird ein Hardware-Modem verwendet.\n\nVerfahren wie FT8 oder WSPR sind Töne im NF-Bereich. Der Computer erzeugt sie in einem Software-Modem und führt sie über eine NF-Leitung, über USB-Audio oder ein Interface dem Mikrofoneingang zu; das empfangene NF-Signal geht denselben Weg zurück. Ein Hardware-Modem erledigt die Umsetzung im Kästchen zwischen Gerät und Rechner.\n\nFallstricke: Der ALC-Anschluss ist eine Regel- und Steuerleitung für die Sendeleistung, kein NF- oder Datenkanal. Der Antennenausgang führt Sendeleistung im HF-Bereich und wird niemals an eine Datenschnittstelle des Computers gelegt, auch nicht mit Y-Kabel.",
     "bild_svg": null
   },
   {
@@ -14411,7 +14411,7 @@
       "mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern und Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF115). Die als fachlich korrekt festgelegte Musterlösung lautet: „durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.“.",
+    "erklaerung": "Richtig ist: durch Umgehung von Verstärker- und Filterstufen ein NF-Signal (z. B. für DV oder POCSAG) möglichst verzerrungsfrei abzugreifen oder einzuspeisen.\n\nDer DATA- oder 9600-Port greift das NF-Signal an einer Stelle ab, die vor Lautsprecherverstärker, Mikrofonverstärker und Rauschfilter liegt. Dadurch bleiben steile Flanken und Modulationsinhalte erhalten, was bei 9600 Baud oder digitaler Sprache nötig ist. Beim Senden wird an derselben Stelle eingespeist.\n\nFallstricke: Ein Drehwinkelgeber oder Potentiometer ist eine mechanische Frequenzeinstellung. Ein Abgriff des HF-Signals vor dem Tuner ist nicht gemeint und für ein NF-Datenmodem unbrauchbar. Die serielle Steuerung von Frequenz, Leistung und PTT ist die CAT-Schnittstelle.",
     "bild_svg": null
   },
   {
@@ -14426,7 +14426,7 @@
       "ohne weitere Beschaltung einen Drehwinkelgeber (Encoder) oder ein Potentiometer zur präzisen Frequenzeinstellung anzuschließen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF116). Die als fachlich korrekt festgelegte Musterlösung lautet: „mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern oder Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT.“.",
+    "erklaerung": "Richtig ist: mittels eines seriellen Kommunikationsprotokolls den Transceiver z. B. mit einem Computer zu steuern oder Werte abzufragen, z. B. Frequenz, Sendeleistung oder PTT.\n\nCAT (Computer Aided Transceiver) ist eine Steuerschnittstelle: Der Computer sendet Befehle über eine serielle Verbindung, etwa über USB oder eine RS-232-Buchse, und der Transceiver antwortet mit seinen Zustandswerten. So kann eine Log- oder Steuersoftware die Frequenz setzen, ohne dass Nutzdaten durch die NF-Stufe laufen.\n\nFallstricke: Der verzerrungsfreie NF-Abgriff unter Umgehung der Verstärker- und Filterstufen ist der DATA- oder 9600-Port. Ein Abgriff des HF-Signals am Antennenausgang ist keine Steuerschnittstelle. Ein Drehwinkelgeber oder Potentiometer arbeitet mechanisch und ohne serielles Protokoll.",
     "bild_svg": null
   },
   {
@@ -14441,7 +14441,7 @@
       "Die automatische Pegelregelung (ALC) könnte ausgelöst werden und andere digitale Geräte stören."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF117). Die als fachlich korrekt festgelegte Musterlösung lautet: „Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr“.",
+    "erklaerung": "Richtig ist: Das Funkgerät könnte unerwartet auf Sendung schalten und somit unerwünschte Aussendungen verursachen oder Menschen in Gefahr bringen.\n\nSobald ein Rechner den Sender steuert, können ein Softwarefehler, ein Absturz oder eine Fehlbedienung ein Sende-Kommando auslösen. Unbeabsichtigte Aussendungen stören andere Funkdienste und sind unzulässig; automatisch arbeitende Stationen müssen deshalb besonders sorgfältig abgesichert werden.\n\nFallstricke: Ein Vorverstärker wird durch eine Computersteuerung nicht außer Funktion gesetzt. Ein Computer wirkt nicht wie ein Elektrolytkondensator im Antennenkreis und verschiebt keine Sendefrequenz. Die automatische Pegelregelung ALC regelt die Sendeleistung und stört keine anderen digitalen Geräte.",
     "bild_svg": null
   },
   {
@@ -14456,7 +14456,7 @@
       "Eine Relaisstation, die Sprachübertragungen auf einer anderen Frequenz erneut aussendet. Hierbei wird die Lautstärke adaptiv mittels digitaler Signalverarbeitung angepasst."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF118). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.“.",
+    "erklaerung": "Richtig ist: Eine Funkstation, die empfangene Datenpakete oder Teile davon automatisch erneut aussendet, ggf. auch zeitversetzt oder wiederholt. Hierbei können einzelne Datenfelder geändert werden.\n\nEin Digipeater ist das digitale Gegenstück zum Relais: Er empfängt ein Paket, prüft es und sendet es erneut aus, damit größere Entfernungen überbrückt werden. Dabei darf er Paketfelder wie das Kennzeichen ändern und Wiederholungen einfügen — das ist digipeaten.\n\nFallstricke: Ein integrierter Schaltkreis, der digitale Signale für die Modulation vorbereitet, ist kein Digipeater. Ein Lineartransponder setzt Signale um, ohne Datenfelder zu verändern. Eine Relaisstation für Sprachübertragung ist ein Sprachrelais.",
     "bild_svg": null
   },
   {
@@ -14486,7 +14486,7 @@
       "Es dient zur Anzeige der Empfängerverstärkung."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es dient zur Anzeige des Empfangspegels.“.",
+    "erklaerung": "Richtig ist: Es dient zur Anzeige des Empfangspegels.\n\nDas S-Meter wird von der AGC-Spannung des Empfängers angesteuert und zeigt die Stärke des ankommenden Signals in S-Stufen. Die Skala ist so geeicht, dass S9 einem Eingangspegel von 50 µV entspricht; zwischen den S-Stufen liegen 6 dB, oberhalb von S9 wird in dB weitergezählt.\n\nFallstricke: Die Audiolautstärke stellt man mit dem Lautstärkeregler ein, das S-Meter zeigt sie nicht an. Die Sendeleistung zeigt ein Leistungs- oder Stehwellenmessgerät. Die Empfängerverstärkung ist eine Geräteeigenschaft und wird vom S-Meter nicht dargestellt.",
     "bild_svg": null
   },
   {
@@ -14501,7 +14501,7 @@
       "VOX"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Squelch“.",
+    "erklaerung": "Richtig ist: Squelch.\n\nBei FM ist der Empfang ohne Signal nicht still, weil der Begrenzerverstärker das Rauschen stark anhebt. Die Rauschsperre vergleicht den NF-Pegel mit einer eingestellten Schwelle und schaltet den NF-Zweig stumm, solange kein Nutzsignal ankommt. Erst wenn ein Signal die Schwelle überschreitet, wird der Lautsprecher freigegeben.\n\nFallstricke: Ein Notchfilter unterdrückt einen schmalen Frequenzbereich und nicht das Grundrauschen. RIT ist eine Empfangsabstimmung und hat mit der Rauschsperre nichts zu tun. VOX ist eine sprachgesteuerte Sendeumschaltung und wirkt im Sendebetrieb.",
     "bild_svg": null
   },
   {
@@ -14516,7 +14516,7 @@
       "Auf die Fähigkeit, starke Signale zu unterdrücken"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Auf die Fähigkeit, schwache Signale zu empfan-“.",
+    "erklaerung": "Richtig ist: Auf die Fähigkeit, schwache Signale zu empfangen.\n\nDie Empfindlichkeit beschreibt, ab welchem kleinen Eingangspegel ein Empfänger noch ein verwertbares Ausgangssignal liefert; angegeben wird sie über das Signal-Rausch-Verhältnis bei einer bestimmten Eingangsspannung. Hohe Empfindlichkeit bedeutet also, dass sehr schwache Signale noch hörbar werden.\n\nFallstricke: Die Bandbreite des HF-Vorverstärkers ist eine Filtereigenschaft und sagt nichts über den kleinsten empfangbaren Pegel. Die Stabilität des VFO betrifft die Frequenzkonstanz. Starke Signale zu unterdrücken ist die Großsignalfestigkeit und damit die andere Seite der Empfängereigenschaften.",
     "bild_svg": null
   },
   {
@@ -14756,7 +14756,7 @@
       "50, 300 und 600 Ω auf."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG201). Die als fachlich korrekt festgelegte Musterlösung lautet: „50, 60 und 75 Ω auf.“.",
+    "erklaerung": "Richtig ist: 50, 60 und 75 Ω auf.\n\nDer Wellenwiderstand eines Koaxialkabels ergibt sich aus Innenleiterdurchmesser, Schirmdurchmesser und Isolierstoff. In der Praxis haben sich 50 Ω für Sendeanlagen, 75 Ω für Empfangs- und Fernsehtechnik und 60 Ω als Zwischenwert bei älteren Anlagen eingebürgert.\n\nFallstricke: 300 Ω und 600 Ω sind Freileitungs- und Fernmeldewerte für Paralleldraht, nicht für Koaxialkabel. Die Reihen mit 120 Ω, 240 Ω oder 50, 300 und 600 Ω mischen solche Freileitungswerte in die Aufzählung der Koaxialkabel.",
     "bild_svg": null
   },
   {
@@ -14771,7 +14771,7 @@
       "N"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG202). Die als fachlich korrekt festgelegte Musterlösung lautet: „PL“.",
+    "erklaerung": "Richtig ist: PL.\n\nDas Bild zeigt einen gedrungenen Steckverbinder mit großem, gerändeltem Überwurf und grobem Schraubgewinde. Dieses grobe Schraubsystem ist das PL-System, im Amateurfunk als UHF-Stecker bekannt.\n\nFallstricke: BNC hätte ein Bajonett mit Bolzen und Schlitz statt eines Gewindes. Der N-Stecker hat ebenfalls Gewinde, ist aber länger gebaut und feiner geschnitten. SMA ist deutlich kleiner und feingewindig.",
     "bild_svg": "question_images/NG202.png"
   },
   {
@@ -14786,7 +14786,7 @@
       "PL"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG203). Die als fachlich korrekt festgelegte Musterlösung lautet: „BNC“.",
+    "erklaerung": "Richtig ist: BNC.\n\nKennzeichnend im Bild sind die kurzen Bajonettbolzen an der Kupplungshülse und die schrägen Führungsschlitze: der Stecker wird aufgesetzt und mit einer Vierteldrehung verriegelt. Dieses Bajonett mit gerändelter Hülse ist das BNC-System.\n\nFallstricke: PL und N arbeiten mit Schraubgewinde statt mit Bolzen und Schlitz. SMA ist kleiner und feingewindig, ohne Bajonett.",
     "bild_svg": "question_images/NG203.png"
   },
   {
@@ -14801,7 +14801,7 @@
       "SMA"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG204). Die als fachlich korrekt festgelegte Musterlösung lautet: „N“.",
+    "erklaerung": "Richtig ist: N.\n\nDas Bild zeigt einen langen, massiven Steckverbinder mit gerändelter Überwurfmutter und feinem Gewinde am Gegenstück. Dieses Schraubsystem mit definiertem 50 Ω bis in den GHz-Bereich ist der N-Stecker.\n\nFallstricke: PL hat ebenfalls Gewinde, aber ein grobes und einen gedrungenen Körper; es ist als UHF-Stecker ohne definierten Wellenwiderstand nur für niedrigere Frequenzen gedacht. BNC wäre am Bajonett zu erkennen, SMA an den viel kleineren Abmessungen.",
     "bild_svg": "question_images/NG204.png"
   },
   {
@@ -14816,7 +14816,7 @@
       "BNC"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG205). Die als fachlich korrekt festgelegte Musterlösung lautet: „SMA“.",
+    "erklaerung": "Richtig ist: SMA.\n\nIm Bild ist ein schlanker Steckverbinder mit Sechskantmutter und feinem Gewinde bei kleinem Durchmesser zu sehen — das ist das SMA-System. Es ist für den GHz-Bereich gebaut und wird dort eingesetzt, wo kurze Wege und definierte 50 Ω zählen.\n\nFallstricke: PL und N haben deutlich größere Durchmesser, der N-Stecker zudem eine gerändelte Überwurfmutter statt eines Sechskants. BNC hätte ein Bajonett mit Bolzen statt eines Gewindes.",
     "bild_svg": "question_images/NG205.png"
   },
   {
@@ -14831,7 +14831,7 @@
       "Cinch und SMA"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG206). Die als fachlich korrekt festgelegte Musterlösung lautet: „N und SMA“.",
+    "erklaerung": "Richtig ist: N und SMA.\n\nOberhalb 300 MHz zählen ein definierter Wellenwiderstand, kleine Abmessungen und ein sauberer Übergang: der N-Stecker ist bis in den GHz-Bereich spezifiziert, der SMA-Stecker ist noch kompakter und für hohe Frequenzen gebaut.\n\nFallstricke: BNC ist ein Bajonettstecker und oberhalb von etwa 1 GHz unbrauchbar; Cinch ist ein NF-Stecker ohne definierten HF-Wellenwiderstand. UHF (PL) hat keinen definierten Wellenwiderstand, und BNetzA ist eine Behörde und kein Stecksystem.",
     "bild_svg": null
   },
   {
@@ -14846,7 +14846,7 @@
       "Die Dämpfung sinkt mit zunehmender Länge und Frequenz."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG207). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Verluste steigen mit zunehmender Länge und Frequenz.“.",
+    "erklaerung": "Richtig ist: Die Verluste steigen mit zunehmender Länge und Frequenz.\n\nDie Dämpfung eines Koaxialkabels wächst mit der Kabellänge und mit der Frequenz, weil die Verluste im Leiter und im Isolierstoff zunehmen. Auf 2 m ist das oft vernachlässigbar, auf 70 cm und darüber wird es deutlich spürbar.\n\nFallstricke: Dass Frequenz oder Länge keinen Einfluss auf die Dämpfung haben, ist falsch — beides sind die Hauptfaktoren. Die Dämpfung sinkt auch nicht mit zunehmender Länge und Frequenz, sondern steigt; wer die Richtung vertauscht, wählt zu dünnes Kabel.",
     "bild_svg": null
   },
   {
@@ -14861,7 +14861,7 @@
       "die Dämpfung verringert und das reflektierte Signal verstärkt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG208). Die als fachlich korrekt festgelegte Musterlösung lautet: „die Dämpfung erhöht und das reflektierte Signal verringert.“.",
+    "erklaerung": "Richtig ist: die Dämpfung erhöht und das reflektierte Signal verringert.\n\nDas SWR-Messgerät sitzt am Sender und sieht das reflektierte Signal erst nach Hin- und Rückweg durch das Kabel. Ein längeres Kabel dämpft beide Wege — die zurückkommende Welle wird schwächer, obwohl am Kabelende nichts besser angepasst ist; das SWR wirkt nur besser.\n\nFallstricke: Die Dämpfung sinkt bei längerem Kabel nie, sie steigt. Die Variante mit erhöhter Dämpfung und verstärktem reflektiertem Signal widerspricht der Physik, und die mit verringerter Dämpfung verwechselt die Ursache.",
     "bild_svg": null
   },
   {
@@ -15416,7 +15416,7 @@
       "darf eine Porzellansicherung nicht durch eine Glassicherung ersetzt werden und umgekehrt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK305). Die als fachlich korrekt festgelegte Musterlösung lautet: „ist ein Typ gleichen Stromwertes sowie gleicher Auslösecharakteristik einzusetzen.“.",
+    "erklaerung": "Richtig ist: Es ist ein Typ gleichen Stromwertes sowie gleicher Auslösecharakteristik einzusetzen.\n\nNennstrom und Auslösecharakteristik bestimmen, wann die Sicherung auslöst. Nur ein Ersatz mit denselben beiden Werten stellt den Schutz wieder her, den der Hersteller für Gerät und Zuleitung vorgesehen hat.\n\nFallstricke: Aluminiumfolie überbrückt die Sicherung und macht aus ihr einen Kurzschluss — bei der Fehlersuche besteht akute Brandgefahr. Ein Ersatztyp mit bis zu fünffachem Auslösestrom lässt viel zu hohe Ströme zu und schützt nicht mehr. Die Behauptung, eine Porzellansicherung dürfe nicht durch eine Glassicherung ersetzt werden, stimmt so nicht: Entscheidend sind Stromwert, Auslösecharakteristik und Bemessungswerte, nicht das Gehäusematerial.",
     "bild_svg": null
   },
   {
@@ -15431,7 +15431,7 @@
       "Verbrennungen, Verätzungen, Vergiftungen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbrennungen, Verätzungen, Vergiftungen“.",
+    "erklaerung": "Richtig ist: Verbrennungen, Verätzungen, Vergiftungen.\n\nBeim unsachgemäßen Umgang — Kurzschluss, Verpolung, mechanische Beschädigung, Laden mit falschem Strom — kann eine Zelle sehr heiß werden und ausgasen oder bersten; das führt zu Verbrennungen. Auslaufender Elektrolyt ätzt Haut und Augen, und die enthaltenen Stoffe sowie ihre Dämpfe sind giftig.\n\nFallstricke: Anstieg des Innenwiderstands, Spannungsschwankungen, Leistungsreduzierung und Ruhestromanstieg sind elektrische Alterungseffekte am Akku, aber keine Gefahren für den Anwender. Überstrom und Unterspannung beschreiben Betriebszustände, nicht die Personengefahren.",
     "bild_svg": null
   },
   {
@@ -15506,7 +15506,7 @@
       "Im Falle einer Beschädigung dürfen umstürzende oder herabfallende Teile und Leitungen keine Energieversorgungsleitungen berühren."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK311). Die als fachlich korrekt festgelegte Musterlösung lautet: „Im Falle einer Beschädigung dürfen umstürzende oder herabfallende Teile und Leitungen keine Energieversorgungsleitungen berühren.“.",
+    "erklaerung": "Richtig ist: Im Falle einer Beschädigung dürfen umstürzende oder herabfallende Teile und Leitungen keine Energieversorgungsleitungen berühren.\n\nAußenantennen und ihre Masten sind so aufzustellen, dass sie auch beim Umstürzen oder bei Beschädigung nicht in den Bereich von Starkstromleitungen gelangen. Der freie Fallbereich der Antenne muss deshalb abgeschätzt und von Energieversorgungsleitungen freigehalten werden.\n\nFallstricke: Kontaktdaten des Betreibers an der Antenne zu verlangen, ist keine Vorschrift für Außenantennen. Ein pauschal fester seitlicher Abstand von 8 m zu Energieversorgungsleitungen ist kein allgemeiner Wert; die nötigen Abstände richten sich nach Spannung und Anlagenhöhe. Eine Sturmversicherung ist eine wirtschaftliche Frage und keine technische Forderung.",
     "bild_svg": null
   }
 ]
