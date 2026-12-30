@@ -681,13 +681,14 @@
     "kategorie": "Betrieb",
     "titel": "Q-Schlüssel & Funkabkürzungen (QTH, QSL, QRM, QRN...)",
     "kernaussage": "Dreibuchstabige Q-Gruppen ermöglichen eine weltweite, sprachunabhängige Verständigung im Funkverkehr.",
-    "erklaerung": "Q-Schlüssel bestehen aus drei Buchstaben beginnend mit 'Q'. Ein nachgestelltes Fragezeichen wandelt die Aussage in eine Frage um (z. B. 'QTH?' = Wo ist Ihr Standort? vs. 'QTH Hamburg' = Mein Standort ist Hamburg). Wichtigste Gruppen im Funkbetrieb: QTH (Standort), QSO (Funkgespräch/Verbindung), QSL (Bestätigung), QRV (betriebsbereit), QRT (Sendeschluss/Abschalten), QRZ? (Wer ruft mich?), QSY (Frequenzwechsel), QRO (Leistung erhöhen) und QRP (kleine Leistung ≤ 5 Watt). Störungen werden unterschieden in QRM (künstliche Störungen durch andere Sender) und QRN (natürliche atmosphärische Störungen wie Gewitter). QSB bezeichnet Signalschwund (Fading).",
-    "formel": "Q-Gruppe ohne '?' = Mitteilung (z. B. QTH Berlin); Q-Gruppe mit '?' = Frage (z. B. QTH?)",
-    "merksatz": "QRM = Menschliche Störung (Man-made), QRN = Natürliche Störung (Nature), QRP = Kleine Leistung!",
+    "erklaerung": "Q-Schlüssel (Q-Gruppen) bestehen aus drei Buchstaben beginnend mit 'Q'. Ein nachgestelltes Fragezeichen wandelt die Aussage in eine Frage um (z. B. 'QTH?' = Wo ist Ihr Standort? vs. 'QTH Hamburg' = Mein Standort ist Hamburg). Wichtigste Gruppen im Funkbetrieb: QTH (Standort), QSO (Funkgespräch/Verbindung), QSL (Bestätigung der Verbindung), QRV (betriebsbereit), QRT (Sendeschluss/Abschalten), QRZ? (Wer ruft mich?), QSY (Frequenzwechsel), QRO (Leistung erhöhen) und QRP (kleine Leistung ≤ 5 Watt). Störungen werden unterschieden in QRM (künstliche Störungen durch andere Sender) und QRN (natürliche atmosphärische Störungen wie Gewitter). QSB bezeichnet Signalschwund (Fading). Für den Ablauf einer Verbindung sind außerdem wichtig: QRX (bitte warten / ich rufe später wieder), QRU (ich habe nichts mehr für Sie) und QRL (die Frequenz ist belegt – bitte nicht stören; wird vor der Aussendung abgefragt). Im Referenzbereich (Formelsammlung → Q-Gruppen) stehen alle 20 Q-Gruppen mit Frage- und Antwortform samt Erklärung.",
+    "formel": "Q-Gruppe ohne '?' = Mitteilung (z. B. QTH Berlin); Q-Gruppe mit '?' = Frage (z. B. QTH?) — vollständige Tabelle: Formelsammlung → Q-Gruppen (20 Einträge)",
+    "merksatz": "QRM = Menschliche Störung (Man-made), QRN = Natürliche Störung (Nature), QRP = Kleine Leistung; QRX = warten, QRU = nichts mehr, QRL = Frequenz belegt",
     "verwandte_themen": [
       "top_betrieb_bb1",
       "top_betrieb_bd1",
-      "top_betrieb_be2"
+      "top_betrieb_be2",
+      "top_betrieb_be1"
     ]
   },
   {
