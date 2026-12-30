@@ -39,7 +39,8 @@ from generate_topics_catalogue import TOPICS as CATALOGUE  # noqa: E402
 
 # Karten, die dieses Skript im Themenkatalog verwaltet: fehlende werden
 # eingefuegt, vorhandene aus dem Katalog-Generator nachgezogen (Textaenderungen).
-MANAGED_TOPIC_IDS = ["top_technik_nf1", "top_technik_nk3", "top_technik_ek2"]
+MANAGED_TOPIC_IDS = ["top_technik_nf1", "top_technik_nk3", "top_technik_ek2",
+                     "top_technik_ec5"]
 NEW_TOPICS = [t for t in CATALOGUE if t["topic_id"] in MANAGED_TOPIC_IDS]
 
 # Zielzuordnung pro Gruppe.

@@ -126,7 +126,7 @@ TOPICS = [
         "titel": "Halbleiterdioden & Gleichrichter",
         "kernaussage": "Dioden leiten elektrischen Strom nur in Durchlassrichtung und sperren in Gegenrichtung.",
         "erklaerung": "Eine Halbleiterdiode besteht aus einem PN-Übergang mit Schwellenspannung (Silizium ca. 0,7 V, Germanium / Schottky ca. 0,2–0,3 V). Zener-Dioden nutzen den definierten Durchbruch in Sperrrichtung zur Spannungsstabilisierung. Kapazitätsdioden (Varicaps) ändern ihre Sperrschichtkapazität mit der Steuerspannung und dienen zur elektronischen Frequenzabstimmung.",
-        "formel": "Durchlassspannung: Si ≈ 0,7 V, Ge ≈ 0,3 V; Brückengleichrichter U_gl ≈ 1,41 · U_eff - 2·U_D",
+        "formel": "Durchlassspannung: Si ≈ 0,7 V, Ge ≈ 0,3 V; Brückengleichrichter U_gl ≈ 1,41 · U_eff - 2·U_D; Vorwiderstand für Z-Diode: R_V = (U_E − U_Z) / I_Z (bei unbelastetem Ausgang fließt durch R_V genau I_Z)",
         "merksatz": "Dreieck im Schaltzeichen zeigt die Durchlassrichtung (von Anode nach Kathode)!",
         "verwandte_themen": ["top_technik_ec6", "top_technik_ed3", "top_technik_ee1"]
     },

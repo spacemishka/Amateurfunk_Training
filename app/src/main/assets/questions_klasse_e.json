@@ -7226,7 +7226,7 @@
       "24 µH"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC306). Die als fachlich korrekt festgelegte Musterlösung lautet: „6 µH“.",
+    "erklaerung": "Rechnung: Die Induktivität einer Spule ist L = µ₀ · µᵣ · N² · A / l — sie ist umgekehrt proportional zur Länge l. Gleiche Windungszahl N, gleicher Querschnitt A und gleiche Umgebung (also gleiches µᵣ) bedeuten: doppelte Länge → halbe Induktivität. 12 µH / 2 = 6 µH.\n\nAnschaulich: Bei doppelter Länge verteilt sich dieselbe Windungszahl auf die doppelte Strecke, die Windungsdichte halbiert sich — und mit ihr das Magnetfeld pro Längeneinheit.\n\nMerke: L wächst mit dem QUADRAT der Windungszahl, sinkt aber nur linear mit der Länge. 48 µH (doppelte Länge verdoppelt) und 24 µH sind die typischen Fehlschlüsse.",
     "bild_svg": "question_images/EC306.png"
   },
   {
@@ -7256,7 +7256,7 @@
       "Etwa 11 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Etwa 15 V“.",
+    "erklaerung": "Rechnung: Beim Übertrager gilt U₁ / U₂ = N₁ / N₂ = n. Bei n = 15:1 und 230 V an der Primärwicklung ist U₂ = 230 V / 15 ≈ 15,3 V — also „etwa 15 V“ zwischen a und b.\n\nDer Übertrager übersetzt die Spannung im Windungsverhältnis: 15:1 bedeutet 15-fach mehr Windungen auf der Primärseite, daher ist die Sekundärspannung 15-mal kleiner.\n\nFallstricke: Die übrigen Werte passen zu anderen Verhältnissen — z. B. 230 V / 20 ≈ 11,5 V („etwa 11 V“) oder zu einer verrechneten Richtung („etwa 1 V“).",
     "bild_svg": "question_images/EC401.png"
   },
   {
@@ -7271,7 +7271,7 @@
       "23 V"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC402). Die als fachlich korrekt festgelegte Musterlösung lautet: „46 V“.",
+    "erklaerung": "Rechnung: N₁ = 5 · N₂, also gilt U₂ = U₁ · N₂ / N₁ = U₁ / 5 = 230 V / 5 = 46 V.\n\nDie Sekundärwicklung hat nur ein Fünftel der Windungen der Primärseite — die Spannung teilt sich im gleichen Verhältnis.\n\nFallstricke: 1150 V ist 230 V · 5 (Verhältnis vertauscht, also ein Hochsetz-Übertrager); 9,2 V ist 230 V / 25 und 23 V ist 230 V / 10 — beide nehmen ein falsches Windungsverhältnis an.",
     "bild_svg": null
   },
   {
@@ -7286,7 +7286,7 @@
       "52 Windungen"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC403). Die als fachlich korrekt festgelegte Musterlösung lautet: „30 Windungen“.",
+    "erklaerung": "Rechnung: Aus U₁ / U₂ = N₁ / N₂ folgt N₂ = N₁ · U₂ / U₁ = 600 · 11,5 V / 230 V = 30 Windungen.\n\nKontrolle: 600 / 30 = 20 und 230 V / 11,5 V = 20 — beide Verhältnisse stimmen, die Rechnung ist konsistent.\n\nFallstricke: 20 Windungen ist das Verhältnis U₁/U₂ selbst (nicht die Windungszahl); 52 Windungen entsteht, wenn man 600 / 11,5 rechnet.",
     "bild_svg": null
   },
   {
@@ -7301,7 +7301,7 @@
       "30 Windungen"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC404). Die als fachlich korrekt festgelegte Musterlösung lautet: „600 Windungen“.",
+    "erklaerung": "Rechnung: N₂ = N₁ · U₂ / U₁ = 150 · 180 V / 45 V = 600 Windungen.\n\nKontrolle: 180 V / 45 V = 4, also muss die Sekundärwicklung viermal so viele Windungen haben wie die Primärwicklung: 150 · 4 = 600.\n\nFallstricke: 38 Windungen wäre der umgekehrte Weg (150 · 45 / 180), also eine Spannungssenkung; 30 und 850 Windungen passen zu keinem der beiden Verhältnisse.",
     "bild_svg": null
   },
   {
@@ -7526,7 +7526,7 @@
       "320 Ω."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC515). Die als fachlich korrekt festgelegte Musterlösung lautet: „180 Ω.“.",
+    "erklaerung": "Rechnung: Der Vorwiderstand muss nur die Differenz zwischen Quellspannung und Durchlassspannung der LED aufnehmen: U_R = 5,0 V − 1,4 V = 3,6 V. Bei I = 20 mA = 0,020 A ist R = U_R / I = 3,6 V / 0,020 A = 180 Ω.\n\nAuslegung: P_R = U_R · I = 3,6 V · 0,020 A = 72 mW — ein üblicher 0,25-W-Widerstand reicht. 180 Ω ist zudem ein E24-Standardwert; wer 150 Ω nimmt, erhöht den Strom auf 24 mA.\n\nFallstricke: 250 Ω ist 5,0 V / 0,020 A (die 1,4 V LED-Spannung nicht abgezogen); 70 Ω ist 1,4 V / 0,020 A (umgekehrt nur die LED betrachtet); 320 Ω wäre 3,6 V / 11,25 mA.",
     "bild_svg": null
   },
   {
@@ -7616,7 +7616,7 @@
       "ca. 3,41 mΩ"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC521). Die als fachlich korrekt festgelegte Musterlösung lautet: „ca. 293 Ω“.",
+    "erklaerung": "Rechnung: Der Vorwiderstand muss die Differenz zwischen Betriebsspannung und Z-Spannung aufnehmen: U_R = 13,8 V − 5 V = 8,8 V. Bei unbelastetem Ausgang kann der Strom nur über die Z-Diode abfließen, also fließt durch R_V genau I_Z = 30 mA. Damit R_V = U_R / I_Z = 8,8 V / 0,03 A ≈ 293 Ω (Musterlösung: ca. 293 Ω).\n\nTäuschender Fehler: 13,8 V / 30 mA = 460 Ω — hier fehlt der Abzug der 5 V Z-Spannung; genau daher rührt die Antwort „ca. 460 Ω“.\n\nAuslegung: P_R = U_R · I_Z = 8,8 V · 0,03 A ≈ 0,26 W, also mindestens 0,5 W Nennleistung. Die Z-Diode muss dabei dauerhaft P_Z = U_Z · I_Z = 5 V · 30 mA = 0,15 W aushalten.",
     "bild_svg": "question_images/EC521.png"
   },
   {
@@ -7781,7 +7781,7 @@
       "−0,6 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC610). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,6 V“.",
+    "erklaerung": "Rechnung/Begründung: Die Basis-Emitter-Strecke ist eine Diode. Sie leitet erst ab ca. 0,6 V (Silizium) — darunter bleibt der Transistor gesperrt, oberhalb fließt der Basisstrom und der Transistor geht in den leitenden Zustand. Gesucht ist also U_BE ≈ +0,6 V (Antwort „0,6 V“).\n\nVorzeichen: +0,6 V gilt für den npn-Transistor (Basis positiver als Emitter); beim pnp-Transistor ist es −0,6 V. 0 V lässt jeden Transistor sperren, daher ist „0 V“ falsch.\n\nMerke: Germanium liegt schon bei ca. 0,2–0,3 V — in Prüfungsfragen wird ohne Angabe immer Silizium mit ca. 0,6–0,7 V gerechnet.",
     "bild_svg": "question_images/EC610.png"
   },
   {
