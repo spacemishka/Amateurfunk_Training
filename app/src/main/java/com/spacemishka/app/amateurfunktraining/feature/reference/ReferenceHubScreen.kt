@@ -29,6 +29,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Calculate
 import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Quiz
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SwapHoriz
@@ -292,6 +294,18 @@ fun ReferenceHubScreen(
                             if (state.qGroups.isEmpty()) {
                                 item(span = { GridItemSpan(maxLineSpan) }) { EmptyResultItem("Keine Q-Gruppen gefunden.") }
                             } else {
+                                // Kompakte Übersicht nur ohne Suchfilter: bei aktiver Suche ist die
+                                // gefilterte Liste selbst schon die Übersicht.
+                                if (state.searchQuery.isBlank()) {
+                                    val sections = QGroupOverview.sections(state.qGroups)
+                                    item(span = { GridItemSpan(maxLineSpan) }) {
+                                        QGroupOverviewCard(
+                                            sections = sections,
+                                            expanded = state.qGroupOverviewExpanded,
+                                            onToggle = { viewModel.toggleQGroupOverview() }
+                                        )
+                                    }
+                                }
                                 items(state.qGroups, key = { it.code }) { qGroup ->
                                     QGroupCard(
                                         qGroup = qGroup,
@@ -357,6 +371,16 @@ fun ReferenceHubScreen(
                             if (state.qGroups.isEmpty()) {
                                 item { EmptyResultItem("Keine Q-Gruppen gefunden.") }
                             } else {
+                                if (state.searchQuery.isBlank()) {
+                                    val sections = QGroupOverview.sections(state.qGroups)
+                                    item {
+                                        QGroupOverviewCard(
+                                            sections = sections,
+                                            expanded = state.qGroupOverviewExpanded,
+                                            onToggle = { viewModel.toggleQGroupOverview() }
+                                        )
+                                    }
+                                }
                                 items(state.qGroups, key = { it.code }) { qGroup ->
                                     QGroupCard(
                                         qGroup = qGroup,
@@ -564,6 +588,105 @@ private fun FormulaCard(formula: Formula, modifier: Modifier = Modifier) {
                         style = MaterialTheme.typography.bodySmall,
                         color = Color(0xFFB45309)
                     )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun QGroupOverviewCard(
+    sections: List<QGroupSection>,
+    expanded: Boolean,
+    onToggle: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val anzahl = QGroupOverview.count(sections)
+    Card(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(14.dp),
+        colors = CardDefaults.cardColors(containerColor = RadioBlue.copy(alpha = 0.10f))
+    ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable(onClick = onToggle)
+                    .padding(14.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = "Übersicht: alle $anzahl Q-Gruppen",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        text = if (expanded) {
+                            "Q-Code und Bedeutung nach Bereichen – tippen zum Einklappen"
+                        } else {
+                            "Q-Code und Bedeutung nach Bereichen – tippen zum Aufklappen"
+                        },
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                Icon(
+                    imageVector = if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
+                    contentDescription = if (expanded) "Übersicht einklappen" else "Übersicht aufklappen",
+                    tint = RadioBlue
+                )
+            }
+            if (expanded) {
+                Column(
+                    modifier = Modifier.padding(start = 14.dp, end = 14.dp, bottom = 14.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    sections.forEach { section ->
+                        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Text(
+                                text = "${section.kategorie} (${section.entries.size})",
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                color = RadioBlue
+                            )
+                            // Zwei Spalten: Code + Bedeutung. Ungerade Restzeile bekommt einen
+                            // leeren Spacer, damit die Spaltenbreiten gleich bleiben.
+                            section.entries.chunked(2).forEach { paar ->
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                ) {
+                                    paar.forEach { eintrag ->
+                                        Row(
+                                            modifier = Modifier.weight(1f),
+                                            horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                            verticalAlignment = Alignment.CenterVertically
+                                        ) {
+                                            Text(
+                                                text = eintrag.code,
+                                                style = MaterialTheme.typography.labelMedium.copy(
+                                                    fontWeight = FontWeight.Bold,
+                                                    fontFamily = FontFamily.Monospace
+                                                ),
+                                                color = MaterialTheme.colorScheme.onSurface
+                                            )
+                                            Text(
+                                                text = eintrag.bedeutung,
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                                maxLines = 2
+                                            )
+                                        }
+                                    }
+                                    if (paar.size == 1) Spacer(modifier = Modifier.weight(1f))
+                                }
+                            }
+                        }
+                    }
                 }
             }
         }

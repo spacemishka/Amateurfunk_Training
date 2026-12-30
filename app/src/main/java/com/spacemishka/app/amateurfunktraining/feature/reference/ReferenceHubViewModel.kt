@@ -28,6 +28,7 @@ data class ReferenceHubUiState(
     val searchQuery: String = "",
     val selectedFormulaCategory: FormulaCategory? = null,
     val qGroupShowAsQuestion: Boolean = true,
+    val qGroupOverviewExpanded: Boolean = true,
     val formulas: List<Formula> = emptyList(),
     val qGroups: List<QGroup> = emptyList(),
     val prefixes: List<CountryPrefix> = emptyList(),
@@ -65,6 +66,11 @@ class ReferenceHubViewModel(
 
     fun toggleQGroupQuestionMode() {
         _uiState.update { it.copy(qGroupShowAsQuestion = !it.qGroupShowAsQuestion) }
+    }
+
+    /** Klappt die kompakte Q-Gruppen-Übersicht am Listenanfang auf oder zu. */
+    fun toggleQGroupOverview() {
+        _uiState.update { it.copy(qGroupOverviewExpanded = !it.qGroupOverviewExpanded) }
     }
 
     fun loadData() {
