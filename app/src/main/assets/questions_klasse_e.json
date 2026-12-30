@@ -266,7 +266,7 @@
       "Sie berechtigt den Inhaber zur Durchführung von Amateurfunkbetrieb gemäß der CEPT-Empfehlung T/R 61-01."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie kann die Erteilung einer entsprechenden Novice-Individualgenehmigung für Funkamateure in einem anderen Land vereinfachen.“.",
+    "erklaerung": "Richtig ist: Sie kann die Erteilung einer entsprechenden Novice-Individualgenehmigung für Funkamateure in einem anderen Land vereinfachen.\n\nDie CEPT-Novice-Prüfungsbescheinigung ist ein Nachweis über die abgelegte Novice-Prüfung und keine Betriebsgenehmigung. Sie erleichtert dem Gastland die Erteilung einer eigenen Genehmigung, weil es die Prüfung nicht erneut bewerten muss; der Betrieb selbst richtet sich nach dem Recht des Gastlandes.\n\nFallstricke: Die Berechtigung zum Betrieb nach den deutschen Bestimmungen oder nach der CEPT-Empfehlung T/R 61-01 beschreibt die Amateurfunkgenehmigung, nicht die Prüfungsbescheinigung. Ein grundsätzliches Verbot des Auslandsbetriebs besteht nicht, die Bescheinigung eröffnet ihn gerade.",
     "bild_svg": null
   },
   {
@@ -281,7 +281,7 @@
       "Es ist eine harmonisierte Amateurfunkprüfungsbescheinigung gemäß der CEPT-Empfehlung T/R 61-02. Das Amateurfunkzeugnis der Klasse A entspricht dieser Empfehlung."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist eine harmonisierte Amateurfunkprüfungsbescheinigung gemäß der CEPT-Empfehlung T/R 61-02. Das Amateurfunkzeugnis der Klasse A entspricht dieser Empfehlung.“.",
+    "erklaerung": "Richtig ist: Es ist eine harmonisierte Amateurfunkprüfungsbescheinigung gemäß der CEPT-Empfehlung T/R 61-02. Das Amateurfunkzeugnis der Klasse A entspricht dieser Empfehlung.\n\nHAREC steht für Harmonized Amateur Radio Examination Certificate. Die Empfehlung legt fest, welche Prüfungsinhalte und -verfahren ein Land anwendet, damit sein Zeugnis im Ausland anerkannt wird. In Deutschland erfüllt die Prüfung der Klasse A diese Vorgaben.\n\nFallstricke: Die CEPT-Novice-Genehmigung nach der ECC-Empfehlung (05)06 und die Novice-Prüfungsbescheinigung nach dem ERC-Report 32 betreffen die Einsteigerklasse, hier also die Klasse E. T/R 61-01 regelt den vorübergehenden Betrieb mit der nationalen Zulassung und ist keine Prüfungsbescheinigung.",
     "bild_svg": null
   },
   {
@@ -296,7 +296,7 @@
       "erhalten Funkamateure, die die freiwillige Morseprüfung erfolgreich abgelegt haben."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB103). Die als fachlich korrekt festgelegte Musterlösung lautet: „bescheinigt eine erfolgreich abgelegte Prüfung der Klasse A nach der CEPT-Empfehlung T/R 61-02. Damit kann ein Funkamateur in den beteiligten Ländern eine Amateurfunkzulassung erhalten.“.",
+    "erklaerung": "Richtig ist: Das Dokument bescheinigt eine erfolgreich abgelegte Prüfung der Klasse A nach der CEPT-Empfehlung T/R 61-02. Damit kann ein Funkamateur in den beteiligten Ländern eine Amateurfunkzulassung erhalten.\n\nDie HAREC-Bescheinigung ist ein Prüfungsnachweis und gehört zum Amateurfunkzeugnis der Klasse A. Sie ersetzt keine nationale Zulassung, sondern wird von den beteiligten Ländern als gleichwertig anerkannt, sodass daraus eine Amateurfunkzulassung erteilt werden kann.\n\nFallstricke: Die CEPT-Empfehlung T/R 61-01 regelt den vorübergehenden Amateurfunkbetrieb mit der vorhandenen Zulassung. Die Prüfung der Klasse E folgt der ECC-Empfehlung (05)06 und nicht T/R 61-02. Mit der freiwilligen Morseprüfung hat die HAREC-Bescheinigung nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -311,7 +311,7 @@
       "den Funkverkehr zwischen den umsetzenden Ländern und die Harmonisierung der nationalen Frequenzzuweisungen für den Amateurfunkdienst."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB104). Die als fachlich korrekt festgelegte Musterlösung lautet: „den vorübergehenden Amateurfunkbetrieb und die gegenseitige Anerkennung von Amateurfunkzeugnissen in den umsetzenden Ländern.“.",
+    "erklaerung": "Richtig ist: Sie bilden die Grundlage für den vorübergehenden Amateurfunkbetrieb und die gegenseitige Anerkennung von Amateurfunkzeugnissen in den umsetzenden Ländern.\n\nDie Empfehlungen wirken nur, wo ein Land sie umgesetzt hat. T/R 61-01 und ECC (05)06 erlauben den vorübergehenden Betrieb ohne Gastzulassung, T/R 61-02 und der ERC-Report 32 regeln die Prüfungen, deren Gleichwertigkeit die Länder anerkennen.\n\nFallstricke: Warenverkehr, Funkverkehr zwischen Ländern oder die Harmonisierung nationaler Frequenzzuweisungen sind nicht Gegenstand dieser Empfehlungen. Die Anerkennung gilt nur für die umsetzenden Länder und nicht weltweit; die ITU erklärt die CEPT-Empfehlungen nicht für allgemeingültig.",
     "bild_svg": null
   },
   {
@@ -326,7 +326,7 @@
       "Nein, die Zulassungsklasse N ist nur innerhalb der Europäischen Union gültig."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, die Zulassungsklasse N ist nur in Deutschland gültig.“.",
+    "erklaerung": "Richtig ist: Nein, die Zulassungsklasse N ist nur in Deutschland gültig.\n\nFür vorübergehenden Betrieb im Ausland braucht es eine Zulassung, die eine CEPT-Empfehlung umsetzt: die Klasse A über T/R 61-01, die Klasse E über die ECC-Empfehlung (05)06. Die Klasse N ist eine rein nationale Einsteigerklasse und gehört zu keiner der beiden Empfehlungen.\n\nFallstricke: Die mit Ja beginnenden Antworten setzen eine Auslandsberechtigung voraus, die die Klasse N nicht hat; die Frage nach Heimat- oder Gastrecht stellt sich erst danach. Die Beschränkung auf die Europäische Union verwechselt die Klasse N mit einer europaweiten Zulassung; gültig ist sie ausschließlich in Deutschland.",
     "bild_svg": null
   },
   {
@@ -341,7 +341,7 @@
       "Nein, nur in Ländern, die die ECC-Empfehlung (05)06 umgesetzt haben, sofern er dort keinen festen Wohnsitz hat."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, nur in Ländern, die die ECC-Empfehlung (05)06 umgesetzt haben, sofern er dort keinen festen Wohnsitz hat.“.",
+    "erklaerung": "Richtig ist: Nein, nur in Ländern, die die ECC-Empfehlung (05)06 umgesetzt haben, sofern er dort keinen festen Wohnsitz hat.\n\nDie CEPT-Novice-Amateurfunkgenehmigung gilt nur dort, wo die Empfehlung tatsächlich angewandt wird, und sie gilt für vorübergehenden Betrieb. Wer im Gastland einen festen Wohnsitz hat, braucht dort eine eigene Zulassung.\n\nFallstricke: Eine Pflicht aller CEPT-Mitgliedsländer zur Anwendung besteht nicht, die Umsetzung ist freiwillig. Im Gastland gelten dessen Bestimmungen und nicht die des Heimatlandes. Die Anwendung ist auch nicht auf die Europäische Union begrenzt, sondern auf alle Länder, die die Empfehlung umgesetzt haben.",
     "bild_svg": null
   },
   {
@@ -356,7 +356,7 @@
       "Ja, alle CEPT-Mitgliedsländer müssen die Empfehlung T/R 61-01 anwenden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, nur in den Ländern, die die Empfehlung T/R 61-01 umgesetzt haben, sofern er dort keinen festen Wohnsitz hat.“.",
+    "erklaerung": "Richtig ist: Nein, nur in Ländern, die die Empfehlung T/R 61-01 umgesetzt haben, sofern er dort keinen festen Wohnsitz hat.\n\nDie deutsche Zulassung der Klasse A entspricht der CEPT-Amateurfunkgenehmigung nach T/R 61-01. Damit darf der Funkamateur vorübergehend ohne eigene Genehmigung senden, wo diese Empfehlung angewandt wird; ein fester Wohnsitz im Gastland schließt das aus.\n\nFallstricke: Die Anwendung ist nicht auf die Europäische Union beschränkt, sondern gilt in allen umsetzenden Ländern. Im Gastland gelten dessen Regelungen und nicht die des Heimatlandes. Und kein CEPT-Mitglied ist zur Umsetzung verpflichtet, eine Empfehlung ist kein Zwang.",
     "bild_svg": null
   },
   {
@@ -371,7 +371,7 @@
       "Nein, die deutsche Amateurfunkzulassung ist auf Mitglieder der CEPT beschränkt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, wenn diese Länder die entsprechende CEPT-Empfehlung anwenden.“.",
+    "erklaerung": "Richtig ist: Ja, wenn diese Länder die entsprechende CEPT-Empfehlung anwenden.\n\nMaßgeblich ist nicht die CEPT-Mitgliedschaft, sondern die Umsetzung der Empfehlung. Wendet ein Land T/R 61-01 oder ECC (05)06 an, darf ein deutscher Funkamateur der Klasse A oder E dort vorübergehend ohne eigene Genehmigung arbeiten.\n\nFallstricke: Die Anwendung ist kein Vorrecht der CEPT-Mitglieder, sonst wäre die Frage gegenstandslos. Die ITU hat die CEPT-Empfehlungen nicht für allgemeingültig erklärt, ein weltweiter Betrieb ist damit nicht verbunden. Die deutsche Zulassung ist nicht auf die CEPT-Mitglieder beschränkt, sondern auf die Länder, die die Empfehlung umsetzen.",
     "bild_svg": null
   },
   {
@@ -386,7 +386,7 @@
       "Bis zu 6 Monaten"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Bis zu 3 Monaten“.",
+    "erklaerung": "Richtig ist: Bis zu 3 Monaten.\n\nDie CEPT-Regelungen T/R 61-01 und ECC (05)06 erlauben den vorübergehenden Betrieb für längstens drei Monate je Aufenthalt. Wer länger bleiben will, braucht eine Zulassung des Gastlandes. Die Frist hängt am jeweiligen Aufenthalt, nicht am Kalenderjahr.\n\nFallstricke: Sechs, neun oder zwölf Monate sind zu lang; diese Angaben verwechseln die CEPT-Regelung mit Aufenthaltsgenehmigungen oder mit der Gültigkeitsdauer anderer Erlaubnisse.",
     "bild_svg": null
   },
   {
@@ -401,7 +401,7 @@
       "DL/ oder DO/ vorangestellt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB110). Die als fachlich korrekt festgelegte Musterlösung lautet: „DL/ oder DO/ vorangestellt.“.",
+    "erklaerung": "Richtig ist: DL/ oder DO/ vorangestellt.\n\nNach der CEPT-Regelung wird das Heimatrufzeichen in Deutschland um einen deutschen Landeskenner ergänzt: die Klasse A erhält DL/, die Klasse E erhält DO/, jeweils vorangestellt. Der eigene Landeskenner bleibt erhalten, sodass Gastland und Klasse erkennbar sind.\n\nFallstricke: Ein angehängter Zusatz wie /DE, /DL oder /DO entspricht nicht der deutschen Regelung, dort werden Präfixe verwendet und keine Länderkenner angehängt. Auch DP/ oder DE/ sind keine Klassenpräfixe; DO/ steht für die Klasse E und DL/ für die Klasse A.",
     "bild_svg": null
   },
   {
@@ -416,7 +416,7 @@
       "Die zutreffende CEPT-Empfehlung und die im Heimatland geltenden Bestimmungen und Auflagen. Man muss sich z. B. mit der Sendeleistung nicht den Bestimmungen des Gastlandes anpassen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB111). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die zutreffende CEPT-Empfehlung und die im Gastland geltenden Bestimmungen und Auflagen. Man muss sich z. B. mit der Sendeleistung den Bestimmungen des Gastlandes anpassen.“.",
+    "erklaerung": "Richtig ist: Die zutreffende CEPT-Empfehlung und die im Gastland geltenden Bestimmungen und Auflagen. Man muss sich z. B. mit der Sendeleistung den Bestimmungen des Gastlandes anpassen.\n\nDie CEPT-Empfehlung öffnet den Zugang, ersetzt aber kein nationales Recht. Im Gastland gelten dessen Frequenzzuteilungen, Leistungsgrenzen und Auflagen; wo ein Band dort nicht erlaubt ist, darf auch der Gast nicht senden.\n\nFallstricke: Die Antwort, die sich am Heimatland orientiert, dreht den Zusammenhang um; gerade die Sendeleistung muss angepasst werden. Für EU-Länder gilt nicht deutsches Recht. Und nicht der dauerhafte Aufenthalt ist der Anknüpfungspunkt, die Empfehlung greift beim vorübergehenden Betrieb.",
     "bild_svg": null
   },
   {
@@ -431,7 +431,7 @@
       "Der Funkamateur muss dazu eine CEPT-Amateurfunkgenehmigung im Gastland beantragen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB112). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Funkamateur hat sich an die Bestimmungen des Gastlandes im Rahmen seiner CEPT-Amateurfunkgenehmigung zu halten.“.",
+    "erklaerung": "Richtig ist: Der Funkamateur hat sich an die Bestimmungen des Gastlandes im Rahmen seiner CEPT-Amateurfunkgenehmigung zu halten.\n\nOb das 6-m-Band genutzt werden darf, entscheidet das Gastland. In Deutschland ist der Bereich 50 bis 52 MHz nach AFuV Anlage 1 nur der Klasse A mit gestaffelten Leistungsgrenzen zugeteilt; wendet ein anderes Land die CEPT-Empfehlung an, richtet sich der Betrieb dort nach dessen Regelung.\n\nFallstricke: Ein generelles Verbot des Auslandsbetriebs im 6-m-Band gibt es nicht. Eine aus der Zulassung ersichtliche gesonderte Genehmigung wird nicht verlangt. Und eine CEPT-Amateurfunkgenehmigung muss im Gastland nicht beantragt werden, sie gilt kraft der Empfehlung.",
     "bild_svg": null
   },
   {
@@ -446,7 +446,7 @@
       "Nichts, da aufgrund von Gegenseitigkeitsabkommen der vorübergehende Betrieb genehmigt ist."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB113). Die als fachlich korrekt festgelegte Musterlösung lautet: „Er muss bei der zuständigen Behörde des Landes eine Gastzulassung beantragen.“.",
+    "erklaerung": "Richtig ist: Er muss bei der zuständigen Behörde des Landes eine Gastzulassung beantragen.\n\nWo die CEPT-Empfehlung nicht angewandt wird, gibt es keine automatische Anerkennung der deutschen Zulassung. Zuständig ist die Funkverwaltung des Gastlandes, die die Gastzulassung nach ihren eigenen Regeln erteilt.\n\nFallstricke: Die Bundesnetzagentur ist für deutsche Zulassungen zuständig und kann keine Erlaubnis für ein anderes Land erteilen. Die IARU-Empfehlungen sind Bandpläne der Verbände und kein Ersatz für eine Genehmigung. Gegenseitigkeitsabkommen gelten nicht allgemein; ohne Umsetzung der Empfehlung ist der vorübergehende Betrieb nicht automatisch genehmigt.",
     "bild_svg": null
   },
   {
@@ -461,7 +461,7 @@
       "Ja, aber nur, wenn die Klubstation im Ausland an keinem festen Standort betrieben wird."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VB114). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, der Betrieb einer Klubstation bedarf der Beantragung einer Gastgenehmigung.“.",
+    "erklaerung": "Richtig ist: Nein, der Betrieb einer Klubstation bedarf der Beantragung einer Gastgenehmigung.\n\nDie CEPT-Regelung gilt für personengebundene Amateurfunkzulassungen und damit für den einzelnen Funkamateur. Eine Klubstation ist eine eigene Funkstelle mit eigenem Rufzeichen; sie ist von der persönlichen Genehmigung nicht gedeckt, deshalb braucht es im Gastland eine Genehmigung.\n\nFallstricke: Eine Mitteilung an die Außenstelle der Bundesnetzagentur schafft keine Betriebserlaubnis im Ausland. Der Hinweis, es gebe in anderen CEPT-Ländern keine Klubstationen, ist sachlich unzutreffend. Und ein fester Standort ist kein Ausschlussgrund, sondern der typische Fall einer Klubstation.",
     "bild_svg": null
   },
   {
@@ -1526,7 +1526,7 @@
       "Die lokale Steuerung einer Funkstation über einen daneben stehenden Computer"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD601). Die als fachlich korrekt festgelegte Musterlösung lautet: „Funkbetrieb, bei dem eine räumlich entfernte Amateurfunkstation z. B. über das Internet betrieben wird“.",
+    "erklaerung": "Richtig ist: Funkbetrieb, bei dem eine räumlich entfernte Amateurfunkstation z. B. über das Internet betrieben wird\n\nBeim Remote-Betrieb sitzen Sie nicht an der Station, sondern steuern sie über eine Datenverbindung aus der Ferne. Die Amateurfunkstelle bleibt dabei eine zugelassene Station mit allen Rechten und Pflichten; das Rufzeichen kann freiwillig um den Zusatz /R ergänzt werden.\n\nFallstricke: Die Entfernungsangaben von mehr als 500 km auf UKW und mehr als 2000 km auf KW beschreiben DX-Verbindungen und haben mit Remote-Betrieb nichts zu tun. Der Betrieb mit mehreren Funkamateuren und verteilten Aufgaben ist eine Wettbewerbs-Betriebsart. Die Steuerung über einen daneben stehenden Computer ist eine lokale Steuerung und keine räumliche Ferne.",
     "bild_svg": null
   },
   {
@@ -1541,7 +1541,7 @@
       "Ja, für Betreiber und Nutzer der Remote-Station"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD602). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, für den Betreiber der Remote-Station“.",
+    "erklaerung": "Richtig ist: Ja, für den Betreiber der Remote-Station\n\nDie Betriebsmeldung liegt beim Betreiber, denn er hält die Station und verantwortet ihren Betrieb. Wer die Station eines anderen im Remote-Betrieb nutzt, muss für sich keine Betriebsmeldung abgeben.\n\nFallstricke: Die Meldung allein für den Nutzer ist falsch, weil die Pflicht am Betreiber hängt. Die Aussage, es bestehe keine Anzeigepflicht, widerspricht der Regel. Die Meldung für Betreiber und Nutzer geht zu weit — gefordert ist der Betreiber der Remote-Station.",
     "bild_svg": null
   },
   {
@@ -1556,7 +1556,7 @@
       "Funkamateure der Klassen A und E"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD603). Die als fachlich korrekt festgelegte Musterlösung lautet: „Funkamateure der Klasse A“.",
+    "erklaerung": "Richtig ist: Funkamateure der Klasse A\n\nEine Remote-Station dürfen nur Funkamateure der Klasse A betreiben. Die Klasse A ist die umfassende Zulassung, und der Remote-Betrieb setzt sie voraus.\n\nFallstricke: Die Klassen A und E oder gar A, E und N einzubeziehen ist zu weit gefasst — die Klassen E und N berechtigen nicht zum Remote-Betrieb. Auch der Besitz einer Zulassung seit mindestens einem Jahr ist kein Kriterium; entscheidend ist die Klasse.",
     "bild_svg": null
   },
   {
@@ -1571,7 +1571,7 @@
       "Klubstationen der Klasse A"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD604). Die als fachlich korrekt festgelegte Musterlösung lautet: „Klubstationen der Klasse A“.",
+    "erklaerung": "Richtig ist: Klubstationen der Klasse A\n\nAls Remote-Station darf nur eine Amateurfunkstelle verwendet werden, die der Klasse A zugeordnet ist. Bei einer Klubstation richtet sich das nach der Klasse des Klubstations-Rufzeichens, also Klubstation der Klasse A.\n\nFallstricke: Klubstationen der Klasse E sowie Amateurfunkstellen mit personengebundenem Rufzeichen der Klasse E oder N scheiden aus, weil diesen Stellen die Berechtigung der Klasse A fehlt.",
     "bild_svg": null
   },
   {
@@ -1586,7 +1586,7 @@
       "die „Remote-Station“ über eine unterbrechungsfreie Stromversorgung verfügt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD605). Die als fachlich korrekt festgelegte Musterlösung lautet: „die „Remote-Station“ unter seiner mittelbaren Kontrolle steht.“.",
+    "erklaerung": "Richtig ist: die „Remote-Station“ unter seiner mittelbaren Kontrolle steht.\n\nMittelbare Kontrolle bedeutet, dass der Betreiber den Betrieb technisch beherrscht und jederzeit eingreifen kann, etwa den Sender abschalten oder Zugriffsrechte entziehen. Nur so kann er die Verantwortung für den ordnungsgemäßen Betrieb tragen.\n\nFallstricke: Ein technisches Protokoll der Nutzung, der Verzicht auf selbstgebaute Komponenten oder eine unterbrechungsfreie Stromversorgung sind Einzelheiten, die den Betrieb unterstützen können, aber nicht die geforderte Bedingung erfüllen. Entscheidend ist, dass die Station unter der mittelbaren Kontrolle des Betreibers steht.",
     "bild_svg": null
   },
   {
@@ -1601,7 +1601,7 @@
       "Die Nutzer der „Remote-Station“ dürfen keinen Ausbildungsfunkbetrieb durchführen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD606). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Betreiber muss sicherstellen, dass nur von ihm berechtigte Funkamateure die Station nutzen können.“.",
+    "erklaerung": "Richtig ist: Der Betreiber muss sicherstellen, dass nur von ihm berechtigte Funkamateure die Station nutzen können.\n\nGibt der Betreiber das Nutzungsrecht weiter, bleibt er verantwortlich: Er bestimmt, wer die Station benutzen darf, und regelt den Zugang. Ein offener Zugang für jedermann ist damit nicht vereinbar.\n\nFallstricke: Eine Mindestzulassung der Klasse E für alle Nutzer ist keine Voraussetzung für die Weitergabe des Nutzungsrechts. Ein für alle Funkamateure öffentlicher Zugang widerspricht der Beschränkung auf den berechtigten Personenkreis. Ein Ausschluss des Ausbildungsfunkbetriebs für Nutzer ist ebenfalls keine Bedingung.",
     "bild_svg": null
   },
   {
@@ -1616,7 +1616,7 @@
       "seit mindestens einem Jahr über eine Zulassung verfügen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD607). Die als fachlich korrekt festgelegte Musterlösung lautet: „über eine Zulassung für die Klasse A verfügen.“.",
+    "erklaerung": "Richtig ist: über eine Zulassung für die Klasse A verfügen.\n\nIm Remote-Betrieb darf nur senden, wer vom Betreiber der Amateurfunkstelle dazu berechtigt worden ist und selbst eine Zulassung der Klasse A besitzt. Die Berechtigung durch den Betreiber allein genügt also nicht.\n\nFallstricke: Die Klassen A, E und N oder auch nur A und E einzubeziehen ist zu weit gefasst. Eine Zulassung, die seit mindestens einem Jahr besteht, ersetzt die Klasse A nicht — maßgeblich ist die Zulassungsklasse.",
     "bild_svg": null
   },
   {
@@ -1631,7 +1631,7 @@
       "Der Betreiber muss für die BNetzA als Ansprechpartner erreichbar sein."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD608). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Betreiber muss für die BNetzA als Ansprechpartner erreichbar sein.“.",
+    "erklaerung": "Richtig ist: Der Betreiber muss für die BNetzA als Ansprechpartner erreichbar sein.\n\nDie Kontaktdaten dienen dazu, dass die Bundesnetzagentur den Verantwortlichen bei Rückfragen oder Störungen erreichen kann. Der Betreiber der Remote-Station ist der Ansprechpartner für diese Station.\n\nFallstricke: Die übrigen Antworten nennen Zwecke, die nicht zutreffen: ein Eintrag in der Rufzeichenliste, eine monatliche Rechnungsstellung für die Remote-Station oder ein Datenabgleich durch die Bandwacht der Amateurfunkverbände. Gefordert sind die Kontaktdaten allein deshalb, damit der Betreiber für die BNetzA erreichbar ist.",
     "bild_svg": null
   },
   {
@@ -1646,7 +1646,7 @@
       "Nur bei der Bundesnetzagentur schriftlich oder elektronisch gemeldeten Funkamateuren"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD609). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nur Mitgliedern der Gruppe von Funkamateuren, die die Klubstation betreibt“.",
+    "erklaerung": "Richtig ist: Nur Mitgliedern der Gruppe von Funkamateuren, die die Klubstation betreibt\n\nBetreiber einer Klubstation ist die Gruppe der Funkamateure, die die Station gemeinsam betreibt. Der Zugriff im Remote-Betrieb bleibt auf genau diese Gruppe beschränkt.\n\nFallstricke: Die Beschränkung auf der Zuteilungsurkunde eingetragene Mitglieder ist zu eng, denn die Urkunde bestimmt nicht den Nutzerkreis. Dass nur Funkamateure zugelassen sind, die die Klubstation persönlich nicht aufsuchen können, ist kein Kriterium. Eine vorherige schriftliche oder elektronische Meldung jedes Nutzers an die Bundesnetzagentur ist nicht vorgesehen.",
     "bild_svg": null
   },
   {
@@ -3071,7 +3071,7 @@
       "Denmark Denmark 4 Uruguay Quebec"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Delta 4 Uniform Quebec“.",
+    "erklaerung": "Richtig ist: Delta Delta 4 Uniform Quebec.\n\nBeim internationalen Buchstabieralphabet steht der Anfangsbuchstabe des Wortes für den Buchstaben: D wie Delta, U wie Uniform, Q wie Quebec. Ziffern werden als Ziffer gesprochen, hier die 4.\n\nFallstricke: Uruguay ist kein Buchstabierwort, für U gilt Uniform. Queen ist kein Buchstabierwort, für Q gilt Quebec. Denmark ist der englische Ländername und steht nicht für D, sondern Delta.",
     "bild_svg": null
   },
   {
@@ -3086,7 +3086,7 @@
       "Delta Kilo 1 Kilo Charlie"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Kilo 1 Kilo Charlie“.",
+    "erklaerung": "Richtig ist: Delta Kilo 1 Kilo Charlie.\n\nBeim internationalen Buchstabieralphabet zählt der Anfangsbuchstabe des Wortes: D wie Delta, K wie Kilo, C wie Charlie. Die Ziffer 1 wird einfach als Ziffer gesprochen.\n\nFallstricke: Kilowatt ist kein Buchstabierwort, für K gilt Kilo. Caesar ist kein Buchstabierwort, für C gilt Charlie. Denmark ist ein Ländername und ersetzt nicht Delta.",
     "bild_svg": null
   },
   {
@@ -3101,7 +3101,7 @@
       "Delta Kilo 5 Whiskey Papa"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Kilo 5 Whiskey Papa“.",
+    "erklaerung": "Richtig ist: Delta Kilo 5 Whiskey Papa.\n\nBeim internationalen Buchstabieralphabet bestimmt der Anfangsbuchstabe des Wortes den Buchstaben: D wie Delta, K wie Kilo, W wie Whiskey, P wie Papa. Die Ziffer 5 bleibt als Ziffer stehen.\n\nFallstricke: William ist kein Buchstabierwort, für W gilt Whiskey. Paris ist kein Buchstabierwort, für P gilt Papa. Kilowatt ist ebenfalls kein Buchstabierwort, für K gilt Kilo.",
     "bild_svg": null
   },
   {
@@ -3116,7 +3116,7 @@
       "Delta Lima 1 Foxtrot Lima Oscar"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Lima 1 Foxtrot Lima Oscar“.",
+    "erklaerung": "Richtig ist: Delta Lima 1 Foxtrot Lima Oscar.\n\nBeim internationalen Buchstabieralphabet steht der Anfangsbuchstabe für den Buchstaben: D wie Delta, L wie Lima, F wie Foxtrot, O wie Oscar. Die Ziffer 1 wird als Ziffer gesprochen.\n\nFallstricke: London ist kein Buchstabierwort, es wird sowohl für D als auch für L fälschlich verwendet; richtig sind Delta und Lima. Florida ist kein Buchstabierwort, für F gilt Foxtrot. Oslo ist kein Buchstabierwort, für O gilt Oscar.",
     "bild_svg": null
   },
   {
@@ -3131,7 +3131,7 @@
       "Delta Lima 4 Ypsilon Bravo Zebra"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Lima 4 Yankee Bravo Zulu“.",
+    "erklaerung": "Richtig ist: Delta Lima 4 Yankee Bravo Zulu.\n\nBeim internationalen Buchstabieralphabet steht der Anfangsbuchstabe des Wortes für den Buchstaben: D wie Delta, L wie Lima, Y wie Yankee, B wie Bravo, Z wie Zulu. Die Ziffer 4 bleibt als Ziffer stehen.\n\nFallstricke: Ypsilon ist der griechische Buchstabe und kein Buchstabierwort, für Y gilt Yankee. Baker ist kein Buchstabierwort, für B gilt Bravo. Zebra ist kein Buchstabierwort, für Z gilt Zulu.",
     "bild_svg": null
   },
   {
@@ -3146,7 +3146,7 @@
       "Delta Madagascar 4 Echo Amerika X-ray"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Mike 4 Echo Alfa X-ray“.",
+    "erklaerung": "Richtig ist: Delta Mike 4 Echo Alfa X-ray.\n\nBeim internationalen Buchstabieralphabet zählt der Anfangsbuchstabe des Wortes: D wie Delta, M wie Mike, E wie Echo, A wie Alfa, X wie X-ray. Die Ziffer 4 wird als Ziffer gesprochen; die Schreibweise Alfa mit f ist die genormte Form.\n\nFallstricke: Madagascar und Ecuador sind Ländernamen und keine Buchstabierwörter; für M gilt Mike und für E gilt Echo. Amerika ist ebenfalls kein Buchstabierwort, für A gilt Alfa. Bei X-ray ist die Schreibweise mit Bindestrich üblich.",
     "bild_svg": null
   },
   {
@@ -3161,7 +3161,7 @@
       "Delta November 9 Romeo Oscar Stroke portable"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta November 9 Romeo Oscar Stroke portable“.",
+    "erklaerung": "Richtig ist: Delta November 9 Romeo Oscar Stroke portable.\n\nBeim internationalen Buchstabieralphabet steht der Anfangsbuchstabe für den Buchstaben: D wie Delta, N wie November, R wie Romeo, O wie Oscar. Der Zusatz /p wird als Stroke portable gesprochen, die Ziffer 9 als Ziffer.\n\nFallstricke: Nordpol ist kein Buchstabierwort, für N gilt November. Radio ist kein Buchstabierwort, für R gilt Romeo. Oslo ist kein Buchstabierwort, für O gilt Oscar.",
     "bild_svg": null
   },
   {
@@ -3176,7 +3176,7 @@
       "Delta November 9 Sierra Tango Victor"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta November 9 Sierra Tango Victor“.",
+    "erklaerung": "Richtig ist: Delta November 9 Sierra Tango Victor.\n\nBeim internationalen Buchstabieralphabet zählt der Anfangsbuchstabe des Wortes: D wie Delta, N wie November, S wie Sierra, T wie Tango, V wie Victor. Die Ziffer 9 wird als Ziffer gesprochen.\n\nFallstricke: Santiago ist kein Buchstabierwort, für S gilt Sierra. Texas ist kein Buchstabierwort, für T gilt Tango. Vulcano ist kein Buchstabierwort, für V gilt Victor.",
     "bild_svg": null
   },
   {
@@ -3191,7 +3191,7 @@
       "Delta Oscar 9 Xavier Japan Zulu"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta Oscar 9 X-ray Juliett Zulu“.",
+    "erklaerung": "Richtig ist: Delta Oscar 9 X-ray Juliett Zulu.\n\nBeim internationalen Buchstabieralphabet steht der Anfangsbuchstabe für den Buchstaben: D wie Delta, O wie Oscar, X wie X-ray, J wie Juliett, Z wie Zulu. Die Ziffer 9 bleibt als Ziffer stehen.\n\nFallstricke: Xavier ist kein Buchstabierwort, für X gilt X-ray. Japan ist ein Ländername und kein Buchstabierwort, für J gilt Juliett. Zebra ist kein Buchstabierwort, für Z gilt Zulu.",
     "bild_svg": null
   },
   {
@@ -3206,7 +3206,7 @@
       "Italy Guatemala 9 Stroke Delta Lima 4 Hotel Romeo"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BA110). Die als fachlich korrekt festgelegte Musterlösung lautet: „India Golf 9 Stroke Delta Lima 4 Hotel Romeo“.",
+    "erklaerung": "Richtig ist: India Golf 9 Stroke Delta Lima 4 Hotel Romeo.\n\nBeim internationalen Buchstabieralphabet zählt der Anfangsbuchstabe des Wortes: I wie India, G wie Golf, H wie Hotel, D wie Delta, L wie Lima, R wie Romeo. Der Schrägstrich zwischen Länderpräfix und eigenem Rufzeichen wird als Stroke gesprochen.\n\nFallstricke: Italy ist ein Ländername und kein Buchstabierwort, für I gilt India. Guatemala ist kein Buchstabierwort, für G gilt Golf. Honolulu ist kein Buchstabierwort, für H gilt Hotel.",
     "bild_svg": null
   },
   {
@@ -3221,7 +3221,7 @@
       "Sie werden als Kennung beim Amateurfunkpeilen genutzt, um die Sender zu kennzeichnen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Betriebsablauf wird vereinfacht und der zu übertragende Informationsgehalt pro Zeiteinheit optimiert.“.",
+    "erklaerung": "Richtig ist: Der Betriebsablauf wird vereinfacht und der zu übertragende Informationsgehalt pro Zeiteinheit optimiert.\n\nIn der Telegrafie kostet jedes Zeichen Zeit. Statt eines langen Satzes sendet man eine kurze Q-Gruppe oder Abkürzung, die international gleich verstanden wird; dadurch wird der Verkehr schneller und bleibt auch bei schwachem Signal lesbar.\n\nFallstricke: Eine Verschleierung ist nicht der Zweck, denn Q-Gruppen und Abkürzungen sind international genormt und allgemein bekannt. Satellitenbetrieb und Dopplereffekt haben mit den Abkürzungen nichts zu tun. Das Amateurfunkpeilen nutzt eigene Kennungen; Q-Gruppen dienen nicht dazu, Sender zu kennzeichnen.",
     "bild_svg": null
   },
   {
@@ -3236,7 +3236,7 @@
       "Große Entfernung"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Allgemeiner Anruf“.",
+    "erklaerung": "Richtig ist: Allgemeiner Anruf.\n\nCQ ist die Aufforderung an alle mitlesenden Stationen, sich zu melden. Wer CQ ruft, hat noch keinen Partner und darf von jeder Station beantwortet werden, die die Aussendung hört.\n\nFallstricke: Contest Query ist eine frei erfundene Auflösung; mit einem Wettbewerb hat CQ nichts zu tun. Telegrafie beschreibt eine Betriebsart, nicht einen Anruf. Große Entfernung wäre DX und nicht CQ.",
     "bild_svg": null
   },
   {
@@ -3251,7 +3251,7 @@
       "Große Entfernung"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Große Entfernung“.",
+    "erklaerung": "Richtig ist: Große Entfernung.\n\nDX steht für distance und bezeichnet in der Betriebsabkürzung eine große Entfernung beziehungsweise eine weit entfernte Station, im Sprachgebrauch auch das seltene, begehrte Fernziel.\n\nFallstricke: Auf dem direkten oder auf dem indirekten Weg beschreibt Ausbreitungswege, also ob die Welle direkt oder über die Ionosphäre kommt, und nicht die Entfernung selbst. Kleine Entfernung ist das Gegenteil von DX und meint den Nahbereich.",
     "bild_svg": null
   },
   {
@@ -3266,7 +3266,7 @@
       "Stationen auf den Philippinen"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stationen in mehr als einigen 100 km Entfernung“.",
+    "erklaerung": "Richtig ist: Stationen in mehr als einigen 100 km Entfernung.\n\nAuf UKW und UHF reicht die Ausbreitung normalerweise nur bis in den Sichtbereich. Ein CQ DX ist dort daher schon dann sinnvoll, wenn die Gegenstation einige 100 km entfernt ist, also deutlich weiter als der übliche Nahbereich.\n\nFallstricke: Stationen von anderen Kontinenten sind auf UKW und UHF in der Regel nicht erreichbar; das ist eine Erwartung für Kurzwelle, nicht für diese Bänder. Ein deutsches Präfix sagt nichts über die Entfernung aus. Stationen auf den Philippinen sind eine willkürliche Auswahl ohne Bezug zur Ausbreitung.",
     "bild_svg": null
   },
   {
@@ -3281,7 +3281,7 @@
       "im Nahbereich bis 50 km Entfernung"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stationen von anderen Kontinenten“.",
+    "erklaerung": "Richtig ist: Stationen von anderen Kontinenten.\n\nAuf 3790 kHz im 80-m-Band laufen die Wellen nachts über die Ionosphäre weit. Dort meint DX die große Entfernung, also Verbindungen in andere Erdteile; Stationen im eigenen Land oder im Nahbereich sind ausdrücklich nicht gemeint.\n\nFallstricke: Stationen aus Deutschland sind bei einem DX-Ruf nicht angesprochen. Ein DX-Präfix gibt es als Länderkennung nicht; DX ist eine Betriebsabkürzung. Der Nahbereich bis 50 km Entfernung ist das genaue Gegenteil von DX.",
     "bild_svg": null
   },
   {
@@ -3296,7 +3296,7 @@
       "Tonqualität, Lesbarkeit, Signalstärke"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sender, Empfänger, Sendeempfänger“.",
+    "erklaerung": "Richtig ist: Sender, Empfänger, Sendeempfänger.\n\nTX steht für transmitter, also den Sender, RX für receiver, den Empfänger. TRX ist der transceiver, das Gerät, das beide Teile in einem Gehäuse vereint.\n\nFallstricke: Die Reihenfolge Sendeempfänger, Empfänger, Sender ist vertauscht; TRX ist nicht der Sender. Signalstärke, Lesbarkeit und Tonqualität sind die Größen des Rapports, nicht Sende- und Empfangsbetrieb. Die umgekehrte Reihenfolge Tonqualität, Lesbarkeit, Signalstärke ist ebenfalls eine Rapportangabe.",
     "bild_svg": null
   },
   {
@@ -3311,7 +3311,7 @@
       "Codewort"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Continuous Wave“.",
+    "erklaerung": "Richtig ist: Continuous Wave.\n\nCW bedeutet unmodulierter Träger, der in der Telegrafie durch Tasten ein- und ausgeschaltet wird. Die Information steckt also nicht in der Modulation, sondern in der zeitlichen Folge der Tastenpunkte und -striche.\n\nFallstricke: Calling Wide, Contestwertung und Codewort sind frei erfundene Auflösungen. Mit einer Contestwertung hat die Abkürzung nichts zu tun; gemeint ist die Betriebsart, nicht das Morsezeichen selbst.",
     "bild_svg": null
   },
   {
@@ -3326,7 +3326,7 @@
       "Bitte warten; wird auch zur schnellen Anforderung eines Rapports genutzt"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Signal zur Unterbrechung einer laufenden Sendung; wird auch zur formlosen Übergabe genutzt“.",
+    "erklaerung": "Richtig ist: Signal zur Unterbrechung einer laufenden Sendung; wird auch zur formlosen Übergabe genutzt.\n\nBK steht für break. Man sendet es kurz, um eine andere Station zu unterbrechen, oder um formlos an den Partner zu übergeben; es ist damit das Gegenstück zu K, das zum Weitersenden auffordert.\n\nFallstricke: Die Beendigung des Funkverkehrs wird anders mitgeteilt, nicht mit BK. Alles richtig verstanden wäre eine Empfangsbestätigung und keine Unterbrechung. Bitte warten ist eine andere Betriebsmitteilung; BK fordert keine Wartezeit und keinen Rapport an.",
     "bild_svg": null
   },
   {
@@ -3341,7 +3341,7 @@
       "Aufforderung zum Senden"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Aufforderung zum Senden“.",
+    "erklaerung": "Richtig ist: Aufforderung zum Senden.\n\nK steht am Ende eines Durchgangs und bedeutet: Ich bin fertig, jetzt können Sie senden. Es ist die Übergabe an den Partner und in der Telegrafie die kürzeste Form dieser Aufforderung.\n\nFallstricke: Die Unterbrechung einer laufenden Sendung wäre BK, nicht K. Die Beendigung des Funkverkehrs wird eigens mitgeteilt und nicht durch ein kurzes K. Bitte warten wäre eine andere Durchsage; K enthält keine Warteaufforderung.",
     "bild_svg": null
   },
   {
@@ -3356,7 +3356,7 @@
       "Received (empfangen)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BB110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Received (empfangen)“.",
+    "erklaerung": "Richtig ist: Received (empfangen).\n\nR am Anfang eines Durchgangs ist die Empfangsbestätigung für das zuvor Gehörte: Der vorherige Durchgang ist aufgenommen worden, der eigene Rapport folgt. Es ist damit die Kurzform von received.\n\nFallstricke: Rapport (Bericht) wird zwar übermittelt, aber als RST aus Lesbarkeit, Signalstärke und Tonqualität; das Kürzel R allein bezeichnet ihn nicht. Repeat (wiederhole) wäre eine Aufforderung zur Wiederholung und keine Empfangsbestätigung. Readability (Lesbarkeit) ist nur die erste Ziffer des Rapports, nicht das Kürzel R.",
     "bild_svg": null
   },
   {
@@ -3881,7 +3881,7 @@
       "exterritoriale Station."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Klubstation.“.",
+    "erklaerung": "Richtig ist: DA0ABC ist die Klubstation einer Amateurfunkvereinigung.\n\nIn Deutschland kennzeichnet die Ziffer 0 direkt nach dem Landeskenner ein Klubstationsrufzeichen, etwa DA0, DL0, DK0 oder DO0. Solche Rufzeichen werden Vereinen und Gruppen zugeteilt und für den gemeinsamen Funkbetrieb von der Klubstation aus verwendet.\n\nFallstricke: Für besondere experimentelle Studien nach § 16 Absatz 2 AFuV gilt eine andere Rufzeichenreihe, die mit DA5 beginnt. Exterritorial betriebene Stationen erkennt man am Präfix DP. Und Gaststreitkräfte nutzen eigene Rufzeichenreihen — beides trifft auf DA0ABC nicht zu.",
     "bild_svg": null
   },
   {
@@ -3896,7 +3896,7 @@
       "exterritoriale deutsche Funkstelle des Amateurfunkdienstes oder des Amateurfunkdienstes über Satelliten."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amateurfunkstelle, die für besondere experimentelle Studien gemäß § 16 Absatz 2 AFuV betrieben wird.“.",
+    "erklaerung": "Richtig ist: DA5XX gehört zu einer Amateurfunkstelle, die für besondere experimentelle Studien gemäß § 16 Absatz 2 AFuV betrieben wird.\n\nDie Rufzeichenreihe mit der Ziffer 5 nach dem Landeskenner ist in Deutschland für Funkamateure bestimmt, die besondere experimentelle Studien durchführen. Das Präfix verrät die Sonderform; die Ziffer 5 steht nicht für eine Lizenzklasse.\n\nFallstricke: Eine Versuchsfunkstelle zur Erprobung technischer oder wissenschaftlicher Entwicklungen ist etwas anderes als die Studienfunkstelle nach § 16 Absatz 2 AFuV. Eine Kurzzeitzuteilung für ausländische Funkamateure ohne individuelles Rufzeichen hat ebenfalls eine andere Form, und die exterritoriale Funkstelle trägt das Präfix DP.",
     "bild_svg": null
   },
   {
@@ -3911,7 +3911,7 @@
       "mit personengebundenem Rufzeichen der Klasse A."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD103). Die als fachlich korrekt festgelegte Musterlösung lautet: „mit Klubstationsrufzeichen der Klasse A.“.",
+    "erklaerung": "Richtig ist: DL0XK ist eine Amateurfunkstelle mit Klubstationsrufzeichen der Klasse A.\n\nIn Deutschland steht das Präfix DL für personengebundene Rufzeichen der Klasse A, DO für die Klasse E und DN für die Klasse N. Die Ziffer 0 an dieser Stelle kennzeichnet die Klubstation; DL0 gehört damit zu einer Klubstation der Klasse A.\n\nFallstricke: Ein Klubstationsrufzeichen der Klasse E beginnt mit DO0, nicht mit DL0. Ein personengebundenes Rufzeichen der Klasse E beginnt mit DO1 bis DO9 und hat ein zwei- oder dreistelliges Suffix. Und ein personengebundenes Rufzeichen der Klasse A hätte ebenfalls ein solches Suffix statt der 0.",
     "bild_svg": null
   },
   {
@@ -3926,7 +3926,7 @@
       "Klasse K"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Klasse A“.",
+    "erklaerung": "Richtig ist: Rufzeichen, die mit DL1 bis DL9 beginnen und ein zwei- oder dreistelliges Suffix haben, sind personengebundene Rufzeichen der Klasse A.\n\nDie Präfixe sind im deutschen Rufzeichensystem nach Lizenzklasse geordnet: DL1 bis DL9 stehen für die Klasse A, DO1 bis DO9 für die Klasse E und DN für die Klasse N. Die Ziffer nach dem Landeskenner unterscheidet die Rufzeichenreihe, das Suffix gehört zur Person.\n\nFallstricke: Klasse E beginnt mit DO, Klasse N mit DN und nicht mit DL. Eine Klasse K gibt es im deutschen Amateurfunkdienst nicht — die Option ist frei erfunden.",
     "bild_svg": null
   },
   {
@@ -3941,7 +3941,7 @@
       "Personengebundene Rufzeichen der Klasse E"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Personengebundene Rufzeichen der Klasse N“.",
+    "erklaerung": "Richtig ist: Rufzeichen, die mit DN9 beginnen, sind personengebundene Rufzeichen der Klasse N.\n\nDie Klasse N ist die Einsteigerklasse mit beschränkten Frequenzbereichen und Leistungen. Ihre personengebundenen Rufzeichen beginnen mit DN, üblicherweise DN9, gefolgt von einem zwei- bis dreistelligen Suffix.\n\nFallstricke: Die Klasse A beginnt mit DL und die Klasse E mit DO — die Zuordnung zu DN wäre also vertauscht. Rufzeichen für Kurzwellenhörer sind keine Amateurfunkrufzeichen und haben ihre eigene Kennzeichnung.",
     "bild_svg": null
   },
   {
@@ -3956,7 +3956,7 @@
       "Klasse K"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Klasse E“.",
+    "erklaerung": "Richtig ist: Rufzeichen, die mit DO1 bis DO9 beginnen und ein zwei- oder dreistelliges Suffix haben, sind personengebundene Rufzeichen der Klasse E.\n\nDas Präfix DO kennzeichnet in Deutschland die Klasse E, die auf UKW und ausgewählte Kurzwellenbänder zugelassen ist. Die Ziffer nach dem Landeskenner ordnet die Rufzeichenreihe, das zwei- bis dreistellige Suffix gehört zur Person.\n\nFallstricke: Klasse A beginnt mit DL und Klasse N mit DN, nicht mit DO. Eine Klasse K existiert im deutschen Amateurfunkdienst nicht, die Option ist also gegenstandslos.",
     "bild_svg": null
   },
   {
@@ -3971,7 +3971,7 @@
       "Amateurfunkstelle der Klasse E, die ohne Anzeige nach BEMFV betrieben werden darf."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Amateurfunkstelle der Klasse A, die exterritorial betrieben wird.“.",
+    "erklaerung": "Richtig ist: DP0GVN ist eine Amateurfunkstelle der Klasse A, die exterritorial betrieben wird.\n\nDas Präfix DP kennzeichnet deutsche Amateurfunkstellen an exterritorialen Standorten, also an Orten, die nicht der deutschen Hoheit auf deutschem Staatsgebiet unterliegen — etwa Forschungsstationen in den Polargebieten oder Forschungsschiffe. Für diese Stationen gilt die Klasse A.\n\nFallstricke: Klasse E und die Befreiung von der Anzeige nach BEMFV passen nicht zum Präfix DP. Eine Klubstation der Klasse A von Angehörigen der Gaststreitkräfte hätte eine andere Rufzeichenreihe — die Gaststreitkräfte sind kein exterritorialer Standort.",
     "bild_svg": null
   },
   {
@@ -3986,7 +3986,7 @@
       "der Klasse A, die an einem exterritorialen Standort betrieben wird."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD108). Die als fachlich korrekt festgelegte Musterlösung lautet: „der Klasse A, die an einem exterritorialen Standort betrieben wird.“.",
+    "erklaerung": "Richtig ist: DP0POL ist eine Amateurfunkstelle der Klasse A, die an einem exterritorialen Standort betrieben wird.\n\nDP ist in Deutschland das Präfix für Amateurfunkstellen, die an einem exterritorialen Standort betrieben werden; auf Forschungsschiffen und in Polarforschungsstationen ist das der praktische Regelfall. Diese Stationen werden der Klasse A zugeordnet.\n\nFallstricke: Klasse E und der Verzicht auf die Anzeige nach BEMFV gehören nicht zum Präfix DP. Ein ausländischer Funkamateur ohne individuelles Rufzeichen bekommt eine Kurzzeitzuteilung in anderer Form. Und Angehörige der Gaststreitkräfte in Deutschland funken unter eigenen Rufzeichen, nicht unter DP.",
     "bild_svg": null
   },
   {
@@ -4001,7 +4001,7 @@
       "DL, DL1, DL2, DL3, DL4 oder DL5"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BD109). Die als fachlich korrekt festgelegte Musterlösung lautet: „MO, MOE, MOI, MOS, MOH oder MO5“.",
+    "erklaerung": "Richtig ist: Leistungsschwache Amateurfunksender zu Peilzwecken senden die Kennungen MO, MOE, MOI, MOS, MOH oder MO5 aus.\n\nFür das Amateurfunkpeilen werden kleine, leistungsschwache Sender ausgelegt und im Gelände versteckt. Ihre Kennung beginnt mit MO, ergänzt durch einen Zusatz wie E, I, S, H oder 5, damit sich die einzelnen Sender beim Suchen unterscheiden lassen.\n\nFallstricke: DO, DOE, DOI, DOS, DOH oder DO5 sind personengebundene Rufzeichen der Klasse E und keine Peilkennungen. DL, DL1 bis DL5 stehen für die Klasse A. Und ARDF ist die Bezeichnung der Fuchsjagd selbst, kein Rufzeichenpräfix.",
     "bild_svg": null
   },
   {
@@ -4916,7 +4916,7 @@
       "dem Gewinnen von Preisgeldern."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE301). Die als fachlich korrekt festgelegte Musterlösung lautet: „der stetigen Verbesserung von Amateurfunkanlagen und Betriebstechnik.“.",
+    "erklaerung": "Richtig ist: Der Contest dient dem Wettkampf und der stetigen Verbesserung von Amateurfunkanlagen und Betriebstechnik.\n\nUnter Wettkampfbedingungen zeigt sich, wo Antenne, Anpassung, Empfänger und Bedienung Schwächen haben. Wer viel arbeitet, verbessert Anlage und Ablauf und lernt Ausbreitungsbedingungen und Betriebstaktik kennen.\n\nFallstricke: Preisgelder sind nicht der Zweck, der Amateurfunkdienst ist wirtschaftlich uninteressant. Ein Amateurfunkzeugnis erhält man durch die Prüfung und nicht durch eine Contest-Teilnahme. Die Störfestigkeit der Empfangsgeräte der Nachbarn zu testen ist kein Zweck, sondern allenfalls ein unerwünschter Nebeneffekt.",
     "bild_svg": null
   },
   {
@@ -4931,7 +4931,7 @@
       "Um in der vorgegebenen Zeitdauer möglichst viele Verbindungen herzustellen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Um in der vorgegebenen Zeitdauer möglichst viele Verbindungen herzustellen.“.",
+    "erklaerung": "Richtig ist: Um in der vorgegebenen Zeitdauer möglichst viele Verbindungen herzustellen.\n\nEin Contest läuft über eine feste Zeit, gewertet wird die Zahl der gültigen Verbindungen, oft mit Multiplikatoren. Jede Sekunde, die der Austausch kostet, fehlt für weitere Verbindungen; deshalb genügt das Nötigste, nämlich Rufzeichen und die in der Ausschreibung geforderten Angaben.\n\nFallstricke: Das Internet spielt für den Austausch keine Rolle, die Verbindung muss über Funk stehen. Eine Zeitbegrenzung für die einzelne Verbindung gibt es nicht. Und eine Disqualifikation droht bei Regelverstößen, nicht bei längerem Reden; der Zeitdruck ist der Grund für den kurzen Austausch.",
     "bild_svg": null
   },
   {
@@ -4946,7 +4946,7 @@
       "Ich sende Rufzeichen, Signalrapport, Name, Standort und Stationsbeschreibung, damit das Logbuch der Gegenstation vollständig ist."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich übermittle die in der Ausschreibung festgelegten Daten, damit die Verbindung gewertet wird.“.",
+    "erklaerung": "Richtig ist: Ich übermittle die in der Ausschreibung festgelegten Daten, damit die Verbindung gewertet wird.\n\nJeder Contest hat sein eigenes Format, oft Rapport und eine laufende Nummer, bei manchen Wettbewerben zusätzlich Locator, Alter oder Mitgliedsnummer. Nur ein vollständiger, ausschreibungsgemäßer Austausch wird von der Auswertung als gültige Verbindung anerkannt.\n\nFallstricke: Das komplette Standard-QSO mit Name, Standort und Stationsbeschreibung kostet Zeit und bringt keine Punkte. Sich auf das Rufzeichen zu beschränken führt zur Nichtwertung. Und jede Verbindung einzeln zu entscheiden widerspricht dem Zweck, weil der Austausch vorher feststeht.",
     "bild_svg": null
   },
   {
@@ -4961,7 +4961,7 @@
       "Es wird in Telegrafie gearbeitet und die Geschwindigkeit, mit der gegeben wird, fließt in die Wertung ein."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nach jeder Verbindung überlässt die CQ-rufende Station die Frequenz der Gegenstation.“.",
+    "erklaerung": "Richtig ist: Im Sprint-Contest überlässt nach jeder Verbindung die CQ-rufende Station die Frequenz der Gegenstation.\n\nSo kommt die Gegenstation ebenfalls zum Rufen und kann ihrerseits Anrufe sammeln. Der Wechsel sorgt für gleichmäßige Aktivität auf der Frequenz und verhindert, dass eine Station sie dauerhaft belegt.\n\nFallstricke: Mit körperlicher Bewegung hat die Regel nichts zu tun, Sprint meint den zügigen Frequenzwechsel. Ein Verbot des Buchstabierens besteht nicht. Und ein Wettbewerb, in dem die Gebegeschwindigkeit in die Wertung einfließt, ist der Sprint-Contest nicht; gewertet werden Verbindungen.",
     "bild_svg": null
   },
   {
@@ -4976,7 +4976,7 @@
       "Hören einer Station mit vielen Remote-Stationen bei einem Contest."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Anrufen einer begehrten Station durch viele Amateurfunkstellen.“.",
+    "erklaerung": "Richtig ist: Im Amateurfunk meint man mit pile up das gleichzeitige Anrufen einer begehrten Station durch viele Amateurfunkstellen.\n\nTypisch ist das bei einer seltenen DX-Station, einer DX-Pedition oder einem seltenen Präfix: Viele Stationen rufen gleichzeitig, die begehrte Station hört nur Bruchstücke. Deshalb arbeitet sie oft mit Split-Verkehr und Listenbetrieb.\n\nFallstricke: Mehrere übereinander angeordnete Richtantennen beschreiben eine Antennenanordnung, nicht den Anrufsturm. Das Senden einer Station auf mehreren Frequenzen ist eine unzulässige Mehrfachbelegung. Und das Hören einer Station mit vielen Remote-Stationen bei einem Contest hat mit dem Begriff nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -4991,7 +4991,7 @@
       "möchte, dass anrufende Stationen dreimal ihren Suffix durchgeben."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE306). Die als fachlich korrekt festgelegte Musterlösung lautet: „möchte Anrufe von Stationen mit der Ziffer 3 zwischen Präfix und Suffix.“.",
+    "erklaerung": "Richtig ist: Die Station möchte Anrufe von Stationen mit der Ziffer 3 zwischen Präfix und Suffix.\n\nMit dieser Ansage wählt die begehrte Station ihre Anrufer aus, damit die Zuordnung der Rufzeichen eindeutig bleibt. Gemeint sind Stationen, deren Rufzeichen die Ziffer 3 enthält; alle anderen warten oder rufen später erneut.\n\nFallstricke: Ein dreistelliges Suffix ist nicht gemeint, die Ziffer steht mitten im Rufzeichen. Auch eine Liste mit drei anrufenden Stationen oder das dreimalige Durchgeben des Suffix sind keine Erklärung; die Angabe bezieht sich allein auf die Ziffer im Rufzeichen.",
     "bild_svg": null
   },
   {
@@ -5006,7 +5006,7 @@
       "Eine gut hörbare andere Station nimmt anrufende Stationen in eine Liste und ruft später diese Stationen zur Aufnahme einer Funkverbindung mit der seltenen Station auf."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE307). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine gut hörbare andere Station nimmt anrufende Stationen in eine Liste und ruft später diese Stationen zur Aufnahme einer Funkverbindung mit der seltenen Station auf.“.",
+    "erklaerung": "Richtig ist: Eine gut hörbare andere Station nimmt anrufende Stationen in eine Liste und ruft später diese Stationen zur Aufnahme einer Funkverbindung mit der seltenen Station auf.\n\nDie seltene Station hört die vielen Anrufer nicht einzeln. Ein Helfer, oft in der Nähe des DX-Gebiets, sammelt die Rufzeichen und gibt sie geordnet weiter, damit keine Verbindung durch gleichzeitiges Rufen verloren geht.\n\nFallstricke: Eine Veröffentlichung der gearbeiteten Stationen in Zeitschriften ist die QSL-Liste und kein Listenbetrieb. Alphabetisches Aufrufen nach Landeskenner beschreibt eine andere Betriebsweise. Und eine reine Weitergabe per Internet übergeht die Rolle der gut hörbaren Station.",
     "bild_svg": null
   },
   {
@@ -5021,7 +5021,7 @@
       "Teilen einer Frequenz zwischen zwei Relaisfunkstellen"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE308). Die als fachlich korrekt festgelegte Musterlösung lautet: „Senden und Empfangen auf unterschiedlichen Frequenzen“.",
+    "erklaerung": "Richtig ist: Split-Verkehr bedeutet Senden und Empfangen auf unterschiedlichen Frequenzen.\n\nDie begehrte Station sendet auf einer Frequenz und hört in einem anderen Bereich, damit die Anrufer sich nicht gegenseitig auf ihrer Sendefrequenz stören. Man stellt dazu den Split-Betrieb am Gerät ein und setzt die Anrufe im angegebenen Hörbereich ab.\n\nFallstricke: Mehr als ein Funkgerät ist nicht gemeint, Split bezeichnet Frequenzen und nicht die Gerätezahl. Unterschiedliche Übertragungsverfahren in einem QSO sind etwas anderes. Und das Teilen einer Frequenz zwischen zwei Relaisfunkstellen hat mit Split-Verkehr nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -5036,7 +5036,7 @@
       "bittet anrufende Stationen in dem angegebenen Bereich CW zu verwenden."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE309). Die als fachlich korrekt festgelegte Musterlösung lautet: „hört oberhalb ihrer Sendefrequenz auf wechselnden Frequenzen im angegebenen Bereich.“.",
+    "erklaerung": "Richtig ist: Die Station hört oberhalb ihrer Sendefrequenz auf wechselnden Frequenzen im angegebenen Bereich.\n\nDie Angabe „split up 14270 to 14280“ bedeutet: Sie sendet auf ihrer Frequenz und hört im Bereich von 14270 bis 14280 kHz. Anrufer rufen also oberhalb, verteilt in diesem Fenster, und wechseln die Frequenz, wenn sie nicht gehört wurden.\n\nFallstricke: Mit einer Bandbreite von 10 kHz hat die Angabe nichts zu tun. Es ist kein Wechsel der eigenen Sendefrequenz angekündigt, die Station bleibt, wo sie ist. Und CW ist nicht verlangt, die Angabe betrifft nur die Lage der Hörfrequenz.",
     "bild_svg": null
   },
   {
@@ -5051,7 +5051,7 @@
       "Die rufende Station hört 5 Minuten später auf ihrer eigenen Sendefrequenz. Ich muss also bei meinem Anruf 5 Minuten später senden und vorher prüfen, ob die Frequenz frei ist."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE310). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die rufende Station hört 5 kHz oberhalb ihrer eigenen Sendefrequenz. Ich muss also bei meinem Anruf 5 kHz höher senden.“.",
+    "erklaerung": "Richtig ist: Die rufende Station hört 5 kHz oberhalb ihrer eigenen Sendefrequenz. Ich muss also bei meinem Anruf 5 kHz höher senden.\n\nDie Angabe ist eine Kurzform für Split-Betrieb mit kleinem Versatz: Die Station sendet auf ihrer Frequenz und empfängt 5 kHz darüber. Ich stelle meinen Sender auf die höhere Frequenz, prüfe vorher, ob sie frei ist, und rufe dort.\n\nFallstricke: Wer die Station 5 kHz höher vermutet und dort empfängt, verwechselt Sende- und Empfangsfrequenz. Eine Warteliste, bei der der Anruf an fünfter Stelle behandelt wird, gibt es nicht. Und fünf Minuten sind keine Zeitangabe, sondern der Versatz in kHz.",
     "bild_svg": null
   },
   {
@@ -5081,7 +5081,7 @@
       "Es ist ein internationaler Funkwettbewerb."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE312). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist eine Amateurfunkexpedition zu Ländern oder Inseln, die selten im Amateurfunk zu hören sind.“.",
+    "erklaerung": "Richtig ist: Es ist eine Amateurfunkexpedition zu Ländern oder Inseln, die selten im Amateurfunk zu hören sind.\n\nFunkamateure reisen mit Gerät und Antennen in entlegene Gebiete, um von dort Verbindungen in die Welt zu ermöglichen. Solche Ziele sind für Diplome begehrt, deshalb ist der Anrufsturm groß und der Betrieb oft mit Split und Listenbetrieb organisiert.\n\nFallstricke: Eine weltweite Aktivitätswoche ist eine Verbandsaktion oder ein Contest und keine Expedition. Eine Zusammenstellung der begehrten Länder ist die Länderliste für Diplome. Und ein internationaler Funkwettbewerb findet nicht an einem seltenen Standort statt.",
     "bild_svg": null
   },
   {
@@ -5096,7 +5096,7 @@
       "Bei der Fuchsjagd wird versucht, den Weg von mobilen Kleinsendern zu verfolgen und dabei ein Muster zu erkennen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE313). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist ein Funkpeilwettbewerb, wobei mit Hilfe von tragbaren Peilempfängern versteckte Kleinsender im KW- oder UKW-Bereich, die nur kurzzeitig senden, aufzufinden sind.“.",
+    "erklaerung": "Richtig ist: Es ist ein Funkpeilwettbewerb, wobei mit Hilfe von tragbaren Peilempfängern versteckte Kleinsender im KW- oder UKW-Bereich, die nur kurzzeitig senden, aufzufinden sind.\n\nDie sogenannten Füchse werden im Gelände versteckt und senden nur in kurzen Zeitfenstern. Mit Peilantenne und Empfänger bestimmt man die Richtung, bis sich die Peilstrahlen am Sender treffen; gewertet werden Zeit und Zahl der gefundenen Füchse.\n\nFallstricke: Die Veranstaltung richtet sich an Funkamateure und nicht ausschließlich an SWL. Ein Wettbewerb mit möglichst vielen Ländern ist ein DX-Contest und keine Fuchsjagd. Das Verfolgen des Wegs mobiler Kleinsender beschreibt eine andere Aufgabe, hier liegt der Sender versteckt an einem Ort.",
     "bild_svg": null
   },
   {
@@ -5351,7 +5351,7 @@
       "Prudence und TTT"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Mayday und SOS“.",
+    "erklaerung": "Richtig ist: Die internationalen Notzeichen außerhalb des Amateurfunks heißen Mayday und SOS.\n\nMayday wird im Sprechfunk gerufen, SOS wird im Morsefunk gegeben. Beide Zeichen sind im mobilen See- und Flugfunk die Notzeichen und dort streng geschützt; sie kündigen eine unmittelbare Gefahr für Menschenleben an.\n\nFallstricke: Securité ist das Sicherheits- oder Warnzeichen und kein Notzeichen. Die Wortpaare Distresse und DDD sowie Prudence und TTT sind keine gültigen internationalen Notzeichen — Distress bezeichnet im Englischen den Notfall, ist aber nicht das gesprochene Signal.",
     "bild_svg": null
   },
   {
@@ -5366,7 +5366,7 @@
       "SOS nicht, aber Mayday im Notfall."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein“.",
+    "erklaerung": "Richtig ist: Nein, im Notfall dürfen Sie SOS oder Mayday innerhalb des Amateurfunks nicht gebrauchen.\n\nSOS und Mayday sind die Notzeichen der internationalen mobilen Dienste, vor allem des See- und Flugfunkdienstes, und dort geschützt. Im Amateurfunk wird ein Notfall als Notmeldung abgewickelt: Sie schildern die Lage und lassen Hilfe über den aufgenommenen Funkpartner organisieren.\n\nFallstricke: Die Antworten, nur SOS oder nur Mayday sei im Notfall erlaubt, sind falsch — beide Zeichen liegen außerhalb des Amateurfunkdienstes. Und ein schlichtes Ja ist ebenfalls unzutreffend.",
     "bild_svg": null
   },
   {
@@ -5381,7 +5381,7 @@
       "Ich rufe per Funk einen Funkamateur und fordere diesen auf, die Polizei oder Rettungsleitstelle zu informieren."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich rufe per Funk einen Funkamateur und fordere diesen auf, die Polizei oder Rettungsleitstelle zu informieren.“.",
+    "erklaerung": "Richtig ist: Ich rufe per Funk einen Funkamateur und fordere diesen auf, die Polizei oder Rettungsleitstelle zu informieren.\n\nHier geht es nicht um ein Notzeichen, sondern um die Weiterleitung einer Notmeldung. Sie sprechen einen erreichbaren Funkamateur an und bitten ihn, die Rettungsleitstelle oder die Polizei zu alarmieren; der Amateurfunk wird damit zum Verbindungsglied, wenn das Mobiltelefonnetz ausfällt.\n\nFallstricke: Hilfe abzulehnen, weil Informationen für Dritte unzulässig seien oder Notzeichen verboten sind, ist falsch — in Notfällen ist die Weiterleitung gerade erlaubt. Und dreimal MAYDAY zu rufen ist der falsche Weg, weil dieses Zeichen im Amateurfunkdienst nicht verwendet werden darf.",
     "bild_svg": null
   },
   {
@@ -5396,7 +5396,7 @@
       "Ich wechsle die Frequenz oder schalte ab."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich höre aufmerksam zu und notiere alle wichtigen Informationen.“.",
+    "erklaerung": "Richtig ist: Ich höre aufmerksam zu und notiere alle wichtigen Informationen.\n\nWer eine Notmeldung hört, ist zuerst Zuhörer und Mitschreiber: Rufzeichen, Standort, Art der Notlage, Zahl der Betroffenen, Frequenz und Uhrzeit. Erst wenn keine Rettungsorganisation und keine andere Station antwortet, werden Sie selbst aktiv.\n\nFallstricke: Den eigenen Sender auf der Frequenz abzustimmen stört die laufende Notmeldung. Selbst dreimal MAYDAY zu senden ist falsch, weil dieses Notzeichen im Amateurfunkdienst nicht verwendet werden darf. Und die Frequenz zu wechseln oder abzuschalten verhindert, dass Hilfe organisiert wird.",
     "bild_svg": null
   },
   {
@@ -5411,7 +5411,7 @@
       "Ich biete zwischen zwei Durchgängen meine Hilfe an."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich störe auf keinen Fall den Funkbetrieb.“.",
+    "erklaerung": "Richtig ist: Ich störe auf keinen Fall den Funkbetrieb.\n\nSobald eine Rettungsorganisation oder eine andere zuständige Stelle die Notmeldung beantwortet hat, übernimmt sie den Notverkehr. Die Frequenz bleibt dann für alles andere gesperrt: Sie hören mit, senden aber nicht und halten die Leitung für Rückfragen frei.\n\nFallstricke: Möglichst viele Funkamateure um Hilfe zu bitten bringt Unruhe auf die Frequenz. Die eigene Hilfe zwischen zwei Durchgängen anzubieten stört den Notverkehr ebenfalls. Und den Sender auf der Frequenz abzustimmen ist in dieser Lage ein Störsignal.",
     "bild_svg": null
   },
   {
@@ -5426,7 +5426,7 @@
       "Ich warte etwa eine Stunde, ob sich eine Rettungsorganisation meldet."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich beantworte den Ruf und informiere die Polizei oder Rettungsleitstelle.“.",
+    "erklaerung": "Richtig ist: Ich beantworte den Ruf und informiere die Polizei oder Rettungsleitstelle.\n\nBleibt eine Notmeldung unbeantwortet und Sie könnten helfen, sind Sie gefragt. Sie beantworten den Ruf, nehmen die Angaben auf und geben Sie an Polizei oder Rettungsleitstelle weiter — der Amateurfunk ersetzt dann das fehlende Telefonnetz.\n\nFallstricke: Das Gerät abzuschalten, um keine Probleme zu bekommen, unterlässt die gebotene Hilfe. Die Notmeldung auf derselben Frequenz zu wiederholen bringt keine Rettungskräfte. Und eine Stunde zu warten kostet im Notfall entscheidende Zeit.",
     "bild_svg": null
   },
   {
@@ -5441,7 +5441,7 @@
       "Ich informiere die Medien, damit über den Rettungseinsatz live berichtet werden kann."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich bleibe erreichbar und gebe Informationen weiter, bis Hilfe eingetroffen ist.“.",
+    "erklaerung": "Richtig ist: Ich bleibe erreichbar und gebe Informationen weiter, bis Hilfe eingetroffen ist.\n\nMit der Weitermeldung ist die Hilfe noch nicht vor Ort. Vorbildlich ist deshalb, am Gerät zu bleiben, für Rückfragen der Rettungsleitstelle bereitzustehen und weitere Angaben etwa zu Zufahrt, Gelände oder Zustand der Betroffenen weiterzugeben.\n\nFallstricke: Bei der Polizei oder Rettungsleitstelle regelmäßig nachzufragen blockiert deren Leitungen. Das Funkgerät abzuschalten beendet die Unterstützung, obwohl sie noch gebraucht wird. Und die Medien zu informieren gehört nicht zur Hilfeleistung.",
     "bild_svg": null
   },
   {
@@ -5456,7 +5456,7 @@
       "01:00 MESZ am 17. August (Ortsdatum)"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF108). Die als fachlich korrekt festgelegte Musterlösung lautet: „01:00 MESZ am 17. August (Ortsdatum)“.",
+    "erklaerung": "Richtig ist: 01:00 MESZ am 17. August (Ortsdatum). Rechnung: 23:00 UTC + 2 Stunden Zeitversatz der MESZ = 01:00 Uhr des Folgetags.\n\nIn Deutschland gilt im Sommer die mitteleuropäische Sommerzeit, also UTC + 2 Stunden, im Winter die MEZ mit UTC + 1 Stunde. Die Uhr in Deutschland geht der Weltzeit voraus, deshalb liegt der verabredete Zeitpunkt hier bereits am nächsten Kalendertag.\n\nFallstricke: 21:00 und 22:00 MESZ entstehen, wenn man den Versatz abzieht statt hinzuzurechnen oder mit nur einer Stunde rechnet. 00:00 MESZ am 18. August verschiebt das Datum einen Tag zu weit.",
     "bild_svg": null
   },
   {
@@ -5471,7 +5471,7 @@
       "erst nach vorheriger Ankündigung durch die IARU verwendet werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BF109). Die als fachlich korrekt festgelegte Musterlösung lautet: „in der ITU-Region 1 dem Notfunkverkehr dienen und für diesen freigehalten werden.“.",
+    "erklaerung": "Richtig ist: Diese Frequenzen sollen in der ITU-Region 1 dem Notfunkverkehr dienen und für diesen freigehalten werden.\n\nDie IARU hat auf 3760, 7110, 14 300, 18 160 und 21 360 kHz Aktivitätszentren für Notfunk eingerichtet. Sie sind keine ausschließlich Rettungsdiensten vorbehaltenen Kanäle, sondern Zentren, auf denen Funkamateure im Notfall zusammenfinden und die im Übrigen für den Notfunkverkehr freigehalten werden.\n\nFallstricke: Eine dauernde Abhörpflicht über einen zweiten VFO besteht nicht. Eine vorherige Ankündigung durch die IARU ist nicht nötig. Und exklusiv den Rettungsdiensten vorbehalten sind die Frequenzen gerade nicht.",
     "bild_svg": null
   },
   {
@@ -5486,7 +5486,7 @@
       "Es ist das Stationstagebuch, das jeder Funkamateur führen muss."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist das Stationstagebuch, das ein Funkamateur freiwillig führt oder in besonderen Fällen führen muss.“.",
+    "erklaerung": "Richtig ist: Es ist das Stationstagebuch, das ein Funkamateur freiwillig führt oder in besonderen Fällen führen muss.\n\nIm Logbuch hält man Datum, Uhrzeit in UTC, Band oder Frequenz, Betriebsart, Gegenstation und Rapport fest. Normalerweise ist die Führung freiwillig, angeordnet werden kann sie im Einzelfall von der Bundesnetzagentur. Für Diplome und QSL-Karten ist es der eigene Nachweis.\n\nFallstricke: Die Behauptung, jeder Funkamateur müsse ein Logbuch führen, ist falsch. Die Dokumentation der Sicherheitsabstände gehört zum Personenschutz und nicht ins Logbuch. Und ein Verzeichnis aller Geräte und Antennen beschreibt die Station, nicht die Funkverbindungen.",
     "bild_svg": null
   },
   {
@@ -5501,7 +5501,7 @@
       "Es muss jederzeit ein Ausdruck des Logbuches vorhanden sein."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Daten müssen, wie auch beim Papierlogbuch, über eine bestimmte Zeit einsehbar sein.“.",
+    "erklaerung": "Richtig ist: Die Daten müssen, wie auch beim Papierlogbuch, über eine bestimmte Zeit einsehbar sein.\n\nAuch ein elektronisches Logbuch muss im angeordneten Fall die Betriebsdaten nachvollziehbar dokumentieren. Es kommt nicht auf das Programm an, sondern darauf, dass die Aufzeichnungen vollständig, unverändert und über den geforderten Zeitraum abrufbar bleiben.\n\nFallstricke: Ein zusätzliches Papierlogbuch ist nicht verlangt, sonst wäre die Computerführung sinnlos. Lesbarkeit mit einem Textverarbeitungsprogramm und ein ständig vorhandener Ausdruck sind Formvorgaben, die die Regelung nicht kennt.",
     "bild_svg": null
   },
   {
@@ -5516,7 +5516,7 @@
       "Es sollte ein Logbuchprogramm genutzt werden, welches ermöglicht, die Daten in der Cloud zu speichern."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Logbuchdaten müssen verfügbar bleiben, um die Betriebsdaten bei eventuellen späteren Überprüfungen einsehen zu können.“.",
+    "erklaerung": "Richtig ist: Die Logbuchdaten müssen verfügbar bleiben, um die Betriebsdaten bei eventuellen späteren Überprüfungen einsehen zu können.\n\nBei einem Softwarewechsel ist deshalb darauf zu achten, dass alle alten Datensätze übernommen oder in einem lesbaren Format aufbewahrt werden. Entscheidend ist die Verfügbarkeit der Aufzeichnungen, nicht das Programm.\n\nFallstricke: Eine 64-bit-Version oder eine Cloud-Lösung ist keine Vorgabe der Logbuchführung. Das Löschen der alten Software ist besonders riskant, weil die Daten dann nicht mehr lesbar sind; genau das soll vermieden werden.",
     "bild_svg": null
   },
   {
@@ -5531,7 +5531,7 @@
       "eine Reservierungsbestätigung für die Teilnahme an einer Amateurfunkrunde. Sie sichert dem Funkamateur einen Listenplatz in der Runde."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG104). Die als fachlich korrekt festgelegte Musterlösung lautet: „die Bestätigung einer Amateurfunkverbindung. Sie dient z. B. als Beleg bei der Beantragung von Amateurfunk-Diplomen.“.",
+    "erklaerung": "Richtig ist: Die QSL-Karte ist die Bestätigung einer Amateurfunkverbindung. Sie dient z. B. als Beleg bei der Beantragung von Amateurfunk-Diplomen.\n\nDie Karte wird nach der Verbindung ausgefüllt und über den QSL-Manager, das QSL-Büro des Verbands oder direkt versandt. Sie nennt Rufzeichen, Datum, Uhrzeit in UTC, Band, Betriebsart und Rapport und ist damit der klassische Nachweis für Diplome.\n\nFallstricke: Eine Bescheinigung über die Mitgliedschaft in einer Vereinigung ist keine QSL-Karte. Eine Landkarte mit Standorten für ortsgebundene Wettbewerbe ist eine Karte und keine Bestätigung. Und die Reservierung eines Listenplatzes in einer Runde ist eine Anmeldung, keine QSO-Bestätigung.",
     "bild_svg": null
   },
   {
@@ -5546,7 +5546,7 @@
       "Rufzeichen der Gegenstation, Datum und Uhrzeit der Funkverbindung in UTC, Frequenz, Übertragungsverfahren, Angaben über das Funkwetter und die Unterschrift des Operators"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verwendetes Rufzeichen, Rufzeichen der Gegenstation, Datum und Uhrzeit der Funkverbindung in UTC, Band, Übertragungsverfahren und Signal-Rapport“.",
+    "erklaerung": "Richtig ist: Verwendetes Rufzeichen, Rufzeichen der Gegenstation, Datum und Uhrzeit der Funkverbindung in UTC, Band, Übertragungsverfahren und Signal-Rapport.\n\nDiese Angaben bezeichnen die Verbindung eindeutig. Die Uhrzeit in UTC verhindert Zeitzonenfehler, Band und Betriebsart erlauben die Zuordnung, der Rapport belegt die Qualität. Angaben wie Name, Standort, Locator oder Leistung sind üblich, aber nicht Mindestinhalt.\n\nFallstricke: Die übrigen Vorschläge nennen teils nur eine Seite des Kontakts oder lassen das eigene Rufzeichen weg, und sie zählen Zusatzangaben wie genaue Frequenz, Funkwetter, Ausrüstung oder Unterschrift auf. Damit gehen sie über das Minimum hinaus.",
     "bild_svg": null
   },
   {
@@ -5561,7 +5561,7 @@
       "der Ortszeit des Funkpartners eingetragen werden, damit es zu keinen Verwechselungen kommt."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG106). Die als fachlich korrekt festgelegte Musterlösung lautet: „der koordinierten Weltzeit (UTC) eingetragen werden, um Funkpartnern im Ausland das Auffinden im Logbuch zu erleichtern.“.",
+    "erklaerung": "Richtig ist: Die Uhrzeiten sollten in der koordinierten Weltzeit (UTC) eingetragen werden, um Funkpartnern im Ausland das Auffinden im Logbuch zu erleichtern.\n\nUTC gilt weltweit und ist unabhängig von Zeitzonen und Sommerzeit. Beide Seiten tragen dieselbe Zahl ein, sodass die Zuordnung der Verbindung ohne Umrechnung klappt und der Funkpartner den Eintrag sofort findet.\n\nFallstricke: Die eigene Ortszeit oder die Ortszeit des Funkpartners führen zu Verwechslungen, weil dieselbe Verbindung dann in zwei verschiedenen Zonen zwei verschiedene Zahlen hätte. Die doppelte Angabe in beiden Ortszeiten ist unnötig kompliziert und keine Vorgabe.",
     "bild_svg": null
   },
   {
@@ -5576,7 +5576,7 @@
       "13:30 UTC"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG107). Die als fachlich korrekt festgelegte Musterlösung lautet: „14:30 UTC“.",
+    "erklaerung": "Richtig ist: 14:30 UTC.\n\nMEZ ist die Mitteleuropäische Zeit mit UTC plus 1 Stunde. Bei 15:30 MEZ zieht man eine Stunde ab und erhält 14:30 UTC, die Angabe für die QSL-Karte.\n\nFallstricke: 16:30 UTC und 17:30 UTC entstehen, wenn man die Stunde in die falsche Richtung rechnet oder zwei Stunden aufschlägt. 13:30 UTC wäre die Umrechnung für die Sommerzeit mit zwei Stunden Abstand; im Winter gilt dieser Versatz nicht.",
     "bild_svg": null
   },
   {
@@ -5591,7 +5591,7 @@
       "13:30 UTC"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG108). Die als fachlich korrekt festgelegte Musterlösung lautet: „11:30 UTC“.",
+    "erklaerung": "Richtig ist: 11:30 UTC.\n\nMESZ ist die Mitteleuropäische Sommerzeit mit UTC plus 2 Stunden. Bei 13:30 MESZ sind also zwei Stunden abzuziehen, das ergibt 11:30 UTC auf der QSL-Karte.\n\nFallstricke: 12:30 UTC passt zur Winterzeit mit nur einer Stunde Abstand. 13:30 UTC übernimmt die Ortszeit unverändert, und 14:30 UTC rechnet in die falsche Richtung.",
     "bild_svg": null
   },
   {
@@ -5606,7 +5606,7 @@
       "Ich schaue im Callbook nach der Adresse von HZ1HZ und schicke die Karte direkt."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich sende meine QSL-Karte via K8PYD, weil dieser der QSL-Manager von HZ1HZ ist.“.",
+    "erklaerung": "Richtig ist: Ich sende meine QSL-Karte via K8PYD, weil dieser der QSL-Manager von HZ1HZ ist.\n\nDie Angabe „QSL via K8PYD“ nennt die Gegenadresse für die Karte: Der Manager sammelt die Karten für die Station und leitet sie weiter. Karte, Logbuchdaten und Rückporto gehen also an den Manager und nicht an die DX-Station selbst.\n\nFallstricke: Die Karte via HZ1HZ zu senden verwechselt Station und Manager; der QSO-Partner waren Sie selbst. Warten hilft nicht, denn der Manager braucht Ihre Karte. Die Direktadresse im Callbook zu suchen widerspricht der ausdrücklichen Manager-Angabe.",
     "bild_svg": null
   },
   {
@@ -5621,7 +5621,7 @@
       "Ich finde diese in der internationalen Amateurfunk-Rufzeichenliste (Callbook) oder aus Informationen des Internets."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ich finde diese in der internationalen Amateurfunk-Rufzeichenliste (Callbook) oder aus Informationen des Internets.“.",
+    "erklaerung": "Richtig ist: Ich finde diese in der internationalen Amateurfunk-Rufzeichenliste (Callbook) oder aus Informationen des Internets.\n\nDas Callbook verzeichnet Rufzeichen mit Namen und Anschrift, heute meist als Online-Datenbank. Zusätzlich nennen QSL-Manager-Datenbanken und Clubseiten die Versandwege. Für deutsche Rufzeichen hilft die Rufzeichenliste der Bundesnetzagentur.\n\nFallstricke: Das internationale Telefonbuch führt keine Rufzeichen. Die VO Funk ist die Vollzugsordnung Funk und enthält Betriebsregeln, keine Adressen. Und die Rufzeichenliste der Bundesnetzagentur deckt deutsche Rufzeichen ab und hilft bei ausländischen Stationen nicht.",
     "bild_svg": null
   },
   {
@@ -5636,7 +5636,7 @@
       "die BNetzA als unabhängige Stelle"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BG111). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektronische QSL-Karten oder Logbuch-Upload“.",
+    "erklaerung": "Richtig ist: Als Alternative zur QSL-Karte sind Bestätigungen durch elektronische QSL-Karten oder Logbuch-Upload üblich.\n\nViele Stationen bestätigen eine Verbindung per E-Mail oder über Dienste, bei denen die Gegenstation die Logdaten online abgleicht. Für zahlreiche Diplome werden solche elektronischen Bestätigungen anerkannt, sodass die Papierkarte nicht mehr zwingend nötig ist.\n\nFallstricke: Intruder Monitoring ist eine Beobachtungsaktion der Verbände gegen Störer und keine Bestätigung. Ein Notar oder ein SWL-Fachanwalt beurkundet keine Funkverbindung. Und die Bundesnetzagentur ist Aufsichtsbehörde, sie führt keine QSL-Vermittlung durch.",
     "bild_svg": null
   },
   {
@@ -6176,7 +6176,7 @@
       "Ein elektromagnetisches Feld entsteht, wenn eine zeitlich konstante Spannung an einem elektrischen Leiter anliegt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB301). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein elektromagnetisches Feld entsteht, wenn ein zeitlich veränderlicher Strom durch einen elektrischen Leiter fließt.“.",
+    "erklaerung": "Richtig ist: Ein elektromagnetisches Feld entsteht, wenn ein zeitlich veränderlicher Strom durch einen elektrischen Leiter fließt.\n\nNur ein sich ändernder Strom erzeugt ein sich änderndes Magnetfeld, und dieses induziert wiederum ein elektrisches Feld. Beide Felder treiben sich wechselseitig an und lösen sich als Welle vom Leiter ab. Merksatz: Ohne zeitliche Änderung gibt es keine Abstrahlung.\n\nFallstricke: Ein zeitlich konstanter Strom liefert nur ein statisches Magnetfeld, das nicht abgestrahlt wird. Eine konstante Spannung an einem Isolator oder an einem Leiter erzeugt ebenfalls kein zeitlich wechselndes Feld; entscheidend ist die Änderung, nicht das bloße Vorhandensein von Spannung oder Strom.",
     "bild_svg": null
   },
   {
@@ -6191,7 +6191,7 @@
       "durch die unabhängige Ausbreitung von elektrischem und magnetischem Feld."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB302). Die als fachlich korrekt festgelegte Musterlösung lautet: „durch eine Wechselwirkung zwischen elektrischem und magnetischem Feld.“.",
+    "erklaerung": "Richtig ist: Die Ausbreitung erfolgt durch eine Wechselwirkung zwischen elektrischem und magnetischem Feld.\n\nJede Änderung des elektrischen Feldes erzeugt ein magnetisches Feld und jede Änderung des magnetischen Feldes ein elektrisches. Dadurch pflanzt sich die Welle ohne weitere Quelle fort; im Fernfeld sind beide Komponenten gleichphasig, stehen senkrecht aufeinander und senkrecht zur Laufrichtung.\n\nFallstricke: Die Aussage, die Ausbreitung erfolge nur über das magnetische oder nur über das elektrische Feld, ist falsch, weil beide Komponenten gleichwertig beteiligt sind; das Nahfeld spielt für die Ausbreitung keine Rolle. Eine unabhängige Ausbreitung beider Felder gibt es nicht, gerade das wechselseitige Ineinandergreifen hält die Welle am Leben.",
     "bild_svg": null
   },
   {
@@ -6206,7 +6206,7 @@
       "90°."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB303). Die als fachlich korrekt festgelegte Musterlösung lautet: „90°.“.",
+    "erklaerung": "Richtig ist: 90°.\n\nIm ungestörten Fernfeld ist die elektromagnetische Welle eine Transversalwelle: elektrisches Feld, magnetisches Feld und Ausbreitungsrichtung stehen paarweise senkrecht aufeinander. Beide Feldvektoren schwingen also quer zur Laufrichtung.\n\nFallstricke: 360° entspricht einer Parallelstellung der Feldvektoren, die es bei einer Querwelle nicht gibt. 180° meint die Gegenphase zweier Größen und nicht den Winkel zwischen E-Feld und H-Feld. 45° ist ein Verlegenheitswert ohne physikalische Begründung.",
     "bild_svg": null
   },
   {
@@ -6221,7 +6221,7 @@
       "Die E-Feldkomponente und die H-Feldkomponente sind phasengleich und sind parallel zueinander. Die Ausbreitungsrichtung verläuft dazu in einem rechten Winkel."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die E-Feldkomponente, die H-Feldkomponente und die Ausbreitungsrichtung stehen in einem rechten Winkel zueinander.“.",
+    "erklaerung": "Richtig ist: Die E-Feldkomponente, die H-Feldkomponente und die Ausbreitungsrichtung stehen in einem rechten Winkel zueinander.\n\nIm Fernfeld bilden E-Feld, H-Feld und der S-Vektor (Ausbreitungsrichtung) ein rechtwinkliges Dreibein. E und H sind dabei phasengleich, ihr Amplitudenverhältnis entspricht dem Freiraumwellenwiderstand.\n\nFallstricke: Ein rechter Winkel allein zwischen E und H genügt nicht, wenn die Ausbreitungsrichtung keine feste Beziehung dazu hat. Eine Ausbreitungsrichtung parallel zur E-Feldkomponente und senkrecht zur H-Feldkomponente widerspricht der Querwelle. Die Aussage mit parallelen, phasengleichen Feldern ist ebenfalls falsch: phasengleich ja, parallel niemals.",
     "bild_svg": null
   },
   {
@@ -6236,7 +6236,7 @@
       "des magnetischen Nordpols (relativ zur Antenne) bestimmt."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB305). Die als fachlich korrekt festgelegte Musterlösung lautet: „des elektrischen Feldes (Vektor des E-Feldes) bestimmt.“.",
+    "erklaerung": "Richtig ist: Die Polarisation wird durch die Richtung des elektrischen Feldes (Vektor des E-Feldes) bestimmt.\n\nDie Polarisation beschreibt, in welcher Ebene der E-Vektor schwingt: bei linearer Polarisation bleibt diese Ebene fest, bei zirkularer dreht sich der Vektor um die Laufrichtung. Weil die wirksame Empfangsantenne auf das elektrische Feld reagiert, liest man die Polarisation stets an der E-Komponente ab.\n\nFallstricke: Der S-Vektor (Poynting-Vektor) zeigt die Ausbreitungsrichtung und damit den Energietransport, nicht die Schwingungsebene. Der Nahfeldbereich spielt für die Definition der Polarisation keine Rolle. Der magnetische Nordpol beschreibt eine geografische Richtung und hat mit der Polarisation einer elektromagnetischen Welle nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -6251,7 +6251,7 @@
       "Vertikale Polarisation"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Horizontale Polarisation“.",
+    "erklaerung": "Richtig ist: Horizontale Polarisation.\n\nIn der Momentaufnahme schwingen die Vektoren des elektrischen Feldes waagerecht, parallel zur eingezeichneten Erdoberfläche, während die gestrichelten Vektoren des magnetischen Feldes senkrecht stehen. Maßgeblich ist allein die Richtung des E-Feldes, und die liegt hier waagerecht.\n\nFallstricke: Vertikale Polarisation würde ein senkrecht schwingendes E-Feld verlangen; senkrecht steht in der Skizze aber das H-Feld. Rechts- oder linkszirkulare Polarisation setzt einen E-Vektor voraus, der um die Laufrichtung rotiert; hier bleibt seine Schwingungsebene fest.",
     "bild_svg": "question_images/EB306.png"
   },
   {
@@ -6266,7 +6266,7 @@
       "Linkszirkulare Polarisation"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB307). Die als fachlich korrekt festgelegte Musterlösung lautet: „Vertikale Polarisation“.",
+    "erklaerung": "Richtig ist: Vertikale Polarisation.\n\nDie Momentaufnahme zeigt das elektrische Feld als senkrecht schwingende durchgezogene Kurve mit nach oben und unten weisenden Pfeilen, während das magnetische Feld gestrichelt waagerecht schwingt. Für die Polarisation ist die E-Feldrichtung entscheidend, hier also senkrecht zur Erdoberfläche.\n\nFallstricke: Horizontale Polarisation würde ein waagerecht schwingendes E-Feld erfordern; waagerecht liegt in dieser Skizze jedoch das H-Feld. Rechts- oder linkszirkulare Polarisation würde eine Drehung des E-Vektors um die Ausbreitungsrichtung zeigen; die Skizze stellt eine feste Schwingungsebene dar.",
     "bild_svg": "question_images/EB307.png"
   },
   {
@@ -6281,7 +6281,7 @@
       "Horizontale Polarisation"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB308). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zirkulare Polarisation“.",
+    "erklaerung": "Richtig ist: Zirkulare Polarisation.\n\nDie Skizze zeigt keinen festen Schwingungsvektor: Die Spitze des Feldvektors durchläuft um die Laufrichtung S eine Schraubenlinie, ihr Betrag bleibt dabei gleich, die Richtung dreht sich stetig. Genau das kennzeichnet die zirkulare Polarisation, bei der E-Feld und H-Feld um 90° phasenversetzt sind.\n\nFallstricke: Horizontale oder vertikale Polarisation setzt eine feste Schwingungsebene voraus. Auch eine diagonale Polarisation ist linear und hätte eine feste Ebene; die gezeigte Rotation um die Ausbreitungsachse passt zu keiner dieser drei Möglichkeiten.",
     "bild_svg": "question_images/EB308.png"
   },
   {
@@ -6296,7 +6296,7 @@
       "rechtsdrehend."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB309). Die als fachlich korrekt festgelegte Musterlösung lautet: „horizontal.“.",
+    "erklaerung": "Richtig ist: horizontal.\n\nDie Skizze zeigt eine Yagi-Uda-Richtantenne, deren Elemente waagerecht gespannt sind: Reflektor, Dipol und Direktoren liegen parallel zueinander in einer waagerechten Ebene. Bei einer linear polarisierten Antenne schwingt das elektrische Feld parallel zu den Stabelementen, hier also waagerecht.\n\nFallstricke: Vertikal wäre die Polarisation, wenn die Elemente senkrecht am Mast hängen. Links- oder rechtsdrehend entsteht nur bei gekreuzten, phasenversetzt gespeisten Elementen oder bei einer Wendelantenne; eine Yagi mit parallelen Elementen strahlt linear.",
     "bild_svg": "question_images/EB309.png"
   },
   {
@@ -6311,7 +6311,7 @@
       "rechtsdrehend."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB310). Die als fachlich korrekt festgelegte Musterlösung lautet: „vertikal.“.",
+    "erklaerung": "Richtig ist: vertikal.\n\nDie Skizze zeigt eine Yagi-Uda-Richtantenne mit senkrecht am Mast hängenden Elementen: Reflektor, Dipol und Direktoren liegen parallel zueinander in einer senkrechten Ebene. Da das elektrische Feld parallel zu den Stabelementen schwingt, ist die Polarisation in Hauptstrahlrichtung senkrecht.\n\nFallstricke: Horizontal wäre die Polarisation, wenn die Elemente waagerecht gespannt sind. Links- oder rechtsdrehend verlangt gekreuzte, phasenversetzt gespeiste Elemente oder eine Wendelantenne; hier strahlen alle Elemente in derselben Ebene, also linear.",
     "bild_svg": "question_images/EB310.png"
   },
   {
@@ -6581,7 +6581,7 @@
       "die unmittelbar nach dem Senderausgang messbare Leistung über die Spitzen der Periode einer durchschnittlichen Hochfrequenzschwingung, bevor Zusatzgeräte (z. B. Anpassgeräte) durchlaufen werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB501). Die als fachlich korrekt festgelegte Musterlösung lautet: „die Leistung, die der Sender unter normalen Betriebsbedingungen während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve durchschnittlich an einen reellen Abschlusswiderstand abgeben kann.“.",
+    "erklaerung": "Richtig ist: die Leistung, die der Sender unter normalen Betriebsbedingungen während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve durchschnittlich an einen reellen Abschlusswiderstand abgeben kann.\n\nDie Spitzenleistung PEP (Peak Envelope Power) wird also am Maximum der Modulationshüllkurve gemessen und über eine HF-Periode gemittelt, nicht über die Sprache. Sie ist die Größe, mit der bei SSB die Leistung eines Senders angegeben wird.\n\nFallstricke: Die erste falsche Option beschreibt die mittlere Leistung über ein langes Zeitintervall. Das Produkt aus Antennenleistung und Gewinnfaktor ist die effektive Strahlungsleistung ERP. Die letzte Option meint die unmittelbar am Senderausgang vor Zusatzgeräten messbare Leistung, also eine Ausgangsleistung und keine Leistung an einem reellen Abschlusswiderstand.",
     "bild_svg": null
   },
   {
@@ -6596,7 +6596,7 @@
       "die durchschnittliche Leistung, die ein Sender unter normalen Betriebsbedingungen während einer Periode der Hochfrequenzschwingung bei der höchsten Spitze der Modulationshüllkurve der Antennenspeiseleitung zuführt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB502). Die als fachlich korrekt festgelegte Musterlösung lautet: „die durchschnittliche Leistung, die ein Sender unter normalen Betriebsbedingungen an die Antennenspeiseleitung während eines Zeitintervalls abgibt, das im Verhältnis zur Periode der tiefsten Modulationsfrequenz ausreichend lang ist.“.",
+    "erklaerung": "Richtig ist: die durchschnittliche Leistung, die ein Sender unter normalen Betriebsbedingungen an die Antennenspeiseleitung während eines Zeitintervalls abgibt, das im Verhältnis zur Periode der tiefsten Modulationsfrequenz ausreichend lang ist.\n\nDas Messintervall muss deutlich länger sein als eine Sprechperiode, damit sich die Modulation herausmittelt. Die mittlere Leistung ist die Größe für die Dauerbelastung von Kabel und Antenne und liegt bei SSB weit unter der Spitzenleistung.\n\nFallstricke: Die Option mit der höchsten Spitze der Modulationshüllkurve beschreibt die Spitzenleistung PEP, nicht den Dauerwert. Das Produkt aus Antennenleistung und Gewinnfaktor ist die ERP. Die Messung unmittelbar nach dem Senderausgang vor Anpassgeräten erfasst nicht die Leistung, die an der Antennenspeiseleitung abgegeben wird.",
     "bild_svg": null
   },
   {
@@ -6611,7 +6611,7 @@
       "Ja, wenn mit den Effektivwerten gerechnet wird."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB503). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, wenn mit den Effektivwerten gerechnet wird.“.",
+    "erklaerung": "Richtig ist: Ja, wenn mit den Effektivwerten gerechnet wird.\n\nDer Effektivwert ist der Gleichspannungswert, der an demselben ohmschen Widerstand dieselbe Wärme erzeugt. Deshalb gelten P = U²/R, P = I²·R und P = U·I unverändert weiter, solange U und I Effektivwerte sind; an einem rein ohmschen Widerstand sind Strom und Spannung in Phase.\n\nFallstricke: Mit Spitzenwerten gerechnet passen die Formeln nicht — bei sinusförmigen Größen müssten Sie dann mit der Hälfte des Produkts arbeiten. Blindleistung tritt an Spulen und Kondensatoren auf, nicht an einem rein ohmschen Widerstand. Die periodische Änderung ist ebenfalls kein Hindernis, denn genau dafür ist der Effektivwert definiert.",
     "bild_svg": null
   },
   {
@@ -6626,7 +6626,7 @@
       "𝑈= 𝑅⋅𝑃 √ 𝑃 𝑅"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB504). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑈= 𝑃⋅𝑅“.",
+    "erklaerung": "Richtig ist: U = √(P·R). Sie ziehen also die Wurzel aus dem Produkt von Leistung und Widerstand.\n\nHerleitung: Aus P = U²/R folgt durch Umstellen U² = P·R und daraus U = √(P·R). Der Weg führt also über die quadratische Leistungsformel; mit dem Ohmschen Gesetz allein kommen Sie nicht weiter, weil der Strom unbekannt ist.\n\nFallstricke: Die reine Multiplikation P·R ergibt schon von den Einheiten her keine Spannung. Die übrigen Angebote sind Mischformen, in denen Widerstand und Leistung vertauscht sind oder die Wurzel nur an einer der beiden Größen hängt.",
     "bild_svg": null
   },
   {
@@ -6641,7 +6641,7 @@
       "𝐼= 𝑃⋅𝑅; 𝑈= √ √ 𝑅 𝑃; 𝑈="
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB505). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝐼= 𝑃⋅𝑅 √ √ 𝑃 𝑅“.",
+    "erklaerung": "Richtig ist: I = √(P/R) und U = √(P·R).\n\nBeide Ausdrücke sind Umstellungen der Leistungsformel P = U²/R = I²·R: die Spannung ergibt sich aus Leistung mal Widerstand, der Strom aus Leistung durch Widerstand, jeweils unter der Wurzel. Merkregel: Für die Spannung steht der größere Widerstand im Zähler, für den Strom im Nenner.\n\nFallstricke: I = P·R ist falsch, weil Leistung mal Widerstand keinen Strom ergibt. Die anderen Angebote enthalten solche Produkte oder einen vertauschten Bruch, bei dem Widerstand und Leistung unter der Wurzel die Plätze tauschen; dort stimmt dann eine der dargestellten Beziehungen nicht.",
     "bild_svg": null
   },
   {
@@ -6656,7 +6656,7 @@
       "𝑅= 𝑈2 𝑃; 𝑅= 𝑃 𝐼2"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB506). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑅= 𝑈2 𝑃; 𝑅= 𝑃 𝐼2“.",
+    "erklaerung": "Richtig ist: 𝑅= 𝑈2 𝑃; 𝑅= 𝑃 𝐼2 — also R = U²/P und R = P/I².\n\nAus P = U²/R wird durch Umstellen R = U²/P, aus P = I²·R wird R = P/I². Merkregel: Die quadrierte Größe (Spannung oder Strom) liefert immer den Zähler; die Leistung steht beim Weg über die Spannung im Nenner, beim Weg über den Strom im Zähler.\n\nFallstricke: R = P/U² vertauscht Zähler und Nenner. R = P·I² multipliziert mit dem Stromquadrat, statt dadurch zu teilen. R = U²·I verknüpft Spannung und Strom ohne Bezug zur Leistung und ist ebenfalls keine Widerstandsformel.",
     "bild_svg": null
   },
   {
@@ -9476,7 +9476,7 @@
       "Die Frequenz des Oszillators ändert sich langsam."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Frequenz des Oszillators ändert sich langsam.“.",
+    "erklaerung": "Richtig ist: Die Frequenz des Oszillators ändert sich langsam.\n\nTemperaturänderungen verstimmen die frequenzbestimmenden Bauteile des VFO, etwa Spulen und Kondensatoren; die Frequenz wandert dadurch langsam mit der Temperatur. Gegenmaßnahmen sind temperaturkompensierte Bauteile, ein Thermostat im Oszillator oder eine quarzgesteuerte Frequenzaufbereitung.\n\nFallstricke: Ein schnelles Springen der Frequenz wäre ein anderes Fehlerbild, etwa ein Wackelkontakt oder ein Abstimmfehler. Langsame oder schnelle Schwankungen der Amplitude betreffen die Pegelstabilität und nicht die Frequenz des Oszillators.",
     "bild_svg": null
   },
   {
@@ -9491,7 +9491,7 @@
       "Sie reduziert die Verstärkung von Verstärkerstufen im Empfangsteil."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie reduziert die Amplitude des Signals im Sendezweig vor dem Leistungsverstärker.“.",
+    "erklaerung": "Richtig ist: Sie reduziert die Amplitude des Signals im Sendezweig vor dem Leistungsverstärker.\n\nDie ALC misst den Pegel im Sendezweig und regelt die Verstärkung der Vorstufen herunter, sobald ein zu starkes NF-Signal den Leistungsverstärker übersteuern würde. So bleiben Spitzenleistung und Verzerrungen im Rahmen.\n\nFallstricke: Die Erhöhung der Amplitude im Sendezweig ist genau die umgekehrte Wirkung. Die beiden Angebote zum Empfangsteil beschreiben die AGC, also die automatische Verstärkungsregelung des Empfängers; mit der ALC eines Senders hat sie nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -9506,7 +9506,7 @@
       "Noise Blanker"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dynamic Compressor“.",
+    "erklaerung": "Richtig ist: Dynamic Compressor.\n\nEin Sprachprozessor hebt leise Anteile eines Sprachsignals gegenüber den lauten an, indem er den Dynamikumfang zusammendrückt. Dadurch wird die Sprache bei SSB besser verständlich, ohne dass die Spitzenleistung steigt.\n\nFallstricke: Ein Clarifier ist ein Frequenzabgleich zwischen Senden und Empfangen. Ein Notchfilter sperrt schmalbandig einen einzelnen Ton, etwa einen Störträger. Der Noise Blanker unterdrückt im Empfänger kurze Impulsstörungen. Keiner dieser Bausteine verändert die Lautstärkeverhältnisse innerhalb des Sprachsignals.",
     "bild_svg": null
   },
   {
@@ -9521,7 +9521,7 @@
       "Diagramm C"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF307). Die als fachlich korrekt festgelegte Musterlösung lautet: „Diagramm A“.",
+    "erklaerung": "Richtig ist: Diagramm A.\n\nDiagramm A zeigt einen Bandpass, der nur zwischen 0,3 kHz und 3,0 kHz durchlässt. Genau dort liegt der Anteil des Sprachsignals, der die Verständlichkeit trägt; tiefe Frequenzen darunter (Brummen, Raumhall, Wind) und hohe darüber (Rauschen) tragen kaum bei und werden beschnitten.\n\nFallstricke: Diagramm B ist ein Tiefpass bei 3,0 kHz und lässt tieffrequente Störungen bis zur Grenzfrequenz ungehindert durch. Diagramm C ist ein Hochpass ab 3,0 kHz und sperrt damit das Sprachband gerade aus. Diagramm D ist ein Hochpass ab 0,3 kHz und begrenzt das Band nach oben nicht.",
     "bild_svg": "question_images/EF307.png"
   },
   {
@@ -9551,7 +9551,7 @@
       "Punkt 2"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF309). Die als fachlich korrekt festgelegte Musterlösung lautet: „Punkt 2“.",
+    "erklaerung": "Richtig ist: Punkt 2.\n\nPunkt 2 liegt unmittelbar am Eingang des FM-Modulators, hinter dem NF-Filter. Ein 9600-Baud-Datensignal ist breitbandiger als Sprache und muss deshalb hinter dem auf das Sprachband begrenzten NF-Filter eingekoppelt werden, damit es vom Modulator mitmoduliert wird.\n\nFallstricke: Punkt 1 liegt vor dem NF-Filter; dort würde das Datensignal auf die Sprachbandbreite beschnitten. Punkt 3 liegt hinter dem Modulator, Punkt 4 hinter dem Mischer im HF-Zweig — dort ist das Signal bereits moduliert und auf die Trägerfrequenz umgesetzt, ein NF-Datensignal lässt sich dort nicht mehr zuführen.",
     "bild_svg": "question_images/EF309.png"
   },
   {
@@ -10616,7 +10616,7 @@
       "Phantomstrom"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG404). Die als fachlich korrekt festgelegte Musterlösung lautet: „Mantelstrom“.",
+    "erklaerung": "Richtig ist: Mantelstrom.\n\nIn der Skizze fließt I1 auf dem Innenleiter zur Antenne, I2 auf dem angeschlossenen Dipolschenkel; der Differenzstrom I3 fließt auf der Außenseite des Koaxialschirms. Weil er auf dem Mantel des Kabels läuft, heißt er Mantelstrom.\n\nFallstricke: Rückwärtsstrom, Potentialstrom und Phantomstrom sind keine etablierten Bezeichnungen für diesen Strom. Man verwechselt sie leicht mit dem rücklaufenden Strom auf dem Innenleiter oder mit der Phantomspeisung; der Mantelstrom dagegen nutzt den Schirm als Leiter und ist unerwünscht.",
     "bild_svg": "question_images/EG404.png"
   },
   {
@@ -10631,7 +10631,7 @@
       "können zu Störungen anderer Geräte und Störungen des eigenen Empfangs führen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG405). Die als fachlich korrekt festgelegte Musterlösung lautet: „können zu Störungen anderer Geräte und Störungen des eigenen Empfangs führen.“.",
+    "erklaerung": "Richtig ist: Mantelwellen können zu Störungen anderer Geräte und Störungen des eigenen Empfangs führen.\n\nMantelwellen entstehen, wenn der Außenleiter des Koaxialkabels am Speisepunkt nicht sauber geführt wird oder Felder unsymmetrisch einkoppeln. Der Schirm wird dann selbst Teil der Antenne, strahlt und nimmt Störungen auf; Abhilfe schaffen Symmetrierglied und Mantelwellensperre.\n\nFallstricke: Für die SWR-Messung werden Mantelwellen nicht genutzt, sondern die Stehwelle auf der Leitung. Für eine koaxialgespeiste Antenne sind sie keineswegs notwendig, sondern schädlich. Fehlanpassung und Überlastung des Transceivers erzeugen eine Stehwelle auf der Leitung, aber keine Mantelwelle — das sind zwei verschiedene Effekte.",
     "bild_svg": null
   },
   {
@@ -10646,7 +10646,7 @@
       "Am Speisepunkt der Antenne treten gegenphasige Spannungen und Ströme gleicher Größe auf, die eine Fehlanpassung hervorrufen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG406). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Richtcharakteristik der Antenne wird verformt und es treten Mantelwellen auf.“.",
+    "erklaerung": "Richtig ist: Die Richtcharakteristik der Antenne wird verformt und es treten Mantelwellen auf.\n\nEin mittig gespeister Halbwellendipol ist symmetrisch, ein Koaxialkabel dagegen unsymmetrisch aufgebaut. Der Schirm wird mit angeregt, auf ihm bildet sich ein Mantelstrom: Die Antenne wird unsymmetrisch, das Richtdiagramm verformt sich und die Speisung strahlt mit.\n\nFallstricke: Dass keine nennenswerten Effekte auftreten, ist falsch; der Außenleiter hat nur dann Erdpotential, wenn er tatsächlich geerdet ist, und die Anpassung der Impedanz verhindert keine Mantelwellen. Polarisationsdrehungen abhängig von der Kabellänge gibt es nicht. Gegenphasige Spannungen und Ströme gleicher Größe sind die normale Folge der Symmetrie und keine Fehlanpassung.",
     "bild_svg": null
   },
   {
@@ -10661,7 +10661,7 @@
       "Zur Einstellung der Frequenzablage für Relaisbetrieb"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG407). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zum Anschluss eines Koaxialkabels an eine Dipol-Antenne“.",
+    "erklaerung": "Richtig ist: Zum Anschluss eines Koaxialkabels an eine Dipol-Antenne.\n\nEin Symmetrierglied (Balun) koppelt eine symmetrische Antenne an eine unsymmetrische Speiseleitung, also balanced to unbalanced. Es verhindert, dass der Schirm des Koaxialkabels mit angeregt wird, und dämpft so die Mantelwellen.\n\nFallstricke: Eine Wechselspannungsversorgung am Gleichstromanschluss eines Transceivers ist mit einem Balun nicht möglich. Zur Umschaltung der Polarisation einer Kreuz-Yagi-Uda wird die Speisung umgeschaltet und nicht über ein Symmetrierglied. Die Frequenzablage für Relaisbetrieb stellt man am Gerät ein; damit hat ein Balun nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -10676,7 +10676,7 @@
       "lassen sich statische Aufladungen verhindern."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG408). Die als fachlich korrekt festgelegte Musterlösung lautet: „lassen sich Mantelwellen dämpfen.“.",
+    "erklaerung": "Richtig ist: Auf dem Ferritkern lassen sich Mantelwellen dämpfen.\n\nDie aufgewickelten Koaxialwindungen bilden mit dem Ferritkern eine Drossel für den Gleichtaktstrom auf dem Schirm. Der Nutzstrom im Inneren des Kabels läuft als Gegentakt hin und zurück und spürt den Kern kaum, während der Mantelstrom stark bedämpft wird.\n\nFallstricke: Die Trennschärfe wird im Empfänger durch Filter bestimmt, nicht durch eine Drossel im Antennenkabel. Oberwellen entstehen im Sender oder Verstärker und werden mit Tiefpassfiltern unterdrückt. Statische Aufladungen der Antenne verhindert man durch Erdung und Ableitung.",
     "bild_svg": "question_images/EG408.png"
   },
   {
@@ -10856,7 +10856,7 @@
       "elektrisch aufgeladenen Luftschichten in der Ionosphäre."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH101). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrisch aufgeladenen Luftschichten in der Ionosphäre.“.",
+    "erklaerung": "Richtig ist: elektrisch aufgeladenen Luftschichten in der Ionosphäre.\n\nDurch die Strahlung der Sonne werden in der Ionosphäre Elektronen aus den Luftmolekülen gelöst. An diesen freien Ladungsträgern werden Kurzwellen gebrochen (refraktiert) und zur Erde zurückgelenkt, so dass sie auch um die Erdkrümmung laufen können.\n\nFallstricke: Parasitäre Elemente einer Richtantenne beeinflussen die Richtwirkung einer Antenne, nicht die Ausbreitung über große Entfernungen. Wolken in der niedrigen Atmosphäre und Hoch- und Tiefdruckgebiete gehören zum Wettergeschehen; sie brechen Funkwellen nicht in einer Weise, die eine Kurzwellen-Fernausbreitung ermöglichen würde.",
     "bild_svg": null
   },
   {
@@ -10871,7 +10871,7 @@
       "130–450 km Höhe."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH102). Die als fachlich korrekt festgelegte Musterlösung lautet: „130–450 km Höhe.“.",
+    "erklaerung": "Richtig ist: 130–450 km Höhe.\n\nFür DX-Verbindungen auf Kurzwelle sind die F1- und vor allem die F2-Region maßgeblich; sie reichen von etwa 130 km bis etwa 450 km Höhe. Die tieferen Schichten liegen deutlich darunter und brechen Kurzwellen nicht so weit zurück.\n\nFallstricke: 50–90 km ist die D-Region, die eher dämpft als reflektiert. 90–130 km ist die E-Region, die nur kurze Sprünge trägt. 130–200 km erfasst nur die untere F1-Region und lässt die höher liegende F2-Region außer Acht, die die großen Entfernungen ermöglicht.",
     "bild_svg": null
   },
   {
@@ -10886,7 +10886,7 @@
       "F2-Region"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH103). Die als fachlich korrekt festgelegte Musterlösung lautet: „F2-Region“.",
+    "erklaerung": "Richtig ist: F2-Region.\n\nDie F2-Region ist die höchste und am stärksten ionisierte Schicht. An ihr werden Kurzwellen am besten zurückgebrochen; weil sie auch nachts erhalten bleibt, trägt sie den Weitverkehr auf den Kurzwellenbändern.\n\nFallstricke: Die D-Region dämpft die Wellen vor allem tagsüber, statt sie nutzbar zu reflektieren. Die E-Region liefert nur gelegentliche und kurze Sprünge. Die F1-Region bildet sich nur tagsüber aus und liegt unterhalb der F2-Region, so dass ihr Sprung nicht so weit reicht.",
     "bild_svg": null
   },
   {
@@ -10901,7 +10901,7 @@
       "Die D-Region"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die F2-Region“.",
+    "erklaerung": "Richtig ist: Die F2-Region.\n\nNachts bricht die D-Region zusammen, damit entfällt ihre Dämpfung. Die Welle im 80-m-Band kann deshalb bis zur F2-Region aufsteigen und wird dort zur Erde zurückgebrochen, so dass auch auf diesem niedrigen Kurzwellenband DX-Verbindungen möglich werden.\n\nFallstricke: Die D-Region ist nachts nicht mehr wirksam und reflektiert die Wellen auch tagsüber nicht nutzbar, sondern dämpft sie. Die E-Region liegt zu tief, um die 3,5 MHz weit zurückzubrechen. Die F1-Region existiert nur tagsüber und scheidet nachts aus.",
     "bild_svg": null
   },
   {
@@ -10916,7 +10916,7 @@
       "Die D-Region führt tagsüber zu starker Dämpfung im 80- und 160 m-Band."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die D-Region führt tagsüber zu starker Dämpfung im 80- und 160 m-Band.“.",
+    "erklaerung": "Richtig ist: Die D-Region führt tagsüber zu starker Dämpfung im 80- und 160 m-Band.\n\nDie D-Region entsteht tagsüber durch die Sonneneinstrahlung und liegt so tief, dass die Elektronen dort häufig mit Luftmolekülen zusammenstoßen. Ein Teil der Wellenenergie wird dabei in Wärme umgesetzt, und zwar umso stärker, je niedriger die Frequenz ist.\n\nFallstricke: Im 10-m-Band ist die Dämpfung durch die D-Region gering, weil höhere Frequenzen die Schicht leichter durchdringen — dort läuft DX gerade tagsüber gut. Die D-Region reflektiert die Wellen nicht, sondern dämpft sie. Und nachts bricht sie zusammen, statt die Fernausbreitung zu verhindern.",
     "bild_svg": null
   },
   {
@@ -10931,7 +10931,7 @@
       "Die E-Region"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die E-Region“.",
+    "erklaerung": "Richtig ist: Die E-Region.\n\nIn den Sommermonaten kann sich durch die starke Sonneneinstrahlung eine zusätzliche, sehr ergiebige Ionisierung in der E-Region bilden. Sie reflektiert dann auch höhere Frequenzen und sorgt für gelegentliche gute Ausbreitung vom oberen Kurzwellenbereich bis in den UKW-Bereich.\n\nFallstricke: Die F2-Region trägt den Weitverkehr im oberen Kurzwellenbereich, reicht aber nicht bis in den UKW-Bereich. Die F1-Region liegt unter der F2-Region und zeigt dieses Verhalten nicht. Die D-Region schließlich dämpft die Wellen, statt sie zu reflektieren.",
     "bild_svg": null
   },
   {
@@ -10946,7 +10946,7 @@
       "6 Monate"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH107). Die als fachlich korrekt festgelegte Musterlösung lautet: „11 Jahre“.",
+    "erklaerung": "Richtig ist: 11 Jahre.\n\nDer Sonnenfleckenzyklus, also der regelmäßige Wechsel der Sonnenaktivität, dauert im Mittel rund 11 Jahre. Im Maximum ist die Ionisation der F-Schichten stärker, was die DX-Bedingungen auf den oberen Kurzwellenbändern verbessert.\n\nFallstricke: 12 Monate ist ein Jahr und beschreibt den jahreszeitlichen Wechsel, nicht den Sonnenzyklus. 6 Monate und 7 Jahre sind falsche Zahlenwerte und treffen den Zyklus der Sonnenaktivität nicht.",
     "bild_svg": null
   },
   {
@@ -11246,7 +11246,7 @@
       "der sich über den Tropen befindet."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH301). Die als fachlich korrekt festgelegte Musterlösung lautet: „in der die Erscheinungen des Wetters stattfinden.“.",
+    "erklaerung": "Richtig ist: Die Troposphäre ist der Teil der Atmosphäre, in der die Erscheinungen des Wetters stattfinden.\n\nDie Troposphäre ist die unterste Schicht der Lufthülle und reicht von der Erdoberfläche bis in etwa 10 bis 15 km Höhe. Hier spielt sich das Wetter ab: Wolken, Niederschlag und die Inversionsschichten, an denen UKW-Signale gebeugt und gestreut werden. Merkhilfe: Die Vorsilbe Tropo steht für die Wendung der Luft, die hier aufsteigt und sich durchmischt.\n\nFallstricke: Aurora-Erscheinungen und sporadische E-Regionen gehören in die Ionosphäre, nicht in die Troposphäre. Und die Troposphäre liegt über der ganzen Erde, nicht nur über den Tropen — der Name meint die Wendung der Luft, nicht die geografische Zone.",
     "bild_svg": null
   },
   {
@@ -11261,7 +11261,7 @@
       "Polarisationsdrehungen in der Troposphäre an Gewitterfronten."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beugung, Reflexion und Streuung der Wellen an troposphärischen Bereichen unterschiedlicher Temperatur und Dichte.“.",
+    "erklaerung": "Richtig ist: Beugung, Reflexion und Streuung der Wellen an troposphärischen Bereichen unterschiedlicher Temperatur und Dichte.\n\nIn der Troposphäre liegen Zonen mit unterschiedlicher Temperatur und Dichte nebeneinander, besonders ausgeprägt bei Inversionslagen. An diesen Grenzflächen wird ein UKW-Signal gebeugt, gestreut oder reflektiert und läuft dadurch über den geometrischen Horizont hinaus; so entstehen Überhorizontverbindungen von einigen hundert Kilometern.\n\nFallstricke: Polarisationsdrehungen an hoch liegender Bewölkung oder an Gewitterfronten sind kein anerkannter Ausbreitungsmechanismus. Und sporadische D-Regionen gibt es nicht — die sporadische Schicht liegt in der E-Region, und sie gehört zur Ionosphäre, nicht in die Troposphäre.",
     "bild_svg": null
   },
   {
@@ -11276,7 +11276,7 @@
       "troposphärische Ausbreitung genutzt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH303). Die als fachlich korrekt festgelegte Musterlösung lautet: „troposphärische Ausbreitung genutzt.“.",
+    "erklaerung": "Richtig ist: Für VHF-Weitverkehrsverbindungen wird hauptsächlich die troposphärische Ausbreitung genutzt.\n\nAuf UKW und UHF reicht die quasi-optische Sichtweite nur bis zum Horizont. Größere Entfernungen überbrückt man daher über die Troposphäre: mit Troposcatter an turbulenten Luftschichten oder mit Überrefraktion an Inversionsschichten, und mit hohen, stark bündelnden Antennen auf beiden Seiten.\n\nFallstricke: Die ionosphärische Ausbreitung ist das Kurzwellenprinzip; auf UKW wirken die Schichten der Ionosphäre nicht. Oberflächen- und Bodenwellenausbreitung tragen nur wenige Kilometer bis einige zehn Kilometer, weil die Erdkrümmung sie abschneidet.",
     "bild_svg": null
   },
   {
@@ -11291,7 +11291,7 @@
       "Lokal begrenzten kurzzeitigen Ausfall der Reflexion durch ungewöhnlich hohe Ionisation innerhalb der E-Region."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Refraktion (Brechung) in lokal begrenzten Bereichen mit ungewöhnlich hoher Ionisation innerhalb der E-Region.“.",
+    "erklaerung": "Richtig ist: Sporadic-E ist die Refraktion (Brechung) in lokal begrenzten Bereichen mit ungewöhnlich hoher Ionisation innerhalb der E-Region.\n\nDiese Gebiete liegen in etwa 100 bis 110 km Höhe, entstehen vor allem in den Sommermonaten und sind räumlich wie zeitlich eng begrenzt. Die erhöhte Ionisation bricht UKW-Signale so stark, dass sie in großen Sprüngen von rund 1000 bis 2000 km zurück zur Erde gelangen.\n\nFallstricke: Plötzliche Inversionsänderungen gehören in die Troposphäre und nicht in die E-Region. Meteorbahnen erzeugen nur sehr kurze Reflexe und keine derart beständigen Fernverbindungen. Ein Ausfall der Reflexion ist das Gegenteil des richtigen Sachverhalts: Die Reflexion wird durch die hohe Ionisation verstärkt, nicht gestört.",
     "bild_svg": null
   },
   {
@@ -11306,7 +11306,7 @@
       "Es wird beurteilt mit R, S und „A“ für Aurora, da der Ton bei Aurora sehr rau ist und nicht beurteilt werden kann."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es wird beurteilt mit R, S und „A“ für Aurora, da der Ton bei Aurora sehr rau ist und nicht beurteilt werden kann.“.",
+    "erklaerung": "Richtig ist: Es wird beurteilt mit R, S und „A“ für Aurora, da der Ton bei Aurora sehr rau ist und nicht beurteilt werden kann.\n\nIm RST-System steht R für die Lesbarkeit, S für die Signalstärke und T für die Tonqualität. Bei Aurora-Signalen durchläuft das zurückgestreute Signal so schnelle Phasen- und Frequenzänderungen, dass der Ton rau und zischend klingt. Deshalb lässt man die Tonnote weg und setzt an ihre Stelle das A für Aurora.\n\nFallstricke: R, S, T und „A“ gleichzeitig wäre widersprüchlich, denn das A ersetzt gerade den nicht beurteilbaren Tonwert. R und T ohne S lässt die Signalstärke aus, weil angeblich nur der Ton zählt. Und die Begründung, Aurora-Verbindungen würden überwiegend in CW abgewickelt, erklärt nicht, warum die Tonbeurteilung entfällt.",
     "bild_svg": null
   },
   {
@@ -12311,7 +12311,7 @@
       "auf den Amateurfunkbändern unterschiedlich hohe Sendeleistungen zugelassen sind."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK101). Die als fachlich korrekt festgelegte Musterlösung lautet: „die Fähigkeit des Körpers, hochfrequente Strahlung zu absorbieren, frequenzabhängig ist.“.",
+    "erklaerung": "Richtig ist: Die Feldstärkegrenzwerte sind frequenzabhängig, weil die Fähigkeit des Körpers, hochfrequente Strahlung zu absorbieren, frequenzabhängig ist.\n\nDer Körper wirkt bei Hochfrequenz wie ein Empfänger: Je nach Frequenz wird ein unterschiedlicher Anteil der Feldenergie im Gewebe aufgenommen. Bei einigen Frequenzen liegt die Absorption besonders hoch, deshalb sind die Grenzwerte dort niedriger und dürfen bei anderen Frequenzen höher liegen.\n\nFallstricke: Eine nicht messbare spezifische Absorptionsrate gibt es nicht; die SAR wird messtechnisch und rechnerisch ermittelt. Niederfrequente Felder sind energieärmer als hochfrequente, denn die Quantenenergie wächst mit der Frequenz — die Aussage ist also verkehrt herum. Und die unterschiedlich zugelassenen Sendeleistungen auf den Amateurfunkbändern haben mit dem Personenschutz nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -12326,7 +12326,7 @@
       "Quadratisch gemittelt über 3 Minuten für Grenzwerte nach Anhang 1b, als kurzfristiger Effektivwert für Grenzwerte nach Anhang 1a und als momentaner Spitzenwert für Grenzwerte nach Anhang 3"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Quadratisch gemittelt über 6 Minuten für Grenzwerte nach Anhang 1b, als kurzfristiger Effektivwert für Grenzwerte nach Anhang 1a und als momentaner Spitzenwert für Grenzwerte nach Anhang 3“.",
+    "erklaerung": "Richtig ist: Quadratisch gemittelt über 6 Minuten für Grenzwerte nach Anhang 1b, als kurzfristiger Effektivwert für Grenzwerte nach Anhang 1a und als momentaner Spitzenwert für Grenzwerte nach Anhang 3.\n\nDie 26. BImSchV schützt Personen in elektromagnetischen Feldern. Für die thermische Wirkung wird die Feldstärke über ein Zeitintervall quadratisch gemittelt, weil sich die Erwärmung des Gewebes erst über einige Minuten aufbaut. Wo schnelle Wirkmechanismen im Spiel sind, genügen kurzfristige Effektivwerte oder der momentane Spitzenwert.\n\nFallstricke: Eine Unterscheidung zwischen Tages- und Nachtwerten gibt es in der Verordnung nicht. Die Variante mit drei Minuten ist ein reiner Zahlenfehler — gemittelt wird über sechs Minuten.",
     "bild_svg": null
   },
   {
@@ -12341,7 +12341,7 @@
       "Quadratisch gemittelt über 3 Minuten"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Als maximaler Momentanwert“.",
+    "erklaerung": "Richtig ist: Bei aktiven Körperhilfen ist die Feldstärke als maximaler Momentanwert zu betrachten.\n\nAktive Körperhilfen wie Herzschrittmacher oder Insulinpumpen reagieren auf einzelne Feldspitzen, nicht auf einen zeitlichen Mittelwert. Eine kurze Spitze kann die Elektronik stören, deshalb wird hier nicht gemittelt, sondern die größte auftretende Momentanfeldstärke bewertet.\n\nFallstricke: Quadratisch gemittelt über sechs oder drei Minuten werden die Grenzwerte für ortsfeste Anlagen betrachtet, nicht die für aktive Körperhilfen. Ein minimaler Momentanwert ist keine Schutzkennzahl — maßgeblich ist der größte Wert, der auftreten kann.",
     "bild_svg": null
   },
   {
@@ -12356,7 +12356,7 @@
       "Ja, er ist in diesem Fall verpflichtet die Einhaltung der Personenschutzgrenzwerte nachzuweisen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, er ist in diesem Fall verpflichtet die Einhaltung der Personenschutzgrenzwerte nachzuweisen.“.",
+    "erklaerung": "Richtig ist: Ja, er ist in diesem Fall verpflichtet die Einhaltung der Personenschutzgrenzwerte nachzuweisen.\n\nMaßgeblich ist die Strahlungsleistung, nicht die Senderleistung allein. 13 dBd Antennengewinn entsprechen dem Faktor etwa 20, aus 6 W werden damit rund 120 W ERP, als EIRP noch mehr. Das liegt weit über der 10-W-Schwelle, unterhalb derer ein Nachweis entbehrlich wäre — der Nachweis ist also zu führen.\n\nFallstricke: Sendezeiten unter sechs Minuten in der Stunde befreien nicht von der Nachweispflicht. Die 10-W-Grenze ist hier wegen des hohen Antennengewinns deutlich überschritten, taugt als Entlastung also nicht. Und der Satz, für ortsfeste Amateurfunkstellen sei in jedem Fall nachzuweisen, ist zu pauschal.",
     "bild_svg": null
   },
   {
@@ -12371,7 +12371,7 @@
       "Der errechnete Personenschutz-Sicherheitsabstand ist gültig, da Berechnungen mit der Näherungsformel für die Fernfeldberechnung im Amateurfunk hinreichend genau sind."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der errechnete Abstand ist ungültig, da er im reaktiven Nahfeld der Antenne liegt, und muss deshalb durch andere Methoden wie z. B. Messungen der E- und H-Feldanteile, Simulationsoder Nahfeldberechnungen bestimmt werden.“.",
+    "erklaerung": "Richtig ist: Der errechnete Abstand ist ungültig, da er im reaktiven Nahfeld der Antenne liegt, und muss durch andere Methoden wie Messungen der E- und H-Feldanteile oder Nahfeldberechnungen bestimmt werden.\n\nRechnung: Bei Bandmitte 3,65 MHz ist die Wellenlänge 300/3,65 ≈ 82 m, das reaktive Nahfeld reicht bis etwa Wellenlänge/(2π) ≈ 13 m. Ein Abstand von 3,65 m liegt damit klar innerhalb des Nahfelds, wo die Näherungsformel für die Fernfeldberechnung nicht gilt.\n\nFallstricke: Ein Sicherheitszuschlag mit dem Faktor Wurzel 2 ändert nichts an der unzulässigen Näherung. Eine stillschweigende Duldung durch die Bundesnetzagentur ersetzt keinen Nachweis. Und die Fernfeldformel ist im Nahfeld eben nicht hinreichend genau.",
     "bild_svg": null
   },
   {
@@ -12401,7 +12401,7 @@
       "vom untersten Punkt der Antenne."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EK107). Die als fachlich korrekt festgelegte Musterlösung lautet: „von jedem Punkt der Antenne.“.",
+    "erklaerung": "Richtig ist: Der Sicherheitsabstand ist von jedem Punkt der Antenne einzuhalten.\n\nDie Fernfeldberechnung behandelt die Antenne als eine Quelle, doch die Feldstärke ist entlang der Antenne nicht gleich: An den Enden eines Dipols oder an den Elementen einer Yagi-Uda-Anordnung tritt sie stärker auf. Deshalb wird der Abstand von der gesamten Antennenausdehnung aus gemessen und nicht von einem einzelnen Bezugspunkt aus.\n\nFallstricke: Einspeisepunkt, Mastmitte und unterster Punkt sind nur einzelne Punkte der Antenne. An den übrigen Antennenteilen kann die Feldstärke höher sein, sodass der Abstand dort nicht mehr ausreicht.",
     "bild_svg": null
   },
   {
@@ -13046,7 +13046,7 @@
       "Man unterscheidet transversale, longitudinale und orthogonale Polarisation. Die Polarisation des Funkgeräts muss an das Stromnetz angepasst sein, um Kurzschlüsse zu vermeiden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Man unterscheidet horizontale, vertikale sowie links- und rechtszirkulare Polarisation. Die Polarisation von Sende- und Empfangsantenne sollten angeglichen sein, um eine verlustarme Übertragung zu gewährleisten.“.",
+    "erklaerung": "Richtig ist: Man unterscheidet horizontale, vertikale sowie links- und rechtszirkulare Polarisation. Die Polarisation von Sende- und Empfangsantenne sollten angeglichen sein, um eine verlustarme Übertragung zu gewährleisten.\n\nLinear polarisierte Wellen schwingen in einer festen Ebene, zirkular polarisierte drehen sich um die Laufrichtung. Bei gekreuzter Polarisation entstehen hohe Zusatzverluste.\n\nFallstricke: Kohärente, inkohärente oder korrelierte Polarisation sind keine Begriffe der Funkwellenausbreitung, und ein regelmäßiges Wechseln der Polarisation erhöht nicht die Störfestigkeit. Parallel, koaxial oder drahtlos bezeichnen keine Polarisationsarten, sondern Anordnungen von Leitungen. Transversal, longitudinal und orthogonal beschreiben die Lage zur Ausbreitungsrichtung, nicht die Polarisation.",
     "bild_svg": null
   },
   {
@@ -13136,7 +13136,7 @@
       "𝐼= 𝑅⋅𝑈"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB501). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑈= 𝑅⋅𝐼“.",
+    "erklaerung": "Richtig ist: 𝑈= 𝑅⋅𝐼 — also U = R·I.\n\nDas ist das Ohmsche Gesetz in der Form für den Spannungsabfall: Spannung gleich Widerstand mal Strom. Anschaulich: U ist das Produkt aus R und I.\n\nFallstricke: R = U·I ist die Leistungsformel und liefert deshalb keinen Widerstand. R = I/U vertauscht Zähler und Nenner; richtig wäre R = U/I. I = R·U multipliziert die beiden Größen, statt den Strom als Quotienten aus Spannung und Widerstand zu bilden.",
     "bild_svg": null
   },
   {
@@ -13151,7 +13151,7 @@
       "𝐼= 𝑅⋅𝑈"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB502). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝐼= 𝑈 𝑅“.",
+    "erklaerung": "Richtig ist: 𝐼= 𝑈 𝑅 — also I = U/R.\n\nDer Strom ergibt sich als Quotient aus Spannung und Widerstand: Je größer die Spannung, desto größer der Strom; je größer der Widerstand, desto kleiner der Strom.\n\nFallstricke: R = I/U und R = U·I sind keine Widerstandsformeln — die eine vertauscht Zähler und Nenner, die andere ist die Leistungsbeziehung P = U·I. I = R·U multipliziert, statt zu teilen, und wird deshalb mit größerem Widerstand immer größer statt kleiner.",
     "bild_svg": null
   },
   {
@@ -13166,7 +13166,7 @@
       "𝑅= 𝐼 𝑈"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB503). Die als fachlich korrekt festgelegte Musterlösung lautet: „𝑅= 𝑈 𝐼“.",
+    "erklaerung": "Richtig ist: 𝑅= 𝑈 𝐼 — also R = U/I.\n\nDer Widerstand ist der Quotient aus Spannung und Strom. Merkhilfe: Spannung oben, Strom unten — so bleibt die Einheit Volt durch Ampere, also Ohm.\n\nFallstricke: R = U·I ist die Leistung und hat die Einheit Watt. R = I/U ist der Kehrwert des Widerstands, also der Leitwert. I = R·U schließlich löst das Ohmsche Gesetz nicht nach dem Widerstand auf, sondern multipliziert die Größen nur.",
     "bild_svg": null
   },
   {
@@ -14531,7 +14531,7 @@
       "Sender"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sender“.",
+    "erklaerung": "Richtig ist: Sender.\n\nDer Signalweg läuft von links nach rechts: Mikrofon, NF-Verstärker, Mischer mit dem Oszillator G, Filter, HF-Verstärker, Filter und schließlich die Antenne. Oszillator und Mischer kommen auch im Empfänger vor, hier fehlen aber Demodulator und NF-Endstufe zum Lautsprecher — und die Kette endet an der Antenne als Ausgang.\n\nFallstricke: Ein Empfänger hätte am Ende einen Demodulator und einen NF-Verstärker statt eines Antennenausgangs. Ein Antennenvorverstärker besteht nur aus Verstärker- und Filterstufen und braucht weder Mischer noch Oszillator. Eine Relaisfunkstelle enthält zusätzlich Empfänger, Sender und Weiche.",
     "bild_svg": "question_images/NF401.png"
   },
   {
@@ -14546,7 +14546,7 @@
       "NF-Verstärker, Filter, Leistungsverstärker, Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Oszillator, Mischer, Filter, Leistungsverstärker“.",
+    "erklaerung": "Richtig ist: Oszillator, Mischer, Filter, Leistungsverstärker.\n\nDer Oszillator liefert die Hochfrequenz, der Mischer setzt mit einer zweiten Frequenz das gewünschte Sendesignal zusammen, das Filter grenzt Nutzband und Nebenaussendungen ab, und der Leistungsverstärker bringt das Signal auf die Sendeleistung für die Antenne.\n\nFallstricke: Die Zusammenstellungen mit Vorverstärker, Demodulator und NF-Verstärker beschreiben einen Empfänger, weil dort demoduliert und hörbar gemacht wird. Auch die Variante mit NF-Verstärker, Filter, Leistungsverstärker und Antenne enthält keinen Oszillator und kann deshalb gar kein Sendesignal erzeugen; die Antenne ist ohnehin kein Stufenbaustein, sondern der Strahler.",
     "bild_svg": null
   },
   {
@@ -14561,7 +14561,7 @@
       "1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF403). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter“.",
+    "erklaerung": "Richtig ist: 1 NF-Verstärker; 2 Mischer; 3 HF-Oszillator; 4 Filter; 5 HF-Verstärker; 6 Filter.\n\nDie Zahlen benennen die Stufen der Reihe nach: Block 1 ist der Verstärker direkt hinter dem Mikrofon, also der NF-Verstärker. Block 2 ist der Mischer, Block 3 der Oszillator G, der ihm die Trägerfrequenz zuführt. Dahinter folgen Block 4 als Filter, Block 5 als HF-Verstärker und Block 6 als Filter vor der Antenne.\n\nFallstricke: Die falschen Zuordnungen vertauschen die Stufen: Block 1 als HF-Verstärker zu lesen, den NF-Verstärker an die Stelle des HF-Verstärkers zu setzen oder die beiden Mischer zu vertauschen. Der Mischer ist aber immer am Kreis mit dem Kreuz zu erkennen, der Oszillator am Block mit dem G.",
     "bild_svg": "question_images/NF403.png"
   },
   {
@@ -14576,7 +14576,7 @@
       "alle Oberschwingungen durchlassen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NF404). Die als fachlich korrekt festgelegte Musterlösung lautet: „den gewünschten Frequenzbereich durchlassen.“.",
+    "erklaerung": "Richtig ist: den gewünschten Frequenzbereich durchlassen.\n\nDas Filter hinter einem VHF-Sender ist ein Tiefpass, der das Nutzband durchlässt und Oberschwingungen sowie Nebenaussendungen dämpft. Damit bleibt die Abstrahlung auf den erlaubten Frequenzbereich begrenzt und andere Funkdienste werden nicht gestört.\n\nFallstricke: Den gewünschten Frequenzbereich zu sperren wäre ein Sperrfilter und würde die eigene Nutzaussendung unterdrücken. Nebenaussendungen oder alle Oberschwingungen durchzulassen ist genau das Gegenteil des Zwecks: Oberschwingungen liegen auf Vielfachen der Sendefrequenz und können andere Dienste empfindlich stören.",
     "bild_svg": null
   },
   {
@@ -14876,7 +14876,7 @@
       "3"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG301). Die als fachlich korrekt festgelegte Musterlösung lautet: „1“.",
+    "erklaerung": "Richtig ist: 1.\n\nDas Stehwellenverhältnis ist das Verhältnis von Spannungsmaximum zu Spannungsminimum auf der Leitung. Bei vollkommener Anpassung läuft keine Leistung zurück, die Welle ist rein fortschreitend, und das Verhältnis beträgt 1 zu 1.\n\nFallstricke: 0 ist unmöglich, denn ein Verhältnis von Maximum zu Minimum kann nicht unter 1 liegen. Unendlich bedeutet Totalreflexion, etwa bei Kurzschluss oder Leerlauf, also den schlechtesten Fall. 3 ist ein deutliches Fehlanpassungsmaß und kein Idealwert.",
     "bild_svg": null
   },
   {
@@ -14891,7 +14891,7 @@
       "Eine schlecht angepasste Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG302). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine schlecht angepasste Antenne“.",
+    "erklaerung": "Richtig ist: Eine schlecht angepasste Antenne.\n\nDer Balken des SWR-Meters ist weit nach rechts ausgelenkt, fast bis zum Anschlag bei Unendlich und damit sehr weit vom linken Anschlag bei 1 entfernt. Ein so hoher Wert zeigt einen großen reflektierten Leistungsanteil und damit eine schlechte Anpassung.\n\nFallstricke: Eine gut angepasste Antenne würde einen Wert nahe 1 anzeigen, der Balken bliebe also weit links. Ein SWR-Meter misst kein Leistungsniveau, deshalb lässt sich daraus weder eine zu hohe noch eine zu geringe Sendeleistung ablesen.",
     "bild_svg": "question_images/NG302.png"
   },
   {
@@ -14906,7 +14906,7 @@
       "zu einer Überbeanspruchung der angeschlossenen Antenne."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG303). Die als fachlich korrekt festgelegte Musterlösung lautet: „zu Reflexionen des übertragenen HF-Signals und einem erhöhten SWR.“.",
+    "erklaerung": "Richtig ist: zu Reflexionen des übertragenen HF-Signals und einem erhöhten SWR.\n\nIst die Speiseleitung fehlangepasst oder beschädigt, wird bei jeder Störstelle ein Teil der Leistung zum Sender zurückgeworfen. Hin- und rücklaufende Welle überlagern sich zur Stehwelle und das SWR steigt an.\n\nFallstricke: Ein SWR von kleiner oder gleich 1 kennzeichnet den Idealfall der Anpassung und ist gerade nicht die Folge einer Fehlanpassung. Unerwünschte Aussendungen entstehen durch nichtlineare Verstärker, nicht durch die Leitung. Nicht die Antenne wird überbeansprucht, sondern Speiseleitung und Sender werden durch die zurücklaufende Leistung belastet.",
     "bild_svg": null
   },
   {
@@ -14921,7 +14921,7 @@
       "Beide Enden gleichmäßig kürzen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beide Enden gleichmäßig kürzen“.",
+    "erklaerung": "Richtig ist: Beide Enden gleichmäßig kürzen.\n\nEin Dipol ist umso länger, je niedriger seine Resonanzfrequenz liegt. Ist er unterhalb der gewünschten Frequenz resonant, muss er verkürzt werden, damit die Resonanz nach oben wandert.\n\nFallstricke: Beide Enden gleichmäßig verlängern würde die Resonanz noch weiter nach unten schieben, also vom Ziel weg. Sendeleistung erhöhen oder verringern ändert die Resonanzfrequenz einer Antenne nicht; die Leistung hat mit der Länge und der Resonanz nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -14936,7 +14936,7 @@
       "Sendeleistung verringern"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Beide Enden gleichmäßig verlängern“.",
+    "erklaerung": "Richtig ist: Beide Enden gleichmäßig verlängern.\n\nDie Resonanzfrequenz sinkt mit zunehmender Länge des Dipols. Liegt die Antenne oberhalb der gewünschten Frequenz, muss sie länger werden, damit die Resonanz nach unten in den gewünschten Bereich rutscht.\n\nFallstricke: Beide Enden gleichmäßig kürzen würde die Resonanz weiter anheben, also noch weiter vom Ziel entfernt. Sendeleistung erhöhen oder verringern verändert die Resonanzfrequenz nicht, weil die Leistung die elektrische Länge der Antenne nicht beeinflusst.",
     "bild_svg": null
   },
   {
@@ -14981,7 +14981,7 @@
       "Magnetosphäre"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ionosphäre“.",
+    "erklaerung": "Richtig ist: Ionosphäre.\n\nIn der Ionosphäre werden Luftmoleküle durch die Strahlung der Sonne ionisiert; an den freien Elektronen werden Kurzwellen gebrochen (refraktiert) und zur Erde zurückgelenkt. Deshalb ist dieser Bereich der Atmosphäre für die Kurzwellenausbreitung entscheidend.\n\nFallstricke: Die Hydrosphäre ist die Wasserhülle der Erde. Hemisphäre bezeichnet eine Erdhälfte. Die Magnetosphäre ist der vom Erdmagnetfeld bestimmte Raum; sie lenkt geladene Teilchen ab, ist aber nicht der Bereich, in dem Funkwellen gebrochen werden.",
     "bild_svg": null
   },
   {
@@ -14996,7 +14996,7 @@
       "elektrisch geladene Teilchen gebrochen (refraktiert)."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH102). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrisch geladene Teilchen gebrochen (refraktiert).“.",
+    "erklaerung": "Richtig ist: elektrisch geladene Teilchen gebrochen (refraktiert).\n\nTräger der Brechung sind die freien Elektronen und Ionen in der Ionosphäre. An ihnen wird die Welle gebrochen und damit um die Erdkrümmung zurückgeführt, was den Kurzwellenfernempfang ermöglicht.\n\nFallstricke: Kälte, Temperaturübergänge und Wärme sind nicht die Ursache der Brechung; die Ionisation entsteht durch die Strahlung der Sonne und energiereiche Teilchen. Eine Verstärkung durch Wärme findet nicht statt — entscheidend ist die Dichte der elektrisch geladenen Teilchen.",
     "bild_svg": null
   },
   {
@@ -15041,7 +15041,7 @@
       "die quasi-optische Sichtweite zunimmt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH302). Die als fachlich korrekt festgelegte Musterlösung lautet: „die quasi-optische Sichtweite zunimmt.“.",
+    "erklaerung": "Richtig ist: Die Reichweite steigt mit zunehmender Antennenhöhe, weil die quasi-optische Sichtweite zunimmt.\n\nDie Ausbreitung im UKW-Bereich verhält sich nahezu wie Licht: Die Verbindung reicht bis zum Horizont, und der Horizont wandert mit der Antennenhöhe nach außen. Höhere Antennen auf beiden Seiten verlängern die freie Sichtlinie und damit die erreichbare Entfernung.\n\nFallstricke: Steiler abzustrahlen verkürzt die Reichweite, statt sie zu vergrößern. Die Temperatur in höheren Luftschichten hat mit der Sichtweite nichts zu tun. Und die Ionosphäre ist für UKW viel zu hoch und für diese Frequenzen nicht wirksam — die Verbindung bleibt quasi-optisch.",
     "bild_svg": null
   },
   {
@@ -15056,7 +15056,7 @@
       "E4"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH303). Die als fachlich korrekt festgelegte Musterlösung lautet: „E3“.",
+    "erklaerung": "Richtig ist: E3 — diese Empfangsstation hat im Geländeprofil die freie Sichtlinie zum Sender S.\n\nBei 2 m entscheidet die quasi-optische Sichtweite: Die Verbindungslinie zwischen den Antennen von S und E muss das Gelände überstreichen, ohne eine Erhebung zu schneiden. Im Profil steht S auf einer Erhebung; die Station E3 liegt so, dass die Sichtlinie über das Gelände hinweg frei bleibt. Nur dort kommt das Signal ungehindert an.\n\nFallstricke: Bei den übrigen Positionen schiebt sich eine Geländekuppe zwischen Sender und Empfänger oder die Sichtlinie wird vom ansteigenden Hang abgeschnitten. Dort gelangt das Signal nur über Beugung und Streuung hinweg und ist deutlich schwächer — hohe Feldstärke ist dann nicht zu erwarten.",
     "bild_svg": "question_images/NH303.png"
   },
   {
@@ -15071,7 +15071,7 @@
       "Atmosphärische Absorption"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Troposphärische Inversionsbildung“.",
+    "erklaerung": "Richtig ist: Für die Ausbreitung eines VHF-Signals über 800 bis 1000 km ist normalerweise die Troposphärische Inversionsbildung verantwortlich.\n\nLiegt warme Luft über kälterer Luft, wird das UKW-Signal in der Troposphäre zunehmend zum Boden hin gebrochen. Bei ausgeprägter Inversion folgt der Strahl der Erdkrümmung und trägt so über den Horizont hinaus; auf diese Weise entstehen Weiten von mehreren hundert bis etwa 1000 km.\n\nFallstricke: Die Reflexion an der Mondoberfläche ist die EME-Betriebsart und verlangt große Antennen und hohe Leistung. Bodenwellenausbreitung wird auf UKW schon nach wenigen zehn Kilometern von der Erdkrümmung begrenzt. Atmosphärische Absorption schwächt das Signal, statt es weiterzutragen.",
     "bild_svg": null
   },
   {
@@ -15086,7 +15086,7 @@
       "Reflexion an Gewitterwolken"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH305). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sporadic-E“.",
+    "erklaerung": "Richtig ist: Bei dieser Ausbreitungsart handelt es sich um Sporadic-E.\n\nSporadisches E sind kleinräumige, ungewöhnlich stark ionisierte Wolken in der E-Region in etwa 100 bis 110 km Höhe. Sie bilden sich vor allem in den Sommermonaten und brechen UKW-Signale zurück zur Erde, wodurch Sprünge von rund 1000 bis 2000 km möglich werden.\n\nFallstricke: Inversionsschichten liegen in der Troposphäre, also in den unteren Kilometern, und nicht in 100 km Höhe. Die troposphärische Ausbreitung bleibt deutlich flacher und reicht nicht so weit. Gewitterwolken sind Wettererscheinungen der Troposphäre und keine ionisierten Gebiete in Höhe der E-Region.",
     "bild_svg": null
   },
   {
@@ -15101,7 +15101,7 @@
       "Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Reflexion an Ionisationserscheinungen des Polarkreises empfangen werden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NH306). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Refraktion (Brechung) in der sporadischen E-Region empfangen werden.“.",
+    "erklaerung": "Richtig ist: Es sind Stationen aus Entfernungen von 1000–2000 km zu hören sind, die über Refraktion (Brechung) in der sporadischen E-Region empfangen werden.\n\nDie sporadische E-Schicht liegt in etwa 100 bis 110 km Höhe und tritt bevorzugt im Sommer auf. Sie bricht UKW-Signale so, dass ein Sprung über rund 1000 bis 2000 km zustande kommt. Für Europa heißt das: Stationen aus dem Mittelmeerraum oder Skandinavien, nicht aber aus Übersee.\n\nFallstricke: Nordamerika ist von Europa auf 2 m über sporadisches E nicht erreichbar — die Entfernung passt nicht zum einzelnen Sprung. Leuchtende Nachtwolken und Erscheinungen des Polarkreises sind keine sporadische E-Region. Und die Variante mit Reflexion statt Refraktion an Polkappen-Ionisation erklärt die Sommerbedingungen nicht.",
     "bild_svg": null
   },
   {
@@ -15341,7 +15341,7 @@
       "Weil eine Standortbescheinigung der Bundesnetzagentur hierfür nicht gültig wäre."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK201). Die als fachlich korrekt festgelegte Musterlösung lautet: „Weil zu hohe Feldstärken in Antennennähe schädigend auf den menschlichen Körper wirken können.“.",
+    "erklaerung": "Richtig ist: Der Funkamateur braucht diese Kenntnisse, weil zu hohe Feldstärken in Antennennähe schädigend auf den menschlichen Körper wirken können.\n\nIn der Nähe einer Sendeantenne können Feldstärken auftreten, die den Körper erwärmen oder erregen. Wer die Grenzwerte kennt und den Sicherheitsabstand berechnet, schützt sich selbst, die Angehörigen und Nachbarn.\n\nFallstricke: Erste Hilfe nach einem Stromunfall und die optimale Anpassung des Senders sind andere Themen und keine Begründung für Personenschutzkenntnisse. Und eine Standortbescheinigung wird durch diese Kenntnisse nicht ungültig — die beiden Dinge haben nichts miteinander zu tun.",
     "bild_svg": null
   },
   {
@@ -15371,7 +15371,7 @@
       "Stromschlag, Kurzschluss, Auslösen von Sicherungen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK302). Die als fachlich korrekt festgelegte Musterlösung lautet: „elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle“.",
+    "erklaerung": "Richtig ist: Die größten Gefährdungen sind elektrische Körperdurchströmung, Störlichtbogen, Sekundärunfälle.\n\nDrei Gefährdungen sind zu unterscheiden: der Strom, der durch den Körper fließt (Körperdurchströmung), der Störlichtbogen mit seinen hohen Temperaturen und der intensiven Strahlung, und die Sekundärunfälle, bei denen der Schreck oder die Reaktion zum Sturz von Leiter oder Mast führt.\n\nFallstricke: Spannungsabfälle und das Auslösen von Sicherungen sind Betriebszustände, keine Gefährdungen des Menschen; Unfälle durch Erschrecken ist nur ein Teil der Sekundärunfälle. Stromschlag, Kurzschluss und Sicherung beschreiben Auslöser und Schutzorgane statt der Gefährdungsarten. Lichtblitze und Ohnmacht sind Folgen, keine eigene Gruppe.",
     "bild_svg": null
   },
   {
@@ -15386,7 +15386,7 @@
       "Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK303). Die als fachlich korrekt festgelegte Musterlösung lautet: „Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen“.",
+    "erklaerung": "Richtig ist: Eine Körperdurchströmung kann Verbrennungen, Muskelverkrampfungen, Herzrhythmusstörungen verursachen.\n\nDer Strom erzeugt im Gewebe Wärme, daher die Verbrennungen an Ein- und Austrittsstelle. Er bringt die Muskulatur zu krampfhaftem Zusammenziehen, sodass sich die betroffene Person oft nicht mehr selbst vom Leiter lösen kann, und er stört die Erregungsleitung des Herzens bis hin zum Kammerflimmern.\n\nFallstricke: Verbrühungen entstehen durch heißes Wasser, Verätzungen durch Chemikalien. Muskelkater, Muskelzucken und Herzklopfen sind harmlose Beschwerden und keine typischen Stromunfallfolgen. Und Herzasthma ist kein medizinischer Begriff für eine Stromwirkung.",
     "bild_svg": null
   },
   {
@@ -15401,7 +15401,7 @@
       "Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK304). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können.“.",
+    "erklaerung": "Richtig ist: Es ist ein Arzt aufzusuchen, da Herzrhythmusstörungen und Herzkammerflimmern auch noch viele Stunden nach einem Stromschlag auftreten können.\n\nDie gefährlichsten Spätfolgen betreffen das Herz und können zeitlich verzögert auftreten. Deshalb gehört nach jeder Körperdurchströmung eine ärztliche Untersuchung dazu, auch wenn die Person äußerlich unverletzt ist und sich wohlfühlt.\n\nFallstricke: Eine Unterscheidung zwischen Wechselstrom und Gleichstrom gibt es für die Arztpflicht nicht. Die stabile Seitenlage ist die Maßnahme bei Bewusstlosigkeit mit normaler Atmung und verhindert keine Spätfolgen am Herzen. Und das gute Befinden der verunfallten Person ist kein Grund, auf Maßnahmen zu verzichten.",
     "bild_svg": null
   },
   {
