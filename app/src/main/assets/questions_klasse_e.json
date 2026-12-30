@@ -4841,7 +4841,7 @@
       "520"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE206). Die als fachlich korrekt festgelegte Musterlösung lautet: „59+20 dB“.",
+    "erklaerung": "Der Zeiger steht auf der S-Skala 20 dB über S9 — Signalstärke S9+20 dB. Die Lesbarkeit ist einwandfrei (R = 5). Der Rapport lautet daher 59+20 dB.\n\nIm RST-System steht die erste Ziffer für die Lesbarkeit, die zweite für die Signalstärke; bei Telefonie wird „+xx dB“ über S9 angegeben, wenn der Zeiger darüber hinaus ausschlägt.\n\nFallstricke: 69 vertauscht die Ziffern; 520 / 4,2 entstehen aus falscher Skalenablesung.",
     "bild_svg": "question_images/BE206.png"
   },
   {
@@ -4886,7 +4886,7 @@
       "50"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE209). Die als fachlich korrekt festgelegte Musterlösung lautet: „59+20 dB“.",
+    "erklaerung": "Die Pegelanzeige des Funkgeräts zeigt 20 dB über S9 → S9+20 dB. Bei einwandfreier Lesbarkeit (R = 5) ergibt sich der Rapport 59+20 dB.\n\nDas Display zeigt die Signalstärke relativ zu S9; die übrigen Anzeigen (Frequenz, Modulationsart, SWR-Balken) sind kein Rapport-Anteil.\n\nFallstricke: 17 / 520 / 50 lesen Frequenz- oder Pegeldisplay als Rapport.",
     "bild_svg": "question_images/BE209.png"
   },
   {
@@ -6116,7 +6116,7 @@
       "5769 A/m"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB203). Die als fachlich korrekt festgelegte Musterlösung lautet: „183,6 A/m“.",
+    "erklaerung": "Rechnung: H = N·I / ℓ, wobei ℓ = π·d der mittleren Umfangslänge des Ringkerns ist. Mit d = 2,6 cm = 0,026 m: ℓ = π · 0,026 m ≈ 0,0817 m. Damit H = (6 · 2,5 A) / 0,0817 m = 15 A·Windungen / 0,0817 m ≈ 183,6 A/m.\n\nDie magnetische Feldstärke im Ringkern folgt aus der magnetomotorischen Kraft (Durchflutung = Windungen mal Strom) geteilt durch die Länge des magnetischen Pfades (mittlerer Umfang π·d).\n\nFallstricke: 1,836 A/m, 5,769 A/m und 5769 A/m entstehen durch Zehnerpotenz- und Faktorfehler beim Umrechnen von cm in m und beim Umfang π·d.",
     "bild_svg": "question_images/EB203.png"
   },
   {
@@ -6476,7 +6476,7 @@
       "0 V"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB405). Die als fachlich korrekt festgelegte Musterlösung lautet: „0,7 V und −0,7 V“.",
+    "erklaerung": "Rechnung: Die sinusförmige Wechselspannung hat einen Scheitelwert von 1 V. Ihr Effektivwert beträgt Ueff = Uscheitel / √2 = 1 V / 1,414 ≈ 0,7 V. Eine Gleichspannung setzt an einem Wirkwiderstand dieselbe Leistung frei, wenn sie genau diesem Effektivwert entspricht — die Polarität ist beliebig, also 0,7 V und −0,7 V.\n\nDie Leistung im Wirkwiderstand hängt nur von U²/R ab; für die Heizwirkung zählt der Effektivwert (Gleichwert-Gleichspannung) der Wechselspannung.\n\nFallstricke: 1 V ist der Scheitelwert (√2-fach zu hoch, doppelte Leistung); 0,5 V etwa die Hälfte des Scheitelwerts; 0 V setzt gar keine Leistung frei.",
     "bild_svg": "question_images/EB405.png"
   },
   {
@@ -6491,7 +6491,7 @@
       "2 V"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB406). Die als fachlich korrekt festgelegte Musterlösung lautet: „12 V“.",
+    "erklaerung": "Rechnung: Die Kurve überstreicht 4 vertikale Teilungen; bei 3 V/Div gilt: Uss = 4 · 3 V = 12 V.\n\nDer Spitzen-Spitzen-Wert wird am Oszillogramm abgelesen: Anzahl der Teilungen zwischen Unter- und Spitzenwert mal Volt pro Teilung.\n\nFallstricke: 8,5 V / 6 V / 2 V entstehen durch falsches Zählen der Teilungen oder verkannte Dämpfung.",
     "bild_svg": "question_images/EB406.png"
   },
   {
@@ -6506,7 +6506,7 @@
       "40 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB407). Die als fachlich korrekt festgelegte Musterlösung lautet: „40 V“.",
+    "erklaerung": "Rechnung: Die Kurve überstreicht 4 vertikale Teilungen; bei 10 V/Div gilt: Uss = 4 · 10 V = 40 V.\n\nDer Spitzen-Spitzen-Wert folgt aus der Anzahl der Teilungen zwischen Unter- und Spitzenwert mal Volt pro Teilung.\n\nFallstricke: 4 V / 10 V / 20 V entstehen durch falsches Zählen der Teilungen oder verkannten Dämpfungsfaktor.",
     "bild_svg": "question_images/EB407.png"
   },
   {
@@ -6536,7 +6536,7 @@
       "8,33 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB409). Die als fachlich korrekt festgelegte Musterlösung lautet: „83,3 kHz“.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 3 µs/Div gilt: T = 4 · 3 µs = 12 µs. Damit f = 1/T = 1 / 12 µs ≈ 83,3 kHz.\n\nDie Frequenz folgt aus der am Oszillogramm abgelesenen Periodendauer: Teilungen mal Zeit pro Teilung, dann der Kehrwert.\n\nFallstricke: 833 kHz / 83,3 MHz / 8,33 MHz sind Zehnerpotenz-Fehler (µs ↔ ms, kHz ↔ MHz).",
     "bild_svg": "question_images/EB409.png"
   },
   {
@@ -6551,7 +6551,7 @@
       "20 Hz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB410). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 Hz“.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 5 ms/Div gilt: T = 4 · 5 ms = 20 ms. Damit f = 1/T = 1 / 20 ms = 50 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man als Teilungen mal Zeit pro Teilung am Oszillogramm ab.\n\nFallstricke: 100 Hz / 500 Hz / 20 Hz entstehen durch ms ↔ s bzw. Hz ↔ kHz Verwechslungen.",
     "bild_svg": "question_images/EB410.png"
   },
   {
@@ -6566,7 +6566,7 @@
       "8,33 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EB411). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,33 MHz“.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 0,03 µs/Div gilt: T = 4 · 0,03 µs = 0,12 µs. Damit f = 1/T = 1 / 0,12 µs ≈ 8,33 MHz.\n\nDie Frequenz ist der Kehrwert der abgelesenen Periodendauer (Teilungen mal Zeit pro Teilung).\n\nFallstricke: 8,33 kHz / 833 kHz / 83,3 MHz sind Zehnerpotenz-Fehler.",
     "bild_svg": "question_images/EB411.png"
   },
   {
@@ -6851,7 +6851,7 @@
       "Ein 50 Ω-Drahtwiderstand"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zehn Kohleschichtwiderstände von 500 Ω“.",
+    "erklaerung": "Rechnung: Zehn Widerstände à 500 Ω in Parallelschaltung: Rges = 500 Ω / 10 = 50 Ω — genau der Wert, den ein Dummy Load bei 28 MHz braucht.\n\nBei Hochfrequenz sind nur nicht-induktive Widerstände (Kohle- oder Metallschicht) geeignet; Drahtwiderstände haben Restinduktivität, die schon bei 28 MHz stört. Kohleschichtwiderstände sind zudem robust gegen Hochleistung.\n\nFallstricke: „Zwei Drahtwiderstände 100 Ω parallel“ ergibt zwar auch 50 Ω, ist aber induktiv; ein einzelner 50-Ω-Drahtwiderstand ebenso; der 50-nF-Keramikkondensator überbrückt den Widerstand bei höheren Frequenzen.",
     "bild_svg": null
   },
   {
@@ -6866,7 +6866,7 @@
       "Ein einzelner 50 Ω Drahtwiderstand"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zehn ungewendelte 500 Ω Kohleschichtwiderstände in Parallelschaltung“.",
+    "erklaerung": "Rechnung: Rges = 500 Ω / 10 = 50 Ω.\n\nBei 50 MHz zählt die Restinduktivität noch mehr: Nur ungewendelte (nicht-induktive) Kohleschichtwiderstände halten den Dummy Load sauber ohmisch. Zehn 500-Ω-Widerstände in Parallelschaltung ergeben 50 Ω und teilen die Lossleistung.\n\nFallstricke: „Zwei Drahtwiderstände 100 Ω parallel“ = 50 Ω, aber induktiv; „zwei gewendelte 25 Ω in Serie“ = 50 Ω, aber induktiv; ein einzelner Drahtwiderstand ebenso.",
     "bild_svg": null
   },
   {
@@ -6956,7 +6956,7 @@
       "5,2–6,3 kΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC112). Die als fachlich korrekt festgelegte Musterlösung lautet: „5040–6160 Ω.“.",
+    "erklaerung": "Rechnung: 10 % von 5600 Ω = 560 Ω. Toleranzbereich: 5600 − 560 = 5040 Ω bis 5600 + 560 = 6160 Ω.\n\nDie Toleranz gibt die maximale Abweichung vom Sollwert an — in beide Richtungen.\n\nFallstricke: 4,7–6,8 kΩ / 4760–6440 Ω / 5,2–6,3 kΩ entsprechen anderen Toleranzstufen (z. B. ±15 % bzw. ±20 %).",
     "bild_svg": null
   },
   {
@@ -6971,7 +6971,7 @@
       "4760–6840 Ω."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC113). Die als fachlich korrekt festgelegte Musterlösung lautet: „5040–6160 Ω.“.",
+    "erklaerung": "Rechnung: Farbcodes grün(5) blau(6) rot(×100) silber(±10 %): 56 · 100 = 5600 Ω ± 10 % → 5040 Ω bis 6160 Ω.\n\nDie ersten beiden Ringe sind Ziffern, der dritte der Multiplikator, der vierte die Toleranz.\n\nFallstricke: Die übrigen Bereiche verwenden falsche Multiplikator- oder Toleranzringe (z. B. braun statt rot, gold statt silber).",
     "bild_svg": null
   },
   {
@@ -7001,7 +7001,7 @@
       "1 kΩ"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC115). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 kΩ“.",
+    "erklaerung": "Rechnung: Der SMD-Code 103 bedeutet: die ersten zwei Ziffern 10, die dritte Ziffer ist die Anzahl der Nullen → 10 · 10³ = 10000 Ω = 10 kΩ.\n\nBei SMD-Kennzeichnungen mit drei Ziffern stehen die letzten beiden Ziffern für den Exponenten (Anzahl der angehängten Nullen).\n\nFallstricke: 103 Ω liest den Code direkt als Zahl; 10,3 Ω / 1 kΩ verschieben Komma oder Exponent.",
     "bild_svg": "question_images/EC115.png"
   },
   {
@@ -7016,7 +7016,7 @@
       "220 Ω"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC116). Die als fachlich korrekt festgelegte Musterlösung lautet: „220 Ω“.",
+    "erklaerung": "Rechnung: Der Code 221 bedeutet: 22 · 10¹ = 220 Ω.\n\nDie dritte Ziffer ist die Anzahl der Nullen hinter den ersten zwei Ziffern.\n\nFallstricke: 22,0 Ω / 22,1 Ω deuten den Multiplikator falsch; 221 Ω liest den Code direkt als Zahl.",
     "bild_svg": null
   },
   {
@@ -7631,7 +7631,7 @@
       "ca. 364 Ω."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC522). Die als fachlich korrekt festgelegte Musterlösung lautet: „ca. 202 Ω.“.",
+    "erklaerung": "Rechnung: Der Vorwiderstand muss die Differenz zwischen Quellenspannung und Z-Diodenspannung aufnehmen und den Summenstrom führen: U_R = 13,8 V − 4,7 V = 9,1 V; I_R = 25 mA + 20 mA = 45 mA. Damit R = 9,1 V / 0,045 A ≈ 202 Ω.\n\nDer Vorwiderstand versorgt sowohl die Z-Diode als auch die Last; sein Spannungsabfall ist die Differenz aus Quellenspannung und Stabilisierungsspannung.\n\nFallstricke: 364 Ω berücksichtigt nur den Diodenstrom (9,1 V / 25 mA); 188 Ω / 235 Ω entstehen aus falschen Strom- oder Spannungsannahmen.",
     "bild_svg": "question_images/EC522.png"
   },
   {
@@ -7976,7 +7976,7 @@
       "500 Ω"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED108). Die als fachlich korrekt festgelegte Musterlösung lautet: „500 Ω“.",
+    "erklaerung": "Rechnung: R1 und R2 in Serie: 500 + 500 = 1000 Ω; dieser Zweig parallel zu R3: (1000 · 1000) / (1000 + 1000) = 500 Ω.\n\nReihenschaltungen werden addiert, Parallelschaltungen über den Produktdurch-Summen-Brutto bzw. den Kehrwert der Leitwerte berechnet.\n\nFallstricke: 1 kΩ ignoriert die Parallelschaltung; 250 Ω = nur R1 parallel R2; 2 kΩ addiert alles in Serie.",
     "bild_svg": "question_images/ED108.png"
   },
   {
@@ -7991,7 +7991,7 @@
       "500 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED109). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 kΩ“.",
+    "erklaerung": "Rechnung: R1 + R2 = 500 + 1500 = 2000 Ω in Serie; parallel zu R3 = 2 kΩ: (2000 · 2000) / (2000 + 2000) = 1000 Ω = 1 kΩ.\n\nZuerst die Serie zusammenfassen, dann die Parallelschaltung über den Kehrwert der Gesamtleitwerte berechnen.\n\nFallstricke: 4 kΩ addiert alles; 2 kΩ ignoriert den Parallelzweig; 500 Ω vertauscht die Bruchrechnung.",
     "bild_svg": "question_images/ED109.png"
   },
   {
@@ -8006,7 +8006,7 @@
       "501 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED110). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 kΩ“.",
+    "erklaerung": "Rechnung: R2 parallel R3: (1000 · 1000) / (1000 + 1000) = 500 Ω; in Serie mit R1: 500 + 500 = 1000 Ω = 1 kΩ.\n\nZuerst die Parallelschaltung berechnen (bei gleichen Werten: halb), dann addieren.\n\nFallstricke: 2,5 kΩ = alles in Serie; 5,1 kΩ = falscher Parallelwert; 501 Ω = 500 Ω + 1 Ω statt + 500 Ω.",
     "bild_svg": "question_images/ED110.png"
   },
   {
@@ -8021,7 +8021,7 @@
       "501 Ω"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED111). Die als fachlich korrekt festgelegte Musterlösung lautet: „2 kΩ“.",
+    "erklaerung": "Rechnung: R2 parallel R3: (2000 · 2000) / (2000 + 2000) = 1000 Ω; in Serie mit R1: 1000 + 1000 = 2000 Ω = 2 kΩ.\n\nParallelschaltung gleicharter Widerstände halbiert den Wert, danach Serie addieren.\n\nFallstricke: 2,5 kΩ = alles in Serie; 5,1 kΩ = falscher Parallelwert; 501 Ω = Reihenfolge verwechselt.",
     "bild_svg": "question_images/ED111.png"
   },
   {
@@ -8036,7 +8036,7 @@
       "5,5 kΩ"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED112). Die als fachlich korrekt festgelegte Musterlösung lautet: „2 kΩ“.",
+    "erklaerung": "Rechnung: R2 parallel R3: (3000 · 1500) / (3000 + 1500) = 1000 Ω; in Serie mit R1: 1000 + 1000 = 2000 Ω = 2 kΩ.\n\nDer Parallelwert zweier differenter Widerstände ist immer kleiner als der kleinere Einzelwert (hier: unter 1500 Ω).\n\nFallstricke: 3,5 kΩ = alles in Serie; 1 kΩ = nur der Parallelzweig; 5,5 kΩ = falsche Bruchrechnung.",
     "bild_svg": "question_images/ED112.png"
   },
   {
@@ -8051,7 +8051,7 @@
       "7,6 kΩ"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED113). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 kΩ“.",
+    "erklaerung": "Rechnung: R1 parallel R2 parallel R3: 1/R = 1/10000 + 1/2500 + 1/500 = 0,0001 + 0,0004 + 0,002 = 0,0025 1/Ω → R = 400 Ω. In Serie mit R4: 400 + 600 = 1000 Ω = 1 kΩ.\n\nDrei parallele Widerstände über die Kehrwerte der Einzelwerte; der kleinste Widerstand dominiert das Ergebnis.\n\nFallstricke: 13,6 kΩ = alles in Serie; 200 Ω = R4 vergessen; 7,6 kΩ = Parallelwerte falsch berechnet.",
     "bild_svg": "question_images/ED113.png"
   },
   {
@@ -8066,7 +8066,7 @@
       "550 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED114). Die als fachlich korrekt festgelegte Musterlösung lautet: „250 Ω“.",
+    "erklaerung": "Rechnung: Die Zweige B–D–C bzw. A–E–B enthalten je 50 + 50 = 100 Ω und liegen parallel zu den 100 Ω zwischen B–C bzw. A–B: 100 parallel 100 = 50 Ω. Damit: 100 Ω (L+ bis A) + 50 Ω + 50 Ω + 50 Ω (L− bis C) = 250 Ω.\n\nDas Netzwerk wird von innen nach außen aufgelöst: zuerst die Serienzweige, dann die Parallelschaltungen mit den Mittelwiderständen, zuletzt die Serienschaltung mit den Anschlusswiderständen.\n\nFallstricke: 300 Ω / 350 Ω / 550 Ω entstehen, wenn ein Parallelzweig übersehen oder statt 50 Ω || 100 Ω addiert wird.",
     "bild_svg": "question_images/ED114.png"
   },
   {
@@ -8081,7 +8081,7 @@
       "550 Ω"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED115). Die als fachlich korrekt festgelegte Musterlösung lautet: „550 Ω“.",
+    "erklaerung": "Rechnung: A–K1: 200 Ω. Zwischen K1 und K2: 200 Ω parallel (100 + 100) Ω = 100 Ω. Zwischen K2 und K3: 200 Ω parallel (100 + 100) Ω = 100 Ω. K3–B: 150 Ω. Gesamt: 200 + 100 + 100 + 150 = 550 Ω.\n\nJeder Zwischenast besteht aus einem 200-Ω-Widerstand parallel zur Serie zweier 100-Ω-Widerstände — beides ergibt zusammen 100 Ω.\n\nFallstricke: 1150 Ω = alles in Serie; 383 Ω / 360 Ω = Parallelschaltungen falsch berechnet.",
     "bild_svg": "question_images/ED115.png"
   },
   {
@@ -8096,7 +8096,7 @@
       "950 Ω"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED116). Die als fachlich korrekt festgelegte Musterlösung lautet: „950 Ω“.",
+    "erklaerung": "Rechnung: T1–N1: 400 Ω. N1–N2: 400 Ω parallel (200 + 200) Ω = 200 Ω. N2–N3: 400 Ω parallel (200 + 200) Ω = 200 Ω. N3–T2: 150 Ω. Gesamt: 400 + 200 + 200 + 150 = 950 Ω.\n\nZwischen jedem Knotenpaar steht ein 400-Ω-Widerstand parallel zur Serie zweier 200-Ω-Widerstände — zusammen 200 Ω.\n\nFallstricke: 2950 Ω = alles in Serie; 120 Ω / 750 Ω = Parallelschaltungen falsch berechnet.",
     "bild_svg": "question_images/ED116.png"
   },
   {
@@ -8171,7 +8171,7 @@
       "20 nF"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED121). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 nF“.",
+    "erklaerung": "Rechnung: C1 und C2 (je 10 nF) in Serie: 1/C = 1/10 + 1/10 → 5 nF. Diese Serie parallel zu C3 = 5 nF: Cges = 5 + 5 = 10 nF.\n\nKondensatoren in Serie verhalten sich wie Parallelwiderstände (der Gesamtwert wird kleiner); Parallelschaltungen addieren sich.\n\nFallstricke: 25 nF addiert alle drei; 5 nF ignoriert den Parallelzweig; 20 nF vertauscht Serie und Parallel.",
     "bild_svg": "question_images/ED121.png"
   },
   {
@@ -8186,7 +8186,7 @@
       "4,0 µF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED122). Die als fachlich korrekt festgelegte Musterlösung lautet: „1,0 µF“.",
+    "erklaerung": "Rechnung: C2 parallel C3: 1 + 1 = 2 µF; in Serie mit C1 = 2 µF: Cges = (2 · 2) / (2 + 2) = 1 µF = 1,0 µF.\n\nParallelschaltung addieren, danach die Serie über den Kehrwert — bei zwei gleichen Werten genau die Hälfte.\n\nFallstricke: 2,5 µF / 4,0 µF addieren alles; 4400 nF vertauscht die Einheiten.",
     "bild_svg": "question_images/ED122.png"
   },
   {
@@ -8201,7 +8201,7 @@
       "9 nF"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED123). Die als fachlich korrekt festgelegte Musterlösung lautet: „4 nF“.",
+    "erklaerung": "Rechnung: C2 parallel C3: C23 = C2 + C3; diese Parallelschaltung in Serie mit C1: 1/Cges = 1/C1 + 1/C23. Mit den im Bild gegebenen Werten ergibt sich Cges = 4 nF.\n\nMerksatz: Kondensatoren parallel addieren sich, in Serie verhalten sie sich wie Parallelwiderstände — der Gesamtwert wird kleiner.\n\nFallstricke: 16 nF addiert alle drei Kondensatoren; 9 nF / 1 nF verlesen die Topologie.",
     "bild_svg": "question_images/ED123.png"
   },
   {
@@ -8216,7 +8216,7 @@
       "200 nF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ED124). Die als fachlich korrekt festgelegte Musterlösung lautet: „100 nF“.",
+    "erklaerung": "Rechnung: C2 parallel C3: 100 nF + 100 nF (100000 pF = 100 nF) = 200 nF; in Serie mit C1 = 200 nF: Cges = 200 / 2 = 100 nF.\n\nZuerst Einheiten angleichen (pF → nF), dann parallel addieren und die Serie über den Kehrwert berechnen.\n\nFallstricke: 250 nF / 400 nF addieren alles; 200 nF ignoriert die Serieschaltung.",
     "bild_svg": "question_images/ED124.png"
   },
   {
@@ -9146,7 +9146,7 @@
       "21 MHz und 63,4 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF201). Die als fachlich korrekt festgelegte Musterlösung lautet: „10,7 MHz und 52,7 MHz“.",
+    "erklaerung": "Rechnung: Der Mischer erzeugt Summ- und Differenzfrequenz: f1 = 31,7 MHz − 21 MHz = 10,7 MHz und f2 = 31,7 MHz + 21 MHz = 52,7 MHz.\n\nEin Mischer multipliziert zwei Signale; am Ausgang stehen die Summe und Differenz der Eingangsfrequenzen (Nutzfrequenz und Störfrequenz, z. B. bei der Zwischenfrequenzbildung).\n\nFallstricke: 42 MHz / 63,4 MHz verdoppeln statt mischen; 21,4 MHz / 105,4 MHz verwenden falsche Eingänge.",
     "bild_svg": "question_images/EF201.png"
   },
   {
@@ -9176,7 +9176,7 @@
       "30 MHz und 39 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF203). Die als fachlich korrekt festgelegte Musterlösung lautet: „9 MHz und 69 MHz“.",
+    "erklaerung": "Rechnung: Differenz: 39 − 30 = 9 MHz; Summe: 39 + 30 = 69 MHz. Das sind die beiden erwünschten Mischprodukte.\n\nBeim Mischen stehen am Ausgang immer f1 + f2 und |f1 − f2| zur Verfügung.\n\nFallstricke: 9 MHz und 39 MHz lässt die Summe weg; 39 MHz und 69 MHz lässt die Differenz weg; 30 MHz und 39 MHz sind nur die Eingangsfrequenzen.",
     "bild_svg": null
   },
   {
@@ -9536,7 +9536,7 @@
       "ca. 6,0 kHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF308). Die als fachlich korrekt festgelegte Musterlösung lautet: „ca. 2,5 kHz“.",
+    "erklaerung": "Für gute Sprachverständlichkeit in der SSB-Telefonie genügt eine Bandbreite von etwa 2,5 kHz (Sprachbandbreite ca. 300 Hz bis 2,8 kHz). Der NF-Verstärker muss diese Bandbreite mindestens abdecken — 1 kHz ist zu eng (Sprachband zu stark beschnitten), 6 kHz und 12,5 kHz unnötig breit (mehr Rauschen).\n\nDie Sprachverständlichkeit hängt primär von der Übertragung der kritischen Verständlichkeitsbandbreite ab, nicht von willkürlich breiter Übertragung.\n\nFallstricke: 12,5 kHz ist ein Kanalraster, keine Sprachbandbreite; 1 kHz beschneidet die Konsonanten.",
     "bild_svg": "question_images/EF308.png"
   },
   {
@@ -9566,7 +9566,7 @@
       "800 Hz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EF310). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,4 kHz“.",
+    "erklaerung": "Das Filter zur Unterdrückung eines Seitenbands bei der SSB-Erzeugung muss eine Bandbreite von etwa 2,4 kHz haben — das entspricht dem Seitenband eines Sprachsignals (SSB-Telefonie).\n\n10,7 MHz bzw. 455 kHz sind Zwischenfrequenzen des Empfängers, 800 Hz reicht nur für CW/RTTY — für Telefonie wird ein Seitenband von etwa 2,4 bis 3 kHz übertragen.\n\nFallstricke: 800 Hz ist zu schmal für Sprache; 10,7 MHz / 455 kHz sind andere Stufe des Empfängers.",
     "bild_svg": null
   },
   {
@@ -10421,7 +10421,7 @@
       "5 dB"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG307). Die als fachlich korrekt festgelegte Musterlösung lautet: „5 dB“.",
+    "erklaerung": "Rechnung: Kabelverluste: 2 dB (Sender → Endverstärker) + 3 dB (Endverstärker → Antenne) = 5 dB. Die Verstärkung des Endverstärkers (+6 dB) und der Antennengewinn (+2 dB) sind keine Kabelverluste.\n\nKabeldämpfung addiert sich in dB; Verstärker- und Antennengewinne sind Gegenwerte und zählen nicht zu den Kabelverlusten.\n\nFallstricke: −3 dB ist der Nettogewinn (6 + 2 − 5 = +3 dB); −5 dB das Vorzeichen; 3 dB zählt nur ein Kabel.",
     "bild_svg": "question_images/EG307.png"
   },
   {
@@ -10496,7 +10496,7 @@
       "39 dB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG312). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 dB“.",
+    "erklaerung": "Rechnung: Aus dem Kabeldämpfungsdiagramm: RG58 (Voll-PE, 4,95 mm) bei 145 MHz hat etwa 20 dB Dämpfung pro 100 m. Für 100 m: 20 dB.\n\nDie Kabeldämpfung wächst ungefähr linear mit der Länge und nimmt mit der Frequenz zu (grob mit der Wurzel der Frequenz).\n\nFallstricke: 1 dB / 0 dB lesen die Kurve bei anderer Länge; 39 dB verwendet die falsche Kabelkurve.",
     "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
@@ -10511,7 +10511,7 @@
       "2 dB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG313). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 dB“.",
+    "erklaerung": "Rechnung: RG58 bei 145 MHz ≈ 20 dB / 100 m; für 15 m: 20 dB · 0,15 = 3 dB.\n\nDie Dämpfung skaliert linear mit der Kabellänge.\n\nFallstricke: 4 dB / 2 dB / 1 dB entstehen aus falscher Längenskalierung oder falscher Kurve.",
     "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
@@ -10526,7 +10526,7 @@
       "68 dB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG314). Die als fachlich korrekt festgelegte Musterlösung lautet: „20 dB“.",
+    "erklaerung": "Rechnung: RG174 (2,8 mm) bei 145 MHz ≈ 40 dB / 100 m; für 50 m: 40 dB · 0,5 = 20 dB.\n\nDünere Koaxialkabel haben höhere Dämpfung als dickere desselben Typs.\n\nFallstricke: 12 dB / 40 dB / 68 dB verwenden die falsche Kabelkurve oder skalieren falsch.",
     "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
@@ -10541,7 +10541,7 @@
       "0,8 dB"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG315). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,8 dB“.",
+    "erklaerung": "Rechnung: PE-Schaum-Dielektrikum, 12,7 mm, bei 435 MHz ≈ 7 dB / 100 m; für 40 m: 7 dB · 0,4 = 2,8 dB.\n\nSchaumdielektrische Kabel haben geringere Dämpfung als Voll-PE-Kabel derselben Bauform; die Dämpfung wächst mit der Frequenz.\n\nFallstricke: 1,8 dB / 3,8 dB / 0,8 dB verwenden die falsche Kurve oder skalieren falsch.",
     "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
@@ -10556,7 +10556,7 @@
       "10,4 dB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG316). Die als fachlich korrekt festgelegte Musterlösung lautet: „8,2 dB“.",
+    "erklaerung": "Rechnung: PE-Schaum, 10,3 mm, bei 1296 MHz ≈ 20,5 dB / 100 m; für 40 m: 20,5 dB · 0,4 = 8,2 dB.\n\nIm 23-cm-Band (1296 MHz) ist die Dämpfung deutlich höher als im 2-m-Band; dünnere Kabel dämpfen stärker.\n\nFallstricke: 12,6 dB / 6,2 dB / 10,4 dB verwenden die falsche Kurve oder skalieren falsch.",
     "bild_svg": "question_images/diagramm_kabeldaempfung.png"
   },
   {
@@ -11351,7 +11351,7 @@
       "88 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EI103). Die als fachlich korrekt festgelegte Musterlösung lautet: „2,9 V“.",
+    "erklaerung": "Rechnung: Der Zeiger steht bei etwa 29 % des vollen Ausschlags (auf der 0–100-Skala zeigt er ≈ 29). Auf dem 10-V-Messbereich: 0,29 · 10 V = 2,9 V.\n\nEin Analogmesser zeigt einen Anteil der vollen Ausschlagslänge an; der Messbereich legt den Bezugswert fest.\n\nFallstricke: 29 V liest den Skalenwert direkt als Volt; 8,8 V / 88 V gehören zum 300-V-Bereich.",
     "bild_svg": "question_images/EI103.png"
   },
   {
@@ -11366,7 +11366,7 @@
       "29 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EI104). Die als fachlich korrekt festgelegte Musterlösung lautet: „88 V“.",
+    "erklaerung": "Rechnung: Der Zeiger steht bei etwa 29 % des vollen Ausschlags. Auf dem 300-V-Messbereich: 0,29 · 300 V ≈ 87 V ≈ 88 V.\n\nDieselbe Zeigerlage bedeutet bei unterschiedlichen Messbereichen unterschiedliche Spannungswerte — der Maßstab skaliert linear mit dem Messbereich.\n\nFallstricke: 8,8 V / 29 V verwenden den falschen Messbereich; 290 V setzt den Zeiger auf volle Ausschläge.",
     "bild_svg": "question_images/EI104.png"
   },
   {
@@ -11486,7 +11486,7 @@
       "250 Hz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EI302). Die als fachlich korrekt festgelegte Musterlösung lautet: „250 Hz“.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 8 horizontale Teilungen; bei 0,5 ms/Div gilt: T = 8 · 0,5 ms = 4 ms. Damit f = 1/T = 1 / 4 ms = 250 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man am Oszillogramm als Teilungen pro Periode mal Zeit pro Teilung ab.\n\nFallstricke: 50 Hz / 500 Hz / 2 kHz entstehen aus ms ↔ s bzw. Teilungs-Fehlern.",
     "bild_svg": "question_images/EI302.png"
   },
   {
@@ -12941,7 +12941,7 @@
       "1,5 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB204). Die als fachlich korrekt festgelegte Musterlösung lautet: „9 V“.",
+    "erklaerung": "Rechnung: Sechs Spannungsquellen à 1,5 V in Serie: 6 · 1,5 V = 9 V.\n\nSerien geschaltete, gleichgerichtete Quellen addieren sich; die Spannung zwischen den markierten Klemmen + und − ist die Summe aller Einzelspannungen.\n\nFallstricke: 6 V zählt fünf Quellen; 1,5 V ignoriert die Reihenschaltung; 0,25 V teilt statt zu addieren.",
     "bild_svg": "question_images/NB204.png"
   },
   {
@@ -12956,7 +12956,7 @@
       "1,5 V"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB205). Die als fachlich korrekt festgelegte Musterlösung lautet: „3 V“.",
+    "erklaerung": "Rechnung: Zwei 1,5-V-Quellen in Serie, gleichgerichtet: 1,5 + 1,5 = 3 V.\n\nBei gleichgerichteter Serienschaltung addieren sich die Quellen; das Messgerät zeigt die Summe.\n\nFallstricke: 0 V setzt gegenpolige Verschaltung voraus; 1,5 V ignoriert die zweite Quelle; 2,25 V rechnet mit falschem Faktor.",
     "bild_svg": "question_images/NB205.png"
   },
   {
@@ -12971,7 +12971,7 @@
       "−3 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB206). Die als fachlich korrekt festgelegte Musterlösung lautet: „0 V“.",
+    "erklaerung": "Rechnung: Zwei 1,5-V-Quellen gegenpolig in Serie: 1,5 − 1,5 = 0 V.\n\nStehen die Quellen mit gleich markierten Polen (= und +) in Serie, heben sich ihre Spannungen auf; das Messgerät zeigt 0 V.\n\nFallstricke: 3 V setzt gleichgerichtete Verschaltung voraus; 1,5 V ignoriert eine Quelle; −3 V dreht das Vorzeichen.",
     "bild_svg": "question_images/NB206.png"
   },
   {
@@ -13196,7 +13196,7 @@
       "0,025 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NB505). Die als fachlich korrekt festgelegte Musterlösung lautet: „40,000 Ω“.",
+    "erklaerung": "Rechnung: R = U / I. Mit U = 12 V und I = 0,3 A: R = 12 V / 0,3 A = 40 Ω — in der Antwort als „40,000 Ω“ ausgeschrieben.\n\nDas Ohmsche Gesetz setzt den Widerstand aus Spannung und Strom zusammen.\n\nFallstricke: 0,200 Ω / 3,600 Ω / 0,025 Ω entstehen aus verrutschter Dezimalstelle oder falschem Stromwert.",
     "bild_svg": "question_images/NB505.png"
   },
   {
@@ -13451,7 +13451,7 @@
       "±10 %"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC108). Die als fachlich korrekt festgelegte Musterlösung lautet: „±10 %“.",
+    "erklaerung": "Silber als vierter (Toleranz-)Farbring steht für ±10 %.\n\nDie Farbcodierung der Toleranz: braun ±1 %, rot ±2 %, gold ±5 %, silber ±10 %.\n\nFallstricke: gold = ±5 %; braun = ±1 %; die übrigen Optionen gehören zu anderen Farbring-Farben.",
     "bild_svg": null
   },
   {
@@ -13466,7 +13466,7 @@
       "±5 %"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC109). Die als fachlich korrekt festgelegte Musterlösung lautet: „±5 %“.",
+    "erklaerung": "Gold als vierter (Toleranz-)Farbring steht für ±5 %.\n\nDie Farbcodierung der Toleranz: braun ±1 %, rot ±2 %, gold ±5 %, silber ±10 %.\n\nFallstricke: silber = ±10 %; braun = ±1 %; ±0,1 % und ±0,5 % gibt es als Standard-Toleranzringe nicht.",
     "bild_svg": null
   },
   {
@@ -13481,7 +13481,7 @@
       "±0,1 %"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC110). Die als fachlich korrekt festgelegte Musterlösung lautet: „±1 %“.",
+    "erklaerung": "Braun als vierter (Toleranz-)Farbring steht für ±1 %.\n\nDie Farbcodierung der Toleranz: braun ±1 %, rot ±2 %, gold ±5 %, silber ±10 %.\n\nFallstricke: silber = ±10 %; gold = ±5 %; ±0,1 % gibt es als Standard-Toleranzring nicht.",
     "bild_svg": null
   },
   {
