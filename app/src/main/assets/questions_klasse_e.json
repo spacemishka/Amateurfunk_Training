@@ -1781,7 +1781,7 @@
       "1810–2000 kHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD709). Die als fachlich korrekt festgelegte Musterlösung lautet: „1810–2000 kHz“.",
+    "erklaerung": "Das 160-m-Band umfasst in Deutschland 1810–2000 kHz (AFuV Anlage 1, Nummern 3–5: 1810–1850 kHz, 1850–1890 kHz und 1890–2000 kHz).\n\nKontrolle über die Wellenlänge: Die Bandmitte liegt bei 1,9 MHz, λ = 300/1,9 ≈ 158 m — daher der Name 160-m-Band. Die Grenzen folgen dem Frequenzplan: Unterhalb 1810 kHz ist dem Amateurfunkdienst in Deutschland kein Bereich zugewiesen, und bei 2000 kHz beginnt der Mittelwellen-Rundfunkbereich. Klasse A hat 750 W PEP (1810–1850 kHz) bzw. 75 W und 10 W PEP in den oberen Teilbereichen, Klasse E 100/75/10 W PEP.\n\nFallstricke: 1800–1990 kHz und 1800–1900 kHz verschieben die Grenzen um 10 kHz nach unten; 1805–1850 kHz ist nur der untere Teilbereich, nicht das ganze Band.",
     "bild_svg": null
   },
   {
@@ -1796,7 +1796,7 @@
       "3,5–3,6 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD710). Die als fachlich korrekt festgelegte Musterlösung lautet: „3,5–3,8 MHz“.",
+    "erklaerung": "Das 80-m-Band umfasst in Deutschland 3,5–3,8 MHz (AFuV Anlage 1, Nummer 6).\n\nKontrolle über die Wellenlänge: Bandmitte 3,65 MHz → λ = 300/3,65 ≈ 82 m, daher 80-m-Band. Der Bereich hat primären Status; Klasse A darf 750 W PEP, Klasse E 100 W PEP abstrahlen. Oberhalb 3,8 MHz beginnt in Region 1 der Rundfunkbereich, deshalb endet das Band dort und nicht bei 4 MHz.\n\nFallstricke: 3,8–4 MHz und 3,8–3,9 MHz liegen außerhalb der Amateurfunkzuteilung; 3,5–3,6 MHz ist nur ein Ausschnitt des Bandes.",
     "bild_svg": null
   },
   {
@@ -1811,7 +1811,7 @@
       "7,1–7,3 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD711). Die als fachlich korrekt festgelegte Musterlösung lautet: „7–7,2 MHz“.",
+    "erklaerung": "Das 40-m-Band umfasst in Deutschland 7–7,2 MHz (AFuV Anlage 1, Nummer 8).\n\nKontrolle über die Wellenlänge: Bandmitte 7,1 MHz → λ = 300/7,1 ≈ 42 m. In der Region 1 der IARU gilt einheitlich 7,0–7,2 MHz; das Band ist primär zugewiesen und nur der Klasse A zugänglich (750 W PEP), weil es in vielen Ländern mit Rundfunkdiensten geteilt ist. Deshalb endet es bei 7,2 MHz und nicht bei 7,3 MHz.\n\nFallstricke: 7–7,3 MHz gilt in Region 2 (Amerika); 7,1–7,5 MHz und 7,1–7,3 MHz verschieben Anfang und Ende.",
     "bild_svg": null
   },
   {
@@ -1826,7 +1826,7 @@
       "10,1–10,25 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD712). Die als fachlich korrekt festgelegte Musterlösung lautet: „10,1–10,15 MHz“.",
+    "erklaerung": "Das 30-m-Band umfasst in Deutschland 10,1–10,15 MHz (AFuV Anlage 1, Nummer 9) — nur 50 kHz Bandbreite.\n\nKontrolle über die Wellenlänge: Bandmitte 10,125 MHz → λ = 300/10,125 ≈ 29,6 m. Das Band hat lediglich sekundären Status und ist ausschließlich der Klasse A zugeteilt, dort mit höchstens 150 W PEP; die belegte Bandbreite ist stark eingeschränkt, damit andere Funkdienste nicht gestört werden.\n\nFallstricke: 10–10,25 MHz und 10,1–10,25 MHz sind zu breit; 10–10,15 MHz beginnt 100 kHz zu tief (dort liegt der Rundfunkbereich).",
     "bild_svg": null
   },
   {
@@ -1841,7 +1841,7 @@
       "14–15 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD713). Die als fachlich korrekt festgelegte Musterlösung lautet: „14–14,35 MHz“.",
+    "erklaerung": "Das 20-m-Band umfasst in Deutschland 14–14,35 MHz (AFuV Anlage 1, Nummer 10).\n\nKontrolle über die Wellenlänge: Bandmitte 14,175 MHz → λ = 300/14,175 ≈ 21,2 m, daher 20-m-Band. Der Bereich hat primären Status und ist nur der Klasse A zugeteilt (750 W PEP). Das Bandende bei 14,35 MHz folgt dem Frequenzplan der Region 1.\n\nFallstricke: 14–14,45 MHz und 14–14,5 MHz sind zu breit; 14–15 MHz ist die US-Regelung (Region 2) und in Deutschland nicht zulässig.",
     "bild_svg": null
   },
   {
@@ -1856,7 +1856,7 @@
       "18,89–18,99 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD714). Die als fachlich korrekt festgelegte Musterlösung lautet: „18,068–18,168 MHz“.",
+    "erklaerung": "Das 17-m-Band umfasst in Deutschland 18,068–18,168 MHz (AFuV Anlage 1, Nummer 11) — genau 100 kHz.\n\nKontrolle über die Wellenlänge: Bandmitte 18,118 MHz → λ = 300/18,118 ≈ 16,6 m. Die krummen Grenzen stammen von der Weltfunkkonferenz: Die WARC-Bänder (30, 17, 12 m) wurden später und nur schmal zugeteilt, damit sie in die Lücken des Frequenzplans passen. Primärer Status, nur Klasse A, 750 W PEP.\n\nFallstricke: 18,1–18,158 MHz, 18,68–19,99 MHz und 18,89–18,99 MHz sind verschobene oder falsche Zahlen; typisch ist das Verwechseln der Nachkommastellen (068/168).",
     "bild_svg": null
   },
   {
@@ -1871,7 +1871,7 @@
       "21–21,7 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD715). Die als fachlich korrekt festgelegte Musterlösung lautet: „21–21,45 MHz“.",
+    "erklaerung": "Das 15-m-Band umfasst in Deutschland 21–21,45 MHz (AFuV Anlage 1, Nummer 12).\n\nKontrolle über die Wellenlänge: Bandmitte 21,225 MHz → λ = 300/21,225 ≈ 14,1 m. Primärer Status; Klasse A 750 W PEP, Klasse E 100 W PEP. Das Bandende bei 21,45 MHz entspricht der Region-1-Zuteilung.\n\nFallstricke: 21–21,5 MHz und 21–21,7 MHz sind zu breit; 21–21,35 MHz schneidet das Band zu früh ab.",
     "bild_svg": null
   },
   {
@@ -1886,7 +1886,7 @@
       "24,89–25,168 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD716). Die als fachlich korrekt festgelegte Musterlösung lautet: „24,89–24,99 MHz“.",
+    "erklaerung": "Das 12-m-Band umfasst in Deutschland 24,89–24,99 MHz (AFuV Anlage 1, Nummer 13) — genau 100 kHz.\n\nKontrolle über die Wellenlänge: Bandmitte 24,94 MHz → λ = 300/24,94 ≈ 12,0 m. Wie das 17-m-Band ist es ein WARC-Band mit schmaler, später zugeteilter Grenze; primärer Status, nur Klasse A, 750 W PEP.\n\nFallstricke: 24,068–24,168 MHz verwechselt 12 m mit 17 m (dort 18,068–18,168); 24,168–24,99 MHz und 24,89–25,168 MHz setzen die Grenzen falsch.",
     "bild_svg": null
   },
   {
@@ -1901,7 +1901,7 @@
       "28–30,7 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD717). Die als fachlich korrekt festgelegte Musterlösung lautet: „28–29,7 MHz“.",
+    "erklaerung": "Das 10-m-Band umfasst in Deutschland 28–29,7 MHz (AFuV Anlage 1, Nummer 14).\n\nKontrolle über die Wellenlänge: Bandmitte 28,85 MHz → λ = 300/28,85 ≈ 10,4 m. Primärer Status; Klasse A 750 W PEP, Klasse E 100 W PEP, Klasse N 10 W ERP. Bei 29,7 MHz endet der Amateurfunkbereich, weil dort der Frequenzplan andere Dienste vorsieht.\n\nFallstricke: 28–29 MHz schneidet 700 kHz ab; 28–30,7 MHz und 28–32 MHz gehen weit über die Zuteilung hinaus.",
     "bild_svg": null
   },
   {
@@ -1916,7 +1916,7 @@
       "50,0–54,0 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD718). Die als fachlich korrekt festgelegte Musterlösung lautet: „50,0–52,00 MHz“.",
+    "erklaerung": "Das 6-m-Band umfasst in Deutschland 50,0–52,00 MHz (AFuV Anlage 1, Nummern 15 und 16: 50–50,4 MHz und 50,4–52 MHz).\n\nKontrolle über die Wellenlänge: Bandmitte 51 MHz → λ = 300/51 ≈ 5,9 m, daher 6-m-Band. Der Bereich hat sekundären Status und ist nur der Klasse A zugeteilt; die Leistung ist geteilt: 750 W PEP in 50–50,4 MHz, aber nur 25 W PEP in 50,4–52 MHz, weil dort andere Funkdienste (u. a. Rundfunk) betrieben werden.\n\nFallstricke: 50,8–51,8 MHz und 51,08–52,00 MHz verschieben den Anfang; 50,0–54,0 MHz ist die US-Regelung und in Deutschland nicht zulässig.",
     "bild_svg": null
   },
   {
@@ -1931,7 +1931,7 @@
       "140–148 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD719). Die als fachlich korrekt festgelegte Musterlösung lautet: „144–146 MHz“.",
+    "erklaerung": "Das 2-m-Band umfasst in Deutschland 144–146 MHz (AFuV Anlage 1, Nummer 17).\n\nKontrolle über die Wellenlänge: Bandmitte 145 MHz → λ = 300/145 ≈ 2,07 m, daher 2-m-Band. Primärer Status; Klasse A 750 W PEP, Klasse E 75 W PEP, Klasse N 6,1 W ERP (= 10 W EIRP). Der Bereich 144–146 MHz ist weltweit einheitlich dem Amateurfunkdienst zugeteilt.\n\nFallstricke: 140–146 MHz und 144–148 MHz verschieben eine Grenze; 140–148 MHz verschiebt beide — solche Bereiche sind in Deutschland nicht zugeteilt.",
     "bild_svg": null
   },
   {
@@ -1946,7 +1946,7 @@
       "430–440 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD720). Die als fachlich korrekt festgelegte Musterlösung lautet: „430–440 MHz“.",
+    "erklaerung": "Das 70-cm-Band umfasst in Deutschland 430–440 MHz (AFuV Anlage 1, Nummer 18).\n\nKontrolle über die Wellenlänge: Bandmitte 435 MHz → λ = 300/435 ≈ 0,69 m, also rund 70 cm. Primärer Status; Klasse A 750 W PEP, Klasse E 75 W PEP, Klasse N 6,1 W ERP (= 10 W EIRP). Deshalb gehören FM-Simplexkanäle (433 MHz) und die Relaisausgaben (438,650–439,400 MHz) beide in dieses Band.\n\nFallstricke: 430–438 MHz und 432–438 MHz schneiden das Band zu früh ab (dort fehlen die Relaisausgaben); 432–440 MHz lässt die unteren 2 MHz weg.",
     "bild_svg": null
   },
   {
@@ -1961,7 +1961,7 @@
       "1220–1290 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD721). Die als fachlich korrekt festgelegte Musterlösung lautet: „1240–1300 MHz“.",
+    "erklaerung": "Das 23-cm-Band umfasst in Deutschland 1240–1300 MHz (AFuV Anlage 1, Nummern 19–21: 1240–1250, 1250–1260 und 1260–1300 MHz).\n\nKontrolle über die Wellenlänge: Bandmitte 1270 MHz → λ = 300/1270 ≈ 0,24 m, also rund 23 cm. Sekundärer Status; Klasse A 750 W PEP, Klasse E 75 W PEP. Achtung: Im Teilbereich 1247–1263 MHz ist die abgestrahlte Leistung auf 3,05 W ERP (5 W EIRP) begrenzt — dort arbeitet der Amateurfunk über Satelliten (zusätzliche Nutzungsbestimmung 11).\n\nFallstricke: 1220–1300 MHz und 1240–1290 MHz verschieben die Grenzen; 1220–1290 MHz verschiebt beide.",
     "bild_svg": null
   },
   {
@@ -1976,7 +1976,7 @@
       "2320–2450 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD722). Die als fachlich korrekt festgelegte Musterlösung lautet: „2320–2450 MHz“.",
+    "erklaerung": "Das 13-cm-Band umfasst in Deutschland 2320–2450 MHz (AFuV Anlage 1, Nummern 22 und 23: 2320–2400 MHz und 2400–2450 MHz).\n\nKontrolle über die Wellenlänge: Bandmitte 2385 MHz → λ = 300/2385 ≈ 0,13 m, also rund 13 cm. Sekundärer Status, weil derselbe Bereich von anderen Funkdiensten (u. a. WLAN und ISM-Geräte um 2,4 GHz) genutzt wird; deshalb nur 75 W PEP für Klasse A und 5 W PEP für Klasse E.\n\nFallstricke: 2350–2520 MHz, 2250–2340 MHz und 2240–2300 MHz sind verschobene Bereiche; die ISM-Grenze bei 2400 MHz hilft beim Merken der Teilung 2320–2400/2400–2450 MHz.",
     "bild_svg": null
   },
   {
