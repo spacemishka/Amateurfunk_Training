@@ -1496,7 +1496,7 @@
       "50 W ERP"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD503). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 W ERP“.",
+    "erklaerung": "Für fernbediente und automatisch arbeitende terrestrische Amateurfunkstellen — dazu zählen Relaisfunkstellen — beträgt die maximal zulässige Strahlungsleistung oberhalb von 30 MHz 50 W ERP (AFuV Anlage 1, Eingangssatz zur Tabellarischen Übersicht).\n\nERP bezieht sich auf den Halbwellendipol als Bezugsantenne; 50 W ERP sind also die Strahlungsleistung, die ein Ersatzdipol abstrahlen müsste. Die Leistungsgrenzen der Klassen (750 W / 75 W / 10 W PEP) gelten zusätzlich, begrenzen die Strahlungsleistung einer Relaisstelle aber nicht nach oben.\n\nFallstricke: „750 W PEP für Klasse A, 75 W PEP für Klasse E und 10 W PEP für Klasse N“ sind die Klassenleistungen, nicht die Relaisgrenze; 100 W PEP und 150 W ERP sind frei erfundene Werte.",
     "bild_svg": null
   },
   {
@@ -2006,7 +2006,7 @@
       "10 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD724). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 W“.",
+    "erklaerung": "Für die Zulassungsklasse N beträgt die maximal zulässige Leistung im 2-m- und 70-cm-Band 10 W EIRP — das entspricht 6,1 W ERP nach AFuV Anlage 1 (Nummern 17 und 18).\n\nEIRP bezieht sich auf den isotropen Kugelstrahler, ERP auf den Halbwellendipol. Der Halbwellendipol hat 2,15 dBi Gewinn, also 1,64-fach: 6,1 W ERP · 1,64 = 10 W EIRP. Beide Angaben meinen dieselbe Leistung, nur mit anderer Bezugsantenne.\n\nFallstricke: 100 W und 75 W PEP sind die Grenzen der Klasse A bzw. Klasse E auf Kurzwelle; 5 W ist der Klasse-E-Wert in den Bändern oberhalb 2 GHz; 25 W kommt in der Anlage 1 nicht vor.",
     "bild_svg": null
   },
   {
@@ -2066,7 +2066,7 @@
       "150 W PEP"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD728). Die als fachlich korrekt festgelegte Musterlösung lautet: „750 W PEP“.",
+    "erklaerung": "Im Frequenzbereich 3,5–3,8 MHz (80-m-Band) beträgt die maximal zulässige Senderausgangsleistung für Klasse A 750 W PEP (AFuV Anlage 1, Nummer 6).\n\n750 W PEP ist die Regelgrenze der Klasse A auf den klassischen Kurzwellenbändern (1 810–1 850, 3 500–3 800, 7 000–7 200, 14 000–14 350, 18 068–18 168, 21 000–21 450, 24 890–24 990 kHz sowie 28–29,7 MHz). Klasse E hat im 80-m-Band 100 W PEP.\n\nFallstricke: 150 W PEP gilt im 30-m-Band (10,1–10,15 MHz); 75 W PEP ist die Klasse-A-Grenze oberhalb 1 300 MHz; 100 W PEP ist der Wert der Klasse E im 80-m-Band.",
     "bild_svg": null
   },
   {
@@ -2096,7 +2096,7 @@
       "250 W PEP"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD730). Die als fachlich korrekt festgelegte Musterlösung lautet: „150 W PEP“.",
+    "erklaerung": "Im Frequenzbereich 10,1–10,15 MHz (30-m-Band) beträgt die maximal zulässige Senderausgangsleistung für Klasse A 150 W PEP (AFuV Anlage 1, Nummer 9).\n\nDas 30-m-Band ist ein schmaler Bereich mit sekundärem Status, in dem der Amateurfunkdienst andere Funkdienste nicht stören darf — deshalb gilt hier die niedrigste Leistungsgrenze innerhalb der Klasse A. Klasse E hat auf 30 m gar keine Zuteilung.\n\nFallstricke: 750 W PEP ist die Regelgrenze der Klasse A (gilt hier nicht); 250 W PEP und 75 W PEP sind keine Werte der Anlage 1 für dieses Band.",
     "bild_svg": null
   },
   {
@@ -2111,7 +2111,7 @@
       "150 W PEP"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD731). Die als fachlich korrekt festgelegte Musterlösung lautet: „750 W PEP“.",
+    "erklaerung": "In den Frequenzbereichen 14,000–14,350 MHz (20-m-Band) und 18,068–18,168 MHz (17-m-Band) beträgt die maximal zulässige Senderausgangsleistung für Klasse A 750 W PEP (AFuV Anlage 1, Nummern 10 und 11).\n\nAuf beiden Bereichen liegt der Amateurfunkdienst primär und die Leistungsgrenze der Klasse A entspricht der Regelgrenze von 750 W PEP; für Klasse E besteht in diesen Bändern keine Zuteilung.\n\nFallstricke: 150 W PEP gilt im 30-m-Band; 75 W PEP oberhalb 1 300 MHz; 250 W PEP kommt in der Anlage 1 nicht vor.",
     "bild_svg": null
   },
   {
@@ -2126,7 +2126,7 @@
       "750 W PEP"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD732). Die als fachlich korrekt festgelegte Musterlösung lautet: „750 W PEP“.",
+    "erklaerung": "In den Frequenzbereichen 21,000–21,450 MHz (15-m-Band) und 24,890–24,990 MHz (12-m-Band) beträgt die maximal zulässige Senderausgangsleistung für Klasse A 750 W PEP (AFuV Anlage 1, Nummern 12 und 13).\n\nBeide Bereiche haben primären Status; die Regelgrenze der Klasse A von 750 W PEP gilt auch hier. Klasse E ist im 15-m-Band mit 100 W PEP zugelassen, im 12-m-Band gar nicht.\n\nFallstricke: 150 W PEP gehört zum 30-m-Band; 75 W PEP zu den Bändern oberhalb 1 300 MHz; 250 W PEP ist kein Wert der Anlage 1.",
     "bild_svg": null
   },
   {
@@ -2171,7 +2171,7 @@
       "100 W PEP"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD735). Die als fachlich korrekt festgelegte Musterlösung lautet: „750 W PEP, jedoch nur maximal 5 W EIRP im Teilbereich 1247–1263 MHz“.",
+    "erklaerung": "Im Frequenzbereich 1 240–1 300 MHz (23-cm-Band) beträgt die maximal zulässige Sendeleistung für Klasse A 750 W PEP; im Teilbereich 1 247–1 263 MHz ist die abgestrahlte Leistung jedoch auf 5 W EIRP beschränkt (AFuV Anlage 1, Nummern 19–21 und zusätzliche Nutzungsbestimmung 11: 3,05 W ERP = 5 W EIRP).\n\nDer Teilbereich 1 247–1 263 MHz ist dem Amateurfunk über Satelliten zugeordnet; dort dürfen Satelliten-Kommunikation und irdische Relais nicht gestört werden, daher die harte Grenze. Fernbediente und automatisch arbeitende Stationen sind dort nicht zugelassen.\n\nFallstricke: 100 W PEP und 250 W PEP gibt es dort nicht; 75 W PEP ist die Grenze der Klasse E im 23-cm-Band und die Grenze der Klasse A oberhalb 1 300 MHz.",
     "bild_svg": null
   },
   {
@@ -2186,7 +2186,7 @@
       "750 W PEP"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD736). Die als fachlich korrekt festgelegte Musterlösung lautet: „75 W PEP“.",
+    "erklaerung": "In den Amateurfunkbändern zwischen 1 300 MHz und 250 GHz beträgt die maximal zulässige Senderausgangsleistung für Klasse A 75 W PEP (AFuV Anlage 1, Nummern 22–44).\n\nOberhalb von gut 1 GHz gelten die deutlich niedrigeren Grenzwerte, weil die technische Anforderung an die Störstrahlungsfreiheit steigt und andere Funkdienste dieselben Bereiche nutzen; die meisten dieser Bänder haben sekundären Status. Klasse E darf dort 5 W PEP nutzen.\n\nFallstricke: 750 W PEP gilt nur bis 1 300 MHz; 150 W PEP gilt im 30-m-Band; 100 W PEP ist der Klasse-E-Wert einiger Kurzwellenbänder.",
     "bild_svg": null
   },
   {
@@ -2291,7 +2291,7 @@
       "100 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD743). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 W“.",
+    "erklaerung": "Im 10-m-Band (28–29,7 MHz) beträgt die maximal zulässige effektive Strahlungsleistung (ERP) für die Zulassungsklasse N 10 W (AFuV Anlage 1, Nummer 14).\n\nKlasse N hat nur drei Bereiche: 28–29,7 MHz (10 W ERP), 144–146 MHz und 430–440 MHz (jeweils 6,1 W ERP = 10 W EIRP). ERP bezieht sich auf den Halbwellendipol; die Angabe meint also die Strahlungsleistung, nicht die Ausgangsleistung des Senders.\n\nFallstricke: 100 W PEP ist die Klasse-E-Grenze im 10-m-Band; 5 W EIRP gilt für Klasse N hier nicht; 25 W sind willkürlich.",
     "bild_svg": null
   },
   {
@@ -3611,7 +3611,7 @@
       "144,800 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC205). Die als fachlich korrekt festgelegte Musterlösung lautet: „145,500 MHz“.",
+    "erklaerung": "Allgemeiner Anruf in FM-Telefonie im 2-m-Band: 145,500 MHz. Diese Frequenz ist im IARU-Region-1-Bandplan als FM-Anruffrequenz ausgewiesen; wer angerufen wird, antwortet auf derselben Frequenz.\n\nDer Bandplan teilt das 2-m-Band in Funktionsbereiche: 144,000–144,150 MHz CW (CW-Anruf 144,050 MHz), 144,150–144,400 MHz CW/SSB/Digital (SSB-Aktivitätszentrum 144,300 MHz), 144,400–144,490 MHz nur Baken, 145,206–145,5625 MHz FM/DV-Simplex (DV-Anruf 145,375 MHz) und 145,600–145,7875 MHz Relaisausgaben.\n\nFallstricke: 144,050 MHz ist die CW-Anruffrequenz; 144,800 MHz ist die APRS-Frequenz in den digitalen Segmenten; 145,800 MHz liegt im Bereich Weltraumkommunikation/Satelliten (ab 145,794 MHz).",
     "bild_svg": null
   },
   {
@@ -3626,7 +3626,7 @@
       "432,500 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC206). Die als fachlich korrekt festgelegte Musterlösung lautet: „433,500 MHz“.",
+    "erklaerung": "Allgemeiner Anruf in FM-Telefonie im 70-cm-Band: 433,500 MHz — die FM-Anruffrequenz des IARU-Region-1-Bandplans im FM-Simplex-Bereich 433,400–433,575 MHz.\n\nIm 70-cm-Band liegen die gleichrangigen Anruffrequenzen dicht beieinander: 432,050 MHz CW-Aktivitätszentrum (EME), 432,200 MHz SSB-Aktivitätszentrum, 433,450 MHz DV-Anruf und 433,500 MHz FM-Anruf. Die Relaisausgaben (438,650–439,400 MHz) liegen am oberen Bandende.\n\nFallstricke: 433,450 MHz ist der DV-Anruf (digitale Sprachbetriebsart); 432,050 MHz ist CW/EME; 432,500 MHz ist die APRS-Frequenz, nicht der FM-Anruf.",
     "bild_svg": null
   },
   {
@@ -3641,7 +3641,7 @@
       "144,195 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC207). Die als fachlich korrekt festgelegte Musterlösung lautet: „145,375 MHz“.",
+    "erklaerung": "Allgemeiner Anruf in digitaler Telefonie (DV) im 2-m-Band: 145,375 MHz — die DV-Anruffrequenz des IARU-Region-1-Bandplans im FM/DV-Simplex-Bereich 145,206–145,5625 MHz.\n\nDer Bandplan trennt die Anruffrequenzen nach Betriebsart: analoge FM-Telefonie ruft auf 145,500 MHz, digitale Sprachbetriebsarten (DMR, D-STAR, System Fusion/C4FM) auf 145,375 MHz. So findet man Gesprächspartner der eigenen Betriebsart, ohne den FM-Anrufkanal zu belegen.\n\nFallstricke: 145,500 MHz ist die FM-Anruffrequenz (analog); 144,800 MHz ist APRS; 144,195 MHz liegt im CW/SSB-Bereich und wird nicht für Telefonie-Anrufe genutzt.",
     "bild_svg": null
   },
   {
@@ -3656,7 +3656,7 @@
       "432,500 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC208). Die als fachlich korrekt festgelegte Musterlösung lautet: „433,450 MHz“.",
+    "erklaerung": "Allgemeiner Anruf in digitaler Telefonie (DV) im 70-cm-Band: 433,450 MHz — die DV-Anruffrequenz des IARU-Region-1-Bandplans im FM-Simplex-Bereich 433,400–433,575 MHz.\n\nWie im 2-m-Band sind die Anruffrequenzen nach Betriebsart getrennt: 433,450 MHz für digitale Sprachbetriebsarten, 433,500 MHz für analogen FM-Sprechfunk. Beide liegen nur 50 kHz auseinander und werden leicht verwechselt.\n\nFallstricke: 433,500 MHz ist die FM-Anruffrequenz; 432,050 MHz ist der CW-Aktivitätsplatz; 432,500 MHz ist APRS.",
     "bild_svg": null
   },
   {
@@ -3671,7 +3671,7 @@
       "144,450 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC209). Die als fachlich korrekt festgelegte Musterlösung lautet: „145,450 MHz“.",
+    "erklaerung": "FM-Telefonie im 2-m-Band ist im FM-Simplex-Bereich 145,206–145,5625 MHz vorgesehen — 145,450 MHz liegt genau darin und ist deshalb für eine FM-Verbindung geeignet.\n\nDer Bandplan ordnet die Betriebsarten in Blöcken zu. Oberhalb des FM-Simplex-Bereichs beginnen die Relaisausgaben (145,600–145,7875 MHz), unterhalb liegen CW/SSB/Digital- und Bakenbereiche.\n\nFallstricke: 144,090 MHz liegt im CW-Bereich 144,000–144,150 MHz; 144,250 MHz im CW/SSB/Digital-Bereich 144,150–144,400 MHz; 144,450 MHz im reinen Bakenbereich 144,400–144,490 MHz — dort ist FM-Sprechfunk nicht vorgesehen.",
     "bild_svg": null
   },
   {
@@ -3686,7 +3686,7 @@
       "144,310 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC210). Die als fachlich korrekt festgelegte Musterlösung lautet: „144,310 MHz“.",
+    "erklaerung": "SSB-Telefonie im 2-m-Band gehört in den CW/SSB/Digital-Bereich 144,150–144,400 MHz; sein SSB-Aktivitätszentrum liegt bei 144,300 MHz. 144,310 MHz liegt genau dort und ist damit die richtige Wahl.\n\nSSB braucht schmalbandige, feste Frequenzen abseits der FM-Kanäle: Im Bandplan stehen die SSB-Aktivitätszentren 144,300 MHz (2 m) und 432,200 MHz (70 cm) dafür bereit.\n\nFallstricke: 144,450 MHz liegt im Bakenbereich 144,400–144,490 MHz; 144,800 MHz ist die APRS-Frequenz; 145,450 MHz liegt im FM-Simplex-Bereich und wird für FM-Sprechfunk genutzt.",
     "bild_svg": null
   },
   {
@@ -3701,7 +3701,7 @@
       "144,300 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC211). Die als fachlich korrekt festgelegte Musterlösung lautet: „144,300 MHz“.",
+    "erklaerung": "Der IARU-Region-1-Bandplan sieht für SSB-Telefonie im 2-m-Band das Aktivitätszentrum 144,300 MHz vor.\n\nAktivitätszentren sind Verabredungsfrequenzen: Wer in SSB rufen und auch gehört werden will, ruft dort an und weicht für das Gespräch auf eine freie Frequenz in der Nähe aus. Im 2-m-Band liegt dieses Zentrum mitten im CW/SSB/Digital-Bereich 144,150–144,400 MHz.\n\nFallstricke: 144,110–144,160 MHz ist der EME-Bereich (Mondreflexion); 144,195–144,205 MHz ist ein DX-/Schmalbandbereich; 145,500 MHz ist die FM-Anruffrequenz.",
     "bild_svg": null
   },
   {
@@ -3716,7 +3716,7 @@
       "434,450–434,575 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BC212). Die als fachlich korrekt festgelegte Musterlösung lautet: „432,200 MHz“.",
+    "erklaerung": "Der IARU-Region-1-Bandplan sieht für SSB-Telefonie im 70-cm-Band das Aktivitätszentrum 432,200 MHz vor — im CW/SSB/Digital-Bereich 432,100–432,400 MHz.\n\nWie im 2-m-Band gilt: Anruf im Aktivitätszentrum, Gespräch auf einer freien Frequenz in der Nähe. In diesem Bereich liegen außerdem die schmalbandigen Digimodes (432,170 MHz FT4, 432,174 MHz FT8) und das Meteorstreu-Zentrum (432,370 MHz).\n\nFallstricke: 434,000 MHz liegt oberhalb des SSB-Bereichs im FM-Bereich (FM-Simplex beginnt bei 433,400 MHz); 432,600–432,9875 MHz sind Relais-Eingänge; 434,450–434,575 MHz liegt im FM-Bereich — keiner davon ist der SSB-Aktivitätsplatz.",
     "bild_svg": null
   },
   {
@@ -5126,7 +5126,7 @@
       "7,6 MHz höher die Ausgabefrequenz."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE402). Die als fachlich korrekt festgelegte Musterlösung lautet: „600 kHz niedriger als die Ausgabefrequenz.“.",
+    "erklaerung": "Bei deutschen 2-m-Relaisfunkstellen liegt die Eingabefrequenz 600 kHz unter der Ausgabefrequenz: Ausgabe 145,700 MHz → Eingabe 145,100 MHz.\n\nDas Relais sendet auf der Ausgabefrequenz und hört auf der um 600 kHz tieferen Eingabefrequenz. Der Abstand (Shift) ist im Bandplan festgelegt und für ganz Deutschland einheitlich; deshalb braucht man nur die Ausgabefrequenz des Relais zu kennen.\n\nFallstricke: „600 kHz höher“ dreht die Richtung um; 7,6 MHz ist der Shift im 70-cm-Band, nicht im 2-m-Band.",
     "bild_svg": null
   },
   {
@@ -5141,7 +5141,7 @@
       "600 kHz niedriger als die Ausgabefrequenz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (BE403). Die als fachlich korrekt festgelegte Musterlösung lautet: „7,6 MHz niedriger als die Ausgabefrequenz.“.",
+    "erklaerung": "Bei deutschen 70-cm-Relaisfunkstellen liegt die Eingabefrequenz 7,6 MHz unter der Ausgabefrequenz: Ausgabe 438,650 MHz → Eingabe 431,050 MHz.\n\nDer größere Shift gegenüber dem 2-m-Band (dort 600 kHz) hängt mit der größeren Bandbreite des 70-cm-Bandes zusammen: So bleibt zwischen Eingabe- und Ausgabebereich genug Platz für weitere Relais und Simplexkanäle. Die Relaisausgaben liegen in Deutschland im Bereich 438,650–439,400 MHz.\n\nFallstricke: „7,6 MHz höher“ dreht die Richtung um; 600 kHz ist der Shift im 2-m-Band.",
     "bild_svg": null
   },
   {
@@ -10076,7 +10076,7 @@
       "30 Ω."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG207). Die als fachlich korrekt festgelegte Musterlösung lautet: „75 Ω.“.",
+    "erklaerung": "Ein mittengespeister Halbwellendipol hat im freien Raum eine Fußpunktimpedanz von etwa 73 Ω; in einer Höhe von mindestens einer Wellenlänge über dem Boden — der Boden also ohne Einfluss — liegt der Wert bei ungefähr 75 Ω.\n\nDie Fußpunktimpedanz eines Dipols hängt stark von der Höhe über Grund ab: In geringer Höhe wirken Boden und Umgebung als Reflektor, die Impedanz sinkt deutlich. Erst ab etwa einer Wellenlänge Höhe verhält sich der Dipol wie im freien Raum.\n\nFallstricke: 50 Ω ist der Nennwert von Koaxialkabeln und Speisepunkten, nicht des Dipols; 600 Ω gehört zur Freileitungstechnik; 30 Ω ergibt sich bei sehr geringer Aufhängehöhe.",
     "bild_svg": null
   },
   {
@@ -11231,7 +11231,7 @@
       "80 m-Band"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EH219). Die als fachlich korrekt festgelegte Musterlösung lautet: „10 m-Band“.",
+    "erklaerung": "Im Sonnenfleckenmaximum ist die F2-Schicht so stark ionisiert, dass das 10-m-Band (28–29,7 MHz) auch tagsüber für weltweite Verbindungen offen ist — mit kleiner Leistung sind dann große Entfernungen erreichbar.\n\nDie Ausbreitung hängt von der Ionisation ab, und die steigt mit der Sonnenfleckenzahl. Das 10-m-Band braucht wegen seiner hohen Frequenz viel Ionisation: Ohne Sonnenflecken ist es tagsüber oft tot, im Maximum dagegen ein DX-Band.\n\nFallstricke: 160 m und 80 m sind Nachtbänder — tagsüber absorbieren die D- und E-Schichten die Kurzwellen; das 2-m-Band ist UKW und reicht nur über Sichtweite und besondere Ausbreitungsbedingungen (Sporadic-E, Tropo).",
     "bild_svg": null
   },
   {
@@ -13616,7 +13616,7 @@
       "ca. 13,8 V Wechselspannung"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (ND102). Die als fachlich korrekt festgelegte Musterlösung lautet: „ca. 13,8 V Gleichspannung“.",
+    "erklaerung": "Üblicherweise etwa 13,8 V Gleichspannung.\n\nMobil-Transceiver werden für das 12-V-Bordnetz von Fahrzeugen gebaut. Eine geladene Bleibatterie mit sechs Zellen liefert im Ladebetrieb rund 2,3 V pro Zelle, also 6 · 2,3 V ≈ 13,8 V — das ist die übliche Betriebs- und Ladespannung, auf die die Geräte ausgelegt sind.\n\nFallstricke: 230 V Wechsel- oder Gleichspannung ist Netzspannung und für ein Mobilgerät viel zu hoch; 13,8 V Wechselspannung gibt es im Fahrzeug nicht — Bordnetz und Transceiver arbeiten mit Gleichspannung.",
     "bild_svg": null
   },
   {
@@ -15356,7 +15356,7 @@
       "75 V (AC), 150 V (DC)"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK301). Die als fachlich korrekt festgelegte Musterlösung lautet: „50 V (AC), 120 V (DC)“.",
+    "erklaerung": "Lebensgefahr durch Körperströme beginnt bei etwa 50 V Wechselspannung (AC) und 120 V Gleichspannung (DC).\n\nWechselspannung ist gefährlicher, weil sie über die kapazitiven Widerstände des Körpers wechselnde Ströme treibt und Herzrhythmusstörungen auslösen kann; deshalb liegt die Grenze bei Wechselspannung deutlich niedriger als bei Gleichspannung. Die Werte entsprechen den Festlegungen der Elektrotechnik (Schutz gegen elektrischen Schlag) und werden im Amateurfunk für den Personenschutz verwendet.\n\nFallstricke: 100 V AC / 140 V DC und 75 V AC / 150 V DC sind zu hoch angesetzt; 20 V AC / 60 V DC — da besteht noch keine Lebensgefahr.",
     "bild_svg": null
   },
   {
