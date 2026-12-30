@@ -5741,7 +5741,7 @@
       "1,5 dB"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 10·log₁₀(P₂/P₁) = 10·log₁₀(2) = 10·0,301 ≈ 3 dB — eine Verdopplung der Leistung entspricht 3 dB. Falle: 6 dB wären die Verdopplung der Spannung (20·log) oder eine Vervierachlung der Leistung.",
+    "erklaerung": "Rechnung: Für Leistungen gilt L = 10·log₁₀(P₂/P₁) = 10·log₁₀(2) = 10·0,301 ≈ 3 dB. Die Verdopplung der Leistung entspricht also einem Zugewinn von 3 dB.\n\nDer Faktor 10 vor dem Logarithmus folgt daraus, dass die Leistung quadratisch aus Spannung oder Strom hervorgeht; bei Spannungs- und Strompegeln steht deshalb 20 vor dem Logarithmus. Merksatz: 3 dB ist die Verdopplung, 10 dB das Zehnfache der Leistung.\n\nFallstricke: 6 dB wären die Verdopplung bei Spannungs- oder Strompegeln (20·log₁₀(2) ≈ 6 dB) beziehungsweise die Vervierfachung der Leistung. 12 dB entspräche der vierfachen Spannung, 1,5 dB ist einfach die Hälfte des richtigen Ergebnisses und entsteht, wenn man 10·log₁₀(2) versehentlich halbiert.",
     "bild_svg": null
   },
   {
@@ -5756,7 +5756,7 @@
       "420 ⋅10−5 A."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 0,00042 A = 4,2·10⁻⁴ A = 420·10⁻⁶ A = 420 µA — das Komma rutscht um zwei Stellen von 10⁻⁴ auf 10⁻⁶, daher 420 (nicht 42) µA.",
+    "erklaerung": "Rechnung: 0,00042 A = 4,2·10⁻⁴ A = 420 · 10−6 A = 420 µA. Der Schritt von 10⁻⁴ auf 10⁻⁶ sind zwei Zehnerpotenzen; damit der Wert gleich bleibt, muss die Mantisse um zwei Stellen wachsen, aus 4,2 wird 420.\n\n1 mA sind 10⁻³ A, 1 µA sind 10⁻⁶ A. 0,00042 A ist also etwas weniger als ein halbes Milliampere, nämlich 0,42 mA oder 420 µA. Beide Schreibweisen beschreiben denselben Strom und unterscheiden sich nur in der Zehnerpotenz.\n\nFallstricke: „420 ⋅106 A“ setzt den Exponenten positiv und bedeutet 420 Megampere, „42 ⋅10−6 A“ verschiebt das Komma nur um eine Stelle und ergibt 42 µA, „420 ⋅10−5 A“ landet um eine Zehnerpotenz zu hoch bei 4,2 mA. Nur „420 ⋅10−6 A“ trifft den Wert 0,00042 A.",
     "bild_svg": null
   },
   {
@@ -5771,7 +5771,7 @@
       "42 ⋅10−3 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,042 A = 4,2·10⁻² A = 42·10⁻³ A = 42 mA. Falle: 0,42 mA wäre 0,00042 A, also eine Zehnerpotenz daneben.",
+    "erklaerung": "Rechnung: 0,042 A = 4,2·10⁻² A = 42 · 10−3 A = 42 mA. Wird der Exponent um eins kleiner, wächst die Mantisse um eine Stelle: Aus 4,2·10⁻² A werden 42·10⁻³ A.\n\nDie Vorsilbe Milli steht für 10⁻³. 42 mA heißt also 42 Tausendstel Ampere, was 0,042 A entspricht. Beim Wechsel von Ampere auf Milliampere rückt das Komma um drei Stellen nach rechts.\n\nFallstricke: „42 ⋅103 A“ setzt den Exponenten positiv und ergibt 42 kA, „42 ⋅10−2 A“ wäre 0,42 A und damit zehnmal zu groß, „42 ⋅10−1 A“ sogar 4,2 A. Der häufige Fehler ist, das Komma nur um eine oder zwei Stellen zu verschieben statt um drei.",
     "bild_svg": null
   },
   {
@@ -5786,7 +5786,7 @@
       "42 ⋅106 Hz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 4 200 000 Hz = 4,2·10⁶ Hz. Die Zahl 4,2 bleibt gleich; nur der Exponent ändert sich (10⁶ = eine Million).",
+    "erklaerung": "Rechnung: 4 200 000 Hz = 4,2 · 106 Hz = 4,2 MHz. Die Mantisse 4,2 bleibt gleich, der Exponent 6 zählt die Stellen, um die das Komma nach links gewandert ist.\n\nDie Vorsilbe Mega steht für den Faktor 10⁶, also eine Million. In der Schreibweise mit Zehnerpotenz steht eine Zahl zwischen 1 und 10 vor der Hochzahl; bei 4 200 000 Hz liegt das Komma nach der 4, bis zur letzten Stelle sind es sechs Schritte.\n\nFallstricke: „4, 2 ⋅105 Hz“ hat eine Null zu wenig und ergibt 420 kHz, „42 ⋅106 Hz“ verschiebt das Komma und macht 42 MHz daraus, „42 ⋅10−5 Hz“ kombiniert den falschen Exponenten mit einer negativen Hochzahl. Richtig ist „4, 2 ⋅106 Hz“, also 4,2 MHz.",
     "bild_svg": null
   },
   {
@@ -5801,7 +5801,7 @@
       "10 ⋅10−6 V."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,01 mV = 0,01·10⁻³ V = 0,00001 V = 10 µV (1 mV = 1000 µV). Falle: 0,01 mV ist nicht 0,01 V.",
+    "erklaerung": "Rechnung: 1 mV = 10⁻³ V, also 0,01 mV = 0,01·10⁻³ V = 10⁻⁵ V = 10 · 10−6 V = 10 µV. Die Angabe 0,01 mV ist ein Hundertstel Millivolt und damit zehn Mikrovolt.\n\nDie Vorsilben stehen in Tausenderschritten: 1 mV sind 1000 µV, 1 µV sind 1000 nV. Zwischen Milli und Mikro liegt deshalb der Faktor 1000, und 0,01 mV sind 10 µV.\n\nFallstricke: „10 ⋅10−5 V“ wäre 100 µV und damit zehnmal zu groß, „1 ⋅10−7 V“ ergibt 0,1 µV, „0,01 ⋅103 V“ lässt die Vorsilbe Milli fallen und ergibt 10 V. Der typische Fehler ist, 0,01 mV mit 0,01 V gleichzusetzen.",
     "bild_svg": null
   },
   {
@@ -5816,7 +5816,7 @@
       "2 ⋅103Ω."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,002 MΩ = 0,002·10⁶ Ω = 2000 Ω = 2 kΩ. Falle: Mega ist 10⁶, nicht 10³.",
+    "erklaerung": "Rechnung: 0,002 MΩ = 0,002·10⁶ Ω = 2000 Ω = 2 · 103 Ω = 2 kΩ. Der Faktor 10⁶ der Vorsilbe Mega wird ausgeschrieben, und 2000 Ω lassen sich als 2 kΩ lesen.\n\nMega steht für 10⁶, Kilo für 10³; der Unterschied beträgt genau drei Zehnerpotenzen. Ein Tausendstel Megaohm ist deshalb ein Kiloohm, und 0,002 MΩ sind 2 kΩ oder 2000 Ω.\n\nFallstricke: „2 ⋅102Ω“ wären 200 Ω, „20 ⋅103Ω“ ergibt 20 kΩ, „2000 ⋅102Ω“ kommt auf 200 kΩ. Alle drei entstehen, wenn man Mega mit 10³ verwechselt oder die Kommastellen nicht mitzählt; richtig bleibt „2 ⋅103Ω“.",
     "bild_svg": null
   },
   {
@@ -5831,7 +5831,7 @@
       "0,2 µW."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 2·10⁻⁷ W = 0,2·10⁻⁶ W = 0,2 µW.",
+    "erklaerung": "Rechnung: 2·10⁻⁷ W = 0,2·10⁻⁶ W = 0,2 µW. Der Exponent −7 liegt zwischen Mikrowatt (10⁻⁶ W) und Nanowatt (10⁻⁹ W), deshalb wird die Mantisse von 2 auf 0,2 verkleinert, damit der Faktor 10⁻⁶ passt.\n\nIn der Praxis rechnet man mit Vorsilben in Schritten von drei Zehnerpotenzen: mW sind 10⁻³ W, µW sind 10⁻⁶ W. 2·10⁻⁷ W ist damit ein Fünftel eines Mikrowatt.\n\nFallstricke: 2 µW wären 2·10⁻⁶ W und damit zehnmal zu groß, 20 µW und 200 µW entfernen sich noch weiter nach oben. Wer die Mantisse beim Wechsel der Zehnerpotenz nicht anpasst, landet bei einer dieser Optionen.",
     "bild_svg": null
   },
   {
@@ -5846,7 +5846,7 @@
       "−5 W."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: 5·10⁻¹ W = 0,5 W = 500 mW.",
+    "erklaerung": "Rechnung: 5·10⁻¹ W = 5·0,1 W = 0,5 W = 500 mW. Der Exponent −1 bedeutet ein Zehntel, also 0,5 W; in Milliwatt sind das 500 Tausendstel Watt.\n\nDie Vorsilbe Milli steht für 10⁻³, deshalb entspricht 1 W genau 1000 mW. Halbe Watt werden in der Technik gern in Milliwatt angegeben, damit die Zwischenwerte ohne Komma auskommen.\n\nFallstricke: −500 mW und −5 W sind vorzeichenbehaftet und beschreiben eine Leistung mit umgekehrter Richtung; die Hochzahl der Zehnerpotenz hat mit dem Vorzeichen der Leistung nichts zu tun. 5 W lässt den Faktor 10⁻¹ einfach unter den Tisch fallen.",
     "bild_svg": null
   },
   {
@@ -5861,7 +5861,7 @@
       "220 nF."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,22 µF = 0,22·10⁻⁶ F = 220·10⁻⁹ F = 220 nF — von µ auf n sind es drei Zehnerpotenzen, also die Zahl um drei Stellen verschieben.",
+    "erklaerung": "Rechnung: 0,22 µF = 0,22·10⁻⁶ F = 220·10⁻⁹ F = 220 nF. Zwischen Mikro (10⁻⁶) und Nano (10⁻⁹) liegen drei Zehnerpotenzen, deshalb rückt das Komma um drei Stellen nach rechts.\n\nKondensatoren werden fast immer in µF, nF oder pF angegeben, und die Vorsilben folgen der Tausenderschritt-Leiter: 1 µF sind 1000 nF, 1 nF sind 1000 pF. 0,22 µF sind damit 220 nF oder 220 000 pF.\n\nFallstricke: 22 nF wären 0,022 µF, das Komma ist nur um eine Stelle verschoben. 220 pF entsprechen 0,00022 µF und 22 pF sogar 0,000022 µF; beide sind um drei Zehnerpotenzen zu klein, weil der Sprung von Mikro auf Nano oder Piko verwechselt wurde.",
     "bild_svg": null
   },
   {
@@ -5876,7 +5876,7 @@
       "3,750 MHz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 3750 kHz = 3750/1000 MHz = 3,75 MHz = 3 750 000 Hz.",
+    "erklaerung": "Rechnung: 3750 kHz = 3750/1000 MHz = 3,750 MHz = 3 750 000 Hz. Der Wechsel von Kilohertz auf Megahertz teilt durch 1000, der Wechsel auf Hertz multipliziert mit 1000.\n\nKilo steht für 10³, Mega für 10⁶, dazwischen liegt der Faktor 1000. 3750 kHz und 3,750 MHz sind also dieselbe Frequenz, nur in einer anderen Vorsilbe geschrieben; sie liegt im 80-Meter-Band.\n\nFallstricke: „0,3750 GHz“ sind 375 MHz und damit hundertmal zu hoch, „0,037 50 GHz“ entspricht 37,5 MHz, „37 500 000 Hz“ verschiebt das Komma um eine Null zu weit. Richtig ist „3,750 MHz“, also 3750 kHz.",
     "bild_svg": null
   },
   {
@@ -6026,7 +6026,7 @@
       "1500 V/m"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: E = U/d = 9 V / 0,006 m = 1500 V/m (0,6 cm = 0,006 m). Die Feldstaerke im Kondensator ist die Spannung pro Plattenabstand.",
+    "erklaerung": "Rechnung: E = U/d = 9 V / 0,006 m = 1500 V/m. Der Plattenabstand von 0,6 cm wird dabei in Meter umgerechnet: 0,6 cm = 0,006 m.\n\nZwischen den Platten eines Kondensators ist das Feld nahezu homogen, die Feldstärke also einfach die Spannung je Meter Abstand. Anschaulich gibt sie die Kraft je Ladung an; weil U = E·d gilt, ist E = U/d die Umkehrung davon.\n\nFallstricke: 5,4 V/m ist das Produkt aus 9 V und 0,6 cm, hier wurde multipliziert statt dividiert. 150 V/m entsteht, wenn 0,6 cm als 0,06 m in den Nenner geschrieben werden, also eine Zehnerpotenz zu viel. 540 V/m passt zu keiner sauberen Umrechnung und ist nur mit falsch angesetztem Abstand zu erhalten.",
     "bild_svg": null
   },
   {
@@ -6041,7 +6041,7 @@
       "200 V/m"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: E = U/d = 300 V / 0,00015 m = 2·10⁶ V/m = 2000 kV/m (0,15 mm = 0,00015 m).",
+    "erklaerung": "Rechnung: E = U/d = 300 V / 0,00015 m = 2·10⁶ V/m = 2000 kV/m. Die Foliendicke von 0,15 mm wird dazu in Meter umgerechnet: 0,15 mm = 0,00015 m.\n\nDie Skizze zeigt den Wickelkondensator mit den beiden Metallbelägen und dem Dielektrikum dazwischen. Die angelegte Spannung von 300 V steht vollständig über der 0,15 mm starken Folie, und gesucht ist die Feldstärke in diesem Isolator. Bei homogenem Feld gilt E = U/d; 1 kV/m sind dabei 1000 V/m.\n\nFallstricke: 2000 V/m und 200 V/m lassen den Vorsatz Kilo stehen und sind um den Faktor 1000 zu klein, 200 kV/m verschiebt die Zehnerpotenz um eins. Die vielen Fehlgriffe kommen von der doppelten Umrechnung: Millimeter in Meter und Volt je Meter in Kilovolt je Meter.",
     "bild_svg": "question_images/EB103.png"
   },
   {
@@ -6056,7 +6056,7 @@
       "60 kV"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: U = E·d = 400 kV/cm · 0,015 cm = 6 kV (0,15 mm = 0,015 cm). Dielektrische Festigkeit mal Folienstärke ergibt die maximale Spannung.",
+    "erklaerung": "Rechnung: U = E·d = 400 kV/cm · 0,015 cm = 6 kV. Die Foliendicke muss dafür in Zentimeter umgerechnet werden: 0,15 mm = 0,015 cm.\n\nDie Durchschlagsfestigkeit ist die Feldstärke, ab der ein Isolator leitfähig wird. Als Spannung ausgedrückt ergibt sie sich mit dem Abstand multipliziert; bei PTFE liegt sie bei etwa 400 kV/cm, dünnere Folien halten also weniger Spannung aus. Merke: zulässige Spannung gleich zulässige Feldstärke mal Dicke.\n\nFallstricke: 60 kV entstehen, wenn 0,15 mm als 0,15 cm eingesetzt werden, also mit der zehnfachen Dicke. 2,6 kV und 26 V liegen deutlich darunter und passen zu keiner plausiblen Foliendicke. Wichtig ist, Millimeter und Zentimeter nicht zu mischen.",
     "bild_svg": null
   },
   {
@@ -6371,7 +6371,7 @@
       "3,75 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 80 m = 3,75·10⁶ Hz = 3,75 MHz.",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 80 m = 3,75·10⁶ Hz = 3,75 MHz. Mit der Lichtgeschwindigkeit von 3·10⁸ m/s ergibt sich aus der Wellenlänge unmittelbar die Frequenz.\n\nWellenlänge und Frequenz hängen über die Ausbreitungsgeschwindigkeit zusammen: c = λ·f. Für den Freiraum gilt c = 3·10⁸ m/s, in Kabeln ist die Geschwindigkeit geringer. Als Faustformel merkt man sich: 300 geteilt durch die Frequenz in Megahertz ergibt die Wellenlänge in Metern.\n\nFallstricke: 3,65 MHz, 3,57 MHz und 3,56 MHz sind zu niedrig; multipliziert man sie mit 80 m, erhält man Ausbreitungsgeschwindigkeiten von 292 beziehungsweise rund 285 Millionen Meter je Sekunde, also keine Freiraumwerte. Für 80 m im Freiraum bleibt nur 3,75 MHz.",
     "bild_svg": null
   },
   {
@@ -6386,7 +6386,7 @@
       "1 GHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,03 m = 10¹⁰ Hz = 10 GHz (30 mm = 0,03 m).",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,03 m = 10¹⁰ Hz = 10 GHz. Die Wellenlänge von 30 mm wird zuerst in Meter umgerechnet: 30 mm = 0,03 m.\n\nBei 3·10⁸ m/s gehört zu jeder Zehnerpotenz der Wellenlänge die umgekehrte Zehnerpotenz der Frequenz: 30 cm gehören zu 1 GHz, 3 cm zu 10 GHz. Je kürzer die Welle, desto höher die Frequenz.\n\nFallstricke: 1 GHz gehört zu 30 cm, also zur zehnfachen Wellenlänge; 100 MHz wären 3 m und 100 GHz wären 3 mm. Alle drei entstehen durch einen Zehnerpotenzfehler beim Umrechnen von 30 mm in Meter oder beim Kürzen der Hochzahlen.",
     "bild_svg": null
   },
   {
@@ -6401,7 +6401,7 @@
       "3 MHz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,1 m = 3·10⁹ Hz = 3 GHz (10 cm = 0,1 m).",
+    "erklaerung": "Rechnung: f = c/λ = 3·10⁸ m/s / 0,1 m = 3·10⁹ Hz = 3 GHz. Aus 10 cm werden 0,1 m, dann wird die Lichtgeschwindigkeit durch diese Länge geteilt.\n\nDie Beziehung c = λ·f gilt für jede elektromagnetische Welle im Freiraum. Die Faustformel 300 geteilt durch die Wellenlänge in Metern ergibt die Frequenz in Megahertz: 300/0,1 = 3000 MHz, also 3 GHz. Solche Dezimeterwellen werden im Mikrowellenbereich genutzt.\n\nFallstricke: 1 GHz entspricht 30 cm Wellenlänge, 10 GHz entspricht 3 cm; beide sind um eine Zehnerpotenz verschoben. 3 MHz passt zu 100 m Wellenlänge — hier wurde beim Kürzen von 10⁸/10⁻¹ mit 10⁶ statt mit 10⁹ gerechnet.",
     "bild_svg": null
   },
   {
@@ -6416,7 +6416,7 @@
       "460 V."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: U_Scheitel = √2 · U_eff = 1,414 · 230 V ≈ 325 V.",
+    "erklaerung": "Rechnung: U_Scheitel = √2 · U_eff = 1,414 · 230 V ≈ 325 V. Der Faktor √2 ergibt sich aus dem Verhältnis von Scheitelwert und Effektivwert einer Sinusspannung.\n\nDer Effektivwert ist der Gleichspannungswert, der an einem ohmschen Widerstand dieselbe Leistung umsetzt. Weil die Leistung mit dem Quadrat der Spannung geht, liegt der Effektivwert um den Faktor √2 unter dem Scheitelwert. Die Angabe 230 V im Netz bezieht sich immer auf den Effektivwert.\n\nFallstricke: 163 V sind der Effektivwert geteilt durch √2, also der umgekehrte Rechenweg. 460 V ist der doppelte Effektivwert, 650 V der Spitze-Spitze-Wert. Wer √2 in den Nenner statt in den Zähler setzt oder die Werte verdoppelt, landet bei einer dieser Optionen.",
     "bild_svg": null
   },
   {
@@ -6431,7 +6431,7 @@
       "651 V."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 325 V ≈ 651 V — der Scheitelwert (325 V) wird doppelt gezählt.",
+    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 1,414 · 230 V ≈ 651 V. Der Scheitelwert von 325 V wird also verdoppelt, weil zwischen dem positiven und dem negativen Höchstwert gemessen wird.\n\nDer Spitze-Spitze-Wert ist die Differenz zwischen dem größten positiven und dem größten negativen Augenblickswert. Bei einer Sinusspannung um die Nullachse sind beide Scheitel gleich groß, deshalb gilt U_ss = 2·√2·U_eff.\n\nFallstricke: 325 V ist nur der Scheitelwert, 163 V der halbe Effektivwert — beide sind nicht Spitze zu Spitze gemessen. 460 V sind der doppelte Effektivwert, hier fehlt der Faktor √2. Der häufigste Fehler ist, den Scheitelwert nicht zu verdoppeln.",
     "bild_svg": null
   },
   {
@@ -6446,7 +6446,7 @@
       "24 V"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 1,414 · 12 V ≈ 33,9 V ≈ 34 V.",
+    "erklaerung": "Rechnung: U_spitze-spitze = 2 · √2 · U_eff = 2 · 1,414 · 12 V ≈ 33,9 V ≈ 34 V. Der Effektivwert wird also erst mit √2 und dann mit 2 multipliziert.\n\nVom Effektivwert geht es mit dem Faktor √2 zum Scheitelwert und von dort mit dem Faktor 2 zum Spitze-Spitze-Wert, zusammen also 2,828. Dieser Zahlenfaktor ist unabhängig von der Spannungshöhe und gilt für jede Sinusform, gleich ob 50 Hz oder 1 kHz.\n\nFallstricke: 17 V ist der Scheitelwert, also nur mit √2 multipliziert. 24 V ist der verdoppelte Effektivwert ohne den Faktor √2, 8,5 V ist der Effektivwert geteilt durch √2 — spiegelverkehrt. Wer den Faktor 2 vergisst oder die Richtung der Umrechnung vertauscht, landet bei einer dieser Optionen.",
     "bild_svg": null
   },
   {
@@ -6461,7 +6461,7 @@
       "8,5 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: U_eff = U_Scheitel/√2 = 12 V / 1,414 ≈ 8,49 V ≈ 8,5 V.",
+    "erklaerung": "Rechnung: U_eff = U_Scheitel/√2 = 12 V / 1,414 ≈ 8,49 V ≈ 8,5 V. Der Scheitelwert wird also durch √2 geteilt, was etwa 70,7 Prozent des Scheitelwerts entspricht.\n\nDer Effektivwert ist der quadratische Mittelwert der Spannung. Bei der Sinusform beträgt er das 1/√2 des Scheitelwerts, umgekehrt ist der Scheitelwert das √2-fache des Effektivwerts. Mit Effektivwerten wird in der Technik fast immer gerechnet, weil sie an Widerständen dieselbe Leistung wie eine Gleichspannung erzeugen.\n\nFallstricke: 17 V entsteht, wenn man den Scheitelwert mit √2 multipliziert statt durch √2 zu teilen. 24 V verdoppelt den Scheitelwert, 6,0 V halbiert ihn — beides ohne Bezug zum Effektivwert. Die Richtung der Umrechnung ist hier der entscheidende Unterschied.",
     "bild_svg": null
   },
   {
@@ -6521,7 +6521,7 @@
       "20 kHz."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: f = 1/T = 1/(50·10⁻⁶ s) = 20 000 Hz = 20 kHz.",
+    "erklaerung": "Rechnung: f = 1/T = 1/(50·10⁻⁶ s) = 20 000 Hz = 20 kHz. Der Kehrwert von 50 Mikrosekunden sind 20 000 Schwingungen je Sekunde.\n\nFrequenz und Periodendauer sind Kehrwerte voneinander: f = 1/T. Rechnet man mit der Periodendauer in Mikrosekunden, ergeben 1000 geteilt durch diesen Wert die Frequenz in Kilohertz — 1000/50 = 20 kHz. Das passt zur Vorstellung, dass eine Schwingung von 50 µs Dauer etwas schneller als der Hörbereich ist.\n\nFallstricke: 20 MHz wäre der Wert ohne den Faktor 1000, hier wurde 10⁻⁶ wie 10⁻⁹ behandelt. 2 MHz und 200 kHz entstehen, wenn 50 µs als 0,5 µs oder als 5 µs in den Nenner geschrieben werden. Der häufigste Fehler ist die Zehnerpotenz beim Umrechnen von Mikrosekunden in Sekunden.",
     "bild_svg": null
   },
   {
@@ -6671,7 +6671,7 @@
       "400 W."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Leistung aus Spannung und Widerstand: P = U²/R = (100 V)² / 50 Ω = 10 000 V² / 50 Ω = 200 W. Gegenprobe: I = U/R = 2 A, P = U·I = 100 V · 2 A = 200 W — konsistent.",
+    "erklaerung": "Rechnung: P = U²/R = (100 V)² / 50 Ω = 10 000 V² / 50 Ω = 200 W. Gegenprobe: I = U/R = 100 V / 50 Ω = 2 A und P = U·I = 100 V · 2 A = 200 W.\n\nDa der Effektivwert gemessen wurde, liefert die Leistungsformel direkt die mittlere Leistung. Bei 50 Ω erzeugen 100 V Effektivspannung einen Effektivstrom von 2 A; 200 W sind eine typische Leistung für eine Senderendstufe.\n\nFallstricke: 50 W ist die Hälfte und 400 W das Doppelte des Ergebnisses, beide entstehen aus einem zusätzlichen Faktor 2 im Rechenweg. 100 W entspricht U·I mit 1 A, also einem falsch ermittelten Strom; für 50 W müsste der Widerstand 200 Ω betragen. Wer den Effektivwert für den Scheitelwert hält, liegt um den Faktor 2 daneben.",
     "bild_svg": null
   },
   {
@@ -6686,7 +6686,7 @@
       "200 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Leistung aus Strom und Widerstand: P = I²·R = (2 A)² · 50 Ω = 4 A² · 50 Ω = 200 W. Gegenprobe: U = I·R = 100 V, P = U·I = 200 W — konsistent.",
+    "erklaerung": "Rechnung: P = I²·R = (2 A)² · 50 Ω = 4 A² · 50 Ω = 200 W. Gegenprobe: U = I·R = 2 A · 50 Ω = 100 V und P = U·I = 100 V · 2 A = 200 W.\n\nEin Effektivstrom von 2 A erzeugt an 50 Ω dieselbe Wärmeleistung wie ein Gleichstrom von 2 A; deshalb darf die Leistung direkt mit dem Effektivwert gerechnet werden. Eine künstliche Antenne muss diesen Belastungsnennwert dauerhaft vertragen.\n\nFallstricke: 100 W entsteht aus I·R, hier wurde das Quadrat des Stromes vergessen und das Ergebnis als Leistung gelesen. Für 250 W müsste der Strom 2,24 A betragen, für 25 W nur 0,71 A — beides passt nicht zu den gegebenen 2 A. Der typische Fehler ist, das Quadrat auf den Widerstand statt auf den Strom anzuwenden.",
     "bild_svg": null
   },
   {
@@ -6701,7 +6701,7 @@
       "0,10 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Der Widerstand muss P = U²/R = (10 V)² / 100 Ω = 100 V² / 100 Ω = 1,00 W abführen. Gegenprobe: I = U/R = 0,1 A, P = U·I = 10 V · 0,1 A = 1 W. Ein niedrigerer Nennwert als 1 W würde bei 10 V überhitzen.",
+    "erklaerung": "Rechnung: P = U²/R = (10 V)² / 100 Ω = 100 V² / 100 Ω = 1,00 W. Gegenprobe: I = U/R = 10 V / 100 Ω = 0,1 A und P = U·I = 10 V · 0,1 A = 1,00 W.\n\nDie Belastbarkeit eines Widerstands ist die Leistung, die er dauerhaft in Wärme umsetzen darf, ohne zu überhitzen. Bei 10 V über 100 Ω fließt ein Zehntelampere, und es entsteht genau 1 W. Ein niedrigerer Nennwert würde bei dieser Spannung überhitzen.\n\nFallstricke: 10,0 W erhält man, wenn der Strom mit 1 A angesetzt wird, also zehnmal zu groß. 0,10 W und 0,01 W entstehen, wenn der Widerstand zehn- oder hundertfach zu hoch angenommen wird. Der häufigste Fehler ist, Spannung und Strom nicht über den Widerstand zu verknüpfen.",
     "bild_svg": null
   },
   {
@@ -6716,7 +6716,7 @@
       "0,7 kV"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Es greifen zwei Grenzen: Spannungsfestigkeit 700 V und Belastbarkeit 1 W. Aus der Leistung: U = √(P·R) = √(1 W · 10 000 Ω) = 100 V. Da 100 V weit unter 700 V liegt, entscheidend die Belastbarkeit. Gegenprobe: P(100 V) = U²/R = 10 000 V² / 10 000 Ω = 1 W.",
+    "erklaerung": "Rechnung: Aus P = U²/R folgt U = √(P·R) = √(1 W · 10 000 Ω) = √10 000 V² = 100 V. Die Spannungsfestigkeit von 700 V liegt darüber und ist damit nicht der begrenzende Wert.\n\nEin Widerstand hat zwei Grenzen: die Belastbarkeit in Watt und die Spannungsfestigkeit in Volt. Zulässig ist immer die kleinere der beiden daraus folgenden Spannungen. Hier begrenzt die Leistung, denn 100 V setzen in 10 kΩ gerade 1 W um.\n\nFallstricke: 700 V aus der Spannungsfestigkeit wären bei 10 kΩ 49 W, der Widerstand wäre längst zerstört. 775 V ist der Wert der ähnlichen Aufgabe mit 100 kΩ und 6 W, 0,01 kV entspricht 10 V und ist viel zu niedrig. Der typische Fehler ist, die Spannungsangabe des Datenblatts als zulässige Betriebsspannung zu nehmen.",
     "bild_svg": null
   },
   {
@@ -6731,7 +6731,7 @@
       "775 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Maßgeblich ist die Belastbarkeit (6 W), nicht die Spannungsfestigkeit (1000 V).\nRechnung: Aus P = U²/R folgt U = √(P · R) = √(6 W · 100 000 Ω) = √600 000 V² ≈ 774,6 V ≈ 775 V.\nProbe: P(775 V) = 775² / 100 000 ≈ 6,0 W (gerade an der Grenze); P(1000 V) = 1000² / 100 000 = 10 W > 6 W, der Widerstand wäre überlastet.\nDa 775 V unterhalb der Spannungsfestigkeit (1000 V) liegt, ist 775 V die maximal zulässige Gleichspannung. Allgemein gilt: U_max = √(P_max · R).",
+    "erklaerung": "Rechnung: Aus P = U²/R folgt U = √(P·R) = √(6 W · 100 000 Ω) = √600 000 V² ≈ 774,6 V ≈ 775 V. Probe: P = 775² / 100 000 ≈ 6,0 W, also gerade an der Belastungsgrenze.\n\nMaßgeblich ist hier die Belastbarkeit und nicht die Spannungsfestigkeit: Bei 1000 V an 100 kΩ würden 10 W umgesetzt und der Widerstand wäre überlastet. Allgemein gilt U_max = √(P_max·R); liegt dieser Wert unter der Spannungsfestigkeit, begrenzt die Leistung.\n\nFallstricke: 1,00 kV übernimmt die Spannungsfestigkeit, obwohl dabei 10 mA und damit 10 W auftreten. 100 V wäre der Wert für einen 10-kΩ-Widerstand mit 1 W, 0,07 kV ist um eine Zehnerpotenz zu klein. Wer die Leistungsgrenze nicht nachrechnet, hält die höhere Spannungsfestigkeit für die zulässige Spannung.",
     "bild_svg": null
   },
   {
@@ -6746,7 +6746,7 @@
       "2,28 A"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Aus der Belastbarkeit: I = √(P/R) = √(23 W / 120 Ω) ≈ 0,438 A = 438 mA. Gegenprobe: P = I²·R = (0,438 A)² · 120 Ω ≈ 23 W. Hinweis: der Lockwert 192 mA entsteht aus P/R — hier fehlt die Wurzel.",
+    "erklaerung": "Rechnung: Aus P = I²·R folgt I = √(P/R) = √(23 W / 120 Ω) ≈ 0,438 A = 438 mA. Gegenprobe: P = (0,438 A)² · 120 Ω ≈ 23 W.\n\nDie Belastbarkeit begrenzt den Strom, den der Widerstand dauerhaft verträgt. Weil die Leistung mit dem Quadrat des Stromes wächst, muss beim Umstellen die Wurzel gezogen werden; eine Verdopplung des Stromes vervierfacht die Leistung.\n\nFallstricke: 192 mA entsteht, wenn P/R gerechnet und die Wurzel vergessen wird; dabei kämen nur etwa 4,4 W heraus. 43,7 mA verschiebt das Komma um eine Zehnerpotenz, 2,28 A übernimmt die Wurzel aus dem Kehrwert. Setzt man diese Ströme in P = I²·R ein, ergibt keiner von ihnen 23 W.",
     "bild_svg": null
   },
   {
@@ -6761,7 +6761,7 @@
       "8,8 mA."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Spitze-Spitze zu Effektiv: U = Uss / (2√2) = 25 V / 2,828 ≈ 8,84 V. Dann I = U/R = 8,84 V / 1000 Ω ≈ 8,8 mA. Gegenprobe: 2√2 · 8,84 V ≈ 25 V. Typische Fehler: 25 mA nimmt Uss direkt, 12,5 mA teilt nur durch 2 statt 2√2.",
+    "erklaerung": "Rechnung: Zuerst den Effektivwert: U = U_ss / (2√2) = 25 V / 2,828 ≈ 8,84 V. Dann I = U/R = 8,84 V / 1000 Ω ≈ 8,8 mA.\n\nDer Effektivwert einer Sinusspannung ist der Spitze-Spitze-Wert geteilt durch 2√2, also durch 2,828. Nur mit dem Effektivwert darf der Effektivstrom über den Widerstand berechnet werden, weil die Spannungsangaben am Oszilloskop und in der Aufgabe auf den Effektivwert bezogen werden müssen. Gegenprobe: 2,828 · 8,84 V ≈ 25 V.\n\nFallstricke: 25 mA übernimmt den Spitze-Spitze-Wert direkt als Spannung, 12,5 mA teilt nur durch 2 und übersieht den Faktor √2. 40 A entsteht, wenn Spannung und Widerstand im Rechenschritt vertauscht werden.",
     "bild_svg": null
   },
   {
@@ -6776,7 +6776,7 @@
       "0,45 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Bei Parallelschaltung addieren sich die Belastbarkeiten: jeder der 11 Widerstände darf 5 W abführen, also 11 · 5 W = 55 W. Die 560-Ω-Widerstände ergeben parallel ≈ 50,9 Ω ≈ 50 Ω (daraus wird die 50-Ω-Künstiantenne), ändern aber an der Leistungssumme nichts.",
+    "erklaerung": "Rechnung: Bei Parallelschaltung addieren sich die Belastbarkeiten: 11 · 5 W = 55 W. Jeder der elf Widerstände darf seine 5 W abführen, zusammen also 55 W.\n\nElf parallel geschaltete 560 Ω ergeben 560 Ω/11 ≈ 50,9 Ω und damit die gewünschte künstliche 50-Ω-Antenne. Die Leistung teilt sich auf die elf Widerstände auf, deshalb darf die Anordnung die Summe der Einzelleistungen aufnehmen. Die Widerstandswerte selbst gehen in die Leistungssumme nicht ein.\n\nFallstricke: 5 W ist nur der Nennwert eines einzelnen Widerstands, 0,45 W entsteht aus einer Division der Leistungen statt ihrer Addition. 250 W entsprächen 50 Widerständen zu je 5 W — die Zahl 50 stammt hier aus dem Widerstandswert, nicht aus der Anzahl der Bauteile.",
     "bild_svg": null
   },
   {
@@ -7226,7 +7226,7 @@
       "24 µH"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Die Induktivität einer Spule ist L = µ₀ · µᵣ · N² · A / l — sie ist umgekehrt proportional zur Länge l. Gleiche Windungszahl N, gleicher Querschnitt A und gleiche Umgebung (also gleiches µᵣ) bedeuten: doppelte Länge → halbe Induktivität. 12 µH / 2 = 6 µH.\n\nAnschaulich: Bei doppelter Länge verteilt sich dieselbe Windungszahl auf die doppelte Strecke, die Windungsdichte halbiert sich — und mit ihr das Magnetfeld pro Längeneinheit.\n\nMerke: L wächst mit dem QUADRAT der Windungszahl, sinkt aber nur linear mit der Länge. 48 µH (doppelte Länge verdoppelt) und 24 µH sind die typischen Fehlschlüsse.",
+    "erklaerung": "Rechnung: Für eine lange Spule gilt L = µ₀ · µᵣ · N² · A / l. Bei gleicher Windungszahl N, gleicher Querschnittsfläche A und gleicher Umgebung steht die Länge l im Nenner: doppelte Länge ergibt halbe Induktivität, also 12 µH / 2 = 6 µH.\n\nDie Skizze zeigt zwei Spulen mit gleicher Windungszahl und gleicher Querschnittsfläche, von denen die untere die doppelte Länge hat; gesucht ist die Induktivität dieser längeren Spule. Anschaulich verteilt sich dieselbe Windungszahl auf die doppelte Strecke, die Windungsdichte halbiert sich. Merke: L wächst mit dem Quadrat der Windungszahl, sinkt aber nur linear mit der Länge.\n\nFallstricke: 24 µH und 48 µH entstehen, wenn die Länge fälschlich in den Zähler gesetzt oder quadratisch berücksichtigt wird. 3 µH wäre eine nochmalige Halbierung. Der typische Fehler ist, L proportional zu l statt proportional zu 1/l anzusetzen.",
     "bild_svg": "question_images/EC306.png"
   },
   {
@@ -7241,7 +7241,7 @@
       "Die Induktivität steigt auf 24 µH."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Bei gleicher Wickellänge gilt L ∝ N² (Induktivität proportional zum Quadrat der Windungszahl). Verdoppelung: L2 = L1 · 2² = 12 µH · 4 = 48 µH.",
+    "erklaerung": "Rechnung: Bei gleicher Wickellänge, gleichem Querschnitt und gleicher Umgebung gilt L proportional zu N². Die Verdopplung der Windungszahl ergibt L₂ = L₁ · 2² = 12 µH · 4 = 48 µH.\n\nDie Skizze zeigt die Spule, an der die Windungszahl bei gleichbleibender Wickellänge verdoppelt wird; der in der Aufgabe genannte Wert von 12 µH ist der Ausgangspunkt. Weil jede Windung das Feld aller anderen Windungen mit umschließt, wirkt die Windungszahl im Quadrat: Die Induktivität steigt auf 48 µH und nicht auf das Doppelte.\n\nFallstricke: 24 µH wäre die lineare Verdopplung, also eine Rechnung mit L proportional zu N statt zu N². Die Optionen mit sinkender Induktivität, 6 µH und 3 µH, entstehen, wenn man die Windungszahl im Nenner der Spulenformel ansetzt.",
     "bild_svg": "question_images/EC307.png"
   },
   {
@@ -7541,7 +7541,7 @@
       "70 Ω/0,06 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Spannung am Vorwiderstand U_R = 5,5 V − 1,75 V = 3,75 V. R = U_R / I = 3,75 V / 0,025 A = 150 Ω. Leistung U_R · I = 3,75 V · 0,025 A ≈ 0,09 W ≈ 0,1 W.",
+    "erklaerung": "Rechnung: Am Vorwiderstand liegt die Differenz aus Betriebsspannung und Durchlassspannung: U_R = 5,5 V − 1,75 V = 3,75 V. Damit R = U_R / I = 3,75 V / 0,025 A = 150 Ω. Die Leistung im Widerstand ist P = U_R · I = 3,75 V · 0,025 A ≈ 0,09 W ≈ 0,1 W.\n\nDie Schaltung zeigt den Vorwiderstand in Reihe mit der Leuchtdiode zwischen den Klemmen der Betriebsspannung; an der Diode fallen 1,75 V ab, nur die Restspannung von 3,75 V treibt den Strom von 25 mA durch den Widerstand. Weil die Diode den Strom selbst nicht begrenzt, übernimmt das der Vorwiderstand.\n\nFallstricke: 70 Ω sind 1,75 V / 0,025 A, hier wurde die Durchlassspannung der Diode statt der Restspannung am Widerstand eingesetzt. Die Angabe 0,06 W passt zu keinem Zwischenschritt; die umgesetzten 0,09 W werden auf den genormten Nennwert 0,1 W aufgerundet. Richtig ist die Kombination „150 Ω/0,1 W“.",
     "bild_svg": "question_images/EC516.png"
   },
   {
@@ -7616,7 +7616,7 @@
       "ca. 3,41 mΩ"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Der Vorwiderstand muss die Differenz zwischen Betriebsspannung und Z-Spannung aufnehmen: U_R = 13,8 V − 5 V = 8,8 V. Bei unbelastetem Ausgang kann der Strom nur über die Z-Diode abfließen, also fließt durch R_V genau I_Z = 30 mA. Damit R_V = U_R / I_Z = 8,8 V / 0,03 A ≈ 293 Ω (Musterlösung: ca. 293 Ω).\n\nTäuschender Fehler: 13,8 V / 30 mA = 460 Ω — hier fehlt der Abzug der 5 V Z-Spannung; genau daher rührt die Antwort „ca. 460 Ω“.\n\nAuslegung: P_R = U_R · I_Z = 8,8 V · 0,03 A ≈ 0,26 W, also mindestens 0,5 W Nennleistung. Die Z-Diode muss dabei dauerhaft P_Z = U_Z · I_Z = 5 V · 30 mA = 0,15 W aushalten.",
+    "erklaerung": "Rechnung: Der Vorwiderstand muss die Differenz zwischen Betriebsspannung und Z-Spannung aufnehmen: U_R = 13,8 V − 5 V = 8,8 V. Da der Ausgang unbelastet ist, fließt der gesamte Strom über die Z-Diode, durch R_V also genau I_Z = 30 mA = 0,03 A. Damit wird R_V = U_R / I_Z = 8,8 V / 0,03 A ≈ 293 Ω, also ca. 293 Ω.\n\nDie Z-Diode liegt in Sperrrichtung parallel zum Ausgang und hält dort ihre Zenerspannung fest; der Vorwiderstand übernimmt die Spannungsdifferenz. Merksatz: Durch den Vorwiderstand fließt der Z-Diodenstrom plus der Laststrom, hier ohne Last also nur I_Z. Die Verlustleistung beträgt P_R = 8,8 V · 0,03 A ≈ 0,26 W, die Diode muss P_Z = 5 V · 30 mA = 0,15 W aushalten.\n\nFallstricke: ca. 460 Ω entsteht, wenn man 13,8 V / 30 mA rechnet und die 5 V Z-Spannung nicht abzieht. ca. 167 Ω ergibt sich, wenn man nur 5 V / 30 mA teilt, ca. 3,41 mΩ ist ein Zehnerpotenzfehler aus demselben Ansatz.",
     "bild_svg": "question_images/EC521.png"
   },
   {
@@ -7781,7 +7781,7 @@
       "−0,6 V"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung/Begründung: Die Basis-Emitter-Strecke ist eine Diode. Sie leitet erst ab ca. 0,6 V (Silizium) — darunter bleibt der Transistor gesperrt, oberhalb fließt der Basisstrom und der Transistor geht in den leitenden Zustand. Gesucht ist also U_BE ≈ +0,6 V (Antwort „0,6 V“).\n\nVorzeichen: +0,6 V gilt für den npn-Transistor (Basis positiver als Emitter); beim pnp-Transistor ist es −0,6 V. 0 V lässt jeden Transistor sperren, daher ist „0 V“ falsch.\n\nMerke: Germanium liegt schon bei ca. 0,2–0,3 V — in Prüfungsfragen wird ohne Angabe immer Silizium mit ca. 0,6–0,7 V gerechnet.",
+    "erklaerung": "Rechnung: Die Basis-Emitter-Strecke wirkt wie eine Siliziumdiode, die in Durchlassrichtung ab etwa 0,6 V bis 0,7 V leitet. Für den leitenden Betriebszustand gilt deshalb U_BE ≈ 0,6 V; gesucht ist hier der Betrag, also 0,6 V.\n\nUnterhalb der Schleusenspannung bleibt die Basis-Emitter-Strecke gesperrt, es fließt kein Basisstrom und der Transistor sperrt. Erst oberhalb von etwa 0,6 V steigt der Basisstrom an und der Transistor wird leitend. Das Vorzeichen hängt vom Transistortyp ab: beim npn-Transistor ist die Basis um 0,6 V positiver als der Emitter, beim pnp-Transistor umgekehrt.\n\nFallstricke: −0,6 V gilt für den pnp-Transistor, nicht für den hier gezeichneten npn-Transistor. 0 V lässt jede Basis-Emitter-Strecke sperren. Die Angabe 0,6 V oder −0,6 V nennt beide Vorzeichen, richtig ist eines. Bei Germanium läge der Wert niedriger, ohne Angabe wird Silizium gerechnet.",
     "bild_svg": "question_images/EC610.png"
   },
   {
@@ -7901,7 +7901,7 @@
       "3,0 V"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Spannungsteiler U₂ = U·R₂/(R₁+R₂) = 9 V · 20 kΩ/(10 kΩ+20 kΩ) = 9 V · 2/3 = 6,0 V. Falle: U₁ = 9 V · 1/3 = 3,0 V wäre der Anteil am Vorwiderstand.",
+    "erklaerung": "Rechnung: Beim unbelasteten Spannungsteiler verteilt sich die Gesamtspannung im Verhältnis der Widerstände: U_2 = U · R_2 / (R_1 + R_2) = 9 V · 20 kΩ / (10 kΩ + 20 kΩ) = 9 V · 2/3 = 6,0 V.\n\nAm größeren Widerstand liegt die größere Teilspannung, denn durch beide Widerstände fließt derselbe Strom. Zur Kontrolle: U_1 = 9 V · 1/3 = 3,0 V, und U_1 + U_2 = 3,0 V + 6,0 V = 9 V ergibt wieder die Gesamtspannung.\n\nFallstricke: 3,0 V ist die Spannung an R_1 und damit die falsche Teilspannung. 4,5 V wäre die Hälfte der Gesamtspannung und gilt nur bei gleich großen Widerständen. 7,5 V stammt aus einem falsch gebildeten Widerstandsverhältnis, bei dem die 20 kΩ nicht ins Verhältnis zu 10 kΩ + 20 kΩ gesetzt werden.",
     "bild_svg": "question_images/ED103.png"
   },
   {
@@ -7916,7 +7916,7 @@
       "500 Ω"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Parallelschaltung R = (R₁·R₂)/(R₁+R₂) = (100·400)/(100+400) Ω = 40 000/500 Ω = 80 Ω.",
+    "erklaerung": "Rechnung: Bei zwei parallelen Widerständen gilt R = (R_1 · R_2) / (R_1 + R_2) = (100 Ω · 400 Ω) / (100 Ω + 400 Ω) = 40 000 Ω² / 500 Ω = 80 Ω.\n\nDer Gesamtwiderstand einer Parallelschaltung ist immer kleiner als der kleinste Einzelwiderstand, und 80 Ω liegt plausibel unter 100 Ω. Grund: An beiden Widerständen liegt dieselbe Spannung, die Ströme addieren sich. Über die Leitwerte gerechnet: 1/R = 1/100 Ω + 1/400 Ω = 0,01 S + 0,0025 S = 0,0125 S, also R = 80 Ω.\n\nFallstricke: 500 Ω ist die Reihenschaltung, also die einfache Addition der beiden Werte. 300 Ω entspricht der Differenz 400 Ω − 100 Ω und 4 Ω dem Verhältnis 400 Ω / 100 Ω; beides sind Rechenarten für andere Zusammenhänge, nicht für eine Parallelschaltung.",
     "bild_svg": null
   },
   {
@@ -7931,7 +7931,7 @@
       "150 Ω"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Parallelschaltung R = (R₁·R₂)/(R₁+R₂) = (50·200)/(50+200) Ω = 10 000/250 Ω = 40 Ω.",
+    "erklaerung": "Rechnung: Für zwei parallele Widerstände gilt R = (R_1 · R_2) / (R_1 + R_2) = (50 Ω · 200 Ω) / (50 Ω + 200 Ω) = 10 000 Ω² / 250 Ω = 40 Ω.\n\nAuch hier muss das Ergebnis unter dem kleinsten Einzelwiderstand von 50 Ω liegen, und 40 Ω erfüllt das. Über die Leitwerte gerechnet: 1/R = 1/50 Ω + 1/200 Ω = 0,02 S + 0,005 S = 0,025 S, also R = 1 / 0,025 S = 40 Ω.\n\nFallstricke: 250 Ω ist die Reihenschaltung aus beiden Widerständen. 150 Ω ist die Differenz 200 Ω − 50 Ω und 4 Ω das Verhältnis 200 Ω / 50 Ω — beides führt nicht auf den Gesamtwiderstand einer Parallelschaltung.",
     "bild_svg": null
   },
   {
@@ -7946,7 +7946,7 @@
       "2,7 kΩ"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Bei n gleichen Widerständen in Parallelschaltung gilt R_ges = R/n, also R = n·R_ges = 3 · 1,7 kΩ = 5,1 kΩ.",
+    "erklaerung": "Rechnung: Bei n gleich großen Widerständen in Parallelschaltung gilt R_ges = R / n, umgestellt also R = n · R_ges = 3 · 1,7 kΩ = 5,1 kΩ.\n\nWeil sich der Strom gleichmäßig auf die drei Zweige verteilt, ist der Gesamtwiderstand genau ein Drittel eines Einzelwiderstands; umgekehrt ist der Einzelwiderstand das Dreifache des Gesamtwiderstands. Probe: 1/5,1 kΩ + 1/5,1 kΩ + 1/5,1 kΩ = 3 / 5,1 kΩ ≈ 0,588 mS, was wieder 1,7 kΩ entspricht.\n\nFallstricke: 560 Ω entsteht, wenn man 1,7 kΩ durch 3 teilt statt mit 3 zu multiplizieren — die Rechenrichtung ist hier die häufigste Fehlerquelle. 10 kΩ und 2,7 kΩ liegen weit außerhalb des Dreifachen von 5,1 kΩ und passen zu keinem der beiden Ansätze.",
     "bild_svg": null
   },
   {
@@ -7961,7 +7961,7 @@
       "1 W bei Parallel- und bei Reihenschaltung."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: In Reihe teilt sich die Spannung gleichmäßig, jeder Widerstand nimmt 1 W auf → Gesamtleistung 3·1 W = 3 W. In Parallelschaltung liegt die gleiche Spannung an, jeder kann 1 W abführen → ebenfalls 3 W. Voraussetzung: exakt gleiche Widerstände.",
+    "erklaerung": "Rechnung: In Reihe teilt sich die Gesamtspannung gleichmäßig auf die drei gleichen Widerstände, jeder darf dabei seine 1 W aufnehmen, insgesamt P_ges = 3 · 1 W = 3 W. Parallel liegt an jedem Widerstand dieselbe Spannung, jeder kann wieder 1 W abführen, also ebenfalls P_ges = 3 · 1 W = 3 W.\n\nDie Belastbarkeit addiert sich, solange die drei Widerstände gleich groß sind und die Verlustleistung gleichmäßig verteilt wird. Bei ungleichen Widerständen in Reihe trägt der größte Widerstand die höchste Spannung und damit die höchste Leistung; dann begrenzt er allein die Gesamtbelastbarkeit.\n\nFallstricke: Die Antwort 3 W bei Parallel- und bei Reihenschaltung gilt, weil alle drei gleich groß sind. 1 W bei Parallel- und 3 W bei Reihenschaltung wäre nur richtig, wenn ein einziger Widerstand die ganze Leistung tragen müsste; die Umkehrung 3 W parallel und 1 W in Reihe verwechselt dieselbe Verteilung.",
     "bild_svg": null
   },
   {
@@ -8111,7 +8111,7 @@
       "0,027 µF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Einheit angleichen: C1 = 0,1 µF, C2 = 150 nF = 0,15 µF, C3 = 50 000 pF = 0,05 µF. Parallelschaltung: C_Ges = 0,1 + 0,15 + 0,05 = 0,3 µF.",
+    "erklaerung": "Rechnung: Zuerst auf eine gemeinsame Einheit bringen: C_1 = 0,1 µF, C_2 = 150 nF = 0,15 µF, C_3 = 50 000 pF = 0,05 µF. Bei Parallelschaltung addieren sich die Kapazitäten: C_ges = 0,1 µF + 0,15 µF + 0,05 µF = 0,3 µF.\n\nParallel geschaltete Kondensatoren liegen an derselben Spannung, ihre Ladungen und damit ihre Kapazitäten addieren sich — anders als bei Widerständen, die in Reihe addiert werden. Für die Umrechnung gilt 1 µF = 1000 nF = 1 000 000 pF, hier wird also durch 1000 beziehungsweise durch 1 000 000 geteilt.\n\nFallstricke: 0,255 µF entsteht, wenn man 50 000 pF als 0,005 µF ansetzt, also um eine Zehnerpotenz falsch umrechnet. 0,027 µF ist das Ergebnis der Reihenschaltung dieser drei Kondensatoren und damit die falsche Schaltungsart. 0,2 µF lässt den dritten Kondensator unberücksichtigt.",
     "bild_svg": null
   },
   {
@@ -8126,7 +8126,7 @@
       "7021 pF"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Angleichen: C1 = 22 nF, C2 = 0,033 µF = 33 nF, C3 = 15 000 pF = 15 nF. Parallelschaltung: C_Ges = 22 + 33 + 15 = 70 nF = 0,070 µF.",
+    "erklaerung": "Rechnung: Einheiten angleichen: C_1 = 22 nF, C_2 = 0,033 µF = 33 nF, C_3 = 15 000 pF = 15 nF. In Parallelschaltung addieren sich die Kapazitäten: C_ges = 22 nF + 33 nF + 15 nF = 70 nF = 0,070 µF.\n\nDie Umrechnung 1 µF = 1000 nF = 1 000 000 pF macht aus 0,033 µF genau 33 nF und aus 15 000 pF genau 15 nF. Da alle drei Kondensatoren an derselben Spannung liegen, ist die Gesamtkapazität die Summe der Einzelkapazitäten.\n\nFallstricke: 7021 pF, also rund 7 nF, ist die Reihenschaltung der drei Werte (1/22 + 1/33 + 1/15 ≈ 0,1425 → 7,02 nF). 700 nF ist ein Zehnerpotenzfehler um eine Stelle. 40,3 nF entsteht, wenn die Kapazitäten nicht auf eine gemeinsame Einheit gebracht werden.",
     "bild_svg": null
   },
   {
@@ -8141,7 +8141,7 @@
       "0,990 µF"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: n gleiche Kondensatoren in Reihe: C_Ges = C/n = 0,33 µF / 3 = 0,110 µF.",
+    "erklaerung": "Rechnung: Bei n gleich großen Kondensatoren in Reihe gilt C_ges = C / n, hier also C_ges = 0,33 µF / 3 = 0,110 µF.\n\nIn Reihe liegt an jedem Kondensator nur ein Teil der Gesamtspannung, gespeichert wird deshalb weniger Ladung als bei einem einzelnen Kondensator: die Kapazität sinkt auf ein Drittel. Allgemein gilt für die Reihenschaltung 1/C_ges = 1/C_1 + 1/C_2 + 1/C_3; bei gleichen Werten wird daraus 3/C.\n\nFallstricke: 0,990 µF ist das Dreifache von 0,33 µF und gilt für die Parallelschaltung, nicht für die Reihe. 0,011 µF ist ein Zehnerpotenzfehler um eine Stelle. 0,099 µF entsteht, wenn man 0,33 µF mit 0,3 multipliziert statt durch 3 zu teilen.",
     "bild_svg": null
   },
   {
@@ -8156,7 +8156,7 @@
       "50 µF"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Angleichen: C2 = 200 000 nF = 200 µF. Reihe: 1/C_Ges = 1/100 + 1/200 + 1/200 = 0,01 + 0,005 + 0,005 = 0,02 → C_Ges = 1/0,02 = 50 µF.",
+    "erklaerung": "Rechnung: Zuerst angleichen: C_2 = 200 000 nF = 200 µF. Für die Reihenschaltung addieren sich die Kehrwerte: 1/C_ges = 1/100 µF + 1/200 µF + 1/200 µF = 0,01 + 0,005 + 0,005 = 0,02 1/µF. Damit ist C_ges = 1 / 0,02 µF = 50 µF.\n\nIn Reihe addieren sich die Kehrwerte der Kapazitäten, die Gesamtkapazität ist immer kleiner als die kleinste Einzelkapazität — 50 µF liegt plausibel unter 100 µF. Nur mit den beiden Kondensatoren 100 µF und 200 µF ergäbe sich 66,7 µF; der dritte drückt den Wert auf 50 µF.\n\nFallstricke: 300,2 µF entsteht, wenn man die drei Werte wie bei einer Parallelschaltung addiert und 200 000 nF zusätzlich als 0,2 µF liest. 102 µF und 320 nF gehen ebenfalls von falsch umgerechneten Einheiten aus und passen zu keinem Reihenansatz.",
     "bild_svg": null
   },
   {
@@ -8726,7 +8726,7 @@
       "21,250 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Beim oberen Seitenband (USB) wird die NF-Frequenz zur Traegerfrequenz addiert: 21,250 MHz + 0,001 MHz = 21,251 MHz.",
+    "erklaerung": "Rechnung: Bei SSB in USB wird nur das obere Seitenband gesendet, seine Frequenz ist Trägerfrequenz plus NF-Frequenz: 21,250 MHz + 1 kHz = 21,250 MHz + 0,001 MHz = 21,251 MHz.\n\nDer Träger wird bei SSB unterdrückt, im ideal modulierten Signal tritt nur das Seitenband auf. Weil 1 kHz genau 0,001 MHz sind, läuft die Rechnung in MHz: 21,250 MHz + 0,001 MHz = 21,251 MHz. Beim unteren Seitenband (LSB) würde derselbe Betrag abgezogen.\n\nFallstricke: 21,249 MHz ist die LSB-Frequenz und damit das falsche Seitenband. 21,250 MHz wäre der Träger, der bei SSB gerade nicht gesendet wird. 21,260 MHz entsteht, wenn man die 1 kHz als 10 kHz liest, also die Zehnerpotenz der NF-Frequenz verwechselt.",
     "bild_svg": null
   },
   {
@@ -8741,7 +8741,7 @@
       "3,652 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Beim unteren Seitenband (LSB) wird die NF-Frequenz von der Traegerfrequenz subtrahiert: 3,650 MHz − 0,002 MHz = 3,648 MHz.",
+    "erklaerung": "Rechnung: Bei SSB in LSB wird das untere Seitenband gesendet, seine Frequenz ist Trägerfrequenz minus NF-Frequenz: 3,650 MHz − 2 kHz = 3,650 MHz − 0,002 MHz = 3,648 MHz.\n\nAuch hier ist der Träger unterdrückt, es bleibt eine einzige Frequenz übrig, deshalb ist 3,648 MHz die einzige richtige Angabe. Beim oberen Seitenband (USB) käme 3,652 MHz heraus; bei AM oder DSB stünden dagegen Träger und beide Seitenbänder im Signal.\n\nFallstricke: 3,652 MHz ist die USB-Frequenz und damit das falsche Seitenband. Die Paare 3,648 MHz und 3,650 MHz sowie 3,648 MHz und 3,652 MHz enthalten den Träger beziehungsweise beide Seitenbänder — das wäre AM beziehungsweise DSB, nicht SSB in LSB.",
     "bild_svg": null
   },
   {
@@ -8921,7 +8921,7 @@
       "25 Hz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Bei SSB wird nur ein Seitenband gesendet, die HF-Bandbreite entspricht genau der NF-Bandbreite: B_HF = B_VF = 50 Hz. (Im Gegensatz zu AM/DSB, wo das Doppelte der NF-Bandbreite übertragen wird.)",
+    "erklaerung": "Rechnung: Bei SSB wird nur ein einziges Seitenband übertragen, deshalb ist die HF-Bandbreite gleich der NF-Bandbreite: B_HF = B_NF = 50 Hz.\n\nDie Modulation verschiebt das NF-Spektrum nur im Frequenzbereich, sie verdoppelt es nicht. Bei AM oder DSB entstehen Träger und zwei Seitenbänder, dort wäre die HF-Bandbreite das Doppelte der NF-Bandbreite. Ein digitales Signal in SSB-Einstellung belegt daher genauso viel Bandbreite wie das eingespeiste NF-Signal.\n\nFallstricke: 100 Hz gilt für AM und DSB, wo beide Seitenbänder gesendet werden. 25 Hz entsteht durch Halbieren, obwohl bei SSB nichts halbiert wird. Der Ausdruck Wurzel aus 2 mal 50 Hz verwechselt die Bandbreite mit dem Effektivwert einer Wechselspannung.",
     "bild_svg": null
   },
   {
@@ -9161,7 +9161,7 @@
       "56 MHz und 77,4 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Mischer liefert Summen- und Differenzfrequenz: 38,7 − 28,0 = 10,7 MHz (Differenz) und 38,7 + 28,0 = 66,7 MHz (Summe).",
+    "erklaerung": "Rechnung: Ein Mischer bildet Summe und Differenz der zugeführten Frequenzen: 38,7 MHz − 28 MHz = 10,7 MHz und 38,7 MHz + 28 MHz = 66,7 MHz. Beide Produkte treten hauptsächlich auf, also 10,7 MHz und 66,7 MHz.\n\nDer Mischer ist ein nichtlineares Bauelement; aus f1 und f2 entstehen f1 + f2 und der Betrag von f1 − f2. Welches Produkt man nutzt, hängt von der Schaltung ab: Die Differenzfrequenz ist die Zwischenfrequenz im Überlagerungsempfänger, die Summe wird meist ausgefiltert.\n\nFallstricke: 56 MHz und 77,4 MHz sind die verdoppelten Eingangsfrequenzen (2 · 28 MHz und 2 · 38,7 MHz) und damit Oberwellen, keine Mischprodukte. Die Paare 45,3 MHz und 88,1 MHz sowie 17,3 MHz und 49,4 MHz ergeben sich aus keiner Summen- oder Differenzbildung der beiden Eingangsfrequenzen.",
     "bild_svg": null
   },
   {
@@ -9191,7 +9191,7 @@
       "272 MHz und 290 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Differenzfrequenz = 145 MHz − 136 MHz = 9 MHz; Summenfrequenz = 145 MHz + 136 MHz = 281 MHz. Das sind die beiden interessanten Mischprodukte.",
+    "erklaerung": "Rechnung: Differenzfrequenz = 145 MHz − 136 MHz = 9 MHz, Summenfrequenz = 145 MHz + 136 MHz = 281 MHz. Die hauptsächlich erzeugten Mischfrequenzen sind also 9 MHz und 281 MHz.\n\nEin Mischer liefert immer die Summe und den Betrag der Differenz seiner beiden Eingangsfrequenzen. Die 9 MHz sind der klassische Fall einer Zwischenfrequenz, die 281 MHz liegen im UKW-Bereich und werden meist ausgefiltert.\n\nFallstricke: 272 MHz und 290 MHz sind die verdoppelten Eingangsfrequenzen (2 · 136 MHz und 2 · 145 MHz), also Oberwellen. 118 MHz und 163 MHz sowie 127 MHz und 154 MHz entstehen durch keine korrekte Summen- oder Differenzbildung der beiden Eingangsfrequenzen.",
     "bild_svg": null
   },
   {
@@ -9206,7 +9206,7 @@
       "9 MHz und 281 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Der Mischer erzeugt Summen- und Differenzfrequenz: 145 MHz + 136 MHz = 281 MHz und 145 MHz − 136 MHz = 9 MHz — das sind die gesuchten Mischprodukte.",
+    "erklaerung": "Rechnung: Die beiden erwünschten Mischprodukte sind Differenz und Summe der Eingangsfrequenzen: 145 MHz − 136 MHz = 9 MHz und 145 MHz + 136 MHz = 281 MHz, also 9 MHz und 281 MHz.\n\nWelche Mischprodukte erwünscht sind, entscheidet die Auswertung: In der Mischstufe eines Empfängers nutzt man die Differenz als Zwischenfrequenz, während die Summenfrequenz über Filter unterdrückt wird. Beide entstehen zwangsläufig, weil der Mischer die beiden Eingangsfrequenzen miteinander multipliziert.\n\nFallstricke: 272 MHz und 290 MHz sind wieder die verdoppelten Eingangsfrequenzen und damit Oberwellen, keine Mischprodukte. Die Paare 154 MHz und 281 MHz sowie 127 MHz und 154 MHz enthalten keine korrekte Differenz zu 136 MHz und 145 MHz.",
     "bild_svg": null
   },
   {
@@ -9431,7 +9431,7 @@
       "24,2 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Die Vervielfacherkette ist ×2 · ×3 · ×2 = ×12; der Quarzoszillator muss deshalb 145,200 MHz / 12 = 12,1 MHz schwingen.",
+    "erklaerung": "Rechnung: Im Blockschaltbild folgen hinter dem Quarzoszillator die Vervielfacherstufen mit den Faktoren 2, 3 und 2; zusammen ergibt das 2 · 3 · 2 = 12. Damit muss der Quarzoszillator auf 145,200 MHz / 12 = 12,1 MHz schwingen.\n\nDie Vervielfacher wirken wie ein Malnehmen der Frequenz: Jede Stufe multipliziert mit ihrem Faktor, und auf dem Weg zur PA werden die Faktoren miteinander multipliziert. Aus dem Blockschaltbild liest man also die Kette 2, 3, 2 ab und teilt die Ausgangsfrequenz durch dieses Produkt.\n\nFallstricke: 24,2 MHz gilt für eine Kette mit dem Produkt 6 (145,200 MHz / 6), 36,3 MHz für das Produkt 4 und 18,15 MHz für das Produkt 8 — typische Fehler, wenn nur ein Teil der Stufen mitgezählt oder ein Faktor doppelt angesetzt wird.",
     "bild_svg": "question_images/EF301.png"
   },
   {
@@ -9446,7 +9446,7 @@
       "5,340 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Ausgang a liegt hinter den Stufen ×2 und ×3 (= ×6); der VFO muss daher 21,360 MHz / 6 = 3,560 MHz laufen.",
+    "erklaerung": "Rechnung: Vom VFO bis zum Ausgang a wirken die Stufen mit den Faktoren 2 und 3, zusammen also 2 · 3 = 6. Der VFO muss deshalb auf 21,360 MHz / 6 = 3,560 MHz laufen.\n\nDas ist der umgekehrte Weg wie bei der Vervielfacherkette: Man liest im Blockschaltbild ab, welche Stufen zwischen VFO und Messpunkt a liegen, multipliziert deren Faktoren und teilt die gemessene Frequenz durch dieses Produkt.\n\nFallstricke: 7,120 MHz entspricht dem Faktor 3, 5,340 MHz dem Faktor 4 und 4,272 MHz dem Faktor 5 — diese Werte entstehen, wenn nicht alle Stufen bis zum Punkt a berücksichtigt werden oder ein Faktor falsch abgelesen wird.",
     "bild_svg": "question_images/EF302.png"
   },
   {
@@ -9461,7 +9461,7 @@
       "21,06 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Ausgang a liegt hinter zwei ×2-Stufen (= ×4); aus den eingestellten 3,51 MHz werden 3,51 MHz · 4 = 14,04 MHz.",
+    "erklaerung": "Rechnung: Zwischen VFO und Ausgang a liegen zwei Verdopplerstufen mit den Faktoren 2 und 2, zusammen also ×4. Bei 3,51 MHz am VFO entstehen am Ausgang a daher 3,51 MHz · 4 = 14,04 MHz.\n\nDie Stufenfaktoren werden auf dem Weg durch die Kette multipliziert und nicht addiert: zweimal verdoppeln heißt vervierfachen. Die Frequenzaufbereitung eines Mehrbandsenders schaltet je nach Band weitere Stufen zu oder ab; hier ist der Weg bis zum Punkt a mit dem Faktor 4 anzusetzen.\n\nFallstricke: 7,02 MHz gilt für eine einzige Verdopplerstufe (Faktor 2), 21,06 MHz für den Faktor 6 und 28,08 MHz für den Faktor 8 — also für Ketten, die im Blockschaltbild bis zum Ausgang a nicht vorliegen.",
     "bild_svg": "question_images/EF303.png"
   },
   {
@@ -10286,7 +10286,7 @@
       "5 dBi"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: G_dBi = G_dBd + 2,15 = 5 dBd + 2,15 dB = 7,15 dBi. Umrechnung von der Dipol-(dBd)- zur Isotrop-(dBi)-Bezugsebene: +2,15 dB.",
+    "erklaerung": "Rechnung: Der Gewinn in dBi bezieht sich auf den Kugelstrahler (Isotropstrahler), der Gewinn in dBd auf den Dipol. Der Dipol hat selbst 2,15 dBi, also gilt G_dBi = G_dBd + 2,15 dB = 5 dB + 2,15 dB = 7,15 dBi.\n\nDer Umrechnungsbetrag 2,15 dB ist der Gewinn des Halbwellendipols gegenüber dem Isotropstrahler. Wer in dBi rechnet, bezieht auf eine ideelle Kugelantenne und erhält deshalb einen um 2,15 dB höheren Zahlenwert als bei Bezug auf den Dipol.\n\nFallstricke: 5 dBi sind die Verwechslung der beiden Bezugsgrößen, also der unveränderte dBd-Wert. 2,85 dBi entsteht durch Subtrahieren statt Addieren (5 − 2,15) und 2,5 dBi durch Halbieren des dBd-Wertes — bei logarithmischen Größen ist keine dieser Rechenarten zulässig.",
     "bild_svg": null
   },
   {
@@ -10436,7 +10436,7 @@
       "−3 dB"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(P₁/P₂) = 10·log₁₀(100/50) = 10·log₁₀(2) ≈ 3 dB.",
+    "erklaerung": "Rechnung: Die Leitungsdämpfung ist das Verhältnis von eingespeister zu ankommender Leistung in Dezibel: a = 10 · log₁₀(P_1 / P_2) = 10 · log₁₀(100 W / 50 W) = 10 · log₁₀(2) ≈ 10 · 0,301 ≈ 3 dB.\n\nEin Leistungsverhältnis 2 : 1 entspricht immer 3 dB; das ist der Merkwert für halbe Leistung. Ein SWR von 1 bedeutet, dass die Leitung angepasst ist: Es wird keine Leistung reflektiert, die 50 W Unterschied sind reiner Leitungsverlust.\n\nFallstricke: −3 dB hat das richtige Verhältnis, aber das falsche Vorzeichen, denn Dämpfung wird als positiver Betrag angegeben. 6 dB wäre ein Verhältnis 4 : 1, nicht 2 : 1. 6 dBm ist eine absolute Leistungsangabe und als Dämpfungsmaß ungeeignet.",
     "bild_svg": null
   },
   {
@@ -10451,7 +10451,7 @@
       "3 dB"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(4) = 10·0,602 ≈ 6 dB — ein Viertel-Leistungsverhältnis sind 6 dB.",
+    "erklaerung": "Rechnung: Ein Viertel der Leistung bedeutet P_2 = P_1 / 4, also a = 10 · log₁₀(P_1 / P_2) = 10 · log₁₀(4) = 10 · 0,602 ≈ 6 dB.\n\nMerken lässt sich die Zahlenreihe: 3 dB heißt halbe Leistung, 6 dB ein Viertel, 10 dB ein Zehntel. Weil die Dezibel logarithmisch sind, verdoppelt sich der dB-Wert beim erneuten Halbieren nicht sprunghaft, sondern die dB-Werte addieren sich: 3 dB + 3 dB = 6 dB.\n\nFallstricke: 3 dB gehören zur Hälfte der Leistung, nicht zu einem Viertel. 10 dB entsprechen einem Zehntel. 16 dB gehört zum Faktor 40 (10 · log₁₀ 40 ≈ 16 dB) und damit zu einem Leistungsverhältnis, das hier nicht vorliegt.",
     "bild_svg": null
   },
   {
@@ -10466,7 +10466,7 @@
       "16 dB"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Dämpfung = 10·log₁₀(10) = 10·1 = 10 dB.",
+    "erklaerung": "Rechnung: Ein Zehntel der Leistung bedeutet P_2 = P_1 / 10, also a = 10 · log₁₀(10) = 10 · 1 = 10 dB.\n\nDer Wert folgt direkt aus der Definition des Dezibels: Der Zehnerlogarithmus von 10 ist genau 1. Damit liegen die drei Merkwerte beieinander: 3 dB halbe Leistung, 6 dB ein Viertel und 10 dB ein Zehntel der eingespeisten Leistung.\n\nFallstricke: 6 dB gehören zum Viertel und 3 dB zur Hälfte der Leistung, beide entstehen, wenn die Zehnerpotenz des Verhältnisses verwechselt wird. 16 dB entspricht dem Faktor 40 (10 · log₁₀ 40 ≈ 16 dB) und passt zu keinem Zehntel.",
     "bild_svg": null
   },
   {
@@ -10481,7 +10481,7 @@
       "4 dB"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Die Dämpfung ist der Kabellänge proportional: 20 dB · (20 m/100 m) = 4 dB.",
+    "erklaerung": "Rechnung: Die Dämpfung eines Kabels wächst proportional zur Länge. Aus 20 dB bei 100 m werden bei 20 m: a = 20 dB · (20 m / 100 m) = 20 dB · 0,2 = 4 dB.\n\nDie Dämpfung ist eine Längeneigenschaft der Leitung und wird meist in dB je 100 m angegeben; bei gleichbleibender Frequenz darf man deshalb linear umrechnen. Zwanzig Meter sind ein Fünftel der Hundert-Meter-Strecke, also bleibt ein Fünftel der Dämpfung übrig.\n\nFallstricke: 5 dB entsteht, wenn das Längenverhältnis umgedreht wird (100 m / 20 m = 5). 1,45 dB und 7,25 dB sind die Division der Frequenz 145 MHz durch die Länge 100 m beziehungsweise 20 m — hier wurde die Frequenzangabe als Dämpfungsmaß missverstanden.",
     "bild_svg": null
   },
   {
@@ -10571,7 +10571,7 @@
       "50 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Reflexionsgrad Γ = (S−1)/(S+1) = (3−1)/(3+1) = 0,5; die reflektierte Leistung P_ref = Γ²·P_fwd = 0,25·100 W = 25 W.",
+    "erklaerung": "Rechnung: Aus dem Stehwellenverhältnis folgt der Reflexionsgrad Γ = (S − 1) / (S + 1) = (3 − 1) / (3 + 1) = 2 / 4 = 0,5. Die rücklaufende Leistung ist P_ref = Γ² · P_vor = 0,25 · 100 W = 25 W.\n\nBei SWR 3 wird ein Viertel der Leistung reflektiert, drei Viertel gehen zur Antenne. Merkregel: Γ ist das Amplitudenverhältnis, für die Leistung muss es quadriert werden — deshalb 0,5 in der Amplitude, aber 0,25 in der Leistung.\n\nFallstricke: 50 W entsteht, wenn man Γ = 0,5 ohne Quadrieren mit 100 W multipliziert. 75 W ist der durchgehende Anteil (1 − 0,25) und damit die vorlaufende, nicht die rücklaufende Leistung. 12,5 W ist genau die Hälfte des richtigen Wertes und folgt aus keiner korrekten Formel.",
     "bild_svg": null
   },
   {
@@ -10586,7 +10586,7 @@
       "33 %"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Γ = (S−1)/(S+1) = (3−1)/(3+1) = 0,5; der reflektierte Leistungsanteil ist Γ² = 0,25, also 25 % der Sendeleistung.",
+    "erklaerung": "Rechnung: Zuerst der Reflexionsgrad Γ = (S − 1) / (S + 1) = (3 − 1) / (3 + 1) = 0,5. Der reflektierte Leistungsanteil ist Γ² = 0,5² = 0,25, also 25 %.\n\nDer Leistungsanteil wächst mit dem Quadrat des Reflexionsfaktors, weil Leistung proportional zum Quadrat der Spannung ist. Bei SWR 3 sind das 25 % Reflexion und 75 % Weitergabe; diese beiden Werte werden in Prüfungsfragen gern vertauscht.\n\nFallstricke: 75 % ist der Anteil, der zur Antenne weiterläuft. 50 % ist der Reflexionsgrad Γ selbst, nicht der Leistungsanteil. 33 % entspricht dem Γ von 1/3, das zu einem SWR von 2 gehört, ist aber als Leistungsanteil doppelt falsch.",
     "bild_svg": null
   },
   {
@@ -10601,7 +10601,7 @@
       "29 %"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Der abgestrahlte Anteil ist 1 − Γ² = 1 − 0,25 = 0,75, also 75 % — die restlichen 25 % werden reflektiert und erreichen die Antenne nicht.",
+    "erklaerung": "Rechnung: Mit Γ = (S − 1) / (S + 1) = (3 − 1) / (3 + 1) = 0,5 wird der reflektierte Anteil Γ² = 0,25. Der weitergegebene Anteil ist 1 − Γ² = 1 − 0,25 = 0,75, also 75 %.\n\nVon 100 % der vorlaufenden Leistung kommen bei SWR 3 also 75 % an der Antenne an, 25 % laufen zum Sender zurück. Die beiden Prozentsätze gehören zusammen und ergeben immer 100 %; der reflektierte Anteil erwärmt das Kabel zusätzlich.\n\nFallstricke: 25 % ist der reflektierte Anteil und wird hier nicht gefragt. 50 % ist der Reflexionsgrad Γ = 0,5, also ein Amplitudenverhältnis. 29 % passt zu keinem der beiden Anteile und entsteht aus einer falsch gebildeten Formel.",
     "bild_svg": null
   },
   {
@@ -10721,7 +10721,7 @@
       "3,4 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: P_EIRP = P · 10^(G/10) = 0,25 W · 10^(26/10) = 0,25 W · 398 ≈ 99,5 W ≈ 100 W.",
+    "erklaerung": "Rechnung: Der Gewinn von 26 dBi entspricht dem Leistungsfaktor 10^(26/10) = 10^2,6 ≈ 398. Damit wird P_EIRP = 0,25 W · 398 ≈ 99,5 W, also rund 100 W.\n\nDie äquivalente Strahlungsleistung ist die Sendeleistung mal dem linearen Antennengewinn, weil der Spiegel die Leistung in eine Richtung bündelt. Man rechnet den dB-Wert zuerst in einen Faktor um: Gewinn in dB geteilt durch 10 ergibt den Exponenten zur Basis 10.\n\nFallstricke: 6,5 W entsteht, wenn man 250 mW einfach mit der Zahl 26 multipliziert. 61 W und 3,4 W folgen aus falsch behandelten Zehnerpotenzen beim Umrechnen der dB-Werte. Außerdem sind 250 mW als 0,25 W einzusetzen, nicht als 250 W.",
     "bild_svg": null
   },
   {
@@ -10736,7 +10736,7 @@
       "20 000 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: P_EIRP = 5 W · 10^(36/10) = 5 W · 3981 ≈ 19 905 W ≈ 20 000 W.",
+    "erklaerung": "Rechnung: 36 dBi bedeuten den Leistungsfaktor 10^(36/10) = 10^3,6 ≈ 3981. Damit wird P_EIRP = 5 W · 3981 ≈ 19 905 W, also rund 20 000 W.\n\nAlle 10 dB Gewinn vervielfachen die Leistung um den Faktor 10; 36 dB sind damit fast der Faktor 4000. Merkhilfe: 3 dB ist der Faktor 2, 10 dB der Faktor 10, 20 dB der Faktor 100 und 30 dB der Faktor 1000.\n\nFallstricke: 180 W entsteht, wenn man 5 W mit der Zahl 36 multipliziert statt mit dem Faktor 3981. 110 W und 12 195 W folgen aus fehlerhafter Zehnerpotenzbehandlung beim Umrechnen von 36 dB in einen Leistungsfaktor.",
     "bild_svg": null
   },
   {
@@ -10751,7 +10751,7 @@
       "1000 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Zuerst der Kabelschwund: P_ant = 100 W · 10^(−1/10) = 79,4 W; dann der Antennengewinn: P_EIRP = 79,4 W · 10^(11/10) = 79,4 W · 12,6 ≈ 1000 W.",
+    "erklaerung": "Rechnung: Zuerst wirkt der Kabelschwund: P_ant = 100 W · 10^(−1/10) = 100 W · 0,794 = 79,4 W. Danach kommt der Antennengewinn: P_EIRP = 79,4 W · 10^(11/10) = 79,4 W · 12,6 ≈ 1000 W.\n\nKabeldämpfung und Antennengewinn werden in dB einfach addiert: −1 dB + 11 dBi = 10 dB, und 10 dB Gewinn bedeuten den Faktor 10, also 1000 W. In der Leistungsrechnung werden die beiden Faktoren nacheinander angewandt, was zum selben Ergebnis führt.\n\nFallstricke: 164 W entsteht, wenn man die Dämpfung als Gewinn ansetzt (100 W · 1,64). 1640 W ist derselbe Ansatz um eine Zehnerpotenz zu hoch. 100 W übersieht Dämpfung und Gewinn vollständig.",
     "bild_svg": null
   },
   {
@@ -10766,7 +10766,7 @@
       "123 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Der Kabelverlust von 2,15 dB (= Faktor 1,64) senkt 75 W auf 45,7 W; der Dipol hat selbst einen Gewinn von 1,64 (2,15 dBi), also P_EIRP = 45,7 W · 1,64 = 75 W — Kabelverlust und Dipolgewinn heben sich auf.",
+    "erklaerung": "Rechnung: Die Kabelverluste von 2,15 dB entsprechen dem Faktor 1,64, damit kommen an der Antenne 75 W / 1,64 = 45,7 W an. Der Dipol hat einen Gewinn von 2,15 dBi, also ebenfalls den Faktor 1,64, und damit wird P_EIRP = 45,7 W · 1,64 = 75 W.\n\nEin Halbwellendipol hat 2,15 dBi Gewinn, und 2,15 dB Kabelverlust haben denselben Faktor 1,64 — beides zusammen hebt sich auf. In dB gerechnet ist −2,15 dB + 2,15 dBi = 0 dB, die EIRP entspricht also genau der Senderleistung.\n\nFallstricke: 45,7 W berücksichtigt nur die Kabelverluste und vergisst den Dipolgewinn. 123 W entsteht, wenn man die Dämpfung als Gewinn multipliziert (75 W · 1,64). 60,6 W passt zu keiner Verkettung aus dem Faktor 1,64 und der Senderleistung.",
     "bild_svg": null
   },
   {
@@ -10781,7 +10781,7 @@
       "10 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Der Kabelverlust von 10 dB (= Faktor 10) senkt 100 W auf 10 W; der Dipolgewinn beträgt 1,64 → P_EIRP = 10 W · 1,64 ≈ 16,4 W.",
+    "erklaerung": "Rechnung: Der Kabelverlust von 10 dB entspricht dem Leistungsfaktor 10, damit bleiben von 100 W nur 100 W / 10 = 10 W übrig. Ein Dipol bündelt um den Faktor 1,64, das sind 2,15 dBi, also P_EIRP = 10 W · 1,64 ≈ 16,4 W.\n\nDie EIRP beschreibt die Leistung, die ein gedachter Kugelstrahler abgeben müsste, um in Hauptstrahlrichtung dasselbe Feld zu erzeugen. Gewinne und Verluste werden als Faktoren multipliziert oder in dB addiert: Hier stehen 10 dB Verlust und 2,15 dBi Gewinn gegenüber, netto 7,85 dB Verlust, und 100 W · 10^(-7,85/10) ≈ 16,4 W.\n\nFallstricke: 90 W entsteht, wenn man die 10 dB als 10 W Verlust einfach von 100 W abzieht; 164 W, wenn der Dipolfaktor 1,64 ein zweites Mal angesetzt wird; 10 W ist die Leistung am Antennenfuß, also die Antwort ohne Antennengewinn. Der Dipol ist hier kein Zusatzgewinn, sondern die Bezugsantenne für dBd.",
     "bild_svg": null
   },
   {
@@ -10796,7 +10796,7 @@
       "9,98 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Der Kabelverlust von 2 dB senkt 5 W auf 3,15 W; die Richtantenne mit 5 dBd hat 5 + 2,15 = 7,15 dBi = Faktor 5,19 → P_EIRP = 3,15 W · 5,19 ≈ 16,4 W.",
+    "erklaerung": "Rechnung: 2 dB Kabelverlust entsprechen dem Faktor 1,585, aus 5 W werden also 5 W / 1,585 ≈ 3,15 W. Die Richtantenne hat 5 dBd, das sind 5 + 2,15 = 7,15 dBi oder der Faktor 5,19. Damit ist P_EIRP = 3,15 W · 5,19 ≈ 16,4 W.\n\nDer Zuschlag von 2,15 dB kommt vom Wechsel der Bezugsantenne: dBd bezieht sich auf den Dipol, dBi auf den Kugelstrahler, und der Dipol liegt 2,15 dB über dem Kugelstrahler. Beide Gewinnangaben dürfen deshalb erst nach dieser Umrechnung mit der Leistung verrechnet werden.\n\nFallstricke: 9,98 W erhält man, wenn die 5 dBd ohne die 2,15 dB als dBi eingesetzt werden; 41,2 W, wenn der Kabelverlust multipliziert statt dividiert wird; 8,2 W entspricht 5 W · 1,64, also einem Dipolfaktor, der hier gar nicht gemeint ist. Rechnen Sie Gewinne immer in Faktoren um, bevor Sie multiplizieren.",
     "bild_svg": null
   },
   {
@@ -10811,7 +10811,7 @@
       "9,8 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Der Kabelverlust von 1 dB senkt 0,6 W auf 0,477 W; die Richtantenne mit 11 dBd hat 11 + 2,15 = 13,15 dBi = Faktor 20,6 → P_EIRP = 0,477 W · 20,6 ≈ 9,8 W.",
+    "erklaerung": "Rechnung: 1 dB Kabelverlust entspricht dem Faktor 1,259, aus 0,6 W werden also 0,6 W / 1,259 ≈ 0,477 W. Die Richtantenne hat 11 dBd, das sind 11 + 2,15 = 13,15 dBi oder der Faktor 20,6. Damit ist P_EIRP = 0,477 W · 20,6 ≈ 9,8 W.\n\nDer Gewinnfaktor 20,6 bedeutet, dass die Antenne die Leistung in ihrer Hauptkeule mehr als zwanzigfach bündelt; die EIRP gilt genau für diese Richtung und nicht für alle Richtungen ringsum. Kleine Sendeleistungen werden durch eine gute Richtantenne also durchaus konkurrenzfähig.\n\nFallstricke: 12,7 W erhält man, wenn die 11 dBd ohne den Zuschlag von 2,15 dB als dBi gerechnet werden; 7,8 W, wenn der Kabelverlust multipliziert statt dividiert wird; 6,0 W entsteht, wenn man 0,6 W mit dem Faktor 10 statt mit 20,6 multipliziert und den Kabelverlust ganz übergeht.",
     "bild_svg": null
   },
   {
@@ -10826,7 +10826,7 @@
       "6,0 W"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: 0 dBd = 2,15 dBi. Nettogewinn = 2,15 dB − 1,5 dB (Kabelverlust) = 0,65 dB. EIRP = 8,5 W · 10^(0,65/10) = 8,5 W · 1,16 ≈ 9,9 W.",
+    "erklaerung": "Rechnung: 0 dBd bedeutet 2,15 dBi, denn der Dipol liegt 2,15 dB über dem Kugelstrahler. Der Nettogewinn ist damit 2,15 dB − 1,5 dB Kabelverlust = 0,65 dB. Aus dem Faktor 10^(0,65/10) ≈ 1,16 folgt EIRP = 8,5 W · 1,16 ≈ 9,9 W.\n\nBei kleinen dB-Zahlen liegt der Faktor nahe bei eins: 1 dB entspricht 1,26, 3 dB entsprechen 2. Eine Antenne mit 0 dBd gewinnt daher gegenüber dem Kabelverlust kaum etwas — die 2,15 dB Dipolgewinn werden von den 1,5 dB Verlust fast aufgezehrt.\n\nFallstricke: 12,0 W erhält man, wenn die 1,5 dB als Gewinn addiert statt als Verlust abgezogen werden; 19,7 W, wenn beide dB-Werte als Gewinn in die Summe gehen (2,15 + 1,5 = 3,65 dB); 6,0 W, wenn 0 dBd als 0 dBi gelesen und der Dipolgewinn damit ganz vergessen wird.",
     "bild_svg": null
   },
   {
@@ -10841,7 +10841,7 @@
       "2 W"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Antennenfaktor 10^(5,15/10) = 3,27. Maximale Sendeleistung P = 10 W / 3,27 ≈ 3 W, damit die EIRP-Grenze von 10 W nicht überschritten wird.",
+    "erklaerung": "Rechnung: Der Antennengewinn von 5,15 dBi entspricht dem Faktor 10^(5,15/10) ≈ 3,27. Die EIRP ist das Produkt aus Sendeleistung und Gewinnfaktor, also darf die Sendeleistung höchstens P = 10 W / 3,27 ≈ 3 W betragen, damit die Grenze von 10 W EIRP nicht überschritten wird.\n\nNach § 9 BEMFV muss eine ortsfeste Amateurfunkanlage der Bundesnetzagentur angezeigt werden, sobald die äquivalente isotrope Strahlungsleistung 10 W oder mehr erreicht. Wer keine Anzeige abgeben will, muss also unterhalb dieser Grenze bleiben; der Antennengewinn zählt dabei mit, Kabelverluste würden die EIRP zusätzlich senken.\n\nFallstricke: 10 W ist die Grenze der EIRP und nicht die erlaubte Sendeleistung — wer hier 10 W einträgt, übergeht den Antennengewinn und läge bei 32,7 W EIRP. 5 W entsteht, wenn die Grenze halbiert wird, 2 W, wenn der Faktor 3,27 doppelt angesetzt wird. Teilen Sie immer durch den Gewinnfaktor.",
     "bild_svg": null
   },
   {
@@ -11651,7 +11651,7 @@
       "14,5625 MHz."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Der 10:1-Teiler zählt nur zehntel; echte Frequenz = 10 · 14,5625 MHz = 145,625 MHz.",
+    "erklaerung": "Rechnung: Der 10:1-Teiler gibt nur jeden zehnten Impuls an den Zähler weiter, der Zähler zeigt also ein Zehntel der echten Frequenz. Die tatsächliche Frequenz ist damit f = 10 · 14,5625 MHz = 145,625 MHz.\n\nFrequenzteiler werden vorgeschaltet, weil ein Zähler mit begrenzter Eingangsbandbreite hohe Frequenzen nicht mehr sicher verarbeitet; er läuft dann auf einem Zehntel der Frequenz, und das Ergebnis wird wieder hochgerechnet. Die Zahl der Nachkommastellen bleibt dabei erhalten, das Komma wandert um eine Stelle nach rechts.\n\nFallstricke: 14,5625 MHz ist die Ablesung selbst, also der Wert vor der Rückrechnung; 1,456 25 MHz entsteht, wenn man durch 10 dividiert statt mit 10 multipliziert; 14,5625 kHz verwechselt zusätzlich die Einheit. Merken Sie sich die Richtung: Ein Teiler macht die Anzeige kleiner, die echte Frequenz liegt immer höher.",
     "bild_svg": null
   },
   {
@@ -12746,7 +12746,7 @@
       "4200 mV"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 4,2 V = 4,2·1000 mV = 4200 mV.",
+    "erklaerung": "Rechnung: 4,2 V = 4,2 · 1000 mV = 4200 mV.\n\nVorsätze sind Zehnerpotenzen: Milli bedeutet 10⁻³, also ist 1 mV = 0,001 V, und Mikro bedeutet 10⁻⁶. Von Volt auf Millivolt geht es deshalb mit dem Faktor 1000 nach oben — die Einheit wird kleiner, die Zahl größer, der Wert bleibt gleich.\n\nFallstricke: 4200 kV und 4200 MV verwechseln die Richtung des Vorsatzes, denn Kilo ist 10³ und Mega 10⁶, das wären also gigantische Spannungen. 4,200 µV entsteht, wenn man Mikro statt Milli wählt — 4,2 V sind 4 200 000 µV, nicht 4,2 µV.",
     "bild_svg": null
   },
   {
@@ -12761,7 +12761,7 @@
       "0,042 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 42 mA = 42·10⁻³ A = 0,042 A.",
+    "erklaerung": "Rechnung: 42 mA = 42 · 10⁻³ A = 0,042 A.\n\nMilli steht für 10⁻³, ein Milliampere ist also ein Tausendstel Ampere. Beim Wechsel auf die größere Einheit verschiebt sich das Komma um drei Stellen nach links: Aus 42 mA werden 0,042 A. Der Zahlenwert wird kleiner, weil die Einheit größer wird.\n\nFallstricke: 0,42 A entsteht, wenn man nur um eine Stelle verschiebt; 4,2 A, wenn das Komma ganz stehen bleibt; 0,0042 A, wenn man durch 10 000 statt durch 1000 teilt. Gegenprobe: 0,042 A · 1000 = 42 mA.",
     "bild_svg": null
   },
   {
@@ -12776,7 +12776,7 @@
       "1000 nW"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 1 W = 1·1000 mW = 1000 mW.",
+    "erklaerung": "Rechnung: 1 W = 1 · 1000 mW = 1000 mW.\n\nDas Watt ist die Einheit der Leistung; Milli (10⁻³), Mikro (10⁻⁶), Nano (10⁻⁹) und Piko (10⁻¹²) teilen sie weiter auf. Für Senderleistungen sind Watt und Milliwatt die gebräuchlichen Angaben, und 1 W sind genau 1000 mW.\n\nFallstricke: 1000 µW, 1000 nW und 1000 pW sind tausend-, millionen- bzw. milliardenfach zu kleine Werte — sie entstehen, wenn der Vorsatz auf die falsche Seite gesetzt wird. Merken Sie sich: In Milliwatt ausgedrückt ist jede Wattzahl tausendfach so groß wie die Zahl in Watt.",
     "bild_svg": null
   },
   {
@@ -12791,7 +12791,7 @@
       "10 mW"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,010 W = 0,010·1000 mW = 10 mW.",
+    "erklaerung": "Rechnung: 0,010 W = 0,010 · 1000 mW = 10 mW.\n\nEin Milliwatt ist ein Tausendstel Watt, deshalb wird beim Wechsel von Watt auf Milliwatt mit 1000 multipliziert. 0,010 W und 10 mW sind derselbe Wert in anderer Schreibweise; 10 mW entsprechen in der Pegelrechnung 10 dBm, weil 1 mW die Bezugsleistung für 0 dBm ist.\n\nFallstricke: 10 µW entsteht, wenn Mikro statt Milli gewählt wird; 100 nW und 100 pW sind noch kleinere Vorsätze und damit grob falsch. Der häufige Fehler ist die Richtung: Wer 0,010 W durch 1000 teilt, erhält 0,00001 W, also 10 µW statt 10 mW.",
     "bild_svg": null
   },
   {
@@ -12806,7 +12806,7 @@
       "1,44 GHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: 144 000 000 Hz = 144·10⁶ Hz = 144 MHz.",
+    "erklaerung": "Rechnung: 144 000 000 Hz = 144 · 10⁶ Hz = 144 MHz.\n\nMega bedeutet 10⁶, ein Megahertz sind also eine Million Schwingungen pro Sekunde. 144 MHz ist die untere Kante des UKW-Amateurfunkbereichs im 2-m-Band; mit λ = c/f ≈ 2,08 m passt die Wellenlänge dazu.\n\nFallstricke: 144 kHz wären 144 000 Hz und damit tausendfach zu niedrig; 1,44 GHz sind 1440 MHz und zehnfach zu hoch; 1,44 kHz verschiebt das Komma in die falsche Richtung. Zählen Sie die Nullen: Sechs Nullen hinter der 144 ergeben MHz.",
     "bild_svg": null
   },
   {
@@ -12821,7 +12821,7 @@
       "Ihre Periodendauer beträgt 145 µs."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: 145 000 000 Perioden pro Sekunde ist die Definition der Frequenz: 145·10⁶ Hz = 145 MHz.",
+    "erklaerung": "Rechnung: 145 000 000 Perioden pro Sekunde sind 145 000 000 Hz = 145 · 10⁶ Hz = 145 MHz. Genau diese Perioden pro Sekunde sind die Definition der Frequenz: Ihre Frequenz beträgt 145 MHz.\n\nDie Frequenz gibt an, wie viele Perioden in einer Sekunde ablaufen; die Periodendauer ist ihr Kehrwert. Zu 145 MHz gehören also T = 1/f = 1/(145 · 10⁶ Hz) ≈ 6,9 ns und eine Wellenlänge von rund 2,07 m.\n\nFallstricke: 145 µs als Periodendauer passt nicht — 145 µs gehören zu etwa 6,9 kHz, nicht zu MHz. Die Aussage zur Amplitude mit 145 pps ist doppelt falsch, denn pps ist eine Impuls- oder Frequenzangabe und keine Amplitudeneinheit. 145 km/s ist keine Ausbreitungsgeschwindigkeit elektromagnetischer Wellen, im Freiraum gelten rund 300 000 km/s.",
     "bild_svg": null
   },
   {
@@ -13001,7 +13001,7 @@
       "30 000 km/s."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: c = 3·10⁸ m/s. Umrechnung: 3·10⁸ m/s = 3·10⁸ / 1000 km/s = 3·10⁵ km/s = 300 000 km/s.",
+    "erklaerung": "Rechnung: c = 3 · 10⁸ m/s. Umrechnung in Kilometer: 3 · 10⁸ m/s = 3 · 10⁸ / 1000 km/s = 3 · 10⁵ km/s = 300 000 km/s.\n\nElektromagnetische Wellen breiten sich im Vakuum mit dieser festen Geschwindigkeit aus, unabhängig von Frequenz und Leistung; in Luft ist sie nur unwesentlich kleiner. Zusammen mit λ = c/f ist sie die Grundlage aller Wellenlängenrechnungen im Amateurfunk.\n\nFallstricke: 3 000 000 km/s ist zehnfach zu hoch und 30 000 km/s zehnfach zu niedrig — der klassische Zehnerpotenzfehler beim Verschieben des Kommas um drei Stellen; 3000 km/s wäre ein Hundertstel des richtigen Werts. Prüfen Sie beim Umrechnen von m/s in km/s immer die Division durch 1000.",
     "bild_svg": null
   },
   {
@@ -13016,7 +13016,7 @@
       "433 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: f = c/λ = (3,0·10⁸ m/s)/(2,08 m) ≈ 144,2 MHz ≈ 144 MHz.",
+    "erklaerung": "Rechnung: f = c/λ = (3,0 · 10⁸ m/s) / (2,08 m) ≈ 144,2 MHz ≈ 144 MHz.\n\nDie Formel folgt daraus, dass während einer Periodendauer genau eine Wellenlänge durchlaufen wird, also c = λ · f. Für eine schnelle Abschätzung gilt die Faustformel λ = 300 / f mit f in MHz und λ in Metern; mit 2,08 m kommt man damit auf 300 / 2,08 ≈ 144 MHz.\n\nFallstricke: 433 MHz und 437 MHz gehören zum 70-cm-Band mit λ ≈ 0,69 m und entstehen, wenn man die falsche Wellenlänge zuordnet; 149 MHz ist ein Rechenfehler. Die Faustformel 300 / f liefert direkt 144 MHz und ist der schnellste Weg zur Kontrolle.",
     "bild_svg": null
   },
   {
@@ -13031,7 +13031,7 @@
       "198 cm"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: λ = c/f = (3,0·10⁸ m/s)/(433,5·10⁶ Hz) ≈ 0,692 m ≈ 0,69 m.",
+    "erklaerung": "Rechnung: λ = c/f = (3,0 · 10⁸ m/s) / (433,5 · 10⁶ Hz) ≈ 0,692 m ≈ 0,69 m.\n\n433,5 MHz liegt im 70-cm-Band, und die Faustformel λ = 300 / f mit f in MHz liefert 300 / 433,5 ≈ 0,69 m. Die Wellenlänge bestimmt die Abmessungen der Antenne: Ein λ/2-Dipol für dieses Band ist rund 34 cm lang.\n\nFallstricke: 2,06 m gehört zum 2-m-Band bei 144 MHz und nicht hierher; 58,0 cm und 198 cm sind grobe Rechenfehler, unter anderem weil die 433,5 MHz nicht vorher in 433,5 · 10⁶ Hz umgerechnet wurden. Rechnen Sie die Frequenz immer zuerst in Hertz um.",
     "bild_svg": null
   },
   {
@@ -13181,7 +13181,7 @@
       "9,000 V"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Gesetz von Ohm: U = R·I = 100 Ω · 0,090 A = 9 V. Der Widerstand im Bild ist 100 Ω — nicht 100 kΩ: mit 100 kΩ kämen 9 kV heraus (das wäre die Option 9,000 kV). 90 mA · 100 Ω = exakt 9 V.",
+    "erklaerung": "Rechnung: Im Schaltbild ist eine Gleichspannungsquelle mit einem Widerstand von 100 Ω in Reihe geschaltet, der Strom beträgt 90 mA = 0,090 A. Nach dem Gesetz von Ohm ist U = R · I = 100 Ω · 0,090 A = 9 V, also 9,000 V.\n\nDer im Bild markierte Wert ist der Widerstand von 100 Ω; er ist bewusst glatt gewählt, damit die Rechnung aufgeht. 100 Ω bei 90 mA ergeben 9 V und eine Leistung von P = U · I = 9 V · 0,090 A = 0,81 W.\n\nFallstricke: 9,000 kV entsteht, wenn der Widerstand als 100 kΩ gelesen wird — dann wären es 100 000 Ω · 0,090 A = 9 kV. 1,111 V ergibt sich, wenn man R durch I dividiert (100 / 90 = 1,111) statt zu multiplizieren, und 1,111 kV verschiebt zusätzlich das Komma. Rechnen Sie den Strom vor dem Einsetzen in Ampere um.",
     "bild_svg": "question_images/NB504.png"
   },
   {
@@ -13211,7 +13211,7 @@
       "9,2 W"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "P = U·I = 13,8 V · 1,5 A = 20,7 W. Hinweis: 13,8 V / 1,5 A = 9,2 Ω ist der Widerstand, nicht die Leistung — die Option 9,2 W ist der zugehörige Lockwert. Gegenprobe: 20,7 W / 13,8 V = 1,5 A.",
+    "erklaerung": "Rechnung: P = U · I = 13,8 V · 1,5 A = 20,7 W.\n\nDie Leistung ist das Produkt aus Spannung und Strom; 13,8 V ist die übliche Nennspannung von Funkgeräten im mobilen Betrieb. Gegenprobe: 20,7 W / 13,8 V = 1,5 A, und der Gleichstromwiderstand des Geräts wäre R = U/I = 13,8 V / 1,5 A = 9,2 Ω.\n\nFallstricke: 9,2 W ist der Lockwert zur Widerstandsrechnung — 13,8 / 1,5 = 9,2 ist ein Widerstand in Ohm und keine Leistung in Watt. 2,07 W entsteht durch einen Kommafehler (20,7 / 10), 1,53 W ist ein Zahlendreher aus derselben Aufgabe.",
     "bild_svg": null
   },
   {
@@ -13226,7 +13226,7 @@
       "2,5 W"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "P = U·I = 50 V · 0,050 A = 2,5 W. Gegenprobe: R = U/I = 1000 Ω, P = I²·R = (0,05 A)² · 1000 Ω = 2,5 W.",
+    "erklaerung": "Rechnung: P = U · I = 50 V · 0,050 A = 2,5 W. Gegenprobe: R = U/I = 50 V / 0,050 A = 1000 Ω, und P = I² · R = (0,050 A)² · 1000 Ω = 2,5 W.\n\nAm Vorwiderstand fällt die Spannung ab, die das Bauteil dahinter nicht bekommt; die umgesetzte Leistung geht vollständig in Wärme. Bei 50 mA und 50 V sind das 2,5 W, dafür braucht der Widerstand schon eine belastbare Bauform — ein 0,25-W-Typ würde überhitzen.\n\nFallstricke: 250 mW entsteht, wenn der Strom als 5 mA statt 50 mA eingesetzt wird, also um den Faktor 10 zu klein; 1 W und 1 kW sind Zehnerpotenzfehler. Vergessen Sie nicht, 50 mA vor dem Einsetzen in 0,050 A umzurechnen.",
     "bild_svg": null
   },
   {
@@ -13241,7 +13241,7 @@
       "0,16 mW"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "P = U·I = 3,2 V · 0,020 A = 0,064 W = 64,0 mW. Gegenprobe: R = U/I = 160 Ω, P = I²·R = (0,02 A)² · 160 Ω = 64 mW.",
+    "erklaerung": "Rechnung: P = U · I = 3,2 V · 0,020 A = 0,064 W = 64,0 mW. Gegenprobe: R = U/I = 3,2 V / 0,020 A = 160 Ω, und P = I² · R = (0,020 A)² · 160 Ω = 64 mW.\n\nKleine Leistungen werden in Milliwatt angegeben, 0,064 W sind also 64 mW. Bei diesen Werten bleibt die Belastung unkritisch, ein gewöhnlicher Widerstand mit 0,1 W genügt hier.\n\nFallstricke: 20 mW entsteht, wenn man den Strom als 0,02 mA einsetzt, also den Faktor 1000 verliert; 6,25 mW und 0,16 mW sind Kehrwert- und Kommafehler aus Divisionen (3,2 / 0,02 = 160) statt der Multiplikation U · I. Rechnen Sie U · I, nicht U / I.",
     "bild_svg": null
   },
   {
@@ -13256,7 +13256,7 @@
       "1200 A"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "I = P/U = 100 W / 12 V ≈ 8,33 A. Gegenprobe: P = U·I = 12 V · 8,33 A ≈ 100 W. Die Option 1200 A entstünde durch Multiplizieren (100 · 12) statt Dividieren.",
+    "erklaerung": "Rechnung: I = P/U = 100 W / 12 V ≈ 8,33 A. Gegenprobe: P = U · I = 12 V · 8,33 A ≈ 100 W.\n\nBei Sendebetrieb zieht ein Mobilgerät mit 100 W Aufnahme aus dem 12-V-Bordnetz rund 8 A; in der Praxis bricht die Spannung dann etwas ein, sodass der Strom leicht höher liegt. Die Formel ist dieselbe wie bei U = R · I, nur nach dem Strom umgestellt.\n\nFallstricke: 1200 A entsteht durch Multiplizieren statt Dividieren (100 · 12), 0,12 A durch Vertauschen der Zahlen (12 / 100); 16,6 A ist ein Rechenfehler mit dem Doppelten der Spannung. Prüfen Sie das Ergebnis immer mit U · I zurück.",
     "bild_svg": null
   },
   {
@@ -13271,7 +13271,7 @@
       "400 mA"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "I = P/U = 3 W / 12 V = 0,25 A = 250 mA. Gegenprobe: P = U·I = 12 V · 0,25 A = 3 W. Die Option 4 A ist eine Falle: 12 / 3 = 4, aber das ist U/P, nicht P/U.",
+    "erklaerung": "Rechnung: I = P/U = 3 W / 12 V = 0,25 A = 250 mA. Gegenprobe: P = U · I = 12 V · 0,25 A = 3 W.\n\nDie Angabe 12 V und 3 W beschreibt ein Leuchtmittel, das bei 12 V genau 3 W aufnimmt; daraus folgt ein Strom von 250 mA und ein Widerstand von R = U/I = 12 V / 0,25 A = 48 Ω im Betrieb.\n\nFallstricke: 4 A entsteht aus der vertauschten Division 12 / 3 = 4, also U/P statt P/U; 2,5 A und 400 mA sind Komma- und Kehrwertfehler aus derselben Rechnung. Prüfen Sie mit P = U · I, ob Ihr Ergebnis wieder 3 W ergibt.",
     "bild_svg": null
   },
   {
@@ -13286,7 +13286,7 @@
       "4 A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "I = P/U = 48 W / 12 V = 4 A. Gegenprobe: P = U·I = 12 V · 4 A = 48 W. Die übrigen Optionen entstehen aus Verwechslungen mit anderen Aufgaben.",
+    "erklaerung": "Rechnung: I = P/U = 48 W / 12 V = 4 A. Gegenprobe: P = U · I = 12 V · 4 A = 48 W.\n\nDie Bedruckung 12 V / 48 W nennt Nennspannung und Nennleistung; bei 12 V Versorgung fließen genau 4 A, und der Widerstand des Leuchtmittels beträgt R = U/I = 12 V / 4 A = 3 Ω.\n\nFallstricke: 36 A entsteht aus einer falschen Verknüpfung der Zahlen (48 − 12 = 36), 250 mA und 750 mA gehören zu deutlich kleineren Leistungen. Der sichere Weg ist immer I = P/U mit P in Watt und U in Volt.",
     "bild_svg": null
   },
   {
@@ -13391,7 +13391,7 @@
       "27 kΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Farbringcode rot = 2, violett = 7, rot als Multiplikator = 10². R = 27 · 10² Ω = 2700 Ω = 2,7 kΩ.",
+    "erklaerung": "Rechnung: Die ersten beiden Ringe sind die Ziffern, der dritte ist der Multiplikator: rot = 2, violett = 7, rot als Multiplikator = 10². Damit ist R = 27 · 10² Ω = 2700 Ω = 2,7 kΩ.\n\nDer Farbcode liest sich als zweistellige Zahl mit einer Zehnerpotenz; der vierte Ring gibt die Toleranz an. Die Farben folgen der Reihe Schwarz 0, Braun 1, Rot 2, Orange 3, Gelb 4, Grün 5, Blau 6, Violett 7, Grau 8, Weiß 9.\n\nFallstricke: 27 kΩ entsteht, wenn der dritte Ring als Orange (10³) gelesen wird, 270 kΩ bei 10⁴ und 2,7 MΩ bei 10⁵. Ein einziger falsch abgelesener Multiplikatorring verschiebt den Wert um ganze Zehnerpotenzen — prüfen Sie ihn deshalb zuerst.",
     "bild_svg": null
   },
   {
@@ -13406,7 +13406,7 @@
       "47 kΩ."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Farbringcode gelb = 4, violett = 7, rot als Multiplikator = 10². R = 47 · 10² Ω = 4700 Ω = 4,7 kΩ.",
+    "erklaerung": "Rechnung: gelb = 4, violett = 7, rot als Multiplikator = 10². Damit ist R = 47 · 10² Ω = 4700 Ω = 4,7 kΩ.\n\nDer dritte Ring liefert die Zehnerpotenz und keine dritte Ziffer; der vierte Ring bleibt der Toleranz vorbehalten. Gelb steht für 4 und Violett für 7, daraus wird die Zahl 47, die mit 10² in den Kiloohm-Bereich gehoben wird.\n\nFallstricke: 47 kΩ entsteht bei einem Multiplikator von 10³ (orange), 470 kΩ bei 10⁴ und 4,7 MΩ bei 10⁵. Wer Gelb mit Grün (5) verwechselt, rechnet mit 5,7 kΩ und landet bei einem Wert, der in keiner Antwort steht.",
     "bild_svg": null
   },
   {
@@ -13421,7 +13421,7 @@
       "270 kΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Farbringcode rot = 2, violett = 7, orange als Multiplikator = 10³. R = 27 · 10³ Ω = 27 000 Ω = 27 kΩ.",
+    "erklaerung": "Rechnung: rot = 2, violett = 7, orange als Multiplikator = 10³. Damit ist R = 27 · 10³ Ω = 27 000 Ω = 27 kΩ.\n\nDer Multiplikatorring steht an dritter Stelle, die Ziffernfolge 27 kommt allein aus den ersten beiden Ringen. Bei einem Widerstand mit vier Ringen folgt danach der Toleranzring, meist Gold für 5 %.\n\nFallstricke: 2,7 kΩ entsteht, wenn man Rot (10²) als Multiplikator nimmt, 270 kΩ bei 10⁴ und 2,7 MΩ bei 10⁵. Orange und Rot werden leicht vertauscht — der Unterschied ist genau eine Zehnerpotenz, hier der Sprung von 2,7 kΩ auf 27 kΩ.",
     "bild_svg": null
   },
   {
@@ -13436,7 +13436,7 @@
       "4,7 MΩ."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Farbringcode gelb = 4, violett = 7, orange als Multiplikator = 10³. R = 47 · 10³ Ω = 47 000 Ω = 47 kΩ.",
+    "erklaerung": "Rechnung: gelb = 4, violett = 7, orange als Multiplikator = 10³. Damit ist R = 47 · 10³ Ω = 47 000 Ω = 47 kΩ.\n\nGelb und Violett liefern die Ziffern 4 und 7, der dritte Ring hebt den Wert mit 10³ in den Kiloohm-Bereich. Der Aufbau ist bei allen Vierring-Widerständen gleich: zwei Ziffern, ein Multiplikator, ein Toleranzring.\n\nFallstricke: 4,7 kΩ entsteht bei einem Multiplikator von 10², 470 kΩ bei 10⁴ und 4,7 MΩ bei 10⁵. Zählen Sie die Nullen mit: 47 · 1000 sind 47 000, also 47 kΩ und nicht 470 kΩ.",
     "bild_svg": null
   },
   {
@@ -14021,7 +14021,7 @@
       "immer 1 W"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Erklärung: Bei FM bleibt die Amplitude der Trägerwelle konstant — nur die Frequenz ändert sich. Der Sender zeigt deshalb immer dieselbe Träger-leistung: 2 W, egal ob Sprache laut oder leise ist.",
+    "erklaerung": "Rechnung: Bei FM steckt die Information im Frequenzhub und nicht in der Amplitude, deshalb bleibt die Trägerleistung bei 2 W. Egal ob laut, leise oder gar nicht gesprochen wird — die Anzeige zeigt immer 2 W.\n\nFM ist eine Winkelmodulation mit konstanter Hüllkurve: Der Sender strahlt ununterbrochen die eingestellte Trägerleistung ab, auch ohne Mikrofonsignal. Nur die Frequenz des Trägers folgt der Sprache, und gerade diese konstante Amplitude macht FM so unempfindlich gegen Amplitudenstörungen.\n\nFallstricke: Die Antworten mit fallender Leistung beschreiben AM oder SSB, wo die Ausgangsleistung dem Sprachpegel folgt. Auch bei FM sinkt die Leistung nicht auf 0 W, wenn Sie nicht sprechen, denn der Träger steht weiter. Merken Sie sich: Bei FM regelt der Sprachpegel den Hub, nicht die Leistung.",
     "bild_svg": null
   },
   {
@@ -14036,7 +14036,7 @@
       "7,5 kHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Die Sendebandbreite von 15 kHz teilt sich symmetrisch um die Mittelfrequenz: 15 kHz / 2 = 7,5 kHz. Die Mittelfrequenz muss also mind. 7,5 kHz vom Bandrand entfernt liegen.",
+    "erklaerung": "Rechnung: Die Sende-Bandbreite von 15 kHz liegt symmetrisch um die Trägerfrequenz, also 15 kHz / 2 = 7,5 kHz. Die eingestellte Sendefrequenz muss deshalb mindestens 7,5 kHz vom Bandrand entfernt sein.\n\nEin FM-Signal belegt um seine Mittelfrequenz herum den Bereich f ± B/2, braucht also nach oben und nach unten je die halbe Bandbreite. Nur wenn dieser Abstand zum Bandrand eingehalten wird, liegt die gesamte Aussendung innerhalb des Bandes.\n\nFallstricke: 15 kHz ist die ganze Bandbreite und nicht der Abstand zum Rand — hier wird übersehen, dass sich das Signal nach beiden Seiten ausdehnt. 0 kHz und 2,7 kHz würden bedeuten, dass ein erheblicher Teil der Aussendung außerhalb des Bandes liegt. Merken Sie sich: Mindestabstand ist die halbe Bandbreite.",
     "bild_svg": null
   },
   {
@@ -15026,7 +15026,7 @@
       "15 % weiter."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Erklärung: Durch die Brechung werden Funkwellen leicht nach unten gebeugt, der Funkhorizont liegt dadurch etwa 15 % weiter als der geometrische Horizont (Näherung: effektiver Erdradius 4/3 · R_E).",
+    "erklaerung": "Rechnung: Die Reichweite des Funkhorizonts wächst mit der Wurzel aus dem wirksamen Erdradius; bei Standardrefraktion ist er 4/3 · R_E, also √(4/3) ≈ 1,155-fach, das sind rund 15 % weiter als der geometrische Horizont.\n\nDie Atmosphäre ist unten dichter als oben, deshalb werden UKW-Wellen zum Erdboden hin gebrochen und folgen der Erdkrümmung ein Stück weit. Der Funkhorizont liegt dadurch etwa 15 % über dem geografischen Horizont, und die Näherung arbeitet mit dem effektiven Erdradius 4/3 · R_E.\n\nFallstricke: doppelt so weit oder bis zu viermal so weit wären deutlich zu optimistisch — solche Werte gehören zu Überreichweiten oder Reflexionen, nicht zur normalen Refraktion. Halb so weit wäre kürzer als der geometrische Horizont und damit falsch, denn die Brechung vergrößert die Reichweite.",
     "bild_svg": null
   },
   {
