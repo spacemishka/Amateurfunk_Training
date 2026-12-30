@@ -6491,7 +6491,7 @@
       "2 V"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Die Kurve überstreicht 4 vertikale Teilungen; bei 3 V/Div gilt: Uss = 4 · 3 V = 12 V.\n\nDer Spitzen-Spitzen-Wert wird am Oszillogramm abgelesen: Anzahl der Teilungen zwischen Unter- und Spitzenwert mal Volt pro Teilung.\n\nFallstricke: 8,5 V / 6 V / 2 V entstehen durch falsches Zählen der Teilungen oder verkannte Dämpfung.",
+    "erklaerung": "Rechnung: Die Kurve überstreicht 4 vertikale Teilungen; bei 3 V/Div gilt: Uss = 4 · 3 V = 12 V.\n\nSo liest man das Schirmbild ab: Das Raster ist in Teilungen (Div) geteilt. Für den Spitzen-Spitze-Wert zählt man die Teilungen vom oberen Scheitel bis zum unteren Scheitel und multipliziert mit dem vertikalen Ablenkfaktor (hier 3 V/Div) — Teilungen mal Volt pro Teilung. Die horizontale Zeitangabe des Oszilloskops wird dafür nicht gebraucht.\n\nFallstricke: 8,5 V / 6 V / 2 V entstehen durch falsches Zählen der Teilungen oder verkannte Dämpfung.",
     "bild_svg": "question_images/EB406.png"
   },
   {
@@ -6566,7 +6566,7 @@
       "8,33 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 0,03 µs/Div gilt: T = 4 · 0,03 µs = 0,12 µs. Damit f = 1/T = 1 / 0,12 µs ≈ 8,33 MHz.\n\nDie Frequenz ist der Kehrwert der abgelesenen Periodendauer (Teilungen mal Zeit pro Teilung).\n\nFallstricke: 8,33 kHz / 833 kHz / 83,3 MHz sind Zehnerpotenz-Fehler.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 0,03 µs/Div gilt: T = 4 · 0,03 µs = 0,12 µs. Damit f = 1/T = 1 / 0,12 µs ≈ 8,33 MHz.\n\nSo liest man das Schirmbild ab: Das Raster ist in Teilungen (Div) geteilt. Eine volle Periode liegt zwischen zwei benachbarten Hochpunkten (oder zwei Tiefpunkten bzw. zwei Nulldurchgängen in gleicher Richtung) — hier liegt der erste Hochpunkt bei der 1. Teilung, der nächste bei der 5., also 4 Teilungen. Die horizontale Angabe 0,03 µs/Div ist die Zeit pro Teilung; Teilungen mal Zeit pro Teilung ergibt T, die Frequenz ist der Kehrwert. Die vertikale Angabe 10 mV/Div ist der Ablenkfaktor für die Amplitude und für die Frequenz bedeutungslos.\n\nFallstricke: 8,33 kHz / 833 kHz / 83,3 MHz sind Zehnerpotenz-Fehler — 0,12 µs sind 0,00000012 s, der Kehrwert liegt deshalb im MHz-Bereich.",
     "bild_svg": "question_images/EB411.png"
   },
   {

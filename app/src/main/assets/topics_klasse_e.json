@@ -74,9 +74,9 @@
     "kategorie": "Technik",
     "titel": "Sinusförmige Signale & Wechselgrößen",
     "kernaussage": "Bei sinusförmigen Wechselgrößen entspricht der Effektivwert der thermischen Gleichstromwirkung.",
-    "erklaerung": "Eine Sinusschwingung wird durch Amplitude (Scheitelwert Uss / Up), Periodendauer T und Frequenz f beschrieben. Für rein sinusförmige Größen ist der Effektivwert Ueff gleich dem Spitzenwert geteilt durch Wurzel(2). Leistungsmessungen und Nennspannungen (wie 230 V Netzspannung) beziehen sich standardmäßig immer auf den Effektivwert.",
-    "formel": "U_eff = U_s / √2 ≈ 0,707 · U_s;  T = 1 / f",
-    "merksatz": "Effektivwert = Scheitelwert mal 0,707 (bzw. Scheitelwert = Effektivwert mal 1,414)!",
+    "erklaerung": "Eine Sinusschwingung wird durch Amplitude (Scheitelwert Uss / Up), Periodendauer T und Frequenz f beschrieben. Für rein sinusförmige Größen ist der Effektivwert Ueff gleich dem Spitzenwert geteilt durch Wurzel(2). Leistungsmessungen und Nennspannungen (wie 230 V Netzspannung) beziehen sich standardmäßig immer auf den Effektivwert. Schirmbild eines Oszilloskops ablesen: Das Raster besteht aus Teilungen (Div). Die horizontale Angabe (z. B. 0,03 µs/Div) ist die Zeit pro Teilung — Anzahl der Teilungen einer vollen Periode mal diesem Wert ergibt die Periodendauer T, und f = 1/T. Die vertikale Angabe (z. B. 3 V/Div) ist der Ablenkfaktor — Teilungen zwischen oberem und unterem Scheitel mal diesem Wert ergibt den Spitze-Spitze-Wert. Eine Periode zählt man von Hochpunkt zu Hochpunkt, von Tiefpunkt zu Tiefpunkt oder von Nulldurchgang zu Nulldurchgang in gleicher Richtung. Für die Frequenz braucht man nur die horizontale Skala, für die Amplitude nur die vertikale.",
+    "formel": "U_eff = U_s / √2 ≈ 0,707 · U_s;  T = 1 / f;  U_ss = Teilungen · V/Div;  T = Teilungen · s/Div",
+    "merksatz": "Effektivwert = Scheitelwert mal 0,707 (bzw. Scheitelwert = Effektivwert mal 1,414)! Am Schirmbild: horizontal Zeit pro Teilung, vertikal Spannung pro Teilung — immer nur die Achse ablesen, die zur gesuchten Größe gehört.",
     "verwandte_themen": [
       "top_technik_eb3",
       "top_technik_eb5",
