@@ -1661,7 +1661,7 @@
       "Ja, wenn der Betrieb bei der Bundesnetzagentur vorher angemeldet wurde."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD701). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, es dürfen nur Frequenzen genutzt werden, die durch nationale Regelungen umgesetzt wurden.“.",
+    "erklaerung": "Nein — es dürfen nur Frequenzen genutzt werden, die durch nationale Regelungen umgesetzt wurden.\n\nDie Radio Regulations (RR) der ITU binden die Verwaltungen, nicht den einzelnen Funkamateur. Deutschland setzt die Zuweisungen in der Anlage 1 der Amateurfunkverordnung (AFuV) um; nur die dort genannten Bereiche mit ihren zusätzlichen Nutzungsbestimmungen dürfen genutzt werden. Manche in den RR vorgesehenen Bänder sind in Deutschland gar nicht umgesetzt (z. B. Bereiche, die anderen Funkdiensten vorbehalten sind).\n\nFallstricke: Die Aussage „Ja, weil die RR auch in Deutschland gelten“ verwechselt internationale Bindung mit nationalem Recht; eine Anmeldung bei der BNetzA erzeugt keine zusätzlichen Frequenzbereiche; die Frequenznutzungsplanaufstellungsverordnung ist nicht die Rechtsquelle der Amateurfunk-Frequenzbereiche.",
     "bild_svg": null
   },
   {
@@ -1676,7 +1676,7 @@
       "In Artikel 5 der Radio Regulations (RR)"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD702). Die als fachlich korrekt festgelegte Musterlösung lautet: „In der Anlage 1 der Amateurfunkverordnung (AFuV) und ggf. weiteren Mitteilungen der BNetzA“.",
+    "erklaerung": "In der Anlage 1 der Amateurfunkverordnung (AFuV) und ggf. weiteren Mitteilungen der BNetzA.\n\nDie Anlage 1 enthält die Tabelle der Frequenzbereiche mit Status (primär/sekundär), den zulässigen Leistungen je Klasse (A, E, N) und den zusätzlichen Nutzungsbestimmungen (Bandbreiten, Teilbereiche, Verbote). Die BNetzA kann dazu ergänzende Mitteilungen veröffentlichen.\n\nFallstricke: Die Frequenzverordnung (FreqV) regelt die Frequenznutzung allgemein, nicht die Amateurfunkbereiche; der Frequenzplan (FreqP) weist Funkdienste aus, nennt aber nicht die Nutzungsbedingungen der Amateurfunkklassen; Artikel 5 der RR gilt international.",
     "bild_svg": null
   },
   {
@@ -1691,7 +1691,7 @@
       "Wenn die Sendeleistung auf 4 W ERP bei FM und AM bzw. 12 W PEP bei SSB begrenzt wird"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD703). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Funkamateur darf mit seiner Amateurfunkstelle unter keinen Umständen im CB-Funk-Bereich senden.“.",
+    "erklaerung": "Der Funkamateur darf mit seiner Amateurfunkstelle unter keinen Umständen im CB-Funk-Bereich senden.\n\nCB-Funk ist ein eigener Funkdienst mit eigener Frequenzzuteilung und eigenen Geräte- und Leistungsgrenzen (Allgemeinzuteilung). Eine Amateurfunkstelle ist nur für die in der Anlage 1 AFuV genannten Amateurfunkbereiche zugelassen — Einstellen auf CB-Frequenzen macht daraus keine CB-Funkstelle.\n\nFallstricke: Das Einhalten der technischen Vorschriften für CB-Funkgeräte ändert die Zuteilung nicht; eine Genehmigung für CB-Funk gibt es für Amateurfunkstellen nicht; die Leistungsbegrenzung auf 4 W ERP bzw. 12 W PEP macht den Betrieb nicht zulässig.",
     "bild_svg": null
   },
   {
@@ -1706,7 +1706,7 @@
       "Ein primärer Funkdienst ist ein Funkdienst, dessen Funkstellen Schutz gegen Störungen durch Funkstellen sekundärer Funkdienste verlangen können."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD704). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein primärer Funkdienst ist ein Funkdienst, dessen Funkstellen Schutz gegen Störungen durch Funkstellen sekundärer Funkdienste verlangen können.“.",
+    "erklaerung": "Ein primärer Funkdienst ist ein Funkdienst, dessen Funkstellen Schutz gegen Störungen durch Funkstellen sekundärer Funkdienste verlangen können.\n\nDer Status folgt aus dem Frequenzplan: In primären Bereichen hat der Dienst Vorrang, sekundäre Dienste müssen Störungen vermeiden und hinnehmen. Der Amateurfunkdienst hat in vielen Bändern primären Status (z. B. 80 m, 40 m, 20 m, 2 m, 70 cm).\n\nFallstricke: Der Status hat nichts mit kommerziellen Stellen oder Behörden zu tun; Amateurfunk ist in vielen Bereichen primärer Dienst; die Einteilung gilt für alle Funkdienste, nicht nur für kommerzielle Stellen.",
     "bild_svg": null
   },
   {
@@ -1721,7 +1721,7 @@
       "Ein sekundärer Funkdienst ist ein Funkdienst, dessen Funkstellen weder Störungen bei den Funkstellen eines primären Funkdienstes verursachen dürfen noch Schutz vor Störungen durch solche Funkstellen verlangen können."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD705). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein sekundärer Funkdienst ist ein Funkdienst, dessen Funkstellen weder Störungen bei den Funkstellen eines primären Funkdienstes verursachen dürfen noch Schutz vor Störungen durch solche Funkstellen verlangen können.“.",
+    "erklaerung": "Ein sekundärer Funkdienst ist ein Funkdienst, dessen Funkstellen weder Störungen bei den Funkstellen eines primären Funkdienstes verursachen dürfen noch Schutz vor Störungen durch solche Funkstellen verlangen können.\n\nBeide Pflichten gehören zusammen: Sekundär heißt nachrangig — man darf einen primären Dienst nicht stören und hat selbst keinen Anspruch auf Störungsfreiheit. Beispiele sind das 30-m-Band sowie die 23-cm- und die 13-cm-Bereiche.\n\nFallstricke: Eine zeitlich spätere Frequenzzuteilung ist kein Kriterium; auch ein sekundärer Dienst darf Störungen melden; die Einteilung ist nicht auf kommerzielle oder Behördenstellen beschränkt.",
     "bild_svg": null
   },
   {
@@ -1736,7 +1736,7 @@
       "135,7–137,8 kHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD706). Die als fachlich korrekt festgelegte Musterlösung lautet: „7000–7200 kHz“.",
+    "erklaerung": "Primären Status hat der Bereich 7000–7200 kHz (40-m-Band).\n\nIn der Anlage 1 AFuV ist der Status je Bereich ausgewiesen: 7 000–7 200 kHz ist als primär gekennzeichnet, ebenso 3 500–3 800 kHz, 14 000–14 350 kHz, 21 000–21 450 kHz, 28–29,7 MHz, 144–146 MHz und 430–440 MHz. 10 100–10 150 kHz (30 m), 1850–1890 kHz und 135,7–137,8 kHz (2200 m) sind dagegen sekundär.\n\nFallstricke: 10 100–10 150 kHz ist sekundär (deshalb nur 150 W PEP und 800 Hz Bandbreite); 1850–1890 kHz ist der sekundäre Teil des 160-m-Bandes; 135,7–137,8 kHz ist sekundär mit 1 W ERP.",
     "bild_svg": null
   },
   {
@@ -1751,7 +1751,7 @@
       "Sie dürfen die Frequenz weiter benutzen, wenn der Standort Ihrer Amateurfunkstelle mehr als 200 km von einer Meeresküste entfernt ist und Sie weniger als 100 W Sendeleistung anwenden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD707). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie dürfen die Frequenz unter keinen Umständen weiterbenutzen (außer im echten Notfall), da der Küstenfunkstelle eine feste Frequenz zugeteilt ist, die sie nicht verändern kann.“.",
+    "erklaerung": "Sie dürfen die Frequenz unter keinen Umständen weiterbenutzen (außer im echten Notfall), da der Küstenfunkstelle eine feste Frequenz zugeteilt ist, die sie nicht verändern kann.\n\nIm 80-m-Band ist der Amateurfunkdienst zwar primär, aber nicht allein: Seefunkdienst und andere Dienste sind ebenfalls primär zugewiesen. Bei gleichrangigen Diensten gilt: Störungen vermeiden, und wenn eine Stelle ihre Frequenz nicht wechseln kann, weicht der bewegliche Teil aus — das ist die Amateurfunkstelle.\n\nFallstricke: Weiterführen bis zur Aufforderung würde das Ausweichen auf die Küstenfunkstelle verschieben; weder eine automatisch ablaufende Morseaussendung noch eine Entfernung von mehr als 200 km zur Küste sind zulässige Ausnahmen.",
     "bild_svg": null
   },
   {
@@ -1766,7 +1766,7 @@
       "Dieser Frequenzbereich wird für industrielle Sender in Maschinen benutzt und ist für den Amateurfunkverkehr nur auf sekundärer Basis zugelassen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD708). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dieser Frequenzbereich wird für industrielle, wissenschaftliche, medizinische, häusliche oder ähnliche Anwendungen mitbenutzt.“.",
+    "erklaerung": "Der Bereich 433,05–434,79 MHz wird für industrielle, wissenschaftliche, medizinische, häusliche oder ähnliche Anwendungen mitbenutzt (ISM).\n\nISM-Bereiche sind international für Geräte bestimmt, die ihre Energie per Funk abgeben (z. B. Funksteuerungen, WLAN, Mikrowellenherde) und dabei Störungen anderer Dienste hinnehmen müssen. Im 70-cm-Band fällt dieser ISM-Bereich mitten in den Amateurfunkbereich 430–440 MHz; der Amateurfunkdienst bleibt dort primär, muss aber mit Störungen durch ISM-Geräte rechnen.\n\nFallstricke: Internationale Satellitenmessungen und industrielle Sender in Maschinen sind falsche Erklärungen; eine Pflicht zur Leistungsreduzierung in diesem Bereich steht nicht in der Anlage 1.",
     "bild_svg": null
   },
   {
@@ -1991,7 +1991,7 @@
       "7–7,2 MHz, 14–14,35 MHz, 1240–1300 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD723). Die als fachlich korrekt festgelegte Musterlösung lautet: „28–29,7 MHz, 144–146 MHz, 430–440 MHz“.",
+    "erklaerung": "Für die Zulassungsklasse N ist Sendebetrieb nur in drei Bereichen erlaubt: 28–29,7 MHz, 144–146 MHz und 430–440 MHz (AFuV Anlage 1).\n\nKlasse N ist die Einsteigerklasse mit den wenigsten Frequenzbereichen und der geringsten Leistung: 10-m-Band 10 W ERP, 2 m und 70 cm je 6,1 W ERP (= 10 W EIRP). Alle übrigen Amateurfunkbänder bleiben den Klassen E und A vorbehalten.\n\nFallstricke: Die Aussagen „alle Kurzwellenbereiche“ und „alle dem Amateurfunk zugewiesenen Bereiche“ gelten für Klasse A; 7–7,2 MHz, 14–14,35 MHz und 1240–1300 MHz sind Klasse-A-Bereiche.",
     "bild_svg": null
   },
   {
@@ -2021,7 +2021,7 @@
       "Ja, da die Senderausgangsleistung den Grenzwert von 10 W EIRP nicht überschreitet."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD725). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nein, da sich eine Strahlungsleistung von über 10 W EIRP ergibt.“.",
+    "erklaerung": "Nein — das ergibt eine Strahlungsleistung von über 10 W EIRP.\n\nRechnung: EIRP = Senderausgangsleistung · Gewinnfaktor = 5 W · 2,5 = 12,5 W EIRP; die Klasse N darf im 2-m-Band nur 10 W EIRP (entspricht 6,1 W ERP) abstrahlen. Der Gewinnfaktor 2,5 entspricht 10 · log(2,5) ≈ 4,0 dBi, wie in der Frage angegeben.\n\nFallstricke: Ein Antennenverbot für Gewinn gibt es nicht — erlaubt ist der Gewinn, solange die Strahlungsleistung passt; die Handfunkgerät-Ausnahme existiert nicht; die Senderausgangsleistung allein sagt nichts aus, weil das EIRP zählt.",
     "bild_svg": null
   },
   {
@@ -2036,7 +2036,7 @@
       "Nein, da ich Antennen mit Gewinn nicht benutzen darf"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD726). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, da die Strahlungsleistung den Grenzwert von 10 W EIRP nicht überschreitet.“.",
+    "erklaerung": "Ja — die Strahlungsleistung überschreitet den Grenzwert von 10 W EIRP nicht.\n\nRechnung: EIRP = 5 W · 1,8 = 9 W EIRP; Klasse N darf im 2-m-Band bis 10 W EIRP abstrahlen (6,1 W ERP nach AFuV Anlage 1). Der Gewinnfaktor 1,8 entspricht 10 · log(1,8) ≈ 2,6 dBi.\n\nFallstricke: Über 10 W EIRP ergäben sich erst bei einem Gewinnfaktor über 2,0; ein Unterschied für ortsfeste Stationen steht nicht in der Anlage 1; ein Antennenverbot für Gewinn gibt es nicht.",
     "bild_svg": null
   },
   {
@@ -2051,7 +2051,7 @@
       "Maximal 10 W PEP"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD727). Die als fachlich korrekt festgelegte Musterlösung lautet: „Maximal 100 W PEP“.",
+    "erklaerung": "Für Klasse E gilt im Frequenzbereich 1810–1850 kHz maximal 100 W PEP (AFuV Anlage 1, Nummer 3).\n\nDer Bereich 1810–1850 kHz ist der primäre Teil des 160-m-Bandes; dort dürfen Klasse A 750 W PEP und Klasse E 100 W PEP abstrahlen. In den oberen Teilbereichen gilt weniger: 1850–1890 kHz 75 W PEP für beide Klassen, 1890–2000 kHz nur 10 W PEP.\n\nFallstricke: 750 W PEP ist der Wert der Klasse A; 75 W PEP gilt in 1850–1890 kHz; 10 W PEP gilt in 1890–2000 kHz.",
     "bild_svg": null
   },
   {
@@ -2081,7 +2081,7 @@
       "Maximal 750 W PEP für Klasse A und maximal 100 W PEP für Klasse E"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD729). Die als fachlich korrekt festgelegte Musterlösung lautet: „Maximal 750 W PEP für Klasse A und maximal 100 W PEP für Klasse E“.",
+    "erklaerung": "Im Frequenzbereich 3,5–3,8 MHz gilt: maximal 750 W PEP für Klasse A und maximal 100 W PEP für Klasse E (AFuV Anlage 1, Nummer 6).\n\nDas 80-m-Band hat primären Status. Typisches Muster der Anlage 1: Auf den klassischen Kurzwellenbändern mit Klassen-Zugang bekommt Klasse A 750 W PEP und Klasse E 100 W PEP (so auch 1810–1850 kHz, 21 000–21 450 kHz und 28–29,7 MHz).\n\nFallstricke: Gleiche Leistung für beide Klassen gibt es dort nicht; 150 W PEP gilt im 30-m-Band, 10 W PEP in 1890–2000 kHz.",
     "bild_svg": null
   },
   {
@@ -2141,7 +2141,7 @@
       "Maximal 100 W PEP für Klasse A und maximal 10 W PEP für Klasse E"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD733). Die als fachlich korrekt festgelegte Musterlösung lautet: „Maximal 750 W PEP für Klasse A und maximal 100 W PEP für Klasse E“.",
+    "erklaerung": "In den Frequenzbereichen 21,000–21,450 MHz (15 m) und 28,000–29,700 MHz (10 m) gilt: maximal 750 W PEP für Klasse A und maximal 100 W PEP für Klasse E (AFuV Anlage 1, Nummern 12 und 14).\n\nBeide Bereiche haben primären Status und sind für Klasse E zugelassen. Im 10-m-Band zusätzlich: Klasse N maximal 10 W ERP. Die belegte Bandbreite ist dort begrenzt (unterhalb 29 MHz 7 kHz, oberhalb 29 MHz 40 kHz).\n\nFallstricke: 100 W PEP für Klasse A und 10 W PEP für Klasse E vertauscht die Klassen; 200 W PEP kommt in der Anlage 1 nicht vor; 100 W PEP für beide Klassen ist zu niedrig.",
     "bild_svg": null
   },
   {
@@ -2156,7 +2156,7 @@
       "Maximal 100 W PEP für Klasse A und 50 W PEP für Klasse E"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD734). Die als fachlich korrekt festgelegte Musterlösung lautet: „Maximal 750 W PEP für Klasse A und 75 W PEP für Klasse E“.",
+    "erklaerung": "In den Frequenzbereichen 144–146 MHz und 430–440 MHz gilt: maximal 750 W PEP für Klasse A und 75 W PEP für Klasse E (AFuV Anlage 1, Nummern 17 und 18).\n\nAuf UKW liegt die Klasse-E-Grenze bei 75 W PEP statt 100 W PEP; Klasse N darf hier zusätzlich 6,1 W ERP (= 10 W EIRP) abstrahlen. Beide Bereiche haben primären Status.\n\nFallstricke: 750 W PEP für beide Klassen ist zu hoch, 10 W PEP für beide Klassen zu niedrig; 100 W PEP für Klasse A und 50 W PEP für Klasse E verbindet Kurzwellenwerte mit den UKW-Bereichen.",
     "bild_svg": null
   },
   {
@@ -2201,7 +2201,7 @@
       "Maximal 100 W PEP"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD737). Die als fachlich korrekt festgelegte Musterlösung lautet: „Maximal 5 W PEP“.",
+    "erklaerung": "Für Klasse E gilt in den Amateurfunkbändern zwischen 1300 MHz und 250 GHz maximal 5 W PEP.\n\nDiese Bereiche haben überwiegend sekundären Status und werden mit anderen Funkdiensten geteilt (z. B. 2320–2450 MHz mit ISM-Geräten); deshalb gilt eine sehr niedrige Grenze. Klasse A darf dort 75 W PEP nutzen.\n\nFallstricke: 75 W PEP ist die Klasse-A-Grenze in diesen Bereichen; 100 W PEP ist der Klasse-E-Wert auf Kurzwelle; 1 W PEP kommt in der Anlage 1 nicht vor.",
     "bild_svg": null
   },
   {
@@ -2216,7 +2216,7 @@
       "7000–7100 kHz und 14 000–14 350 kHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD738). Die als fachlich korrekt festgelegte Musterlösung lautet: „135,7–137,8 kHz, 472–479 kHz und 10 100–10 150 kHz“.",
+    "erklaerung": "Eine maximal zulässige belegte Bandbreite von 800 Hz gilt in den Bereichen 135,7–137,8 kHz (2200 m), 472–479 kHz (630 m) und 10 100–10 150 kHz (30 m) (AFuV Anlage 1, zusätzliche Nutzungsbestimmungen).\n\nAlle drei Bereiche sind schmal (8 bis 50 kHz Breite) und haben nur sekundären Status; damit andere Funkdienste nicht gestört werden, ist nur schmalbandiger Betrieb mit bis zu 800 Hz belegter Bandbreite zugelassen — praktisch CW und schmalbandige Digimodes. Auf den klassischen Kurzwellenbändern sind dagegen 2,7 kHz üblich.\n\nFallstricke: 18 068–18 168 kHz und 24 890–24 990 kHz haben 2,7 kHz; 1810–2000, 3500–3800 und 7000–7200 kHz ebenfalls 2,7 kHz; die Kombination 7000–7100 kHz und 14 000–14 350 kHz ist frei erfunden.",
     "bild_svg": null
   },
   {
@@ -2231,7 +2231,7 @@
       "28 000–29 700 kHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD739). Die als fachlich korrekt festgelegte Musterlösung lautet: „3500–3800 kHz“.",
+    "erklaerung": "Die belegte Bandbreite von 2,7 kHz gilt im Frequenzbereich 3500–3800 kHz (80-m-Band).\n\n2,7 kHz ist die typische Bandbreite eines SSB-Sprachsignals und damit die Standardgrenze auf den Kurzwellenbändern: 160 m, 60 m, 80 m, 40 m, 20 m, 17 m, 15 m und 12 m sind alle mit 2,7 kHz ausgewiesen.\n\nFallstricke: 10 100–10 150 kHz hat nur 800 Hz; 135,7–137,8 kHz ebenfalls 800 Hz; 28 000–29 700 kHz hat 7 kHz unterhalb und 40 kHz oberhalb von 29 MHz.",
     "bild_svg": null
   },
   {
@@ -2246,7 +2246,7 @@
       "10 100–10 150 kHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD740). Die als fachlich korrekt festgelegte Musterlösung lautet: „28 000–29 000 kHz“.",
+    "erklaerung": "Eine belegte Bandbreite von 7 kHz ist im 10-m-Band unterhalb von 29 MHz (28 000–29 000 kHz) zugelassen.\n\nDie Anlage 1 staffelt das 10-m-Band: unterhalb 29 MHz 7 kHz, oberhalb 29 MHz 40 kHz — dort sind dann auch breitbandigere Betriebsarten möglich. Auf den übrigen Kurzwellenbändern bleiben 2,7 kHz.\n\nFallstricke: 21 000–21 450 kHz und 14 000–14 350 kHz haben 2,7 kHz; 10 100–10 150 kHz nur 800 Hz.",
     "bild_svg": null
   },
   {
@@ -2261,7 +2261,7 @@
       "430–440 MHz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD741). Die als fachlich korrekt festgelegte Musterlösung lautet: „144–146 MHz“.",
+    "erklaerung": "Die belegte Bandbreite von 40 kHz gilt im 2-m-Band (144–146 MHz).\n\nAuf UKW ist mehr Bandbreite nötig und möglich: FM-Sprechfunk, Relais mit Umsetzern und Datenbetrieb. Die Anlage 1 nennt für 144–146 MHz 40 kHz; das 70-cm-Band liegt mit 2 MHz deutlich höher.\n\nFallstricke: 7000–7200 kHz und 1240–1300 MHz haben nicht 40 kHz (Kurzwelle 2,7 kHz, 23 cm 2 MHz); 430–440 MHz hat 2 MHz bzw. 7 MHz beim AM-Fernsehen.",
     "bild_svg": null
   },
   {
@@ -2276,7 +2276,7 @@
       "2320–2450 MHz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VD742). Die als fachlich korrekt festgelegte Musterlösung lautet: „430–440 MHz“.",
+    "erklaerung": "Die Bandbreite von 2 MHz — bzw. 7 MHz für amplitudenmodulierte Fernsehaussendungen — gilt im Bereich 430–440 MHz (70-cm-Band).\n\nJe höher die Frequenz, desto breiter dürfen Aussendungen sein: 70 cm; 23 cm (1240–1300 MHz) ebenfalls 2 MHz, dort 7 MHz für AM- und digitales Fernsehen sowie 18 MHz für FM-Fernsehen; ab 13 cm sind es 10 MHz bzw. 20 MHz beim Fernsehen.\n\nFallstricke: 10,0–10,5 GHz, 3400–3475 MHz und 2320–2450 MHz haben 10 MHz (bzw. 20 MHz beim Fernsehen), nicht 2 MHz.",
     "bild_svg": null
   },
   {
