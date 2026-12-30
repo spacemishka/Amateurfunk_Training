@@ -11,8 +11,15 @@ package com.spacemishka.app.amateurfunktraining.feature.practice.components
  */
 object QuestionImageLayout {
 
-    /** Ab diesem Verhaeltnis Hoehe/Breite gilt eine Grafik als "hoch". */
-    const val TALL_ASPECT_THRESHOLD = 1.35f
+    /**
+     * Ab diesem Verhaeltnis Hoehe/Breite gilt eine Grafik als "hoch".
+     *
+     * Frueher 1.35 — damit fielen dichte Diagramme knapp darunter durch und wurden auf 260 dp
+     * Hoehe gestaucht (z. B. diagramm_kabeldaempfung.png mit 958x1258 = 1.31: nur noch ~200 dp
+     * breit, Achsenwerte und Kurvenbeschriftungen unlesbar). 1.20 nimmt genau diese Faelle mit
+     * (EG404, ED103, Kabeldaempfungsdiagramm) und laesst die 165 breiten Skizzen unveraendert.
+     */
+    const val TALL_ASPECT_THRESHOLD = 1.20f
 
     /**
      * true, wenn die Grafik hoeher als [TALL_ASPECT_THRESHOLD] mal so hoch wie breit ist

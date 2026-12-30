@@ -24,9 +24,15 @@ class QuestionImageLayoutTest {
     }
 
     @Test
-    fun `Schwelle liegt bei 1,35`() {
-        assertFalse(QuestionImageLayout.isTallImage(100, 135))
-        assertTrue(QuestionImageLayout.isTallImage(100, 136))
+    fun `Schwelle liegt bei 1,20`() {
+        assertFalse(QuestionImageLayout.isTallImage(100, 120))
+        assertTrue(QuestionImageLayout.isTallImage(100, 121))
+    }
+
+    @Test
+    fun `Kabeldaempfungsdiagramm laeuft ueber die volle Breite`() {
+        // 958x1258 = 1.31: unter der alten Schwelle 1.35 gestaucht und damit unlesbar
+        assertTrue(QuestionImageLayout.isTallImage(958, 1258))
     }
 
     @Test
