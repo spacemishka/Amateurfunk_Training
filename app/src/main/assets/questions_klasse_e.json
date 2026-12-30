@@ -476,7 +476,7 @@
       "Das Telekommunikationsgesetz"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Das Gesetz über den Amateurfunk“.",
+    "erklaerung": "Richtig ist: „Das Gesetz über den Amateurfunk“.\n\nDas Amateurfunkgesetz (AFuG) ist die Rechtsgrundlage des Amateurfunkdienstes in Deutschland und regelt die Voraussetzungen und Bedingungen für die Teilnahme; die Amateurfunkverordnung (AFuV) führt die Einzelheiten dazu aus. Merksatz: das AFuG ist das Gesetz, die AFuV die Verordnung dazu.\n\nFallstricke: Das Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) regelt nur Störfestigkeit und Störaussendung von Geräten, das Gesetz über die Bereitstellung von Funkanlagen auf dem Markt (FuAG) nur das Inverkehrbringen von Funkanlagen, und das Telekommunikationsgesetz gilt für Telekommunikationsnetze und -dienste allgemein. Keines davon ist die Rechtsgrundlage des Amateurfunkdienstes.",
     "bild_svg": null
   },
   {
@@ -491,7 +491,7 @@
       "von Funkamateuren aus persönlicher Neigung, aus gewerblich-wirtschaftlichen Interessen und zu technischen Studien wahrgenommen wird."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC102). Die als fachlich korrekt festgelegte Musterlösung lautet: „von Funkamateuren untereinander, zu experimentellen und technisch-wissenschaftlichen Studien, zur eigenen Weiterbildung, zur Völkerverständigung und zur Unterstützung von Hilfsaktionen in Not- und Katastrophenfällen wahrgenommen wird.“.",
+    "erklaerung": "Richtig ist: „von Funkamateuren untereinander, zu experimentellen und technisch-wissenschaftlichen Studien, zur eigenen Weiterbildung, zur Völkerverständigung und zur Unterstützung von Hilfsaktionen in Not- und Katastrophenfällen wahrgenommen wird.“.\n\nDie Aufzählung beschreibt den Amateurfunkdienst als Selbstzweck: Funkverkehr untereinander, experimentelle und technisch-wissenschaftliche Studien, eigene Weiterbildung, Völkerverständigung und Hilfe in Not- und Katastrophenfällen. Merken Sie diese Zwecke, sie kehren in mehreren Fragen wieder.\n\nFallstricke: Ein Vorrang gegenüber anderen Funkdiensten und der Betrieb auf allen im Frequenzplan ausgewiesenen Frequenzen sind falsch — der Amateurfunkdienst hat keinen solchen Vorrang und darf nur die für ihn ausgewiesenen Frequenzen nutzen. Auch gewerblich-wirtschaftliche Interessen und speziell zugelassene Funkgeräte gehören nicht dazu.",
     "bild_svg": null
   },
   {
@@ -506,7 +506,7 @@
       "mehreren Sende- und Empfangsfunkanlagen besteht und die auf mindestens drei der im Frequenzplan für den Amateurfunkdienst ausgewiesenen Frequenzen unterhalb von 30 MHz betrieben werden kann."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC103). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer oder mehreren Sendefunkanlagen und Empfangsfunkanlagen einschließlich der Antennenanlagen und der zu ihrem Betrieb erforderlichen Zusatzeinrichtungen besteht und die auf mindestens einer der im Frequenzplan für den Amateurfunkdienst ausgewiesenen Frequenzen betrieben werden kann.“.",
+    "erklaerung": "Richtig ist: „einer oder mehreren Sendefunkanlagen und Empfangsfunkanlagen einschließlich der Antennenanlagen und der zu ihrem Betrieb erforderlichen Zusatzeinrichtungen besteht und die auf mindestens einer der im Frequenzplan für den Amateurfunkdienst ausgewiesenen Frequenzen betrieben werden kann.“.\n\nDie Definition ist bewusst weit gefasst: Eine oder mehrere Sende- und Empfangsfunkanlagen samt Antennenanlagen und Zusatzeinrichtungen, und schon eine einzige dem Amateurfunkdienst zugewiesene Frequenz genügt. Merken Sie die drei Bausteine: Anzahl ab einer Anlage, Antennen gehören dazu, mindestens eine Amateurfunkfrequenz.\n\nFallstricke: Die Variante mit einer reinen Empfangsfunkanlage lässt die Sendeseite weg. Mehrere Sende- und Empfangsfunkanlagen mit mindestens drei Frequenzen oberhalb oder unterhalb von 30 MHz erfindet Mindestzahlen, die das Gesetz nicht kennt.",
     "bild_svg": null
   },
   {
@@ -521,7 +521,7 @@
       "Die Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Bundesnetzagentur“.",
+    "erklaerung": "Richtig ist: „Die Bundesnetzagentur“.\n\nDie Bundesnetzagentur (BNetzA) nimmt die Aufgaben und Befugnisse aus dem Amateurfunkgesetz und der Amateurfunkverordnung wahr: Sie teilt Rufzeichen zu, erteilt die Zulassung und überwacht den Funkbetrieb. Merksatz: eine Behörde für Prüfung, Rufzeichen und Aufsicht.\n\nFallstricke: Die Physikalisch-Technische Bundesanstalt steht für Metrologie und Messtechnik, die Bundesanstalt für Post und Telekommunikation für Verwaltungsaufgaben, die Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben für den Behördenfunk. Mit dem Amateurfunk haben diese drei nichts zu tun.",
     "bild_svg": null
   },
   {
@@ -536,7 +536,7 @@
       "Ein Amateurfunkzeugnis oder eine harmonisierte Amateurfunk-Prüfungsbescheinigung"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Amateurfunkzeugnis oder eine harmonisierte Amateurfunk-Prüfungsbescheinigung“.",
+    "erklaerung": "Richtig ist: „Ein Amateurfunkzeugnis oder eine harmonisierte Amateurfunk-Prüfungsbescheinigung“.\n\nWer Funkamateur im Sinne des Amateurfunkgesetzes sein will, muss die Amateurfunkprüfung bestanden haben; das Amateurfunkzeugnis beziehungsweise die harmonisierte Prüfungsbescheinigung weist diese Prüfung nach. Zum Senden kommt zusätzlich die Zulassung zur Teilnahme am Amateurfunkdienst hinzu.\n\nFallstricke: Ein Führungszeugnis, ein Personalausweis oder Reisepass mit Wohnsitznachweis und eine Bescheinigung über die Teilnahme am Ausbildungsfunkverkehr belegen keine Kenntnisse und keine Prüfung; solche Nachweise verlangt das Gesetz nicht.",
     "bild_svg": null
   },
   {
@@ -551,7 +551,7 @@
       "Die Vorlage von Berechnungsunterlagen und ergänzenden Messprotokollen der ungünstigsten Konfiguration der Antennenanlage"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine Zulassung zur Teilnahme am Amateurfunkdienst“.",
+    "erklaerung": "Richtig ist: „Eine Zulassung zur Teilnahme am Amateurfunkdienst“.\n\nDie bestandene Prüfung allein berechtigt noch nicht zum Senden: Erst die Zulassung durch die Bundesnetzagentur, verbunden mit der Rufzeichenzuteilung, erlaubt den Betrieb einer Amateurfunkstelle (AFuV § 9). Merksatz: erst Prüfung, dann Zulassung, dann Rufzeichen.\n\nFallstricke: Ein Nachweis über die fachgerechte Installation der Antennenanlage, eine EMVU-Bescheinigung der zuständigen Behörde sowie Berechnungsunterlagen und Messprotokolle der ungünstigsten Antennenkonfiguration sind keine Betriebsvoraussetzung. Zur elektromagnetischen Verträglichkeit genügt die Anzeige der ortsfesten Amateurfunkstelle, nicht eine Bescheinigung.",
     "bild_svg": null
   },
   {
@@ -566,7 +566,7 @@
       "übertragbar, wenn es sich um ausländische Funkamateure handelt, die sich vorübergehend in Deutschland auﮔalten."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC107). Die als fachlich korrekt festgelegte Musterlösung lautet: „an die in der Zulassungsurkunde angegebene Person gebunden und nicht übertragbar.“.",
+    "erklaerung": "Richtig ist: „an die in der Zulassungsurkunde angegebene Person gebunden und nicht übertragbar.“.\n\nDie Amateurfunkzulassung ist personengebunden: Betreiben darf nur, wer in der Zulassungsurkunde steht. Sie ist kein Gegenstand, den man verleihen kann, und ein anderer Funkamateur braucht für seine Aussendungen seine eigene Zulassung.\n\nFallstricke: Die Übertragbarkeit auf einen anderen Funkamateur mit bestandener Prüfung verwechselt Zulassung und Qualifikation. Auch eine vorherige Anzeige bei der Bundesnetzagentur für Personen im gleichen Haushalt oder für vorübergehend anwesende ausländische Funkamateure schafft keine Übertragbarkeit.",
     "bild_svg": null
   },
   {
@@ -581,7 +581,7 @@
       "Das Amateurfunkgesetz (AFuG) sieht ab Klassen E ein Mindestalter von 16 Jahren vor."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Das Amateurfunkgesetz (AFuG) sieht kein Mindestalter vor.“.",
+    "erklaerung": "Richtig ist: „Das Amateurfunkgesetz (AFuG) sieht kein Mindestalter vor.“.\n\nFür die Erteilung einer Amateurfunkzulassung gibt es keine Altersgrenze nach unten; entscheidend sind die bestandene Prüfung und die Zulassung. Das Gesetz nennt weder ein Mindest- noch ein Höchstalter.\n\nFallstricke: Die Angaben 15 Jahre für die Antragstellung, Volljährigkeit für die Klasse A und ein Mindestalter von 16 Jahren ab Klasse E klingen prüfungsnah, sind aber erfunden. Keine dieser Altersgrenzen steht im Amateurfunkgesetz.",
     "bild_svg": null
   },
   {
@@ -596,7 +596,7 @@
       "ist berechtigt, im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen zu betreiben."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC109). Die als fachlich korrekt festgelegte Musterlösung lautet: „ist berechtigt, im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen zu betreiben.“.",
+    "erklaerung": "Richtig ist: „ist berechtigt, im Handel erhältliche, selbst gefertigte oder auf Amateurfunkfrequenzen umgebaute Sendeanlagen zu betreiben.“.\n\nSelbstbau und Umbau gehören zum Amateurfunk: Sie dürfen gekaufte, selbst gefertigte und auf Amateurfunkfrequenzen umgebaute Sendeanlagen betreiben. Nachrichten für und an Dritte, die nicht den Amateurfunkdienst betreffen, sind dagegen nur im Not- und Katastrophenfall zulässig.\n\nFallstricke: Dass Sie jederzeit Nachrichten für Dritte übermitteln dürfen, widerspricht dem Drittverkehrsverbot. Ebenso falsch sind die Behauptungen, ein Funkamateur benötige in keinem Fall eine Standortbescheinigung der BNetzA und müsse die Bestimmungen zur elektrischen Sicherheit nicht beachten.",
     "bild_svg": null
   },
   {
@@ -611,7 +611,7 @@
       "beliebige Frequenzen nutzen, sofern keine anderen Funkdienste gestört werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC110). Die als fachlich korrekt festgelegte Musterlösung lautet: „auf den für den Amateurfunkdienst ausgewiesenen Frequenzen senden.“.",
+    "erklaerung": "Richtig ist: „auf den für den Amateurfunkdienst ausgewiesenen Frequenzen senden.“.\n\nDie Frequenznutzung ist auf die im Frequenzplan für den Amateurfunkdienst ausgewiesenen Frequenzen begrenzt; welche Bänder und Abschnitte Sie als Klasse E nutzen dürfen, ergibt sich aus der Amateurfunkverordnung. Störungsfreiheit allein schafft keine Nutzungsberechtigung.\n\nFallstricke: Alle Frequenzen der eigenen ITU-Region und beliebige Frequenzen, solange niemand gestört wird, übersehen den Frequenzplan. Dass eine Notfunkübung das Senden auf nicht für den Amateurfunkdienst ausgewiesenen Frequenzen erlaubt, ist ebenfalls falsch — geübt wird auf den Amateurfunkfrequenzen.",
     "bild_svg": null
   },
   {
@@ -626,7 +626,7 @@
       "Mit anderen Amateurfunkstellen und Funkstellen des Flug- und/oder Seefunkdienstes"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC111). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ausschließlich mit anderen Amateurfunkstellen“.",
+    "erklaerung": "Richtig ist: „Ausschließlich mit anderen Amateurfunkstellen“.\n\nDer Amateurfunkdienst ist ein eigener Funkdienst; Funkverkehr ist nur mit anderen Amateurfunkstellen zulässig. Behördenfunk, Flugfunk und Seefunk sind eigene Funkdienste mit eigenen Frequenzen und eigenen Regeln, an ihnen dürfen Sie sich nicht beteiligen.\n\nFallstricke: Mit allen Funkstellen, die auf den Amateurfunkbändern tätig sind, ist zu weit gefasst. Die Erweiterung auf Funkstellen der Behörden und Organisationen mit Sicherheitsaufgaben (BOS) sowie auf Funkstellen des Flug- und/oder Seefunkdienstes ist unzulässig.",
     "bild_svg": null
   },
   {
@@ -641,7 +641,7 @@
       "Nur in Not- und Katastrophenfällen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC112). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nur in Not- und Katastrophenfällen“.",
+    "erklaerung": "Richtig ist: „Nur in Not- und Katastrophenfällen“.\n\nNach dem Drittverkehrsverbot dürfen Nachrichten nur für und an andere Funkamateure übermittelt werden; die Übermittlung von Nachrichten für oder von Dritten ist unzulässig, außer im Not- und Katastrophenfunkfall (AFuG § 5).\n\nFallstricke: Ja, jederzeit widerspricht dem Drittverkehrsverbot, Nein, unter keinen Umständen lässt die Ausnahme für Not- und Katastrophenfälle weg. Eine Aufforderung durch eine Außenstelle der Bundesnetzagentur ist kein Erlaubnistatbestand.",
     "bild_svg": null
   },
   {
@@ -656,7 +656,7 @@
       "aus politischem oder religiösem Interesse mit dem Amateurfunkdienst befasst."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC113). Die als fachlich korrekt festgelegte Musterlösung lautet: „aus gewerblich-wirtschaftlichem Interesse mit dem Amateurfunkdienst befasst.“.",
+    "erklaerung": "Richtig ist: „aus gewerblich-wirtschaftlichem Interesse mit dem Amateurfunkdienst befasst.“.\n\nDie Begriffsbestimmung knüpft an die Person an: Inhaber eines Amateurfunkzeugnisses oder einer harmonisierten Prüfungsbescheinigung, der sich aus persönlicher Neigung und eben nicht aus gewerblich-wirtschaftlichem Interesse mit dem Amateurfunkdienst befasst. Amateurfunk ist Liebhaberei, nicht Erwerbsquelle.\n\nFallstricke: Soziales oder kulturelles Interesse, technisch-wissenschaftliches Interesse und politisches oder religiöses Interesse sind keine Ausschlussgründe; technische Studien gehören sogar ausdrücklich zum Amateurfunkdienst. Nur das gewerblich-wirtschaftliche Interesse schließt die Eigenschaft als Funkamateur aus.",
     "bild_svg": null
   },
   {
@@ -671,7 +671,7 @@
       "zum Zwecke des geschäftsmäßigen Erbringens von Telekommunikationsdiensten betrieben werden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC114). Die als fachlich korrekt festgelegte Musterlösung lautet: „nicht zu gewerblich-wirtschaftlichen Zwecken betrieben werden.“.",
+    "erklaerung": "Richtig ist: „nicht zu gewerblich-wirtschaftlichen Zwecken betrieben werden.“.\n\nEine Amateurfunkstelle ist für den Selbstzweck da: Gewerblich-wirtschaftliche Zwecke und das geschäftsmäßige Erbringen von Telekommunikationsdiensten sind unzulässig. Eine Anzeige des Gewerbes oder eine Genehmigung der Bundesnetzagentur könnte daran nichts ändern.\n\nFallstricke: Die Varianten mit Anzeige des Gewerbes und mit Genehmigung durch die Bundesnetzagentur tun so, als ließe sich die gewerbliche Nutzung erlauben — dafür gibt es keine Grundlage. Die vierte Option nennt mit dem geschäftsmäßigen Erbringen von Telekommunikationsdiensten genau den anderen verbotenen Fall und ist damit erst recht keine Erlaubnis.",
     "bild_svg": null
   },
   {
@@ -686,7 +686,7 @@
       "zur Erforschung der atmosphärischen Wellenausbreitung"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC115). Die als fachlich korrekt festgelegte Musterlösung lautet: „zum geschäftsmäßigen Erbringen von Telekommunikationsdiensten“.",
+    "erklaerung": "Richtig ist: „zum geschäftsmäßigen Erbringen von Telekommunikationsdiensten“.\n\nUntersagt ist der Betrieb zum geschäftsmäßigen Erbringen von Telekommunikationsdiensten, also die kommerzielle Nutzung der Amateurfunkstelle. Technisch-wissenschaftliche Zwecke sind dagegen erlaubt und gehören zum Amateurfunkdienst.\n\nFallstricke: Kommunikation mit Weltraumfunkstellen, experimentelle Studien und die Erforschung der atmosphärischen Wellenausbreitung sind keine verbotenen Zwecke — Satellitenfunk gehört zum Amateurfunkdienst, und Studien sowie Ausbreitungsforschung sind Teil seines Selbstverständnisses. Diese drei Optionen beantworten die Frage nach dem Verbot nicht.",
     "bild_svg": null
   },
   {
@@ -701,7 +701,7 @@
       "Nur ein ihm von der Bundesnetzagentur zugeteiltes Rufzeichen"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC116). Die als fachlich korrekt festgelegte Musterlösung lautet: „Nur ein ihm von der Bundesnetzagentur zugeteiltes Rufzeichen“.",
+    "erklaerung": "Richtig ist: „Nur ein ihm von der Bundesnetzagentur zugeteiltes Rufzeichen“.\n\nDas personengebundene Rufzeichen wird von der Bundesnetzagentur zugeteilt und ist an die Person gebunden; es ist zu Beginn und am Ende jeder Funkverbindung und während längerer Verbindungen mindestens alle 10 Minuten auszusenden (AFuV § 16).\n\nFallstricke: Beliebige Rufzeichen verkennt, dass jedes Rufzeichen zugeteilt sein muss, und ein von einer Amateurfunkvereinigung vergebenes Rufzeichen ersetzt keine Zuteilung. Bei Nutzung einer fremden Station ist das eigene personengebundene Rufzeichen zu verwenden, nicht das des Stationsinhabers, denn dieses ist an dessen Person gebunden.",
     "bild_svg": null
   },
   {
@@ -716,7 +716,7 @@
       "Bei Änderung der Anzeige zur Verordnung über das Nachweisverfahren zur Begrenzung elektromagnetischer Felder (BEMFV) erhält der Funkamateur ein anderes Rufzeichen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC117). Die als fachlich korrekt festgelegte Musterlösung lautet: „Aus wichtigen Gründen, insbesondere bei Änderungen internationaler Vorgaben, kann das Rufzeichen geändert werden.“.",
+    "erklaerung": "Richtig ist: „Aus wichtigen Gründen, insbesondere bei Änderungen internationaler Vorgaben, kann das Rufzeichen geändert werden.“.\n\nDas Rufzeichen ist keine Sache des Funkamateurs, sondern eine Zuteilung der Bundesnetzagentur, die sie aus wichtigem Grund ändern kann. Ein Umzug oder eine geänderte Anzeige nach der BEMFV sind solche wichtigen Gründe nicht.\n\nFallstricke: Ein Wechsel in den Zuständigkeitsbereich einer anderen Außenstelle der Bundesnetzagentur, die Behauptung, das Rufzeichen sei Eigentum des Funkamateurs, und die Kopplung an die Anzeige nach der Verordnung über das Nachweisverfahren zur Begrenzung elektromagnetischer Felder (BEMFV) nennen Umstände, die keine neue Rufzeichenzuteilung auslösen.",
     "bild_svg": null
   },
   {
@@ -731,7 +731,7 @@
       "Die Amateurfunkstelle darf nur aus baumustergeprüften Funkgeräten bestehen, die den Anforderungen des Gesetzes über Funkanlagen (FuAG) entsprechen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC118). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Funkamateur muss die Schutzanforderungen zur Gewährleistung der elektromagnetischen Verträglichkeit im Sinne des Gesetzes über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) einhalten.“.",
+    "erklaerung": "Richtig ist: „Der Funkamateur muss die Schutzanforderungen zur Gewährleistung der elektromagnetischen Verträglichkeit im Sinne des Gesetzes über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) einhalten.“.\n\nFür den Betrieb gilt: die Schutzanforderungen des EMVG einhalten, also keine unzulässigen Störaussendungen erzeugen und andere nicht stören. Merksatz: Pflicht zum Einhalten der Schutzanforderungen, aber keine Zertifizierungspflicht.\n\nFallstricke: Ein Abnahmeprotokoll eines zertifizierten Elektromeisters, eine aktuelle Verträglichkeitsbescheinigung der BNetzA und die Beschränkung auf baumustergeprüfte Geräte nach dem Gesetz über Funkanlagen (FuAG) sind nicht gefordert; sie passen nicht zum Selbstbaucharakter des Amateurfunks.",
     "bild_svg": null
   },
   {
@@ -746,7 +746,7 @@
       "Der Funkamateur darf von den grundlegenden Anforderungen nach dem Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) abweichen und kann den Grad der Störfestigkeit seiner Amateurfunkstelle selbst bestimmen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC119). Die als fachlich korrekt festgelegte Musterlösung lautet: „Der Funkamateur darf von den grundlegenden Anforderungen nach dem Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) abweichen und kann den Grad der Störfestigkeit seiner Amateurfunkstelle selbst bestimmen.“.",
+    "erklaerung": "Richtig ist: „Der Funkamateur darf von den grundlegenden Anforderungen nach dem Gesetz über die elektromagnetische Verträglichkeit von Betriebsmitteln (EMVG) abweichen und kann den Grad der Störfestigkeit seiner Amateurfunkstelle selbst bestimmen.“.\n\nBei der Störfestigkeit nimmt das Amateurfunkgesetz die Amateurfunkstelle teilweise aus: Der Funkamateur darf von den grundlegenden Anforderungen des EMVG abweichen und selbst festlegen, welche Störfestigkeit seine Anlage hat. Er muss also nicht jede Störung hinnehmen, sondern entscheidet über den Aufwand selbst.\n\nFallstricke: Eine Störfestigkeitsprüfung durch die BNetzA im Abstand von zwei Jahren gibt es nicht, und Amateurfunkstellen sind hinsichtlich ihrer Störfestigkeit anderen Betriebsmitteln nicht gleichgestellt. Auch die Aussage, Störungen durch Geräte hinnehmen zu müssen, die selbst nicht EMVG-konform sind, trifft nicht zu.",
     "bild_svg": null
   },
   {
@@ -761,7 +761,7 @@
       "Ja, er kann den Grad der Störfestigkeit seiner Geräte selbst bestimmen."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC120). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ja, er kann den Grad der Störfestigkeit seiner Geräte selbst bestimmen.“.",
+    "erklaerung": "Richtig ist: „Ja, er kann den Grad der Störfestigkeit seiner Geräte selbst bestimmen.“.\n\nDas gilt auch für Selbstbaugeräte: Bei der Störfestigkeit darf der Funkamateur von den grundlegenden Anforderungen des EMVG abweichen und den Grad selbst bestimmen. Von dieser Störfestigkeit zu unterscheiden ist die Störaussendung — andere dürfen durch Ihre Aussendungen nicht gestört werden.\n\nFallstricke: Dass selbstgebaute Amateurfunkgeräte kommerziell hergestellten Geräten entsprechen müssen und die Störfestigkeit vorgegeben ist, übergeht die Ausnahme für Amateurfunkstellen. Die Erlaubnis nur in Richtung Verbesserung der Störfestigkeit ist zu eng: Sie dürfen den Grad auch bewusst niedriger ansetzen.",
     "bild_svg": null
   },
   {
@@ -776,7 +776,7 @@
       "Die BNetzA stellt auf Antrag eine Standortbescheinigung aus."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC121). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die BNetzA stellt auf Antrag eine Standortbescheinigung aus.“.",
+    "erklaerung": "Richtig ist: „Die BNetzA stellt auf Antrag eine Standortbescheinigung aus.“.\n\nWer eine Standortbescheinigung braucht oder haben will, beantragt sie bei der Bundesnetzagentur; sie wird auf Antrag ausgestellt. Sie gehört nicht automatisch zur Rufzeichenzuteilung und ersetzt auch nicht die Anzeige der ortsfesten Amateurfunkstelle.\n\nFallstricke: Dass die BNetzA die Standortbescheinigung mit der Zuteilung des Rufzeichens ausstellt, ist ebenso falsch wie die Behauptung, ein Funkamateur könne auch auf Antrag keine Standortbescheinigung erhalten. Die IT-Anwendung soll die Berechnung unterstützen, stellt aber keine Bescheinigung aus — das kann nur die Behörde.",
     "bild_svg": null
   },
   {
@@ -791,7 +791,7 @@
       "einen sofortigen Abbau der Amateurfunkstelle noch vor Ort anordnen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC122). Die als fachlich korrekt festgelegte Musterlösung lautet: „eine Einschränkung des Betriebes oder die Außerbetriebnahme der Amateurfunkstelle anordnen.“.",
+    "erklaerung": "Richtig ist: „eine Einschränkung des Betriebes oder die Außerbetriebnahme der Amateurfunkstelle anordnen.“.\n\nDie Bundesnetzagentur ist Aufsichtsbehörde: Bei Verstößen gegen AFuG oder AFuV kann sie den Betrieb einschränken oder die Amateurfunkstelle außer Betrieb nehmen lassen. Bei fortgesetzten Verstößen kommt der Widerruf der Amateurfunkzulassung in Betracht.\n\nFallstricke: Eine kostenpflichtige fachliche Nachprüfung, das Unbrauchbarmachen durch Entnahme wichtiger Teile aus dem Sender und ein sofortiger Abbau noch vor Ort sind keine gesetzlich vorgesehenen Maßnahmen; sie klingen nach Zwangsvollstreckung, nicht nach der Aufsichtsbefugnis der Bundesnetzagentur.",
     "bild_svg": null
   },
   {
@@ -806,7 +806,7 @@
       "Ausbildungsfunkbetrieb wird untersagt"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC123). Die als fachlich korrekt festgelegte Musterlösung lautet: „Den Widerruf der Amateurfunkzulassung“.",
+    "erklaerung": "Richtig ist: „Den Widerruf der Amateurfunkzulassung“.\n\nWer mit zugeteiltem Rufzeichen fortgesetzt gegen AFuG oder AFuV verstößt, verliert die Betriebsberechtigung: Die Bundesnetzagentur kann die Zulassung widerrufen. Damit darf die Amateurfunkstelle nicht weiter betrieben werden.\n\nFallstricke: Eine kostenpflichtige Nachprüfung, der Einzug des Amateurfunkzeugnisses und ein Verbot des Ausbildungsfunkbetriebs sind keine Rechtsfolge, die das Gesetz für fortgesetzte Verstöße bereithält. Das Zeugnis bleibt als Prüfungsnachweis bestehen — entzogen wird die Zulassung.",
     "bild_svg": null
   },
   {
@@ -821,7 +821,7 @@
       "(1) Überschreiten der zulässigen Sendeleistung; (2) Dauerhafte Verlegung der Amateurfunkstelle an einen anderen Standort; (3) Funkbetrieb ohne Mitführen der Zulassungsurkunde"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC124). Die als fachlich korrekt festgelegte Musterlösung lautet: „(1) Betrieb ohne Zulassung und Zuteilung eines Rufzeichens; (2) Geschäftsmäßiges Erbringen von Telekommunikationsdiensten; (3) Nachrichtenübermittlung an Dritte“.",
+    "erklaerung": "Richtig ist: „(1) Betrieb ohne Zulassung und Zuteilung eines Rufzeichens; (2) Geschäftsmäßiges Erbringen von Telekommunikationsdiensten; (3) Nachrichtenübermittlung an Dritte“.\n\nDie drei Handlungen greifen die Kernpflichten des Amateurfunkgesetzes an: Zulassung und Rufzeichenzuteilung, das Verbot der kommerziellen Nutzung und das Drittverkehrsverbot. Solche Verstöße sind Ordnungswidrigkeiten und können mit Bußgeldern bis zu 5000 bzw. 10000 Euro geahndet werden.\n\nFallstricke: Die übrigen Aufzählungen mischen Betriebspflichten wie Rufzeichennennung, Bandbreite, Sendeleistung oder Mitführen der Zulassungsurkunde mit Behauptungen wie einer Pflicht zur Betriebsmeldung einer Remote-Station oder einer Standortverlegung. Sie treffen nicht die drei im Gesetz genannten Bußgeldtatbestände.",
     "bild_svg": null
   },
   {
@@ -836,7 +836,7 @@
       "Der Funkamateur hat mit der Beschlagnahmung der Amateurfunkanlage durch die BNetzA zu rechnen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (VC125). Die als fachlich korrekt festgelegte Musterlösung lautet: „Die Bundesnetzagentur kann einen Verstoß mit einer Geldbuße ahnden.“.",
+    "erklaerung": "Richtig ist: „Die Bundesnetzagentur kann einen Verstoß mit einer Geldbuße ahnden.“.\n\nOrdnungswidrige Verstöße beim Betrieb einer Amateurfunkstelle ahndet die Bundesnetzagentur mit einer Geldbuße; die Bußgeldrahmen des Amateurfunkgesetzes reichen bis zu 5000 bzw. 10000 Euro. Daneben sind Anordnungen bis hin zur Außerbetriebnahme möglich.\n\nFallstricke: Eine kostenpflichtige Nachprüfung, der Entzug des Amateurfunkzeugnisses und eine Beschlagnahmung der Amateurfunkanlage durch die BNetzA sind keine vorgesehenen Folgen eines ordnungswidrigen Betriebs. Entzogen werden kann die Zulassung, und auch das erst bei fortgesetzten Verstößen.",
     "bild_svg": null
   },
   {
@@ -7316,7 +7316,7 @@
       "einen hohen Widerstand."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC501). Die als fachlich korrekt festgelegte Musterlösung lautet: „einen hohen Widerstand.“.",
+    "erklaerung": "Richtig ist: einen hohen Widerstand. In Sperrrichtung, also bei negativer Anode gegenüber der Kathode, wirkt die Diode als hochohmige Sperrschicht — es fließt nur ein sehr geringer Sperrstrom.\n\nDie Diode leitet nicht, solange die Spannung in Sperrrichtung anliegt und die Durchbruchspannung nicht erreicht wird. Merken Sie sich die Polung: Anode positiv und Kathode negativ ist Durchlassrichtung, umgekehrt sperrt die Diode.\n\nFallstricke: Eine hohe Induktivität kennzeichnet eine Spule, nicht eine Diode. Eine geringe Impedanz würde bedeuten, dass die Diode leitet — das Gegenteil der Sperrrichtung. Eine hohe Kapazität beschreibt den Kondensator; die Sperrschichtkapazität einer Diode ist klein und nicht ihr Kennzeichen.",
     "bild_svg": null
   },
   {
@@ -7331,7 +7331,7 @@
       "zur Speicherung von Wechselströmen"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC502). Die als fachlich korrekt festgelegte Musterlösung lautet: „zur Gleichrichtung von Wechselspannung“.",
+    "erklaerung": "Richtig ist: zur Gleichrichtung von Wechselspannung. Eine Halbleiterdiode lässt Strom nur in einer Richtung durch; dadurch entsteht aus einer Wechselspannung eine pulsierende Gleichspannung, die ein Kondensator glättet.\n\nDeshalb sitzt die Diode im Netzteil an der Stelle, an der aus der Netzwechselspannung die Gleichspannung wird. Für höhere Ströme schaltet man Dioden als Brückengleichrichter.\n\nFallstricke: Ein Widerstand in Netzteilen ist ein Widerstand und kein Halbleiterbauelement. Als Verstärker in Stromversorgungen wirkt ein Transistor, nicht eine Diode. Und Wechselströme werden nicht in Dioden gespeichert, sondern in Kondensatoren oder Spulen.",
     "bild_svg": null
   },
   {
@@ -7346,7 +7346,7 @@
       "Germanium zwischen 0,6–0,8 V, bei Silizium 1,4–1,6 V."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC503). Die als fachlich korrekt festgelegte Musterlösung lautet: „Germanium zwischen 0,2–0,4 V, bei Silizium zwischen 0,6–0,8 V.“.",
+    "erklaerung": "Richtig ist: Germanium zwischen 0,2–0,4 V, bei Silizium zwischen 0,6–0,8 V. Als Merkwerte gelten etwa 0,3 V für Germanium und etwa 0,7 V für Silizium.\n\nDie Schwellspannung ist die Flussspannung, ab der die Diode deutlich leitet. Germanium hat eine kleinere Bandlücke als Silizium und leitet deshalb schon bei niedrigerer Spannung.\n\nFallstricke: Die erste Antwort vertauscht die beiden Halbleiter. Die zweite nennt für Silizium 0,6–0,8 V und für Germanium 1,4–1,6 V — 1,4 bis 1,6 V ist der Bereich einer Leuchtdiode. Die vierte Antwort schreibt diese 1,4–1,6 V der Siliziumdiode zu.",
     "bild_svg": null
   },
   {
@@ -7361,7 +7361,7 @@
       "Sehr niedrige Durchlassspannung und sehr niedrige Schaltfrequenz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC504). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sehr niedrige Durchlassspannung und sehr hohe Schaltfrequenz.“.",
+    "erklaerung": "Richtig ist: Sehr niedrige Durchlassspannung und sehr hohe Schaltfrequenz. Bei einer Schottkydiode bildet nicht ein PN-Übergang, sondern ein Metall-Halbleiter-Kontakt die Sperrschicht; dadurch ist die Flussspannung mit etwa 0,2 bis 0,4 V besonders klein und die Diode schaltet sehr schnell.\n\nDeshalb setzt man Schottkydioden als Gleichrichter bei kleinen Spannungen und in schnellen Schaltungen ein.\n\nFallstricke: Die beiden Antworten mit sehr hoher Durchlassspannung beschreiben eine Diode, die erst bei hoher Spannung leitet — das Gegenteil einer Schottkydiode. Die Kombination aus sehr niedriger Durchlassspannung und sehr niedriger Schaltfrequenz nennt eine langsame Diode; niedrige Flussspannung und hohe Schaltfrequenz gehören bei der Schottkydiode zusammen.",
     "bild_svg": null
   },
   {
@@ -7376,7 +7376,7 @@
       "Germaniumdiode"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC505). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schottkydiode“.",
+    "erklaerung": "Richtig ist: Schottkydiode. In der Kennlinienschar (Strom über Spannung) steigt die Kurve 1 bereits bei etwa 0,2 V steil an — diese niedrigste Schwellspannung kennzeichnet die Schottkydiode.\n\nMethode: Lesen Sie auf der Spannungsachse ab, wo die jeweilige Kurve nach oben knickt, und vergleichen Sie mit den Merkwerten: etwa 0,2 V Schottkydiode, 0,2 bis 0,4 V Germaniumdiode mit flacherem Anstieg, etwa 0,6 V Siliziumdiode, etwa 1,5 V Leuchtdiode.\n\nFallstricke: Die Siliziumdiode ist Kurve 3, die Germaniumdiode Kurve 2 und die Leuchtdiode Kurve 4 — alle drei setzen deutlich später ein als Kurve 1.",
     "bild_svg": "question_images/EC505.png"
   },
   {
@@ -7391,7 +7391,7 @@
       "Schottkydiode"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC506). Die als fachlich korrekt festgelegte Musterlösung lautet: „Germaniumdiode“.",
+    "erklaerung": "Richtig ist: Germaniumdiode. Die Kurve 2 setzt im Bereich um 0,2 bis 0,4 V ein und steigt flacher an als Kurve 1 — dieser früh beginnende, flachere Verlauf kennzeichnet die Germaniumdiode.\n\nMethode: Sie lesen auf der Spannungsachse ab, wo die Kurve einsetzt, und grenzen mit dem Kurvenverlauf ab: Kurve 1 knickt bei etwa 0,2 V sehr steil hoch, Kurve 3 bei etwa 0,6 V, Kurve 4 erst bei etwa 1,5 V.\n\nFallstricke: Die Schottkydiode ist Kurve 1 (noch steiler, bei etwa 0,2 V), die Siliziumdiode Kurve 3 mit etwa 0,6 V und die Leuchtdiode Kurve 4 mit etwa 1,5 V.",
     "bild_svg": "question_images/EC506.png"
   },
   {
@@ -7406,7 +7406,7 @@
       "Germaniumdiode"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC507). Die als fachlich korrekt festgelegte Musterlösung lautet: „Siliziumdiode“.",
+    "erklaerung": "Richtig ist: Siliziumdiode. Die Kurve 3 steigt bei etwa 0,6 bis 0,7 V steil an — das ist die typische Schwellspannung der Siliziumdiode.\n\nMethode: Sie suchen den Punkt, an dem die Kurve von der Spannungsachse nach oben abbiegt: bei etwa 0,2 V liegt Kurve 1 (Schottkydiode), bei 0,2 bis 0,4 V Kurve 2 (Germaniumdiode), bei etwa 0,6 V Kurve 3 (Siliziumdiode) und bei etwa 1,5 V Kurve 4 (Leuchtdiode).\n\nFallstricke: Die Germaniumdiode ist Kurve 2 mit niedrigerer Schwelle, die Schottkydiode Kurve 1, die Leuchtdiode Kurve 4 — deren Schwellen liegen teils tiefer, teils deutlich höher.",
     "bild_svg": "question_images/EC507.png"
   },
   {
@@ -7421,7 +7421,7 @@
       "Siliziumdiode"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC508). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leuchtdiode“.",
+    "erklaerung": "Richtig ist: Leuchtdiode. Die Kurve 4 setzt erst bei etwa 1,5 V ein — diese hohe Flussspannung kennzeichnet die Leuchtdiode, deren Bandlücke größer ist als bei Germanium oder Silizium.\n\nMethode: Sie lesen auf der Spannungsachse ab, wo die Kurve steil wird. Die drei anderen Kurven knicken schon bei etwa 0,2 V, bei 0,2 bis 0,4 V und bei etwa 0,6 V hoch.\n\nFallstricke: Die Siliziumdiode ist Kurve 3 mit etwa 0,6 V, die Schottkydiode Kurve 1 und die Germaniumdiode Kurve 2 mit Werten um 0,2 bis 0,4 V; alle drei leiten bei viel kleineren Spannungen als die Leuchtdiode.",
     "bild_svg": "question_images/EC508.png"
   },
   {
@@ -7436,7 +7436,7 @@
       "Option D"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC509). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A. Dort liegt die Anode bei 1,3 V und die Kathode bei 0,6 V; die Diode ist damit um 0,7 V in Durchlassrichtung gepolt und leitet.\n\nMethode: Der Balken im Schaltzeichen ist die Kathode, die Dreiecksspitze zeigt zu ihr. Bilden Sie die Differenz Anodenspannung minus Kathodenspannung: eine Siliziumdiode leitet, wenn diese etwa 0,7 V beträgt.\n\nFallstricke: In den Optionen B, C und D liegt die Anode jeweils um 0,7 V niedriger als die Kathode, die Differenz ist also negativ — die Diode ist dort gesperrt.",
     "bild_svg": "question_images/EC509.png"
   },
   {
@@ -7451,7 +7451,7 @@
       "Option C"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC510). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A. Dort liegt die Anode bei 0,3 V und die Kathode bei -0,4 V; das sind 0,7 V in Durchlassrichtung, die Siliziumdiode leitet.\n\nMethode: Der Balken des Schaltzeichens ist die Kathode, die Dreiecksspitze zeigt zu ihr. Bilden Sie die Differenz Anodenspannung minus Kathodenspannung; beträgt sie etwa 0,7 V, ist die Siliziumdiode leitend.\n\nFallstricke: In den Optionen B, C und D ist die Anode um 0,7 V niedriger als die Kathode (-3,7 V gegen -3,0 V, 0,9 V gegen 1,6 V, 3,3 V gegen 4,0 V) — dort sperrt die Diode.",
     "bild_svg": "question_images/EC510.png"
   },
   {
@@ -7466,7 +7466,7 @@
       "Option D"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC511). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A. Dort liegt die Anode bei -1,3 V und die Kathode bei -2,0 V; die Differenz von 0,7 V ist positiv, also leitet die Diode.\n\nMethode: Der Balken des Schaltzeichens ist die Kathode, die Dreiecksspitze zeigt zu ihr. Sie bilden die Differenz Anodenspannung minus Kathodenspannung; bei etwa 0,7 V leitet eine Siliziumdiode, auch wenn beide Werte negativ sind.\n\nFallstricke: In den Optionen B, C und D liegt die Anode je um 0,7 V unter der Kathode (-1,3 V gegen -0,6 V, 4,3 V gegen 5,0 V, 3,4 V gegen 4,1 V) — Sperrrichtung.",
     "bild_svg": "question_images/EC511.png"
   },
   {
@@ -7481,7 +7481,7 @@
       "Option D"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC512). Die als fachlich korrekt festgelegte Musterlösung lautet: „Option A“.",
+    "erklaerung": "Richtig ist: Option A. Dort liegt die Anode bei -3,0 V und die Kathode bei -3,7 V; die positive Differenz von 0,7 V bedeutet Durchlassrichtung, die Diode leitet.\n\nMethode: Der Balken des Schaltzeichens ist die Kathode, die Dreiecksspitze zeigt zu ihr. Entscheidend ist allein die Differenz Anodenspannung minus Kathodenspannung; bei etwa 0,7 V leitet die Siliziumdiode.\n\nFallstricke: In den Optionen B und D liegt die Anode 0,7 V unter der Kathode (4,7 V gegen 5,4 V und 3,2 V gegen 3,9 V), in Option C sogar 3,0 V darunter (15,0 V gegen 18,0 V) — in allen drei Fällen Sperrrichtung.",
     "bild_svg": "question_images/EC512.png"
   },
   {
@@ -7496,7 +7496,7 @@
       "An der Anode liegen 5,0 V, an der Kathode 5,1 V an."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC513). Die als fachlich korrekt festgelegte Musterlösung lautet: „An der Anode liegen 5,7 V, an der Kathode 5,0 V an.“.",
+    "erklaerung": "Richtig ist: An der Anode liegen 5,7 V, an der Kathode 5,0 V an. Die Differenz beträgt 0,7 V in Durchlassrichtung; damit ist die Schwellspannung der Siliziumdiode erreicht und sie wird leitend.\n\nEine Siliziumdiode leitet, sobald die Anode um etwa 0,6 bis 0,7 V positiver ist als die Kathode. Ist die Anode negativer, sperrt sie.\n\nFallstricke: Bei 5,0 V an der Anode und 5,7 V an der Kathode ist die Diode um 0,7 V in Sperrrichtung gepolt, bei 5,7 V zu 6,4 V ebenso. Bei 5,0 V zu 5,1 V liegen nur 0,1 V an — weit unter der Schwellspannung, also leitet die Diode nicht.",
     "bild_svg": null
   },
   {
@@ -7511,7 +7511,7 @@
       "Leistungsüberwachung"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC514). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leuchtanzeige“.",
+    "erklaerung": "Richtig ist: Leuchtanzeige. Die Schaltung besteht aus einem Widerstand in Reihe mit einer Leuchtdiode zwischen zwei Klemmen; der Widerstand begrenzt den Strom, die Leuchtdiode zeigt die anliegende Spannung durch Leuchten an.\n\nEine Leuchtdiode sendet Licht aus, wenn sie in Durchlassrichtung Strom führt. Der Vorwiderstand hält den Strom in einem zulässigen Bereich, damit die Diode nicht zerstört wird.\n\nFallstricke: Spannungserhöhung und Stromgewinnung sind mit einer Diode und einem Widerstand nicht möglich — die Schaltung erzeugt keine Leistung, sie setzt nur um. Eine Leistungsüberwachung wäre eine Messeinrichtung, nicht eine Leuchtdiode mit Vorwiderstand.",
     "bild_svg": "question_images/EC514.png"
   },
   {
@@ -7556,7 +7556,7 @@
       "Leuchtdiode"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC517). Die als fachlich korrekt festgelegte Musterlösung lautet: „Z-Diode“.",
+    "erklaerung": "Richtig ist: Z-Diode. Das Schaltzeichen zeigt das Diodendreieck mit einem Balken an der Kathode, dessen Enden rechtwinklig abgewinkelt sind — diese Schenkel kennzeichnen die Z-Diode.\n\nDie Z-Diode wird in Sperrrichtung betrieben und hält die Spannung an ihren Anschlüssen bei der Zenerspannung nahezu konstant.\n\nFallstricke: Die Leuchtdiode hätte zusätzlich Pfeile, die vom Symbol wegführen. Die Freilaufdiode ist eine gewöhnliche Diode mit geradem Kathodenbalken. Die Kapazitätsdiode hat ein eigenes Symbol mit einem zusätzlichen Anschluss für die Steuerspannung.",
     "bild_svg": "question_images/EC517.png"
   },
   {
@@ -7571,7 +7571,7 @@
       "Zur Leistungsstabilisierung"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC518). Die als fachlich korrekt festgelegte Musterlösung lautet: „Zur Spannungsstabilisierung“.",
+    "erklaerung": "Richtig ist: Zur Spannungsstabilisierung. Eine Z-Diode wird in Sperrrichtung bei ihrer Zenerspannung betrieben; ändert sich der Strom, bleibt die Spannung über ihr in Grenzen konstant — so wird eine Spannung stabilisiert.\n\nZusammen mit einem Vorwiderstand ergibt sich eine einfache Referenzspannung, die auch bei schwankender Eingangsspannung nahezu gleich bleibt.\n\nFallstricke: Eine „Zweiwegstabilisierung“ ist kein gebräuchlicher Fachbegriff für die Aufgabe der Z-Diode. Stromstabilisierung und Leistungsstabilisierung beschreiben nicht ihre Hauptaufgabe.",
     "bild_svg": null
   },
   {
@@ -7586,7 +7586,7 @@
       "Spannungsstabilisierung"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC519). Die als fachlich korrekt festgelegte Musterlösung lautet: „Spannungsstabilisierung“.",
+    "erklaerung": "Richtig ist: Spannungsstabilisierung. Die Schaltung zeigt einen Vorwiderstand in der oberen Leitung und eine Z-Diode, die mit ihrem Kathodenbalken nach oben — also in Sperrrichtung — parallel zum Ausgang liegt.\n\nDer Vorwiderstand begrenzt den Strom; die Z-Diode klemmt die Ausgangsspannung auf ihre Zenerspannung, sodass Schwankungen der Eingangsspannung weitgehend abgefangen werden.\n\nFallstricke: Für eine Leuchtanzeige fehlt eine Leuchtdiode mit Pfeilen. Stromgewinnung und Spannungserhöhung sind mit dieser Anordnung nicht möglich — eine Z-Diode erhöht die Spannung nicht.",
     "bild_svg": "question_images/EC519.png"
   },
   {
@@ -7601,7 +7601,7 @@
       "Schaltung B"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EC520). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist: Schaltung A. Dort führt +12 V über den Vorwiderstand zum Ausgangsknoten, und die Z-Diode liegt mit der Kathode an diesem Knoten und der Anode an 0 V — sie wird also in Sperrrichtung betrieben und hält den Ausgang auf +4,7 V.\n\nRegel: Die Z-Diode muss in Sperrrichtung liegen (Kathode am positiven Knoten), und der Vorwiderstand muss in Reihe vor ihr sitzen, damit der Zenerstrom begrenzt wird.\n\nFallstricke: In Schaltung B ist die Z-Diode umgekehrt gepolt, ihre Kathode liegt an 0 V — das ist Durchlassrichtung. In Schaltung C sitzt der Vorwiderstand erst hinter dem Abgriff, die Z-Diode hängt ohne Strombegrenzung an +12 V. In Schaltung D wird eine negative Spannung angelegt, und die Diode ist wieder in Durchlassrichtung gepolt.",
     "bild_svg": "question_images/EC520.png"
   },
   {
@@ -9776,7 +9776,7 @@
       "Delta-Loop-Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Delta-Loop-Antenne“.",
+    "erklaerung": "Richtig ist: Delta-Loop-Antenne. Eine Schleifenantenne aus drei gleich langen Drahtstücken ergibt ein gleichseitiges Dreieck, und nach dem griechischen Buchstaben Delta für das Dreieck heißt diese Form Delta-Loop.\n\nDie drei Seiten ergeben zusammen ungefähr eine Wellenlänge; gespeist wird an einer Ecke oder mitten in einer Seite. Weil alle drei Drahtstücke gleich lang sind, ist die Geometrie eindeutig ein Dreieck und kein Rechteck. Merksatz: gleich lange Drähte, Dreiecksform, eine Wellenlänge Umfang.\n\nFallstricke: Eine 3-Element-Quad-Loop-Antenne besteht aus drei quadratischen Schleifen hintereinander, ein 3-Element-Beam aus drei stabförmigen Elementen auf einem Träger, und die W3DZZ-Antenne ist ein Dipol mit Sperrkreisen. Keine dieser drei Formen besteht aus drei gleich langen Drahtstücken in Dreiecksform.",
     "bild_svg": null
   },
   {
@@ -9791,7 +9791,7 @@
       "muss unbedingt 𝜆/2 lang sein."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG102). Die als fachlich korrekt festgelegte Musterlösung lautet: „kann grundsätzlich eine beliebige Länge haben.“.",
+    "erklaerung": "Richtig ist: Eine Drahtantenne für den Amateurfunk im KW-Bereich kann grundsätzlich eine beliebige Länge haben.\n\nEntscheidend ist nicht die Länge des Drahtes, sondern die Anpassung: Ein Anpassgerät am Fußpunkt transformiert die Impedanz der Antenne auf den Wellenwiderstand der Speiseleitung. Deshalb lassen sich auch Längen betreiben, die keinem ganzzahligen Verhältnis zur Wellenlänge entsprechen. Wer auf ein Anpassglied verzichtet, muss die Länge dagegen passend zur Frequenz wählen.\n\nFallstricke: 𝜆/4, 𝜆/2 und 3/4 𝜆 sind zwar übliche Maße für Dipol, Faltdipol oder Vertikalantenne, aber keine Bedingung für eine Drahtantenne. Die Aussagen, der Draht müsse genau 𝜆/4 lang sein, unbedingt 𝜆/2 lang sein oder eine Länge von 3/4 𝜆 haben, beschreiben Sonderfälle mit Resonanz und Anpassung, nicht die Regel.",
     "bild_svg": null
   },
   {
@@ -9806,7 +9806,7 @@
       "Endgespeiste Antenne mit Collins-Filter zur Anpassung"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Endgespeiste Antenne mit einfachem Anpassglied“.",
+    "erklaerung": "Richtig ist: Endgespeiste Antenne mit einfachem Anpassglied.\n\nDas Bild zeigt eine Koaxialleitung mit 50 bis 75 Ω, die auf ein Anpassglied aus zwei Spulen und einem veränderlichen Kondensator führt; der Schwingkreis ist an einer Seite geerdet und speist einen einzelnen Draht an einem Ende. Genau diese Kennzeichen — Speisung am Drahtende gegen Erde über ein LC-Anpassglied — machen die endgespeiste Antenne aus. Der veränderliche Kondensator dient dem Abstimmen auf Resonanz.\n\nFallstricke: Ein Preselektor sitzt im Empfangszweig vor dem Mischer und gehört nicht zur Antenne. Ein Winkeldipol wird in der Mitte oder versetzt gespeist und hat zwei Schenkel; ein Oberwellenfilter ist ein Tiefpass im Sendezweig und kein Anpassglied. Der Collins-Filter ist ein Bandfilter aus mehreren gekoppelten Schwingkreisen und damit aufwendiger als das dargestellte einfache Anpassglied.",
     "bild_svg": "question_images/EG103.png"
   },
   {
@@ -9821,7 +9821,7 @@
       "Groundplane-Antenne"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG104). Die als fachlich korrekt festgelegte Musterlösung lautet: „Fuchs-Antenne“.",
+    "erklaerung": "Richtig ist: Fuchs-Antenne.\n\nDie Fuchs-Antenne ist eine endgespeiste Drahtantenne, deren Speisepunkt über ein abgestimmtes Anpassglied mit Schwingkreis gegen Erde liegt. Im Bild ist genau das zu sehen: eine Koaxialleitung mit 50 bis 75 Ω, zwei Spulen und ein veränderlicher Kondensator, von dort geht ein einzelner Draht weg. Der Name Fuchs-Antenne ist die übliche Bezeichnung für diese Art der Endspeisung.\n\nFallstricke: Die Windom-Antenne ist ein versetzt gespeister Dipol mit zwei Schenkeln, ein Dipol wird in der Mitte gespeist und hat ebenfalls zwei Arme, und die Groundplane-Antenne ist ein senkrechter Strahler mit Radials. Keine dieser drei Formen hat ein Anpassglied am Fußpunkt eines einzelnen Drahtes.",
     "bild_svg": "question_images/EG104.png"
   },
   {
@@ -9836,7 +9836,7 @@
       "Eine Cubical-Quad-Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Eine magnetische Ringantenne mit einem Umfang von etwa 𝜆/10“.",
+    "erklaerung": "Richtig ist: Eine magnetische Ringantenne mit einem Umfang von etwa 𝜆/10.\n\nBei einer Schleife, deren Umfang deutlich kleiner als eine Wellenlänge ist, fließt der Strom nahezu in Phase, und im Nahfeld dominiert das magnetische Feld. Der Umfang von etwa 𝜆/10 ist der übliche Kompromiss zwischen Baugröße und Wirkungsgrad. Solche Rahmen sind schmalbandig und müssen auf die Sendefrequenz abgestimmt werden.\n\nFallstricke: Die Ferritstabantenne ist eine kleine Empfangsantenne und erzeugt beim Senden kein starkes magnetisches Nahfeld. Der Faltdipol und die Cubical-Quad-Antenne haben Abmessungen in der Größenordnung einer halben bis ganzen Wellenlänge und strahlen als elektrische Antennen, nicht als magnetische Schleife.",
     "bild_svg": null
   },
   {
@@ -9851,7 +9851,7 @@
       "Langdraht-Antenne, Yagi-Uda-Antenne, Dipol-Antenne, Windom-Antenne, Delta-Loop-Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Langdraht-Antenne, Yagi-Uda-Antenne, Dipol-Antenne, Windom-Antenne, Delta-Loop-Antenne“.",
+    "erklaerung": "Richtig ist: Langdraht-Antenne, Yagi-Uda-Antenne, Dipol-Antenne, Windom-Antenne, Delta-Loop-Antenne.\n\nDas sind die klassischen Draht- und Gitterantennen der Kurzwelle: Langdraht und Windom sind ein- bzw. versetzt gespeiste Drähte, der Dipol ist die Grundform, die Delta-Loop eine Dreiecksschleife und die Yagi-Uda-Antenne eine Richtantenne aus mehreren Elementen. Alle lassen sich mit Draht oder Rohr und einem Anpassglied auf kurzen Wellen aufbauen.\n\nFallstricke: Parabolantenne, Hornstrahler, Schlitzantenne und Patchantenne sind Bauformen für den Mikrowellen- und Dezimeterbereich, in dem die Antenne klein gegenüber der Wellenlänge bleibt; auf Kurzwelle wären sie unbrauchbar groß. Jede Liste, die eine dieser Formen enthält, ist deshalb falsch, auch wenn die übrigen genannten Antennen passen.",
     "bild_svg": null
   },
   {
@@ -9866,7 +9866,7 @@
       "Kreuz-Yagi-Uda, Groundplane-Antenne, Dipol"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dipol, Delta-Loop, W3DZZ-Antenne“.",
+    "erklaerung": "Richtig ist: Dipol, Delta-Loop, W3DZZ-Antenne.\n\nFür das 80 m-Band sind das die üblichen Drahtlösungen: Der Dipol ist die Grundform mit zwei gleich langen Armen, die Delta-Loop eine Dreiecksschleife und die W3DZZ-Antenne ein Dipol mit Sperrkreisen, der sich für mehrere Bänder eignet. Alle drei kommen mit Draht aus und lassen sich für 80 m aufhängen.\n\nFallstricke: Ein Parabolspiegel ist für 80 m ungeeignet, weil sein Durchmesser in kein sinnvolles Verhältnis zur Wellenlänge von 80 m zu bringen ist. Die Kombination Dipol, Sperrtopfantenne, W3DZZ-Antenne nennt im Kern dieselbe Bauform doppelt, denn die W3DZZ ist selbst eine Sperrtopfantenne. Eine Kreuz-Yagi-Uda wird auf 80 m sehr sperrig, und die Groundplane-Antenne ist eine vertikale Bauform, die man eher auf höheren Bändern einsetzt.",
     "bild_svg": null
   },
   {
@@ -9881,7 +9881,7 @@
       "ist weniger störanfällig."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG108). Die als fachlich korrekt festgelegte Musterlösung lautet: „hat mehr Gewinn.“.",
+    "erklaerung": "Richtig ist: Sie hat mehr Gewinn.\n\nBeim 5/8-𝜆-Strahler wird die Leistung in einen flacheren vertikalen Winkel gebündelt als bei einem Viertelwellenstrahler, dadurch steigt der Gewinn in waagerechter Richtung. Für Mobilbetrieb auf VHF und UHF ist das günstig, weil flach abgestrahlte Wellen weiter tragen. Der Preis dafür ist eine kleinere Keule direkt über der Antenne.\n\nFallstricke: Leistungsverträglichkeit, Störanfälligkeit und Montageaufwand hängen von Bauart, Material und Einbauort ab, nicht von der elektrischen Länge des Strahlers. Die längere 5/8-𝜆-Antenne ist mechanisch sogar schwerer zu montieren als eine 𝜆/4-Antenne und verträgt nicht automatisch mehr Leistung.",
     "bild_svg": null
   },
   {
@@ -9911,7 +9911,7 @@
       "zwei Wellenlängen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG110). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer Wellenlänge.“.",
+    "erklaerung": "Richtig ist: Die Drahtlänge eines Faltdipols entspricht einer Wellenlänge.\n\nDer Faltdipol besteht aus zwei parallelen Drähten von je 𝜆/2 Länge, die an den Enden miteinander verbunden sind; der Draht wird also einmal hin und einmal zurück geführt. Zusammen ergibt das eine Drahtlänge von einer Wellenlänge, während die Antenne selbst 𝜆/2 lang ist. Gespeist wird in der Mitte eines der beiden Leiter.\n\nFallstricke: Eine Halbwellenlänge ist die Drahtlänge des einfachen Dipols, nicht des Faltdipols. Zwei oder vier Wellenlängen Draht ergeben ein viel zu langes Gebilde, das nicht mehr als Faltdipol mit seinen typischen Eigenschaften arbeitet.",
     "bild_svg": null
   },
   {
@@ -9926,7 +9926,7 @@
       "1 Direktor, 2 Strahler und 3 Reflektor."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG111). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 Reflektor, 2 Strahler und 3 Direktor.“.",
+    "erklaerung": "Richtig ist: 1 Reflektor, 2 Strahler und 3 Direktor.\n\nEine Yagi-Uda-Antenne arbeitet mit Elementen abgestufter Länge: Element 1 ist das längste und wirkt als Reflektor, Element 2 ist der in der Mitte gespeiste Faltdipol und damit der Strahler, Element 3 ist das kürzeste Element und arbeitet als Direktor. Das Zusammenspiel dieser drei Elemente bündelt die Strahlung in Richtung des Direktors. Am Bild erkennen Sie den Strahler an den beiden Speiseklemmen in der Mitte des Faltdipols.\n\nFallstricke: Die drei anderen Reihenfolgen vertauschen die Rolle des längsten mit der des kürzesten Elements. Der Reflektor ist immer länger als der Strahler, der Direktor immer kürzer; eine Reihenfolge, die mit dem Strahler oder dem Direktor beginnt, ist deshalb falsch.",
     "bild_svg": "question_images/EG111.png"
   },
   {
@@ -9941,7 +9941,7 @@
       "An der Seitenwand zum Nachbarn"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG112). Die als fachlich korrekt festgelegte Musterlösung lautet: „So hoch und weit weg wie möglich“.",
+    "erklaerung": "Richtig ist: So hoch und weit weg wie möglich.\n\nDie Feldstärke im Nahbereich einer Sendeantenne fällt mit dem Abstand rasch ab; je höher die Antenne hängt, desto größer ist der Abstand zu den Fenstern und Geräten der Nachbarn. Eine hohe und entfernte Aufstellung lässt die Hauptstrahlung außerdem über die Dächer hinweggehen, statt auf das Nachbarhaus zu treffen.\n\nFallstricke: Eine Antenne, deren Keule die Dachfläche des Nachbarn mit abdeckt, strahlt genau dorthin, wo die Geräte stehen. Eine Aufstellung so niedrig und nah am Haus wie möglich verkürzt den Abstand und erhöht die Feldstärke beim Nachbarn, und eine Wand direkt zur Nachbarseite ist ebenfalls der ungünstigste Fall.",
     "bild_svg": null
   },
   {
@@ -9956,7 +9956,7 @@
       "zylindrisch konvex geformten Spiegelkörper und einer Erregerantenne (Feed)."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG113). Die als fachlich korrekt festgelegte Musterlösung lautet: „paraboloid geformten Spiegelkörper und einer Erregerantenne (Feed).“.",
+    "erklaerung": "Richtig ist: Die Antenne besteht aus einem paraboloid geformten Spiegelkörper und einer Erregerantenne (Feed).\n\nEin Paraboloid bündelt die vom Feed ausgehende Kugelwelle nach der Reflexion in eine scharf gerichtete Keule; der Gewinn wächst mit dem Verhältnis von Spiegeldurchmesser zu Wellenlänge. Der Feed sitzt im Brennpunkt und ist eine reale Erregerantenne, etwa ein Horn oder ein Dipol mit Reflektor.\n\nFallstricke: Ein isotroper Strahler ist ein rein rechnerischer Kugelstrahler und existiert als Antenne nicht. Hyperbolisch konkave und zylindrisch konvexe Spiegelformen bündeln die Wellen nicht achsparallel, deshalb ist nur die Paraboloidform richtig.",
     "bild_svg": null
   },
   {
@@ -9971,7 +9971,7 @@
       "Höchstens drei Wellenlängen (Lambda) der verwendeten Frequenz."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EG114). Die als fachlich korrekt festgelegte Musterlösung lautet: „Mindestens fünf Wellenlängen (Lambda) der verwendeten Frequenz.“.",
+    "erklaerung": "Richtig ist: Mindestens fünf Wellenlängen (Lambda) der verwendeten Frequenz.\n\nDer Gewinn eines Parabolspiegels wächst mit dem Verhältnis von Spiegeldurchmesser zu Wellenlänge im Quadrat; erst wenn der Durchmesser ein Mehrfaches der Wellenlänge beträgt, wird die Keule scharf und der Gewinn hoch. Als Faustregel für eine gute Bündelung gilt ein Durchmesser von mindestens fünf Wellenlängen.\n\nFallstricke: Eine oder zwei Wellenlängen Durchmesser ergeben nur eine breite Keule mit mäßigem Gewinn. Die Angabe höchstens drei Wellenlängen setzt eine Obergrenze, die es nicht gibt, denn ein größerer Spiegel bringt mehr Gewinn und nicht weniger.",
     "bild_svg": null
   },
   {
@@ -11666,7 +11666,7 @@
       "über das ungenügend abgeschirmte Gehäuse in die Elektronik gelangt."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ101). Die als fachlich korrekt festgelegte Musterlösung lautet: „über Leitungen oder Kabel in ein Gerät gelangt.“.",
+    "erklaerung": "Richtig ist: Von Einströmungen spricht man, wenn die Hochfrequenz „über Leitungen oder Kabel in ein Gerät gelangt“.\n\nEinströmung ist immer leitungsgebunden: HF-Ströme laufen auf Netzkabeln, Lautsprecher- oder Versorgungsleitungen in das Gerät hinein und werden dort gleichgerichtet. Das Gegenstück ist die Einstrahlung, bei der das Feld durch ein ungenügend geschirmtes Gehäuse eindringt. Merkregel: Einströmung kommt über Drähte, Einstrahlung über Feld und Gehäuse.\n\nFallstricke: Die Option mit dem schlechten Stehwellenverhältnis beschreibt eine Reflexion auf der Speiseleitung, kein Eindringen in ein Gerät. Der Weg über das ungenügend abgeschirmte Gehäuse in die Elektronik ist die Einstrahlung, also der falsche Störweg. Die nicht genügend geschirmten Kabel zum Anpassgerät liegen auf dem Sendeweg und beschreiben keine Beeinflussung eines Geräts.",
     "bild_svg": null
   },
   {
@@ -11681,7 +11681,7 @@
       "über das ungenügend abgeschirmte Gehäuse in die Elektronik gelangt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ102). Die als fachlich korrekt festgelegte Musterlösung lautet: „über das ungenügend abgeschirmte Gehäuse in die Elektronik gelangt.“.",
+    "erklaerung": "Richtig ist: Einstrahlungen liegen vor, wenn die Hochfrequenz „über das ungenügend abgeschirmte Gehäuse in die Elektronik gelangt“.\n\nEinstrahlung ist der Feldweg: Das elektromagnetische Feld eines Senders dringt durch Öffnungen, Schlitze und schlecht geschirmte Wände in das Gerät ein. Merkregel: Einströmung kommt über Leitungen, Einstrahlung über Feld und Gehäuse, und beides wird bei EMV-Betrachtungen streng getrennt.\n\nFallstricke: Die Wege über Leitungen oder Kabel in das gestörte Gerät und über nicht genügend geschirmte Kabel zum gestörten Empfänger sind leitungsgebunden und damit Einströmungen. Die Option mit dem schlechten Stehwellenverhältnis erklärt eine Reflexion auf der Antennenleitung, nicht die Beeinflussung eines Empfängers.",
     "bild_svg": null
   },
   {
@@ -11696,7 +11696,7 @@
       "Störung durch unerwünschte Nebenaussendungen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Übersteuerung oder störende Beeinflussung.“.",
+    "erklaerung": "Richtig ist: Es handelt sich um eine „Übersteuerung oder störende Beeinflussung“.\n\nDas reine Nutzsignal ist bestimmungsgemäß und damit keine unerwünschte Aussendung. Störungen entstehen, weil der starke Träger in benachbarten Empfängern die Eingangsstufen überfährt und dort Mischprodukte bildet, die auf anderen Frequenzen hörbar werden.\n\nFallstricke: Unerwünschte Aussendungen und Nebenaussendungen entstehen im Sender selbst, etwa als Oberwellen oder Mischprodukte der Endstufe; hier sendet der Sender jedoch vorschriftsmäßig. Der Begriff hinzunehmende Störung ist keine fachliche Einordnung, denn eine Störung wird nicht dadurch zulässig, dass sie schwer vermeidbar ist.",
     "bild_svg": null
   },
   {
@@ -11711,7 +11711,7 @@
       "auf die für eine zufriedenstellende Kommunikation erforderlichen 100 W eingestellt werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ104). Die als fachlich korrekt festgelegte Musterlösung lautet: „auf das für eine zufriedenstellende Kommunikation erforderliche Minimum eingestellt werden.“.",
+    "erklaerung": "Richtig ist: Die benutzte Sendeleistung sollte „auf das für eine zufriedenstellende Kommunikation erforderliche Minimum eingestellt werden“.\n\nDie Störwahrscheinlichkeit hängt von der Feldstärke in der Nachbarschaft ab. Wer nur so viel Leistung fährt, wie die Verbindung gerade braucht, hält die Beeinflussung fremder Geräte klein und schont die eigene Endstufe.\n\nFallstricke: Die Hälfte des maximal zulässigen Pegels ist eine willkürliche Zahl ohne technische Begründung. Nur auf den zulässigen Pegel einzustellen schöpft die Obergrenze aus, statt zu minimieren. Die genannten 100 W sind eine erfundene Festlegung; erforderlich ist der Bedarf der jeweiligen Verbindung, kein fester Betrag.",
     "bild_svg": null
   },
   {
@@ -11726,7 +11726,7 @@
       "nur mit effektiver Leistung zu senden."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ105). Die als fachlich korrekt festgelegte Musterlösung lautet: „mit keiner höheren Leistung zu senden, als für eine sichere Kommunikation erforderlich ist.“.",
+    "erklaerung": "Richtig ist: „mit keiner höheren Leistung zu senden, als für eine sichere Kommunikation erforderlich ist“.\n\nDie abendlichen Fernsehstunden sind die Zeit mit der höchsten Empfängerdichte in der Nachbarschaft. Wer dann mit der gerade noch sicheren, minimalen Leistung arbeitet, verringert die Übersteuerungswahrscheinlichkeit bei den Geräten ringsum.\n\nFallstricke: Eine Hochgewinn-Richtantenne bündelt die Leistung und kann die Feldstärke beim Nachbarn sogar erhöhen; außerdem ist sie keine Leistungsregel. Die Antenne unterhalb der Dachhöhe herabzulassen bringt sie erst recht in die Nähe der Nachbargebäude. Der Ausdruck effektive Leistung bezeichnet eine Kenngröße aus Leistung und Antennengewinn, keinen Betriebszustand.",
     "bild_svg": null
   },
   {
@@ -11741,7 +11741,7 @@
       "Eigenschwingungen des 432 MHz-Senders."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ106). Die als fachlich korrekt festgelegte Musterlösung lautet: „einer Übersteuerung eines TV-Empfängers.“.",
+    "erklaerung": "Richtig ist: Das führt zu „einer Übersteuerung eines TV-Empfängers“.\n\nDie Antenne mit hohem Gewinn bündelt die Sendeleistung genau dorthin, wo der Fernsehempfänger empfängt. Dessen Tuner bekommt ein Signal, das weit über dem liegt, was er für den Rundfunkempfang erwartet, und wird überfahren.\n\nFallstricke: Ein Durchschlag des TV-Antennenkoaxialkabels setzt eine Spannung voraus, die hier gar nicht entsteht. Probleme mit dem eigenen 432 MHz-Empfänger sind nicht gemeint, denn gestört wird der Fernsehempfänger. Eigenschwingungen des Senders entstehen nicht dadurch, dass eine fremde Antenne in geringem Abstand steht.",
     "bild_svg": null
   },
   {
@@ -11756,7 +11756,7 @@
       "Zeitweilige Blockierung der Frequenzeinstellung"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Rückgang der Empfindlichkeit“.",
+    "erklaerung": "Richtig ist: Die Übersteuerung zeigt sich durch einen „Rückgang der Empfindlichkeit“.\n\nEin zu starkes Eingangssignal regelt die automatische Verstärkungsregelung zurück. Das Nutzsignal wird dabei nicht lauter, sondern leiser, und schwach einfallende Stationen verschwinden ganz. Merkregel: Übersteuerung macht den Empfänger taub, nicht empfindlicher.\n\nFallstricke: Eine Empfindlichkeitssteigerung wäre das genaue Gegenteil. Pfeifstellen über den ganzen Abstimmungsbereich sind Mischprodukte, wie sie bei Intermodulation auftreten, und kein sicheres Erkennungsmerkmal für Übersteuerung. Eine zeitweilige Blockierung der Frequenzeinstellung beschreibt eine Fehlfunktion der Abstimmung, nicht die HF-Übersteuerung.",
     "bild_svg": null
   },
   {
@@ -11771,7 +11771,7 @@
       "Kunststoffgehäuse mit niedriger Dielektrizitätszahl"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Möglichst geschlossenes Metallgehäuse“.",
+    "erklaerung": "Richtig ist ein „möglichst geschlossenes Metallgehäuse“.\n\nMetall schirmt das elektromagnetische Feld. Geschlossen heißt: ohne große Schlitze, Öffnungen und lange ungefilterte Leitungsdurchführungen, denn jede Öffnung wirkt als Schlitzantenne. So bleibt die HF im Gerät und es gelangt keine Störung durch das Gehäuse hereingestrahlt.\n\nFallstricke: Ein Metallblech unter der Baugruppe schirmt nur nach unten, nach oben bleibt die Baugruppe offen. Kunststoffgehäuse schirmen grundsätzlich nicht, gleich ob die Dielektrizitätszahl hoch oder niedrig ist; diese Zahl beschreibt nur das Verhalten von Isolierstoffen im Feld, etwa bei Kondensatoren oder Kabeln.",
     "bild_svg": null
   },
   {
@@ -11786,7 +11786,7 @@
       "können harmonische Schwingungen erzeugt werden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ109). Die als fachlich korrekt festgelegte Musterlösung lautet: „können Hochfrequenzströme ins Netz eingekoppelt werden.“.",
+    "erklaerung": "Richtig ist: Es „können Hochfrequenzströme ins Netz eingekoppelt werden“.\n\nZwei nahe, parallel laufende Leiter bilden einen Übertrager: Das Feld der Antenne induziert HF-Ströme in der Netzleitung. Diese Ströme verteilen sich im ganzen Haus und über das Netz auch zu den Nachbarn und können dort Geräte stören.\n\nFallstricke: Eine 50 Hz-Modulation aller Signale entsteht nicht, denn die Netzfrequenz moduliert den Sender nicht. Eine erhebliche Überspannung im Netz kann eine Antenne nicht erzeugen, dazu fehlen Energie und Kopplungsweg. Harmonische Schwingungen entstehen an nichtlinearen Bauelementen, nicht durch die bloße Nähe zweier Leiter.",
     "bild_svg": null
   },
   {
@@ -11801,7 +11801,7 @@
       "Drahtführung rechtwinklig zur Häuserzeile"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Drahtführung rechtwinklig zur Häuserzeile“.",
+    "erklaerung": "Richtig ist die „Drahtführung rechtwinklig zur Häuserzeile“.\n\nIn der Reihenhauszeile liegen die Nachbargebäude seitlich dicht benachbart. Ein Draht quer zur Zeile strahlt überwiegend nach vorn und hinten ab; parallel zur Zeile läge er genau über den Nachbarhäusern und würde in deren Leitungen und Geräte einkoppeln.\n\nFallstricke: Der gemeinsame Schornstein neben der Fernsehantenne ist der kürzeste Weg in einen fremden Empfänger. Die Führung entlang der Häuserzeile auf Höhe der Dachrinne verläuft parallel zu allen Nachbarinstallationen. Eine Antenne innerhalb des Dachbereichs wird vom Dach gedämpft und liegt zugleich nahe an den elektrischen Anlagen des Hauses.",
     "bild_svg": null
   },
   {
@@ -11816,7 +11816,7 @@
       "für Sendeantennen eine separate HF-Erdleitung zu verwenden."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ111). Die als fachlich korrekt festgelegte Musterlösung lautet: „für Sendeantennen eine separate HF-Erdleitung zu verwenden.“.",
+    "erklaerung": "Richtig ist: „für Sendeantennen eine separate HF-Erdleitung zu verwenden“.\n\nDie HF-Erde soll die Hochfrequenz auf kurzem, niederohmigem Weg zurückführen und nicht durch das ganze Haus schicken. Eine eigene Leitung verhindert, dass Senderströme über Schutzleiter, Netz und Rohrleitungen laufen und dort streuen.\n\nFallstricke: Die Geräte mittels des Schutzleiters zu erden ist unzulässig, denn der Schutzleiter dient der Sicherheit und darf nicht als HF-Rückweg missbraucht werden. Die Verbindung mit einem Wasserrohr verteilt die HF im Haus und ist bei heutigen Kunststoffrohren ohnehin wirkungslos. Sendeantennen auf dem Dachboden liegen erst recht zwischen den Installationen des Hauses.",
     "bild_svg": null
   },
   {
@@ -11831,7 +11831,7 @@
       "Dampﮓügeleisen mit Bimetall-Temperaturregler"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ112). Die als fachlich korrekt festgelegte Musterlösung lautet: „LED-Lampe mit Netzanschluss“.",
+    "erklaerung": "Richtig ist: Eine „LED-Lampe mit Netzanschluss“ kann störende Beeinflussungen zeigen.\n\nLED-Lampen enthalten ein Schaltnetzteil mit Halbleitern. Deren nichtlineare Kennlinien richten die einfallende HF gleich, ähnlich einem Demodulator, und das niederfrequente Ergebnis ist als Brummen, Pfeifen oder Flackern bemerkbar.\n\nFallstricke: Der Staubsauger mit Kollektormotor ist selbst eine Störquelle, weil sein Bürstenfeuer breitbandig strahlt; durch den Sender gestört wird er nicht. Der Antennenrotor mit Wechselstrommotor enthält keine Elektronik, die HF gleichrichten könnte. Das Bügeleisen mit Bimetall-Temperaturregler arbeitet rein mechanisch und demoduliert nichts.",
     "bild_svg": null
   },
   {
@@ -11846,7 +11846,7 @@
       "Durch Gleichrichtung starker HF-Signale in der NF-Endstufe der Stereoanlage."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ113). Die als fachlich korrekt festgelegte Musterlösung lautet: „Durch Gleichrichtung starker HF-Signale in der NF-Endstufe der Stereoanlage.“.",
+    "erklaerung": "Richtig ist: „Durch Gleichrichtung starker HF-Signale in der NF-Endstufe der Stereoanlage“.\n\nHalbleiterübergänge in der NF-Endstufe wirken als Gleichrichter. Ist die Anlage ausgeschaltet, liegt das Signal trotzdem an der Endstufe und an den Lautsprechern an, wird dort gleichgerichtet und als Modulation der Aussendung hörbar.\n\nFallstricke: Die NF-Vorstufe führt bei abgeschaltetem Gerät nicht zum Lautsprecher, dieser Weg passt also nicht. An den Dioden des Netzteils wird nichts gleichgerichtet, weil der Netzschalter die Versorgung trennt, sobald das Gerät aus ist. Eine Übersteuerung des Tuners setzt ein arbeitendes Gerät voraus, denn ohne Betriebsspannung arbeitet der Tuner nicht.",
     "bild_svg": null
   },
   {
@@ -11861,7 +11861,7 @@
       "einen Serienkondensator in die Lautsprecherleitung einzubauen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ114). Die als fachlich korrekt festgelegte Musterlösung lautet: „geschirmte Lautsprecherleitungen zu verwenden.“.",
+    "erklaerung": "Richtig ist: „geschirmte Lautsprecherleitungen zu verwenden“.\n\nDie Einströmung in die NF-Endstufe kommt über die ungeschirmten Lautsprecherleitungen, die wie Antennen wirken. Schirmt man genau diesen Weg, kann die HF nicht mehr bis in die Endstufe laufen, ohne dass man in die Schaltung selbst eingreift.\n\nFallstricke: Ein geschirmtes Netzkabel hilft nicht, denn die Störung kommt über die Lautsprecherleitungen. Ein NF-Filter in das Koaxialkabel einzuschleifen ist sinnlos, weil dort gar keine Niederfrequenz geführt wird und das Filter an der falschen Stelle sitzt. Ein Serienkondensator in der Lautsprecherleitung beseitigt keine HF-Einkopplung und verändert zusätzlich den Frequenzgang.",
     "bild_svg": null
   },
   {
@@ -11876,7 +11876,7 @@
       "für die Türsprechanlage eine Leitung mit versilberten Kupferdrähten zu verwenden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ115). Die als fachlich korrekt festgelegte Musterlösung lautet: „für die Türsprechanlage ein geschirmtes Verbindungskabel zu verwenden.“.",
+    "erklaerung": "Richtig ist: „für die Türsprechanlage ein geschirmtes Verbindungskabel zu verwenden“.\n\nUngeschirmte, lange Signalleitungen wirken als Empfangsantenne und führen die Hochfrequenz direkt in die Elektronik. Ein durchgehend geschirmtes Kabel hält das Feld heraus und ist die wirksamste Maßnahme an der Anlage selbst.\n\nFallstricke: Die Länge des Kabels zu verdoppeln vergrößert die aufgefangene Störspannung. Eine Leitung mit niedrigerem Querschnitt ändert an der HF-Einkopplung nichts. Versilberte Kupferdrähte senken nur den Widerstand; die Leitung nimmt die Störung dadurch eher noch besser auf, geschirmt ist sie damit nicht.",
     "bild_svg": null
   },
   {
@@ -11891,7 +11891,7 @@
       "Eine UHF-Bandsperre"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ116). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Hochpassfilter“.",
+    "erklaerung": "Richtig ist „ein Hochpassfilter“.\n\nDer Sender liegt mit 28 MHz unterhalb des DVB-T2-Bereichs im UHF-Band. Der Hochpass lässt die hohen Fernsehsignale zum Empfänger durch und sperrt die tiefe Frequenz des Senders. Merkregel: Ein Filter am Empfängereingang muss das Nutzsignal durchlassen und das Störsignal sperren.\n\nFallstricke: Ein Tiefpassfilter würde genau umgekehrt wirken, das Fernsehsignal sperren und 28 MHz durchlassen; er gehört an den Sender. Ein UHF-Abschwächer dämpft das Nutzsignal, sperrt die Störfrequenz aber nicht. Eine UHF-Bandsperre nimmt dem Empfänger sein Nutzband und ist damit ebenfalls die falsche Richtung.",
     "bild_svg": null
   },
   {
@@ -11906,7 +11906,7 @@
       "Schaltung C"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ117). Die als fachlich korrekt festgelegte Musterlösung lautet: „Schaltung A“.",
+    "erklaerung": "Richtig ist „Schaltung A“.\n\nIn Schaltung A liegt ein Kondensator im Längszweig und je eine Spule quer zum Signalweg. Der Kondensator sperrt die tiefe Frequenz des KW-Senders und lässt die hohen Fernsehfrequenzen durch, die Spulen schließen das KW-Signal kurz: ein Hochpass. Bei Schaltung B und C sitzen Spulen im Längszweig und Kondensatoren quer, das sind Tiefpässe.\n\nFallstricke: Die Verwechslung liegt immer in der Richtung, denn ein Tiefpass im Fernsehantennenkabel würde den Empfang selbst wegfiltern. Schaltung D sieht mit dem Längskondensator ähnlich aus, ihr Querkondensator leitet die hohen Frequenzen jedoch wieder ab.",
     "bild_svg": "question_images/EJ117.png"
   },
   {
@@ -11921,7 +11921,7 @@
       "werden Gleichtakt-HF-Störsignale unterdrückt."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ118). Die als fachlich korrekt festgelegte Musterlösung lautet: „werden Gleichtakt-HF-Störsignale unterdrückt.“.",
+    "erklaerung": "Richtig ist: Es „werden Gleichtakt-HF-Störsignale unterdrückt“.\n\nDie Mantelwellendrossel ist eine Induktivität, die das Kabel umschließt. Für Ströme, die auf dem Schirm in gleicher Richtung hin und zurück laufen, stellt sie eine hohe Impedanz dar; die Nutzsignale zwischen Innenleiter und Schirm sind Gegentakt und werden kaum behindert.\n\nFallstricke: Netzbrummen und andere niederfrequente Störsignale sind für eine HF-Drossel zu tief, dort wirkt sie nicht. Alle Wechselstromsignale zu unterdrücken wäre zu pauschal, denn die Nutzsignale des Antennenkabels müssen durch die Drossel hindurch.",
     "bild_svg": null
   },
   {
@@ -11936,7 +11936,7 @@
       "die Erdverbindung des Senders abzuklemmen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ119). Die als fachlich korrekt festgelegte Musterlösung lautet: „eine Mantelwellendrossel in das Kabel vor dem Rundfunkempfänger einzubauen.“.",
+    "erklaerung": "Richtig ist: „eine Mantelwellendrossel in das Kabel vor dem Rundfunkempfänger einzubauen“.\n\nDie 144 MHz des Senders sitzen als Gleichtaktstrom auf dem Kabelschirm und laufen in den Empfänger. Die Mantelwellendrossel sperrt genau diesen Strom, während die Rundfunksignale auf dem Innenleiter unbehindert passieren.\n\nFallstricke: Ein Tiefpass am 144 MHz-Sender unterdrückt Nebenaussendungen; das Nutzsignal darf der Sender aber abstrahlen, dort liegt das Problem nicht. Das Abschirmgeflecht am Antennenstecker abzuklemmen hebt die Schirmung auf und macht die Einkopplung schlimmer. Die Erdverbindung des Senders abzuklemmen verschlechtert die HF-Erde und fördert Mantelwellen.",
     "bild_svg": null
   },
   {
@@ -11951,7 +11951,7 @@
       "Das Nutzsignal wird mit einem anderen Signal moduliert und dadurch verständlicher."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ120). Die als fachlich korrekt festgelegte Musterlösung lautet: „Es treten Phantomsignale auf, die bei Abschalten einer der beteiligten Mischfrequenzen verschwindet.“.",
+    "erklaerung": "Richtig ist: „Es treten Phantomsignale auf, die bei Abschalten einer der beteiligten Mischfrequenzen verschwindet“.\n\nIntermodulation entsteht an nichtlinearen Stufen des Empfängers aus zwei oder mehr starken Signalen; die Mischprodukte liegen auf Frequenzen, auf denen niemand sendet. Fällt einer der beteiligten Sender weg, verschwindet auch das Phantom, und das ist der sicherste Nachweis.\n\nFallstricke: Bleibt ein Phantomsignal trotz eingeschalteten Abschwächers bestehen, kommt es nicht aus dem Empfänger, denn ein Abschwächer senkt jede Übersteuerung. Ein überlagertes pulsierendes Rauschen stammt von Schaltnetzteilen oder anderen Breitbandstörern. Wird das Nutzsignal von einem anderen Signal moduliert, nennt man das Kreuzmodulation, und verständlicher wird es dadurch nie.",
     "bild_svg": null
   },
   {
@@ -11966,7 +11966,7 @@
       "Einstreuungen aus dem Stromnetz durch Intermodulation Bild- und Tonstörungen hervorrufen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ121). Die als fachlich korrekt festgelegte Musterlösung lautet: „dem Signal naher Sender unerwünschte Mischprodukte erzeugen, die den Fernsehempfang stören.“.",
+    "erklaerung": "Richtig ist: Der korrodierte Anschluss kann in Verbindung „dem Signal naher Sender unerwünschte Mischprodukte erzeugen, die den Fernsehempfang stören“.\n\nEine korrodierte Klemmstelle hat eine nichtlineare Kennlinie wie eine Diode. Treffen dort zwei starke Signale zusammen, entstehen Summen- und Differenzfrequenzen, die im Fernsehband landen und als Streifen oder Störgeräusche sichtbar werden.\n\nFallstricke: Parametrische Schwingungen entstehen in nichtlinearen Reaktanzen und liefern keinen überhöhten Nutzsignalpegel. Das Oszillatorsignal des Fernsehempfängers bleibt im Gerät und wirkt nicht am korrodierten Anschluss der Außenantenne. Einstreuungen aus dem Stromnetz sind keine HF-Mischprodukte, denn für Intermodulation braucht man zwei starke Hochfrequenzsignale.",
     "bild_svg": null
   },
   {
@@ -11981,7 +11981,7 @@
       "Sie verweisen den Nachbarn auf die Angebote von Internet-Streamingplattformen."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ122). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie überprüfen den zeitlichen Zusammenhang der Störungen mit ihren Aussendungen.“.",
+    "erklaerung": "Richtig ist: „Sie überprüfen den zeitlichen Zusammenhang der Störungen mit ihren Aussendungen“.\n\nDer erste Schritt ist immer die Ursachenfeststellung: Tritt die Störung nur auf, während Sie senden, ist der Zusammenhang belegt. Erst danach lassen sich Maßnahmen sinnvoll auswählen, statt blind an fremden Geräten zu arbeiten.\n\nFallstricke: Die Erdung des Fernsehgeräts durch einen Fachhändler ist eine Maßnahme vor jeder Diagnose und trifft möglicherweise die falsche Ursache. Ob der Nachbar sein Fernsehgerät ordnungsgemäß angemeldet hat, spielt für die technische Störungsursache keine Rolle. Der Verweis auf Internet-Streamingplattformen löst das Empfangsproblem des Nachbarn nicht.",
     "bild_svg": null
   },
   {
@@ -11996,7 +11996,7 @@
       "den Fernsehrundfunkempfänger zu wechseln."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ123). Die als fachlich korrekt festgelegte Musterlösung lautet: „schlagen Sie dem Nachbarn vor, eine außen angebrachte Fernsehantenne zu installieren.“.",
+    "erklaerung": "Richtig ist: „schlagen Sie dem Nachbarn vor, eine außen angebrachte Fernsehantenne zu installieren“.\n\nEine Zimmerantenne steht mitten im Feld des 2 m-Senders und bekommt ein Störsignal, das den Nutzpegel übersteigt. Eine außen angebrachte Antenne mit Bündelung liefert mehr Nutzsignal und ist vom Störer besser entkoppelt.\n\nFallstricke: Ein Vorverstärker in der Antennenleitung hebt Nutz- und Störsignal gemeinsam an und überfährt den Empfänger erst recht. Ein doppelt geschirmtes Koaxialkabel hilft nur gegen Einkopplung auf der Leitung; hier ist die Zimmerantenne selbst der Empfangsweg. Den Fernsehrundfunkempfänger zu wechseln ändert nichts an der hohen Feldstärke am Aufstellort.",
     "bild_svg": null
   },
   {
@@ -12011,7 +12011,7 @@
       "der Sender an die Bundesnetzagentur zu senden."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (EJ124). Die als fachlich korrekt festgelegte Musterlösung lautet: „die zuständige Außenstelle der Bundesnetzagentur um Prüfung der Gegebenheiten zu bitten.“.",
+    "erklaerung": "Richtig ist: „die zuständige Außenstelle der Bundesnetzagentur um Prüfung der Gegebenheiten zu bitten“.\n\nErst wenn die eigenen technischen Maßnahmen ausgeschöpft sind, ist die Aufsichtsbehörde der nächste Schritt. Die Außenstelle prüft die Gegebenheiten vor Ort und kann die Beteiligten anleiten; der Funkamateur muss seine Anlage dabei störungsfrei halten.\n\nFallstricke: Die Rückseite des Fernsehgeräts zu entfernen und das Gehäuse zu erden ist ein Eingriff ins Gerät, der ohne Fachkenntnis gefährlich ist. Ein Fernsehtechniker prüft das Gerät des Nachbarn, nicht die Störquelle außerhalb. Die Formulierung, den Sender an die Bundesnetzagentur zu senden, ist sinnentstellend; gemeint ist die Bitte um Prüfung.",
     "bild_svg": null
   },
   {
@@ -13526,7 +13526,7 @@
       "Spule"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC401). Die als fachlich korrekt festgelegte Musterlösung lautet: „Diode“.",
+    "erklaerung": "Richtig ist: Diode. Das Schaltzeichen besteht aus einem Dreieck und einem geraden Balken; das Dreieck zeigt in Durchlassrichtung auf den Balken.\n\nMerken Sie sich: Der Balken ist immer die Kathode, die breite Dreiecksseite die Anode. Aus diesem Grundsymbol werden die Varianten wie Z-Diode oder Leuchtdiode abgeleitet.\n\nFallstricke: Ein Widerstand wird als Rechteck gezeichnet, ein Kondensator als zwei parallele Platten, eine Spule als Reihe von Schleifen — keines dieser Zeichen enthält ein Dreieck mit Balken.",
     "bild_svg": "question_images/NC401.png"
   },
   {
@@ -13541,7 +13541,7 @@
       "Kondensator"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC402). Die als fachlich korrekt festgelegte Musterlösung lautet: „Leuchtdiode“.",
+    "erklaerung": "Richtig ist: Leuchtdiode. Das Symbol zeigt das Diodendreieck mit Kathodenbalken, dazu zwei Pfeile, die schräg vom Symbol wegführen — sie stehen für das ausgesendete Licht.\n\nEine Leuchtdiode wandelt elektrische Energie in Licht um, wenn sie in Durchlassrichtung Strom führt. Die Pfeile sind das Unterscheidungsmerkmal gegenüber einer gewöhnlichen Diode.\n\nFallstricke: Eine Spule wird als Schleifenreihe gezeichnet, eine Batterie als Doppellinie mit unterschiedlich langen Strichen, ein Kondensator als zwei parallele Platten. Keines dieser Bauteile hat Pfeile im Schaltzeichen.",
     "bild_svg": "question_images/NC402.png"
   },
   {
@@ -13556,7 +13556,7 @@
       "1 = Kathode; 2 = Anode"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC403). Die als fachlich korrekt festgelegte Musterlösung lautet: „1 = Anode; 2 = Kathode“.",
+    "erklaerung": "Richtig ist: 1 = Anode; 2 = Kathode. Die Ziffer 1 steht am linken Anschluss an der Dreiecksbasis, also an der Anode; die Ziffer 2 steht rechts am Balken, also an der Kathode.\n\nMerksatz: Die Anode ist der Anschluss an der breiten Seite des Dreiecks, die Kathode der Anschluss am Balken. In Durchlassrichtung fließt der Strom von der Anode zur Kathode.\n\nFallstricke: Emitter und Basis sind Anschlussbezeichnungen eines Transistors und kommen der Diode nicht zu. Die Antwort „1 = Kathode; 2 = Anode“ vertauscht die Zuordnung.",
     "bild_svg": "question_images/NC403.png"
   },
   {
@@ -13571,7 +13571,7 @@
       "Stromkreis D"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NC404). Die als fachlich korrekt festgelegte Musterlösung lautet: „Stromkreis A“.",
+    "erklaerung": "Richtig ist: Stromkreis A. Dort ist die Diode in Durchlassrichtung gepolt: ihre Anode hängt an der positiven Klemme der Batterie, die Kathode über den Widerstand an der negativen. Die Siliziumdiode leitet, also fließt Strom.\n\nPrüfen Sie bei solchen Aufgaben zwei Dinge der Reihe nach: erstens die Polung der Quelle (der lange dünne Strich ist Plus), zweitens die Richtung der Diode — Anode am Plus und Kathode am Minus ergibt Durchlassrichtung.\n\nFallstricke: In Stromkreis B zeigt die Kathode zum Plus, also Sperrrichtung. In Stromkreis C ist die Batterie umgekehrt gepolt, dadurch sperrt die Diode ebenfalls. In Stromkreis D ist die Z-Diode in Sperrrichtung gepolt; auch dort fließt kein Strom.",
     "bild_svg": "question_images/NC404.png"
   },
   {
@@ -14591,7 +14591,7 @@
       "Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG101). Die als fachlich korrekt festgelegte Musterlösung lautet: „Antenne“.",
+    "erklaerung": "Richtig ist: Antenne.\n\nDas Schaltzeichen zeigt ein nach unten spitz zulaufendes Dreieck, an dessen Spitze eine senkrechte Leitung hängt. Dieses Dreieck mit der Zuleitung ist das übliche Symbol für eine Antenne in Schaltbildern; die Leitung stellt die Speiseleitung dar, die Dreiecksform deutet das Abstrahlen an.\n\nFallstricke: Die Diode besteht aus einem Dreieck mit einer senkrechten Sperrschichtlinie an der Spitze und wird waagerecht gezeichnet. Die Erde ist eine senkrechte Leitung mit drei waagerechten, nach unten kürzer werdenden Balken. Der Transistor hat mehrere Anschlüsse mit Pfeil und meist einen umgebenden Kreis, nicht ein einzelnes Dreieck.",
     "bild_svg": "question_images/NG101.png"
   },
   {
@@ -14606,7 +14606,7 @@
       "Diode"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Erde“.",
+    "erklaerung": "Richtig ist: Erde.\n\nDas Schaltzeichen besteht aus einer senkrechten Zuleitung und drei waagerechten Strichen, die nach unten kürzer werden. Diese Balken symbolisieren die Erdoberfläche und stehen für den Bezugspunkt einer Schaltung. In der Antennentechnik kennzeichnet dasselbe Zeichen die Erdverbindung des Speisepunktes.\n\nFallstricke: Die Antenne wird als Dreieck mit einer Leitung gezeichnet, nicht als Balkenfolge. Eine Batterie besteht aus mehreren abwechselnd langen und kurzen Platten und hat zwei Zuleitungen, eine Diode aus Dreieck und Sperrschichtlinie.",
     "bild_svg": "question_images/NG102.png"
   },
   {
@@ -14621,7 +14621,7 @@
       "Yagi-Uda-Antenne"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG103). Die als fachlich korrekt festgelegte Musterlösung lautet: „Dipol-Antenne“.",
+    "erklaerung": "Richtig ist: Dipol-Antenne.\n\nIm Bild ist ein gerader Strahler aus zwei gleich langen Armen dargestellt, dessen Gesamtlänge mit 𝜆/2 angegeben ist und der in der Mitte gespeist wird, erkennbar an den beiden Anschlussklemmen. Ein in der Mitte gespeister Halbwellenstrahler ist ein Dipol; die symmetrische Speisung in der Mitte gehört zum Bild dieser Antenne.\n\nFallstricke: Die Groundplane-Antenne hätte einen senkrechten Strahler mit waagerechten oder schrägen Radials am Fußpunkt. Eine endgespeiste Antenne würde an einem Ende gespeist und hätte ein Anpassglied gegen Erde. Die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen auf einem Träger.",
     "bild_svg": "question_images/NG103.png"
   },
   {
@@ -14636,7 +14636,7 @@
       "eine vertikale Halbwellenantenne."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG104). Die als fachlich korrekt festgelegte Musterlösung lautet: „eine gegen Erde erregte 𝜆/4-Vertikalantenne.“.",
+    "erklaerung": "Richtig ist: Eine Marconi-Antenne ist eine gegen Erde erregte 𝜆/4-Vertikalantenne.\n\nBei dieser Bauform ist der senkrechte Strahler ein Viertel der Wellenlänge lang und wird am Fußpunkt gegen Erde erregt; die Erde oder ein Gegengewicht übernimmt die Rolle der zweiten Dipolhälfte. Die Antenne ist deshalb unsymmetrisch und braucht einen guten Erdübergang oder Radials.\n\nFallstricke: Eine vertikale Halbwellenantenne ist länger als 𝜆/4 und wird nicht am Fußpunkt gegen Erde erregt, sondern braucht dort eine andere Speisung. Die 5/8-𝜆-Antenne mit abgestimmten Radials ist ebenfalls länger als ein Viertel der Wellenlänge. Eine horizontale Langdrahtantenne ist keine Vertikalantenne.",
     "bild_svg": null
   },
   {
@@ -14651,7 +14651,7 @@
       "Dipol-Antenne"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG105). Die als fachlich korrekt festgelegte Musterlösung lautet: „Groundplane-Antenne“.",
+    "erklaerung": "Richtig ist: Groundplane-Antenne.\n\nDas Bild zeigt einen senkrechten Strahler, der am Fußpunkt von schräg nach unten laufenden Gegengewichten umgeben ist, die an einem Mast bzw. an der Speiseleitung sitzen. Diese Anordnung aus Viertelwellenstrahler und Radials ist die Groundplane-Antenne. Der Name beschreibt die waagerechte Scheinerde, die die Radials für den Strahler bilden.\n\nFallstricke: Ein Dipol hätte zwei gleich lange Arme in einer Linie und keine Radials. Eine Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen auf einem Träger, eine endgespeiste Antenne aus einem langen Draht mit Anpassglied.",
     "bild_svg": "question_images/NG105.png"
   },
   {
@@ -14666,7 +14666,7 @@
       "Radials."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG106). Die als fachlich korrekt festgelegte Musterlösung lautet: „Radials.“.",
+    "erklaerung": "Richtig ist: Radials.\n\nDie elektrischen Gegengewichte einer Groundplane-Antenne werden Radials genannt; sie ersetzen die Erde und ergänzen den senkrechten Strahler zu einem erdbezogenen Dipolgebilde. Meist sind es drei oder vier Drähte, die schräg nach unten oder waagerecht vom Speisepunkt weglaufen.\n\nFallstricke: Reflektoren und Direktoren sind Elemente einer Richtantenne wie der Yagi-Uda-Antenne und stehen parallel zum Strahler, nicht als Gegengewichte am Fußpunkt. Erdelemente ist kein gebrauchlicher Fachbegriff für diese Drähte.",
     "bild_svg": null
   },
   {
@@ -14681,7 +14681,7 @@
       "Dipol-Antenne"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG107). Die als fachlich korrekt festgelegte Musterlösung lautet: „Endgespeiste Antenne“.",
+    "erklaerung": "Richtig ist: Endgespeiste Antenne.\n\nIm Bild ist ein einzelner Draht der Länge 𝜆/2 dargestellt, der an einem Ende an ein Kästchen mit der Aufschrift Anpassglied geführt wird; dieses Anpassglied liegt zwischen der Koaxialbuchse und Erde. Genau diese Speisung am Drahtende über ein Anpassglied gegen Erde heißt endgespeiste Antenne. Die Längenangabe 𝜆/2 bezieht sich dabei auf den Draht, nicht auf eine Mittelpunktspeisung.\n\nFallstricke: Bei einem Dipol wird der Strahler in der Mitte gespeist und hat zwei Arme. Die Groundplane-Antenne ist ein senkrechter Strahler mit Radials, die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen.",
     "bild_svg": "question_images/NG107.png"
   },
   {
@@ -14696,7 +14696,7 @@
       "Groundplane-Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG108). Die als fachlich korrekt festgelegte Musterlösung lautet: „Yagi-Uda-Antenne“.",
+    "erklaerung": "Richtig ist: Yagi-Uda-Antenne.\n\nDas Bild zeigt mehrere waagerechte Elemente unterschiedlicher Länge, die hintereinander auf einem Träger sitzen; eines davon ist als Faltdipol mit Speisung ausgeführt. Diese Anordnung aus Reflektor, Strahler und Direktoren ist die Yagi-Uda-Antenne, die die Strahlung in eine Vorzugsrichtung bündelt.\n\nFallstricke: Ein Dipol hat nur einen Strahler und keine gestaffelten Zusatzelemente, eine endgespeiste Antenne nur einen Draht mit Anpassglied, und die Groundplane-Antenne besteht aus einem senkrechten Strahler mit Radials. Mehrere Elemente auf einem gemeinsamen Träger sprechen für die Yagi-Uda-Antenne.",
     "bild_svg": "question_images/NG108.png"
   },
   {
@@ -14711,7 +14711,7 @@
       "Langdraht-Antenne"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG109). Die als fachlich korrekt festgelegte Musterlösung lautet: „Langdraht-Antenne“.",
+    "erklaerung": "Richtig ist: Langdraht-Antenne.\n\nEin Langdraht wird gegen Erde betrieben und braucht ein Anpassglied am Fußpunkt; sinnvoll ist er dort, wo die Antenne ein Mehrfaches der Wellenlänge lang sein kann. Auf Kurzwelle sind solche Längen mit Draht leicht zu erreichen, im VHF/UHF-Bereich wäre der Draht dagegen nur ein kurzes Stück und die Bauform verliert ihren Sinn.\n\nFallstricke: Groundplane-Antenne, Yagi-Uda-Antenne und Quad-Antenne werden auf VHF und UHF selbstverständlich eingesetzt, weil sie sich dort klein bauen und mit Gewinn und Richtwirkung betreiben lassen.",
     "bild_svg": null
   },
   {
@@ -14726,7 +14726,7 @@
       "Ferritantenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG110). Die als fachlich korrekt festgelegte Musterlösung lautet: „Rundstrahlantenne“.",
+    "erklaerung": "Richtig ist: Rundstrahlantenne.\n\nWenn die Gegenstationen im Umkreis verteilt sind, muss die Antenne in alle waagerechten Richtungen gleichmäßig abstrahlen. Eine Rundstrahlantenne, etwa eine Groundplane-Antenne oder ein senkrechter Dipol, deckt den ganzen Umkreis ab und muss nicht nachgeführt werden.\n\nFallstricke: Eine Yagi-Uda-Antenne bündelt in eine Richtung und erreicht nur einen Sektor des Umkreises. Eine Langdrahtantenne ist auf 2 m unüblich und strahlt ungleichmäßig. Eine Ferritantenne ist eine kleine Empfangsantenne und für Sendebetrieb auf 2 m ungeeignet.",
     "bild_svg": null
   },
   {
@@ -14741,7 +14741,7 @@
       "Eine in einer Richtung fest montierte horizontale Richtantenne."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NG111). Die als fachlich korrekt festgelegte Musterlösung lautet: „Ein Rundstrahler auf dem Hausdach.“.",
+    "erklaerung": "Richtig ist: Ein Rundstrahler auf dem Hausdach.\n\nRelaisstationen stehen in verschiedenen Richtungen; ein Rundstrahler auf dem Dach erreicht sie alle gleichzeitig und hat durch die große Höhe freie Sicht in den gesamten Umkreis. Die Höhe verbessert zudem die Ausbreitung im 2 m- und 70 cm-Band, weil Hindernisse in Bodennähe umgangen werden.\n\nFallstricke: Eine Magnetfußantenne auf dem Dachboden ist durch das Dach stark gedämpft. Eine Ferritantenne auf der Fensterbank ist eine Empfangsantenne und für VHF/UHF-Sendebetrieb unbrauchbar. Eine in einer Richtung fest montierte horizontale Richtantenne erreicht nur die Relais in dieser einen Richtung.",
     "bild_svg": null
   },
   {
@@ -15251,7 +15251,7 @@
       "durch Kunststoffabdeckungen geschützt sein."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ101). Die als fachlich korrekt festgelegte Musterlösung lautet: „möglichst gut geschirmt sein.“.",
+    "erklaerung": "Richtig ist: „möglichst gut geschirmt sein“.\n\nJede Leitung und jedes Gehäuse, das HF-Ströme führt, wirkt als Sende- und Empfangsantenne. Gute Schirmung hält die Felder im Gerät und verhindert, dass Störungen hinein- oder hinausgelangen.\n\nFallstricke: Nicht geerdet zu sein ist keine Schirmmaßnahme und widerspricht dem HF-Konzept. Über das Stromversorgungsnetz geerdet zu sein verteilt die HF-Ströme im Netz und vergrößert den Störkreis. Kunststoffabdeckungen schützen vor Berührung, schirmen aber kein elektromagnetisches Feld.",
     "bild_svg": null
   },
   {
@@ -15266,7 +15266,7 @@
       "Sie bieten an, das örtlich zuständige Hauptzollamt zu benachrichtigen."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NJ102). Die als fachlich korrekt festgelegte Musterlösung lautet: „Sie bieten höflich an, die erforderlichen Prüfungen in die Wege zu leiten.“.",
+    "erklaerung": "Richtig ist: „Sie bieten höflich an, die erforderlichen Prüfungen in die Wege zu leiten“.\n\nStörungen in der Nachbarschaft klärt man sachlich und kooperativ. Wer selbst sendet, ist dafür verantwortlich, die Ursache prüfen zu lassen, und ein freundliches Angebot führt schneller zur Lösung als jede Zuständigkeitsdebatte.\n\nFallstricke: Der Hinweis, hierfür nicht zuständig zu sein, ist falsch, denn die Prüfung der eigenen Aussendungen liegt beim Betreiber. Den Nachbarn vorab auf seine eigene Einrichtung zu verweisen ist eine Vorverurteilung ohne Untersuchung. Das örtlich zuständige Hauptzollamt ist die falsche Stelle; für Funkstörungen ist die Bundesnetzagentur zuständig.",
     "bild_svg": null
   },
   {
@@ -15311,7 +15311,7 @@
       "nur kapazitive Auskopplungen enthalten."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK101). Die als fachlich korrekt festgelegte Musterlösung lautet: „gut abgeschirmt werden.“.",
+    "erklaerung": "Richtig ist: HF-Stufen sollten „gut abgeschirmt werden“.\n\nHF-Stufen führen die höchsten Wechselspannungen und sind die stärkste Störquelle im Gerät. Abschirmung schließt das Feld ein und verhindert, dass Hochfrequenz auf benachbarte Stufen gelangt oder das Gerät verlässt.\n\nFallstricke: Eine besonders abgeschirmte Masseleitung allein genügt nicht, denn die Stufe selbst bleibt offen. In Kunststoff eingehüllt zu werden schirmt nicht, denn Kunststoff ist für elektromagnetische Felder durchlässig. Nur kapazitive Auskopplungen zu enthalten wäre kein Vorteil, sondern ein Nachteil, weil jede Kapazität HF auf benachbarte Stufen übersprechen lässt.",
     "bild_svg": null
   },
   {
@@ -15326,7 +15326,7 @@
       "sollte der Sender mit der Abwasserleitung im Haus verbunden werden."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Offizielle BNetzA-Prüfungsfrage (NK102). Die als fachlich korrekt festgelegte Musterlösung lautet: „sollten alle Einrichtungen mit einer guten HFErdung versehen werden.“.",
+    "erklaerung": "Richtig ist die Option „sollten alle Einrichtungen mit einer guten HF-Erdung versehen werden“.\n\nEine gute HF-Erdung ist kurz, niederohmig und breitbandig; sie führt die Hochfrequenz definiert zurück, senkt Mantelwellen und verringert die Abstrahlung von Gehäusen und Kabeln. Deshalb gehört sie an alle Teile der Amateurfunkstelle.\n\nFallstricke: Alle hochohmigen Erdverbindungen zu entfernen ist nur eine halbe Maßnahme, denn damit fehlt noch immer die gute HF-Erdung. Die Verbindung des Senders mit der Wasserleitung oder mit der Abwasserleitung verteilt die HF im ganzen Haus, nutzt bei Kunststoffrohren nichts und kann den Schutzpotentialausgleich stören.",
     "bild_svg": null
   },
   {
