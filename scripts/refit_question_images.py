@@ -123,14 +123,21 @@ def compute_clip(page, q_bbox, qid):
     # Fragetextzeile beginnen (sonst wandert Text mit ins Bild).
     if band_draw:
         d_top = min(d.y0 for d in band_draw)
-        # Ende des Fragetextes = letzte Zeile oberhalb der Grafik, die mit Satzzeichen endet.
-        # Die Frage kann mehrzeilig sein (NC403 bricht um und ist eingerueckt), Beschriftungen
-        # mitten in der Spalte (z. B. "0,3 A" bei NB505) enden dagegen nie mit Satzzeichen.
+        # Ende des Fragetextes bestimmen. Die Frage kann mehrzeilig sein; Folgezeilen sind
+        # gegenueber der ID-Zeile um die Breite der ID eingerueckt (NC403: x0 102.8 statt 70.9,
+        # EB309: 344 statt 311.8). Beschriftungen mitten in der Spalte liegen deutlich weiter
+        # rechts (NB505 "0,3 A" bei x=427) und gehoeren zur Grafik.
         cand = [(bb2, t2) for bb2, t2 in lines
                 if (bb2.x0 < COL_SPLIT) == left and bb2.y0 >= q_bbox.y0 - 1
                 and bb2.y1 <= d_top + 0.5]
-        punct = [bb2 for bb2, t2 in cand if t2.rstrip().endswith(('?', '.', ':', '!'))]
-        if punct:
+        eingerueckt = [bb2 for bb2, t2 in cand if bb2.x0 <= q_bbox.x0 + 35]
+        punct = [bb2 for bb2, t2 in cand
+                 if t2.rstrip().endswith(('?', '.', ':', '!')) and bb2.x0 <= q_bbox.x0 + 35]
+        if eingerueckt:
+            q_bottom = max(bb2.y1 for bb2 in eingerueckt)
+            if punct:
+                q_bottom = max(q_bottom, max(bb2.y1 for bb2 in punct))
+        elif punct:
             q_bottom = max(bb2.y1 for bb2 in punct)
         else:
             q_bottom = q_bbox.y1
@@ -148,8 +155,9 @@ def compute_clip(page, q_bbox, qid):
         return None
     els = band_draw + band_words
     x0 = max(cx0, min(e.x0 for e in els) - PAD)
-    # oben hoechstens bis knapp an die Fragezeile heran (kein Fragetext im Bild)
-    y0 = max(q_bottom - 0.5, min(e.y0 for e in els) - PAD)
+    # Oberkante: Rand uber dem obersten Element, aber nie oberhalb des Fragetext-Endes
+    # (sonst wandert die letzte Fragezeile mit ins Bild; EB103-Label beginnt exakt dort)
+    y0 = max(q_bottom, min(e.y0 for e in els) - PAD)
     x1 = min(cx1, max(e.x1 for e in els) + PAD)
     y1 = min(bottom, max(e.y1 for e in els) + PAD)
     return fitz.Rect(x0, y0, x1, y1)
