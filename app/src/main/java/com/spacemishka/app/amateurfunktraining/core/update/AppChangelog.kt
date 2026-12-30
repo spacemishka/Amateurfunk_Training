@@ -26,6 +26,14 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.15",
+            title = "Grafiken vollständig",
+            features = listOf(
+                "Schaltbilder und Diagramme zeigen jetzt alle Beschriftungen: Anschlussnummern, Achsenwerte, Strompfeile und Bauteilnamen wurden am Bildrand abgeschnitten – zum Beispiel bei NC403, NE208, NB505, EB103 und EB309.",
+                "Dafür werden die Grafiken neu aus dem Prüfungs-PDF gerendert; der Bildausschnitt ergibt sich jetzt aus dem tatsächlichen Inhalt statt aus der Zeichnungsliste des PDF, und der Fragetext bleibt außen vor."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.14",
             title = "Schnellerer Update-Hinweis",
             features = listOf(
