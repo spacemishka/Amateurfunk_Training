@@ -14,9 +14,13 @@ import com.spacemishka.app.amateurfunktraining.ui.theme.RadioBlue
 fun UpdateAvailableDialog(
     release: GitHubRelease,
     currentVersion: String,
-    onOpenRelease: () -> Unit,
+    onDownload: () -> Unit,
     onDismiss: () -> Unit
 ) {
+    // Direkt-Download nur anbieten, wenn zum Flavor passendes APK-Asset gelöst wurde;
+    // sonst auf die Release-Seite verweisen.
+    val hasDirectApk = release.apkUrl != null
+
     AlertDialog(
         onDismissRequest = onDismiss,
         icon = {
@@ -31,12 +35,12 @@ fun UpdateAvailableDialog(
             Text(
                 "Version ${release.tagName} ist auf GitHub erschienen.\n" +
                 "Installiert ist Version $currentVersion.\n\n" +
-                "Das Release-APK lädst du dir auf der GitHub-Seite herunter."
+                "Die Änderungen zeigt die App nach dem Update unter \"Was ist neu\"."
             )
         },
         confirmButton = {
-            TextButton(onClick = onOpenRelease) {
-                Text("Zum Release")
+            TextButton(onClick = onDownload) {
+                Text(if (hasDirectApk) "APK herunterladen" else "Zum Release")
             }
         },
         dismissButton = {

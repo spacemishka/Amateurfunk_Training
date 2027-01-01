@@ -544,14 +544,15 @@ fun AmateurfunkApp(
         )
     }
 
-    // Hinweis auf neue GitHub-Version (nur auf dem Home-Bildschirm, max. 1x pro Tag geprueft)
+    // Hinweis auf neue GitHub-Version (nur auf dem Home-Bildschirm, max. 1x pro Stunde geprueft)
     val update = availableUpdate
     if (update != null && currentScreen == Screen.Home && !showOnboardingDialog && !showWhatsNewDialog) {
         UpdateAvailableDialog(
             release = update,
             currentVersion = UpdateCheckManager.installedVersion(),
-            onOpenRelease = {
-                val intent = Intent(Intent.ACTION_VIEW, Uri.parse(update.htmlUrl))
+            onDownload = {
+                val url = update.apkUrl ?: update.htmlUrl
+                val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                 appContext.startActivity(intent)
             },
