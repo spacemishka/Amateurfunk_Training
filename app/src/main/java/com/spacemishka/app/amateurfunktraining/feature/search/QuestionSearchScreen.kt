@@ -129,7 +129,7 @@ fun QuestionSearchScreen(
                     }
                 },
                 actions = {
-                    if (state.query.isNotEmpty() || state.selectedCategory != null || state.onlyBookmarked || state.onlyMistakes || state.onlyWithImage || state.selectedLeitnerBox != null) {
+                    if (state.query.isNotEmpty() || state.selectedCategory != null || state.onlyBookmarked || state.onlyMistakes || state.onlyWithImage || state.onlyCalculationProblems || state.selectedLeitnerBox != null) {
                         IconButton(
                             onClick = {
                                 viewModel.clearFilters()
@@ -287,6 +287,18 @@ fun QuestionSearchScreen(
                     selected = state.onlyWithImage,
                     onClick = { viewModel.toggleOnlyWithImage() },
                     label = { Text("📷 Mit Grafik") },
+                    shape = RoundedCornerShape(10.dp),
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = RadioBlue.copy(alpha = 0.2f),
+                        selectedLabelColor = RadioBlue
+                    )
+                )
+
+                // Nur Rechenaufgaben (mit vorgerechneter Loesung)
+                FilterChip(
+                    selected = state.onlyCalculationProblems,
+                    onClick = { viewModel.toggleOnlyCalculationProblems() },
+                    label = { Text("🧮 Rechenaufgaben") },
                     shape = RoundedCornerShape(10.dp),
                     colors = FilterChipDefaults.filterChipColors(
                         selectedContainerColor = RadioBlue.copy(alpha = 0.2f),

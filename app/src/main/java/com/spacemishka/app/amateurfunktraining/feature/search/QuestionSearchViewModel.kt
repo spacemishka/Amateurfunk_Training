@@ -73,6 +73,17 @@ class QuestionSearchViewModel(
         applyFilterAndSearch()
     }
 
+    fun toggleOnlyCalculationProblems() {
+        _uiState.update { it.copy(onlyCalculationProblems = !it.onlyCalculationProblems) }
+        applyFilterAndSearch()
+    }
+
+    fun setOnlyCalculationProblems(enabled: Boolean) {
+        if (_uiState.value.onlyCalculationProblems == enabled) return
+        _uiState.update { it.copy(onlyCalculationProblems = enabled) }
+        applyFilterAndSearch()
+    }
+
     fun onLeitnerBoxSelected(box: Int?) {
         _uiState.update {
             it.copy(selectedLeitnerBox = if (it.selectedLeitnerBox == box) null else box)
@@ -112,6 +123,7 @@ class QuestionSearchViewModel(
                 onlyBookmarked = false,
                 onlyMistakes = false,
                 onlyWithImage = false,
+                onlyCalculationProblems = false,
                 selectedLeitnerBox = null
             )
         }
@@ -135,8 +147,9 @@ class QuestionSearchViewModel(
                 val matchesMistakes = !currentState.onlyMistakes || ((progress?.errorCount ?: 0) >= 1)
                 val matchesImage = !currentState.onlyWithImage || (!q.imageSvg.isNullOrBlank())
                 val matchesLeitner = currentState.selectedLeitnerBox == null || ((progress?.leitnerBox ?: 1) == currentState.selectedLeitnerBox)
+                val matchesCalculation = !currentState.onlyCalculationProblems || q.isCalculationProblem
 
-                matchesBookmark && matchesMistakes && matchesImage && matchesLeitner
+                matchesBookmark && matchesMistakes && matchesImage && matchesLeitner && matchesCalculation
             }
 
             // Category counts for current query and active filters (excluding category selection)
@@ -146,7 +159,8 @@ class QuestionSearchViewModel(
                 val matchesMistakes = !currentState.onlyMistakes || ((progress?.errorCount ?: 0) >= 1)
                 val matchesImage = !currentState.onlyWithImage || (!q.imageSvg.isNullOrBlank())
                 val matchesLeitner = currentState.selectedLeitnerBox == null || ((progress?.leitnerBox ?: 1) == currentState.selectedLeitnerBox)
-                matchesBookmark && matchesMistakes && matchesImage && matchesLeitner
+                val matchesCalculation = !currentState.onlyCalculationProblems || q.isCalculationProblem
+                matchesBookmark && matchesMistakes && matchesImage && matchesLeitner && matchesCalculation
             }
 
             val counts = mutableMapOf<Category?, Int>()

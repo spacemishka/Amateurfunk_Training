@@ -16,6 +16,7 @@ data class QuestionSearchUiState(
     val onlyBookmarked: Boolean = false,
     val onlyMistakes: Boolean = false,
     val onlyWithImage: Boolean = false,
+    val onlyCalculationProblems: Boolean = false,
     val selectedLeitnerBox: Int? = null,
     val results: List<QuestionSearchResultItem> = emptyList(),
     val expandedQuestionIds: Set<String> = emptySet(),

@@ -110,6 +110,7 @@ fun HomeScreen(
     onOpenMorse: () -> Unit = {},
     onOpenOnboarding: () -> Unit = {},
     onOpenSearch: () -> Unit = {},
+    onOpenCalculationLearn: () -> Unit = {},
     onOpenPrefixQuiz: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
@@ -276,6 +277,13 @@ fun HomeScreen(
                                 )
                             }
 
+                            // Berechnungs-Erklärungen: Lösungen nachschlagen & lernen
+                            item {
+                                CalculationExplanationsCard(
+                                    onOpen = onOpenCalculationLearn
+                                )
+                            }
+
                             item {
                                 Spacer(modifier = Modifier.height(16.dp))
                             }
@@ -404,6 +412,13 @@ fun HomeScreen(
                         CalculationTrainingCard(
                             calculationCount = state.calculationCount,
                             onStart = { onSelectPracticeMode(PracticeMode.CalculationProblems) }
+                        )
+                    }
+
+                    // Berechnungs-Erklärungen: Lösungen nachschlagen & lernen
+                    item {
+                        CalculationExplanationsCard(
+                            onOpen = onOpenCalculationLearn
                         )
                     }
 
@@ -891,6 +906,70 @@ private fun CalculationTrainingCard(
                     } else {
                         "Rechenaufgaben gezielt üben"
                     },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(20.dp)
+            )
+        }
+    }
+}
+
+@Composable
+private fun CalculationExplanationsCard(
+    onOpen: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpen)
+            .semantics {
+                contentDescription = "Berechnungs-Erklärungen: Lösungen nachschlagen und in Ruhe lernen"
+            },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.35f)
+        )
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(MaterialTheme.colorScheme.secondary.copy(alpha = 0.15f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Filled.MenuBook,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.secondary,
+                    modifier = Modifier.size(24.dp)
+                )
+            }
+
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    text = "Berechnungs-Erklärungen",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                )
+                Text(
+                    text = "Rechenaufgaben nachschlagen & in Ruhe lernen",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

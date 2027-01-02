@@ -296,6 +296,11 @@ fun AmateurfunkApp(
                     showOnboardingDialog = true
                 },
                 onOpenSearch = {
+                    questionSearchViewModel.setOnlyCalculationProblems(false)
+                    currentScreen = Screen.QuestionSearch()
+                },
+                onOpenCalculationLearn = {
+                    questionSearchViewModel.setOnlyCalculationProblems(true)
                     currentScreen = Screen.QuestionSearch()
                 }
             )
