@@ -6231,7 +6231,7 @@
     "frage_text": "Die Polarisation einer elektromagnetischen Welle ist durch die Richtung ...",
     "antworten": [
       "des elektrischen Feldes (Vektor des E-Feldes) bestimmt.",
-      "des unmittelbaren Nahfeldes (𝜆/4-Bereich) bestimmt.",
+      "des unmittelbaren Nahfeldes (λ/4-Bereich) bestimmt.",
       "der Ausbreitung (S-Vektor/Poynting-Vektor) bestimmt.",
       "des magnetischen Nordpols (relativ zur Antenne) bestimmt."
     ],
@@ -6318,7 +6318,7 @@
     "id": "EB311",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Wellenlänge 𝜆 entspricht in etwa die Frequenz 1,84 MHz im Freiraum?",
+    "frage_text": "Welcher Wellenlänge λ entspricht in etwa die Frequenz 1,84 MHz im Freiraum?",
     "antworten": [
       "61,3 m",
       "163 m",
@@ -6333,7 +6333,7 @@
     "id": "EB312",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Wellenlänge 𝜆 entspricht in etwa die Frequenz 𝑓 = 21 MHz?",
+    "frage_text": "Welcher Wellenlänge λ entspricht in etwa die Frequenz f = 21 MHz?",
     "antworten": [
       "12,86 m",
       "6,43 m",
@@ -6348,7 +6348,7 @@
     "id": "EB313",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Wellenlänge 𝜆 entspricht in etwa die Frequenz 28,5 MHz im Freiraum?",
+    "frage_text": "Welcher Wellenlänge λ entspricht in etwa die Frequenz 28,5 MHz im Freiraum?",
     "antworten": [
       "15,0 m",
       "9,49 m",
@@ -6363,7 +6363,7 @@
     "id": "EB314",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Frequenz 𝑓 entspricht in etwa eine Wellenlänge von 80,0 m im Freiraum?",
+    "frage_text": "Welcher Frequenz f entspricht in etwa eine Wellenlänge von 80,0 m im Freiraum?",
     "antworten": [
       "3,65 MHz",
       "3,57 MHz",
@@ -6378,7 +6378,7 @@
     "id": "EB315",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welche Frequenz entspricht in etwa einer Wellenlänge 𝜆 von 30 mm im Freiraum?",
+    "frage_text": "Welche Frequenz entspricht in etwa einer Wellenlänge λ von 30 mm im Freiraum?",
     "antworten": [
       "10 GHz",
       "100 MHz",
@@ -6393,7 +6393,7 @@
     "id": "EB316",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Eine Wellenlänge 𝜆 von 10 cm im Freiraum entspricht in etwa einer Frequenz von ...",
+    "frage_text": "Eine Wellenlänge λ von 10 cm im Freiraum entspricht in etwa einer Frequenz von ...",
     "antworten": [
       "10 GHz.",
       "1 GHz.",
@@ -6498,7 +6498,7 @@
     "id": "EB407",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb4",
-    "frage_text": "Wie groß ist der Spitzen-Spitzen-Wert (𝑈ss) der in der Abbildung dargestellten Spannung?",
+    "frage_text": "Wie groß ist der Spitzen-Spitzen-Wert (U_ss) der in der Abbildung dargestellten Spannung?",
     "antworten": [
       "4 V",
       "10 V",
@@ -6618,12 +6618,12 @@
     "id": "EB504",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb5",
-    "frage_text": "An einem Widerstand 𝑅 wird die elektrische Leistung 𝑃 in Wärme umgesetzt. Sie kennen die Größen 𝑃 und 𝑅. Nach welcher der Formeln können Sie die Spannung ermitteln, die an dem Widerstand 𝑅 anliegt?",
+    "frage_text": "An einem Widerstand R wird die elektrische Leistung P in Wärme umgesetzt. Sie kennen die Größen P und R. Nach welcher der Formeln können Sie die Spannung ermitteln, die an dem Widerstand R anliegt?",
     "antworten": [
-      "𝑈=",
-      "𝑈= 𝑃 𝑅",
-      "𝑈= 𝑃⋅𝑅",
-      "𝑈= 𝑅⋅𝑃 √ 𝑃 𝑅"
+      "U = √(P / R)",
+      "U = P / R",
+      "U = √(P · R)",
+      "U = R · P"
     ],
     "richtige_antwort": 2,
     "erklaerung": "Richtig ist: U = √(P·R). Sie ziehen also die Wurzel aus dem Produkt von Leistung und Widerstand.\n\nHerleitung: Aus P = U²/R folgt durch Umstellen U² = P·R und daraus U = √(P·R). Der Weg führt also über die quadratische Leistungsformel; mit dem Ohmschen Gesetz allein kommen Sie nicht weiter, weil der Strom unbekannt ist.\n\nFallstricke: Die reine Multiplikation P·R ergibt schon von den Einheiten her keine Spannung. Die übrigen Angebote sind Mischformen, in denen Widerstand und Leistung vertauscht sind oder die Wurzel nur an einer der beiden Größen hängt.",
@@ -6635,10 +6635,10 @@
     "topic_id": "top_technik_eb5",
     "frage_text": "In welcher Antwort sind alle dargestellten Zusammenhänge zwischen Strom, Spannung, Widerstand und Leistung richtig?",
     "antworten": [
-      "𝐼= 𝑃⋅𝑅 √ √ 𝑃 𝑅",
-      "𝐼= 𝑃⋅𝑅",
-      "𝐼= 𝑃⋅𝑅 √ √ 𝑃 𝑅; 𝑈=",
-      "𝐼= 𝑃⋅𝑅; 𝑈= √ √ 𝑅 𝑃; 𝑈="
+      "I = √(P / R); U = √(P · R)",
+      "I = √(P · R); U = √(P / R)",
+      "I = √(R / P); U = √(P · R)",
+      "I = √P / R; U = √P · R"
     ],
     "richtige_antwort": 0,
     "erklaerung": "Richtig ist: I = √(P/R) und U = √(P·R).\n\nBeide Ausdrücke sind Umstellungen der Leistungsformel P = U²/R = I²·R: die Spannung ergibt sich aus Leistung mal Widerstand, der Strom aus Leistung durch Widerstand, jeweils unter der Wurzel. Merkregel: Für die Spannung steht der größere Widerstand im Zähler, für den Strom im Nenner.\n\nFallstricke: I = P·R ist falsch, weil Leistung mal Widerstand keinen Strom ergibt. Die anderen Angebote enthalten solche Produkte oder einen vertauschten Bruch, bei dem Widerstand und Leistung unter der Wurzel die Plätze tauschen; dort stimmt dann eine der dargestellten Beziehungen nicht.",
@@ -6650,13 +6650,13 @@
     "topic_id": "top_technik_eb5",
     "frage_text": "In welcher Antwort sind alle dargestellten Zusammenhänge zwischen Widerstand, Leistung, Spannung und Strom richtig?",
     "antworten": [
-      "𝑅= 𝑃 𝑈2 ; 𝑅= 𝑃⋅𝐼2",
-      "𝑅= 𝑈2 𝑃; 𝑅= 𝑃⋅𝐼2",
-      "𝑅= 𝑈2 ⋅𝐼; 𝑅= 𝑃 𝐼2",
-      "𝑅= 𝑈2 𝑃; 𝑅= 𝑃 𝐼2"
+      "R = P / U²; R = P · I²",
+      "R = U² / P; R = P · I²",
+      "R = U² · I; R = P / I²",
+      "R = U² / P; R = P / I²"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Richtig ist: 𝑅= 𝑈2 𝑃; 𝑅= 𝑃 𝐼2 — also R = U²/P und R = P/I².\n\nAus P = U²/R wird durch Umstellen R = U²/P, aus P = I²·R wird R = P/I². Merkregel: Die quadrierte Größe (Spannung oder Strom) liefert immer den Zähler; die Leistung steht beim Weg über die Spannung im Nenner, beim Weg über den Strom im Zähler.\n\nFallstricke: R = P/U² vertauscht Zähler und Nenner. R = P·I² multipliziert mit dem Stromquadrat, statt dadurch zu teilen. R = U²·I verknüpft Spannung und Strom ohne Bezug zur Leistung und ist ebenfalls keine Widerstandsformel.",
+    "erklaerung": "Richtig ist: R = U² / P; R = P / I².\n\nAus P = U²/R wird durch Umstellen R = U²/P, aus P = I²·R wird R = P/I². Merkregel: Die quadrierte Größe (Spannung oder Strom) liefert immer den Zähler; die Leistung steht beim Weg über die Spannung im Nenner, beim Weg über den Strom im Zähler.\n\nFallstricke: R = P/U² vertauscht Zähler und Nenner. R = P·I² multipliziert mit dem Stromquadrat, statt dadurch zu teilen. R = U²·I verknüpft Spannung und Strom ohne Bezug zur Leistung und ist ebenfalls keine Widerstandsformel.",
     "bild_svg": null
   },
   {
@@ -7608,7 +7608,7 @@
     "id": "EC521",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec5",
-    "frage_text": "Eine unbelastete Z-Diode soll eine 13,8 V Betriebsspannung auf 5 V stabilisieren. Dabei soll ein Strom von 30 mA durch die Z-Diode fließen. Der Ausgang der Schaltung soll nicht belastet werden. Berechnen Sie den Wert des Vorwiderstands. +13,8 V +5 V 𝑅V 𝐼Z 𝑈1 𝑈Z 0 V",
+    "frage_text": "Eine unbelastete Z-Diode soll eine 13,8 V Betriebsspannung auf 5 V stabilisieren. Dabei soll ein Strom von 30 mA durch die Z-Diode fließen. Der Ausgang der Schaltung soll nicht belastet werden. Berechnen Sie den Wert des Vorwiderstands. +13,8 V +5 V R_V I_Z U1 U_Z 0 V",
     "antworten": [
       "ca. 460 Ω",
       "ca. 293 Ω",
@@ -7773,7 +7773,7 @@
     "id": "EC610",
     "kategorie": "Technik",
     "topic_id": "top_technik_ec6",
-    "frage_text": "Wie groß muss die Spannung 𝑈𝐵𝐸 in etwa sein, sodass sich der Transistor im leitenden Betriebszustand befindet?",
+    "frage_text": "Wie groß muss die Spannung U_BE in etwa sein, sodass sich der Transistor im leitenden Betriebszustand befindet?",
     "antworten": [
       "0,6 V oder −0,6 V",
       "0 V",
@@ -7863,37 +7863,37 @@
     "id": "ED101",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf, wenn 𝑅1 = 5-mal so groß ist wie 𝑅2?",
+    "frage_text": "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf, wenn R1 = 5-mal so groß ist wie R2?",
     "antworten": [
-      "𝑈1 = 5 ⋅𝑈2",
-      "𝑈1 = 6 ⋅𝑈2",
-      "𝑈1 = 𝑈2 6",
-      "𝑈1 = 𝑈2 5"
+      "U1 = 5 · U2",
+      "U1 = 6 · U2",
+      "U1 = U2 / 6",
+      "U1 = U2 / 5"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: 𝑈1 = 5 ⋅𝑈2.\n\nRechnung: In Reihe fließt durch beide Widerstände derselbe Strom, und nach dem Ohmschen Gesetz gilt U = R ⋅ I. Damit verhalten sich die Teilspannungen wie die Widerstände: U1 / U2 = R1 / R2 = 5, also U1 = 5 ⋅ U2. Am fünffachen Widerstand liegt die fünffache Spannung.\n\nFallstricke: 𝑈1 = 6 ⋅𝑈2 addiert fälschlich eins zum Faktor, statt ihn zu übernehmen. 𝑈1 = 𝑈2 6 und 𝑈1 = 𝑈2 5 vertauschen die Richtung und machen die Spannung am größeren Widerstand kleiner.",
+    "erklaerung": "Richtig ist: U1 = 5 · U2.\n\nRechnung: In Reihe fließt durch beide Widerstände derselbe Strom, und nach dem Ohmschen Gesetz gilt U = R ⋅ I. Damit verhalten sich die Teilspannungen wie die Widerstände: U1 / U2 = R1 / R2 = 5, also U1 = 5 ⋅ U2. Am fünffachen Widerstand liegt die fünffache Spannung.\n\nFallstricke: U1 = 6 · U2 addiert fälschlich eins zum Faktor, statt ihn zu übernehmen. U1 = U2 / 6 und U1 = U2 / 5 vertauschen die Richtung und machen die Spannung am größeren Widerstand kleiner.",
     "bild_svg": "question_images/ED101.png"
   },
   {
     "id": "ED102",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf, wenn 𝑅1 = 1 6 von 𝑅2 ist?",
+    "frage_text": "Wie teilt sich die Spannung an zwei in Reihe geschalteten Widerständen auf, wenn R1 = 1/6 von R2 ist?",
     "antworten": [
-      "𝑈1 = 5 ⋅𝑈2",
-      "𝑈1 = 6 ⋅𝑈2",
-      "𝑈1 = 𝑈2 5",
-      "𝑈1 = 𝑈2 6"
+      "U1 = 5 · U2",
+      "U1 = 6 · U2",
+      "U1 = U2 / 5",
+      "U1 = U2 / 6"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Richtig ist: 𝑈1 = 𝑈2 6, also ein Sechstel der Spannung von R2.\n\nRechnung: In Reihe ist der Strom gleich, deshalb gilt U1 / U2 = R1 / R2 = 1/6. R1 ist nur ein Sechstel so groß wie R2, folglich fällt an ihm auch nur ein Sechstel der Spannung ab.\n\nFallstricke: 𝑈1 = 6 ⋅𝑈2 und 𝑈1 = 5 ⋅𝑈2 drehen das Verhältnis um und lassen die Spannung am kleineren Widerstand größer werden. 𝑈1 = 𝑈2 5 setzt ein Fünftel an die Stelle des Sechstels.",
+    "erklaerung": "Richtig ist: U1 = U2 / 6, also ein Sechstel der Spannung von R2.\n\nRechnung: In Reihe ist der Strom gleich, deshalb gilt U1 / U2 = R1 / R2 = 1/6. R1 ist nur ein Sechstel so groß wie R2, folglich fällt an ihm auch nur ein Sechstel der Spannung ab.\n\nFallstricke: U1 = 6 · U2 und U1 = 5 · U2 drehen das Verhältnis um und lassen die Spannung am kleineren Widerstand größer werden. U1 = U2 / 5 setzt ein Fünftel an die Stelle des Sechstels.",
     "bild_svg": "question_images/ED102.png"
   },
   {
     "id": "ED103",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Die Gesamtspannung 𝑈 an folgendem Spannungsteiler beträgt 9 V. Die Widerstände haben die Werte 𝑅1 = 10 kΩ und 𝑅2 = 20 kΩ. Wie groß ist die Teilspannung 𝑈2?",
+    "frage_text": "Die Gesamtspannung U an folgendem Spannungsteiler beträgt 9 V. Die Widerstände haben die Werte R1 = 10 kΩ und R2 = 20 kΩ. Wie groß ist die Teilspannung U2?",
     "antworten": [
       "6,0 V",
       "7,5 V",
@@ -7908,7 +7908,7 @@
     "id": "ED104",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Zwei Widerstände mit 𝑅1 = 100 Ω und 𝑅2 = 400 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
+    "frage_text": "Zwei Widerstände mit R1 = 100 Ω und R2 = 400 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
     "antworten": [
       "4 Ω",
       "80 Ω",
@@ -7923,7 +7923,7 @@
     "id": "ED105",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Zwei Widerstände mit 𝑅1 = 50 Ω und 𝑅2 = 200 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
+    "frage_text": "Zwei Widerstände mit R1 = 50 Ω und R2 = 200 Ω sind parallel geschaltet. Wie groß ist der Gesamtwiderstand?",
     "antworten": [
       "250 Ω",
       "4 Ω",
@@ -7968,7 +7968,7 @@
     "id": "ED108",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 500 Ω und 𝑅3 = 1 kΩ 𝑅1 𝑅2 𝑅3",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: R1 = 500 Ω, R2 = 500 Ω und R3 = 1 kΩ R1 R2 R3",
     "antworten": [
       "1 kΩ",
       "2 kΩ",
@@ -7983,7 +7983,7 @@
     "id": "ED109",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 1,5 kΩ und 𝑅3 = 2 kΩ 𝑅1 𝑅2 𝑅3",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: R1 = 500 Ω, R2 = 1,5 kΩ und R3 = 2 kΩ R1 R2 R3",
     "antworten": [
       "4 kΩ",
       "2 kΩ",
@@ -7998,7 +7998,7 @@
     "id": "ED110",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 500 Ω, 𝑅2 = 1000 Ω und 𝑅3 = 1 kΩ 𝑅1 𝑅3 𝑅2",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: R1 = 500 Ω, R2 = 1000 Ω und R3 = 1 kΩ R1 R3 R2",
     "antworten": [
       "2,5 kΩ",
       "5,1 kΩ",
@@ -8013,7 +8013,7 @@
     "id": "ED111",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: 𝑅1 = 1 kΩ, 𝑅2 = 2000 Ω und 𝑅3 = 2 kΩ 𝑅1 𝑅3 𝑅2",
+    "frage_text": "Wie groß ist der Gesamtwiderstand der Schaltung? Gegeben: R1 = 1 kΩ, R2 = 2000 Ω und R3 = 2 kΩ R1 R3 R2",
     "antworten": [
       "2 kΩ",
       "2,5 kΩ",
@@ -8028,7 +8028,7 @@
     "id": "ED112",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand dieser Schaltung, wenn 𝑅1 = 1 kΩ, 𝑅2 = 3 kΩ und 𝑅3 = 1500 Ω betragen?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand dieser Schaltung, wenn R1 = 1 kΩ, R2 = 3 kΩ und R3 = 1500 Ω betragen?",
     "antworten": [
       "2 kΩ",
       "1 kΩ",
@@ -8043,7 +8043,7 @@
     "id": "ED113",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Wie groß ist der Gesamtwiderstand dieser Schaltung, wenn 𝑅1 = 10 kΩ, 𝑅2 = 2,5 kΩ, 𝑅3 = 500 Ω und 𝑅4 = 600 Ω betragen?",
+    "frage_text": "Wie groß ist der Gesamtwiderstand dieser Schaltung, wenn R1 = 10 kΩ, R2 = 2,5 kΩ, R3 = 500 Ω und R4 = 600 Ω betragen?",
     "antworten": [
       "13,6 kΩ",
       "1 kΩ",
@@ -8103,7 +8103,7 @@
     "id": "ED117",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Drei Kondensatoren mit den Kapazitäten 𝐶1 = 0,1 µF, 𝐶2 = 150 nF und 𝐶3 = 50 000 pF werden parallel geschaltet. Wie groß ist die Gesamtkapazität?",
+    "frage_text": "Drei Kondensatoren mit den Kapazitäten C1 = 0,1 µF, C2 = 150 nF und C3 = 50 000 pF werden parallel geschaltet. Wie groß ist die Gesamtkapazität?",
     "antworten": [
       "0,3 µF",
       "0,255 µF",
@@ -8178,7 +8178,7 @@
     "id": "ED122",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Welche Gesamtkapazität hat diese Schaltung, wenn 𝐶1 = 2 µF, 𝐶2 = 1 µF und 𝐶3 = 1 µF betragen?",
+    "frage_text": "Welche Gesamtkapazität hat diese Schaltung, wenn C1 = 2 µF, C2 = 1 µF und C3 = 1 µF betragen?",
     "antworten": [
       "1,0 µF",
       "2,5 µF",
@@ -8208,7 +8208,7 @@
     "id": "ED124",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Welche Gesamtkapazität hat diese Schaltung, wenn 𝐶1 = 200 nF, 𝐶2 = 100 nF und 𝐶3 = 100 000 pF betragen?",
+    "frage_text": "Welche Gesamtkapazität hat diese Schaltung, wenn C1 = 200 nF, C2 = 100 nF und C3 = 100 000 pF betragen?",
     "antworten": [
       "100 nF",
       "250 nF",
@@ -8508,7 +8508,7 @@
     "id": "ED304",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed3",
-    "frage_text": "Welchen Verlauf hat die Spannung 𝑈?",
+    "frage_text": "Welchen Verlauf hat die Spannung U?",
     "antworten": [
       "Option A",
       "Option D",
@@ -9785,13 +9785,13 @@
     "topic_id": "top_technik_eg1",
     "frage_text": "Eine Drahtantenne für den Amateurfunk im KW-Bereich ...",
     "antworten": [
-      "muss genau 𝜆/4 lang sein.",
-      "muss eine Länge von 3/4 𝜆 haben.",
+      "muss genau λ/4 lang sein.",
+      "muss eine Länge von 3/4 λ haben.",
       "kann grundsätzlich eine beliebige Länge haben.",
-      "muss unbedingt 𝜆/2 lang sein."
+      "muss unbedingt λ/2 lang sein."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Richtig ist: Eine Drahtantenne für den Amateurfunk im KW-Bereich kann grundsätzlich eine beliebige Länge haben.\n\nEntscheidend ist nicht die Länge des Drahtes, sondern die Anpassung: Ein Anpassgerät am Fußpunkt transformiert die Impedanz der Antenne auf den Wellenwiderstand der Speiseleitung. Deshalb lassen sich auch Längen betreiben, die keinem ganzzahligen Verhältnis zur Wellenlänge entsprechen. Wer auf ein Anpassglied verzichtet, muss die Länge dagegen passend zur Frequenz wählen.\n\nFallstricke: 𝜆/4, 𝜆/2 und 3/4 𝜆 sind zwar übliche Maße für Dipol, Faltdipol oder Vertikalantenne, aber keine Bedingung für eine Drahtantenne. Die Aussagen, der Draht müsse genau 𝜆/4 lang sein, unbedingt 𝜆/2 lang sein oder eine Länge von 3/4 𝜆 haben, beschreiben Sonderfälle mit Resonanz und Anpassung, nicht die Regel.",
+    "erklaerung": "Richtig ist: Eine Drahtantenne für den Amateurfunk im KW-Bereich kann grundsätzlich eine beliebige Länge haben.\n\nEntscheidend ist nicht die Länge des Drahtes, sondern die Anpassung: Ein Anpassgerät am Fußpunkt transformiert die Impedanz der Antenne auf den Wellenwiderstand der Speiseleitung. Deshalb lassen sich auch Längen betreiben, die keinem ganzzahligen Verhältnis zur Wellenlänge entsprechen. Wer auf ein Anpassglied verzichtet, muss die Länge dagegen passend zur Frequenz wählen.\n\nFallstricke: λ/4, λ/2 und 3/4 λ sind zwar übliche Maße für Dipol, Faltdipol oder Vertikalantenne, aber keine Bedingung für eine Drahtantenne. Die Aussagen, der Draht müsse genau λ/4 lang sein, unbedingt λ/2 lang sein oder eine Länge von 3/4 λ haben, beschreiben Sonderfälle mit Resonanz und Anpassung, nicht die Regel.",
     "bild_svg": null
   },
   {
@@ -9830,13 +9830,13 @@
     "topic_id": "top_technik_eg1",
     "frage_text": "Welche Antennenform eignet sich für Sendebetrieb und weist dabei im Nahfeld ein starkes magnetisches Feld auf?",
     "antworten": [
-      "Eine magnetische Ringantenne mit einem Umfang von etwa 𝜆/10",
+      "Eine magnetische Ringantenne mit einem Umfang von etwa λ/10",
       "Eine Ferritstabantenne",
       "Ein Faltdipol",
       "Eine Cubical-Quad-Antenne"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: Eine magnetische Ringantenne mit einem Umfang von etwa 𝜆/10.\n\nBei einer Schleife, deren Umfang deutlich kleiner als eine Wellenlänge ist, fließt der Strom nahezu in Phase, und im Nahfeld dominiert das magnetische Feld. Der Umfang von etwa 𝜆/10 ist der übliche Kompromiss zwischen Baugröße und Wirkungsgrad. Solche Rahmen sind schmalbandig und müssen auf die Sendefrequenz abgestimmt werden.\n\nFallstricke: Die Ferritstabantenne ist eine kleine Empfangsantenne und erzeugt beim Senden kein starkes magnetisches Nahfeld. Der Faltdipol und die Cubical-Quad-Antenne haben Abmessungen in der Größenordnung einer halben bis ganzen Wellenlänge und strahlen als elektrische Antennen, nicht als magnetische Schleife.",
+    "erklaerung": "Richtig ist: Eine magnetische Ringantenne mit einem Umfang von etwa λ/10.\n\nBei einer Schleife, deren Umfang deutlich kleiner als eine Wellenlänge ist, fließt der Strom nahezu in Phase, und im Nahfeld dominiert das magnetische Feld. Der Umfang von etwa λ/10 ist der übliche Kompromiss zwischen Baugröße und Wirkungsgrad. Solche Rahmen sind schmalbandig und müssen auf die Sendefrequenz abgestimmt werden.\n\nFallstricke: Die Ferritstabantenne ist eine kleine Empfangsantenne und erzeugt beim Senden kein starkes magnetisches Nahfeld. Der Faltdipol und die Cubical-Quad-Antenne haben Abmessungen in der Größenordnung einer halben bis ganzen Wellenlänge und strahlen als elektrische Antennen, nicht als magnetische Schleife.",
     "bild_svg": null
   },
   {
@@ -9873,7 +9873,7 @@
     "id": "EG108",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Warum ist eine 5/8-𝜆-Antenne besser als eine 𝜆/4-Antenne für VHF-UHF-Mobilbetrieb geeignet? Sie ...",
+    "frage_text": "Warum ist eine 5/8-λ-Antenne besser als eine λ/4-Antenne für VHF-UHF-Mobilbetrieb geeignet? Sie ...",
     "antworten": [
       "hat mehr Gewinn.",
       "verträgt mehr Leistung.",
@@ -9881,14 +9881,14 @@
       "ist weniger störanfällig."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: Sie hat mehr Gewinn.\n\nBeim 5/8-𝜆-Strahler wird die Leistung in einen flacheren vertikalen Winkel gebündelt als bei einem Viertelwellenstrahler, dadurch steigt der Gewinn in waagerechter Richtung. Für Mobilbetrieb auf VHF und UHF ist das günstig, weil flach abgestrahlte Wellen weiter tragen. Der Preis dafür ist eine kleinere Keule direkt über der Antenne.\n\nFallstricke: Leistungsverträglichkeit, Störanfälligkeit und Montageaufwand hängen von Bauart, Material und Einbauort ab, nicht von der elektrischen Länge des Strahlers. Die längere 5/8-𝜆-Antenne ist mechanisch sogar schwerer zu montieren als eine 𝜆/4-Antenne und verträgt nicht automatisch mehr Leistung.",
+    "erklaerung": "Richtig ist: Sie hat mehr Gewinn.\n\nBeim 5/8-λ-Strahler wird die Leistung in einen flacheren vertikalen Winkel gebündelt als bei einem Viertelwellenstrahler, dadurch steigt der Gewinn in waagerechter Richtung. Für Mobilbetrieb auf VHF und UHF ist das günstig, weil flach abgestrahlte Wellen weiter tragen. Der Preis dafür ist eine kleinere Keule direkt über der Antenne.\n\nFallstricke: Leistungsverträglichkeit, Störanfälligkeit und Montageaufwand hängen von Bauart, Material und Einbauort ab, nicht von der elektrischen Länge des Strahlers. Die längere 5/8-λ-Antenne ist mechanisch sogar schwerer zu montieren als eine λ/4-Antenne und verträgt nicht automatisch mehr Leistung.",
     "bild_svg": null
   },
   {
     "id": "EG109",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Berechnen Sie die elektrische Länge eines 5/8 𝜆 langen Vertikalstrahlers für das 10 m-Band (28,5 MHz).",
+    "frage_text": "Berechnen Sie die elektrische Länge eines 5/8 λ langen Vertikalstrahlers für das 10 m-Band (28,5 MHz).",
     "antworten": [
       "5,26 m",
       "3,29 m",
@@ -9911,7 +9911,7 @@
       "zwei Wellenlängen."
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: Die Drahtlänge eines Faltdipols entspricht einer Wellenlänge.\n\nDer Faltdipol besteht aus zwei parallelen Drähten von je 𝜆/2 Länge, die an den Enden miteinander verbunden sind; der Draht wird also einmal hin und einmal zurück geführt. Zusammen ergibt das eine Drahtlänge von einer Wellenlänge, während die Antenne selbst 𝜆/2 lang ist. Gespeist wird in der Mitte eines der beiden Leiter.\n\nFallstricke: Eine Halbwellenlänge ist die Drahtlänge des einfachen Dipols, nicht des Faltdipols. Zwei oder vier Wellenlängen Draht ergeben ein viel zu langes Gebilde, das nicht mehr als Faltdipol mit seinen typischen Eigenschaften arbeitet.",
+    "erklaerung": "Richtig ist: Die Drahtlänge eines Faltdipols entspricht einer Wellenlänge.\n\nDer Faltdipol besteht aus zwei parallelen Drähten von je λ/2 Länge, die an den Enden miteinander verbunden sind; der Draht wird also einmal hin und einmal zurück geführt. Zusammen ergibt das eine Drahtlänge von einer Wellenlänge, während die Antenne selbst λ/2 lang ist. Gespeist wird in der Mitte eines der beiden Leiter.\n\nFallstricke: Eine Halbwellenlänge ist die Drahtlänge des einfachen Dipols, nicht des Faltdipols. Zwei oder vier Wellenlängen Draht ergeben ein viel zu langes Gebilde, das nicht mehr als Faltdipol mit seinen typischen Eigenschaften arbeitet.",
     "bild_svg": null
   },
   {
@@ -10162,11 +10162,11 @@
     "antworten": [
       "Groundplane",
       "Faltdipol",
-      "mittengespeister 𝜆/2-Dipol",
+      "mittengespeister λ/2-Dipol",
       "Lang-Yagi-Uda"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: Groundplane.\n\nSymmetrisch heißt: die Antenne wird an beiden Anschlüssen gleich gegen Erde betrieben. Das gilt für den Dipol, den Faltdipol und auch für eine Yagi-Uda, deren Elemente Dipole sind. Die Groundplane ist dagegen unsymmetrisch: der eine Pol liegt am senkrechten Strahler, der andere an der waagerechten Radialfläche.\n\nFallstricke: Der Faltdipol ist ebenso symmetrisch wie der mittengespeiste 𝜆/2-Dipol; beide werden über eine symmetrische Speiseleitung oder einen Balun angepasst. Auch eine Lang-Yagi-Uda besteht aus Dipolelementen und gehört damit zu den symmetrischen Antennen.",
+    "erklaerung": "Richtig ist: Groundplane.\n\nSymmetrisch heißt: die Antenne wird an beiden Anschlüssen gleich gegen Erde betrieben. Das gilt für den Dipol, den Faltdipol und auch für eine Yagi-Uda, deren Elemente Dipole sind. Die Groundplane ist dagegen unsymmetrisch: der eine Pol liegt am senkrechten Strahler, der andere an der waagerechten Radialfläche.\n\nFallstricke: Der Faltdipol ist ebenso symmetrisch wie der mittengespeiste λ/2-Dipol; beide werden über eine symmetrische Speiseleitung oder einen Balun angepasst. Auch eine Lang-Yagi-Uda besteht aus Dipolelementen und gehört damit zu den symmetrischen Antennen.",
     "bild_svg": null
   },
   {
@@ -10248,7 +10248,7 @@
     "id": "EG219",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg2",
-    "frage_text": "Eine 𝜆/2-Vertikalantenne erzeugt ...",
+    "frage_text": "Eine λ/2-Vertikalantenne erzeugt ...",
     "antworten": [
       "zirkulare Polarisation.",
       "einen hohen Abstrahlwinkel.",
@@ -10256,7 +10256,7 @@
       "einen flachen Abstrahlwinkel."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Richtig ist: einen flachen Abstrahlwinkel.\n\nEine senkrechte 𝜆/2-Antenne steht hoch über Grund, ihre Welle überlagert sich mit der Bodenreflexion; dadurch wird die Energie in flache Winkel gedrückt. Kleine Abstrahlwinkel bedeuten große Reichweite, weil die Welle der Erdkrümmung weniger schnell folgt als bei steiler Abstrahlung.\n\nFallstricke: Zirkulare und elliptische Polarisation entstehen mit gekreuzten oder helixförmigen Strahlern, nicht mit einem senkrechten Dipol; der strahlt vertikal polarisiert. Ein hoher Abstrahlwinkel gehört zu niedrig aufgehängten oder stark verkürzten Vertikalantennen ohne wirksames Gegengewicht.",
+    "erklaerung": "Richtig ist: einen flachen Abstrahlwinkel.\n\nEine senkrechte λ/2-Antenne steht hoch über Grund, ihre Welle überlagert sich mit der Bodenreflexion; dadurch wird die Energie in flache Winkel gedrückt. Kleine Abstrahlwinkel bedeuten große Reichweite, weil die Welle der Erdkrümmung weniger schnell folgt als bei steiler Abstrahlung.\n\nFallstricke: Zirkulare und elliptische Polarisation entstehen mit gekreuzten oder helixförmigen Strahlern, nicht mit einem senkrechten Dipol; der strahlt vertikal polarisiert. Ein hoher Abstrahlwinkel gehört zu niedrig aufgehängten oder stark verkürzten Vertikalantennen ohne wirksames Gegengewicht.",
     "bild_svg": null
   },
   {
@@ -10371,7 +10371,7 @@
     "frage_text": "Wann ist eine Speiseleitung unsymmetrisch?",
     "antworten": [
       "Wenn die hin- und zurücklaufende Leistung verschieden sind.",
-      "Wenn die Länge nicht einem Vielfachen von 𝜆/2 entspricht.",
+      "Wenn die Länge nicht einem Vielfachen von λ/2 entspricht.",
       "Wenn die beiden Leiter unterschiedlich geformt sind, z. B. Koaxialkabel.",
       "Wenn sie außerhalb ihrer Resonanzfrequenz betrieben wird."
     ],
@@ -10608,7 +10608,7 @@
     "id": "EG404",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg4",
-    "frage_text": "Die Darstellung zeigt die bei Ankopplung eines Koaxialkabels an eine Antenne auftretenden Ströme. Wie wird der mit 𝐼3 bezeichnete Strom genannt?",
+    "frage_text": "Die Darstellung zeigt die bei Ankopplung eines Koaxialkabels an eine Antenne auftretenden Ströme. Wie wird der mit I3 bezeichnete Strom genannt?",
     "antworten": [
       "Mantelstrom",
       "Rückwärtsstrom",
@@ -10700,13 +10700,13 @@
     "topic_id": "top_technik_eg5",
     "frage_text": "Nach welcher der Antworten kann die EIRP berechnet werden?",
     "antworten": [
-      "𝑃EIRP = (𝑃Sender −𝑃Verluste) + 𝐺Antenne, bezogen auf einen Halbwellendipol",
-      "𝑃EIRP = (𝑃Sender −𝑃Verluste) + 𝐺Antenne, bezogen auf einen isotropen Strahler",
-      "𝑃EIRP = (𝑃Sender −𝑃Verluste) ⋅𝐺Antenne, bezogen auf einen isotropen Strahler",
-      "𝑃EIRP = (𝑃Sender ⋅𝑃Verluste) ⋅𝐺Antenne, bezogen auf einen Halbwellendipol"
+      "P_EIRP = (P_Sender −P_Verluste) + G_Antenne, bezogen auf einen Halbwellendipol",
+      "P_EIRP = (P_Sender −P_Verluste) + G_Antenne, bezogen auf einen isotropen Strahler",
+      "P_EIRP = (P_Sender −P_Verluste) ⋅G_Antenne, bezogen auf einen isotropen Strahler",
+      "P_EIRP = (P_Sender ⋅P_Verluste) ⋅G_Antenne, bezogen auf einen Halbwellendipol"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Richtig ist: 𝑃EIRP = (𝑃Sender −𝑃Verluste) ⋅𝐺Antenne, bezogen auf einen isotropen Strahler.\n\nRechnung: Von der Senderleistung werden zuerst die Verluste der Zuleitung abgezogen, die verbleibende Leistung wird mit dem Gewinn der Antenne multipliziert. Der Bezug auf den isotropen Strahler gehört zur EIRP. Merksatz: Verluste abziehen, Gewinn multiplizieren.\n\nFallstricke: Das Pluszeichen addiert Leistung und Gewinn und vermischt damit die Einheiten. 𝑃Sender ⋅𝑃Verluste multipliziert die Verluste, statt sie abzuziehen. Der Bezug auf einen Halbwellendipol beschreibt die ERP und nicht die EIRP.",
+    "erklaerung": "Richtig ist: P_EIRP = (P_Sender − P_Verluste) ⋅G_Antenne, bezogen auf einen isotropen Strahler.\n\nRechnung: Von der Senderleistung werden zuerst die Verluste der Zuleitung abgezogen, die verbleibende Leistung wird mit dem Gewinn der Antenne multipliziert. Der Bezug auf den isotropen Strahler gehört zur EIRP. Merksatz: Verluste abziehen, Gewinn multiplizieren.\n\nFallstricke: Das Pluszeichen addiert Leistung und Gewinn und vermischt damit die Einheiten. P_Sender ⋅ P_Verluste multipliziert die Verluste, statt sie abzuziehen. Der Bezug auf einen Halbwellendipol beschreibt die ERP und nicht die EIRP.",
     "bild_svg": null
   },
   {
@@ -11391,12 +11391,12 @@
     "frage_text": "Wie ermittelt man die Resonanzfrequenz eines Schwingkreises? Man ermittelt sie ...",
     "antworten": [
       "mit einem Digital-Multimeter in der Stellung Frequenzmessung.",
-      "durch Messung von 𝐿 und 𝐶 und Berechnung oder z. B. mit einem vektoriellen Netzwerkanalysator (VNA).",
+      "durch Messung von L und C und Berechnung oder z. B. mit einem vektoriellen Netzwerkanalysator (VNA).",
       "mit einem Frequenzmesser oder einem Oszilloskop.",
       "mit Hilfe der S-Meter-Anzeige bei Anschluss des Schwingkreises an den Empfängereingang."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: „durch Messung von 𝐿 und 𝐶 und Berechnung oder z. B. mit einem vektoriellen Netzwerkanalysator (VNA)“. Die Resonanzfrequenz folgt allein aus Induktivität und Kapazität: f = 1 / (2 · π · √(L · C)).\n\nMisst man L und C einzeln und setzt sie in die Formel ein, braucht der Schwingkreis nicht einmal zu schwingen. Ein VNA findet die Resonanz direkt, weil er die Impedanz über der Frequenz durchstimmt und das Minimum beziehungsweise den Nulldurchgang des Blindanteils anzeigt.\n\nFallstricke: Ein Digital-Multimeter in der Stellung Frequenzmessung braucht ein vorhandenes Signal und kann einen ruhenden Schwingkreis nicht messen. Frequenzmesser und Oszilloskop benötigen ebenfalls eine schwingende Quelle. Die S-Meter-Anzeige am Empfängereingang ist ein grobes, von der Auskopplung abhängiges Maß und keine Resonanzmessung.",
+    "erklaerung": "Richtig ist: „durch Messung von L und C und Berechnung oder z. B. mit einem vektoriellen Netzwerkanalysator (VNA)“. Die Resonanzfrequenz folgt allein aus Induktivität und Kapazität: f = 1 / (2 · π · √(L · C)).\n\nMisst man L und C einzeln und setzt sie in die Formel ein, braucht der Schwingkreis nicht einmal zu schwingen. Ein VNA findet die Resonanz direkt, weil er die Impedanz über der Frequenz durchstimmt und das Minimum beziehungsweise den Nulldurchgang des Blindanteils anzeigt.\n\nFallstricke: Ein Digital-Multimeter in der Stellung Frequenzmessung braucht ein vorhandenes Signal und kann einen ruhenden Schwingkreis nicht messen. Frequenzmesser und Oszilloskop benötigen ebenfalls eine schwingende Quelle. Die S-Meter-Anzeige am Empfängereingang ist ein grobes, von der Auskopplung abhängiges Maß und keine Resonanzmessung.",
     "bild_svg": null
   },
   {
@@ -13008,7 +13008,7 @@
     "id": "NB302",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Frequenz 𝑓 entspricht in etwa eine Wellenlänge von 2,08 m im Freiraum?",
+    "frage_text": "Welcher Frequenz f entspricht in etwa eine Wellenlänge von 2,08 m im Freiraum?",
     "antworten": [
       "437 MHz",
       "149 MHz",
@@ -13023,7 +13023,7 @@
     "id": "NB303",
     "kategorie": "Technik",
     "topic_id": "top_technik_eb3",
-    "frage_text": "Welcher Wellenlänge 𝜆 entspricht in etwa eine Frequenz von 433,500 MHz im Freiraum?",
+    "frage_text": "Welcher Wellenlänge λ entspricht in etwa eine Frequenz von 433,500 MHz im Freiraum?",
     "antworten": [
       "0,69 m",
       "58,0 cm",
@@ -13130,13 +13130,13 @@
     "topic_id": "top_technik_eb5",
     "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
     "antworten": [
-      "𝑅= 𝑈⋅𝐼",
-      "𝑈= 𝑅⋅𝐼",
-      "𝑅= 𝐼 𝑈",
-      "𝐼= 𝑅⋅𝑈"
+      "R = U · I",
+      "U = R · I",
+      "R = I / U",
+      "I = R · U"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: 𝑈= 𝑅⋅𝐼 — also U = R·I.\n\nDas ist das Ohmsche Gesetz in der Form für den Spannungsabfall: Spannung gleich Widerstand mal Strom. Anschaulich: U ist das Produkt aus R und I.\n\nFallstricke: R = U·I ist die Leistungsformel und liefert deshalb keinen Widerstand. R = I/U vertauscht Zähler und Nenner; richtig wäre R = U/I. I = R·U multipliziert die beiden Größen, statt den Strom als Quotienten aus Spannung und Widerstand zu bilden.",
+    "erklaerung": "Richtig ist: U = R · I.\n\nDas ist das Ohmsche Gesetz in der Form für den Spannungsabfall: Spannung gleich Widerstand mal Strom. Anschaulich: U ist das Produkt aus R und I.\n\nFallstricke: R = U·I ist die Leistungsformel und liefert deshalb keinen Widerstand. R = I/U vertauscht Zähler und Nenner; richtig wäre R = U/I. I = R·U multipliziert die beiden Größen, statt den Strom als Quotienten aus Spannung und Widerstand zu bilden.",
     "bild_svg": null
   },
   {
@@ -13145,13 +13145,13 @@
     "topic_id": "top_technik_eb5",
     "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
     "antworten": [
-      "𝐼= 𝑈 𝑅",
-      "𝑅= 𝐼 𝑈",
-      "𝑅= 𝑈⋅𝐼",
-      "𝐼= 𝑅⋅𝑈"
+      "I = U / R",
+      "R = I / U",
+      "R = U · I",
+      "I = R · U"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Richtig ist: 𝐼= 𝑈 𝑅 — also I = U/R.\n\nDer Strom ergibt sich als Quotient aus Spannung und Widerstand: Je größer die Spannung, desto größer der Strom; je größer der Widerstand, desto kleiner der Strom.\n\nFallstricke: R = I/U und R = U·I sind keine Widerstandsformeln — die eine vertauscht Zähler und Nenner, die andere ist die Leistungsbeziehung P = U·I. I = R·U multipliziert, statt zu teilen, und wird deshalb mit größerem Widerstand immer größer statt kleiner.",
+    "erklaerung": "Richtig ist: I = U / R.\n\nDer Strom ergibt sich als Quotient aus Spannung und Widerstand: Je größer die Spannung, desto größer der Strom; je größer der Widerstand, desto kleiner der Strom.\n\nFallstricke: R = I/U und R = U·I sind keine Widerstandsformeln — die eine vertauscht Zähler und Nenner, die andere ist die Leistungsbeziehung P = U·I. I = R·U multipliziert, statt zu teilen, und wird deshalb mit größerem Widerstand immer größer statt kleiner.",
     "bild_svg": null
   },
   {
@@ -13160,13 +13160,13 @@
     "topic_id": "top_technik_eb5",
     "frage_text": "Welcher der nachfolgenden Ausdrücke stellt den Zusammenhang zwischen Strom, Spannung und Widerstand korrekt dar?",
     "antworten": [
-      "𝑅= 𝑈⋅𝐼",
-      "𝑅= 𝑈 𝐼",
-      "𝐼= 𝑅⋅𝑈",
-      "𝑅= 𝐼 𝑈"
+      "R = U · I",
+      "R = U / I",
+      "I = R · U",
+      "R = I / U"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: 𝑅= 𝑈 𝐼 — also R = U/I.\n\nDer Widerstand ist der Quotient aus Spannung und Strom. Merkhilfe: Spannung oben, Strom unten — so bleibt die Einheit Volt durch Ampere, also Ohm.\n\nFallstricke: R = U·I ist die Leistung und hat die Einheit Watt. R = I/U ist der Kehrwert des Widerstands, also der Leitwert. I = R·U schließlich löst das Ohmsche Gesetz nicht nach dem Widerstand auf, sondern multipliziert die Größen nur.",
+    "erklaerung": "Richtig ist: R = U / I.\n\nDer Widerstand ist der Quotient aus Spannung und Strom. Merkhilfe: Spannung oben, Strom unten — so bleibt die Einheit Volt durch Ampere, also Ohm.\n\nFallstricke: R = U·I ist die Leistung und hat die Einheit Watt. R = I/U ist der Kehrwert des Widerstands, also der Leitwert. I = R·U schließlich löst das Ohmsche Gesetz nicht nach dem Widerstand auf, sondern multipliziert die Größen nur.",
     "bild_svg": null
   },
   {
@@ -14613,7 +14613,7 @@
     "id": "NG103",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? 𝜆",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? λ",
     "antworten": [
       "Groundplane-Antenne",
       "Dipol-Antenne",
@@ -14621,7 +14621,7 @@
       "Yagi-Uda-Antenne"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: Dipol-Antenne.\n\nIm Bild ist ein gerader Strahler aus zwei gleich langen Armen dargestellt, dessen Gesamtlänge mit 𝜆/2 angegeben ist und der in der Mitte gespeist wird, erkennbar an den beiden Anschlussklemmen. Ein in der Mitte gespeister Halbwellenstrahler ist ein Dipol; die symmetrische Speisung in der Mitte gehört zum Bild dieser Antenne.\n\nFallstricke: Die Groundplane-Antenne hätte einen senkrechten Strahler mit waagerechten oder schrägen Radials am Fußpunkt. Eine endgespeiste Antenne würde an einem Ende gespeist und hätte ein Anpassglied gegen Erde. Die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen auf einem Träger.",
+    "erklaerung": "Richtig ist: Dipol-Antenne.\n\nIm Bild ist ein gerader Strahler aus zwei gleich langen Armen dargestellt, dessen Gesamtlänge mit λ/2 angegeben ist und der in der Mitte gespeist wird, erkennbar an den beiden Anschlussklemmen. Ein in der Mitte gespeister Halbwellenstrahler ist ein Dipol; die symmetrische Speisung in der Mitte gehört zum Bild dieser Antenne.\n\nFallstricke: Die Groundplane-Antenne hätte einen senkrechten Strahler mit waagerechten oder schrägen Radials am Fußpunkt. Eine endgespeiste Antenne würde an einem Ende gespeist und hätte ein Anpassglied gegen Erde. Die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen auf einem Träger.",
     "bild_svg": "question_images/NG103.png"
   },
   {
@@ -14630,13 +14630,13 @@
     "topic_id": "top_technik_eg1",
     "frage_text": "Eine Marconi-Antenne ist ...",
     "antworten": [
-      "eine 5/8-𝜆-Antenne mit abgestimmten Radials.",
-      "eine gegen Erde erregte 𝜆/4-Vertikalantenne.",
-      "eine horizontale 𝜆/2-Langdrahtantenne.",
+      "eine 5/8-λ-Antenne mit abgestimmten Radials.",
+      "eine gegen Erde erregte λ/4-Vertikalantenne.",
+      "eine horizontale λ/2-Langdrahtantenne.",
       "eine vertikale Halbwellenantenne."
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: Eine Marconi-Antenne ist eine gegen Erde erregte 𝜆/4-Vertikalantenne.\n\nBei dieser Bauform ist der senkrechte Strahler ein Viertel der Wellenlänge lang und wird am Fußpunkt gegen Erde erregt; die Erde oder ein Gegengewicht übernimmt die Rolle der zweiten Dipolhälfte. Die Antenne ist deshalb unsymmetrisch und braucht einen guten Erdübergang oder Radials.\n\nFallstricke: Eine vertikale Halbwellenantenne ist länger als 𝜆/4 und wird nicht am Fußpunkt gegen Erde erregt, sondern braucht dort eine andere Speisung. Die 5/8-𝜆-Antenne mit abgestimmten Radials ist ebenfalls länger als ein Viertel der Wellenlänge. Eine horizontale Langdrahtantenne ist keine Vertikalantenne.",
+    "erklaerung": "Richtig ist: Eine Marconi-Antenne ist eine gegen Erde erregte λ/4-Vertikalantenne.\n\nBei dieser Bauform ist der senkrechte Strahler ein Viertel der Wellenlänge lang und wird am Fußpunkt gegen Erde erregt; die Erde oder ein Gegengewicht übernimmt die Rolle der zweiten Dipolhälfte. Die Antenne ist deshalb unsymmetrisch und braucht einen guten Erdübergang oder Radials.\n\nFallstricke: Eine vertikale Halbwellenantenne ist länger als λ/4 und wird nicht am Fußpunkt gegen Erde erregt, sondern braucht dort eine andere Speisung. Die 5/8-λ-Antenne mit abgestimmten Radials ist ebenfalls länger als ein Viertel der Wellenlänge. Eine horizontale Langdrahtantenne ist keine Vertikalantenne.",
     "bild_svg": null
   },
   {
@@ -14673,7 +14673,7 @@
     "id": "NG107",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg1",
-    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? 𝜆",
+    "frage_text": "Wie wird die dargestellte Antenne bezeichnet? λ",
     "antworten": [
       "Yagi-Uda-Antenne",
       "Endgespeiste Antenne",
@@ -14681,7 +14681,7 @@
       "Dipol-Antenne"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Richtig ist: Endgespeiste Antenne.\n\nIm Bild ist ein einzelner Draht der Länge 𝜆/2 dargestellt, der an einem Ende an ein Kästchen mit der Aufschrift Anpassglied geführt wird; dieses Anpassglied liegt zwischen der Koaxialbuchse und Erde. Genau diese Speisung am Drahtende über ein Anpassglied gegen Erde heißt endgespeiste Antenne. Die Längenangabe 𝜆/2 bezieht sich dabei auf den Draht, nicht auf eine Mittelpunktspeisung.\n\nFallstricke: Bei einem Dipol wird der Strahler in der Mitte gespeist und hat zwei Arme. Die Groundplane-Antenne ist ein senkrechter Strahler mit Radials, die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen.",
+    "erklaerung": "Richtig ist: Endgespeiste Antenne.\n\nIm Bild ist ein einzelner Draht der Länge λ/2 dargestellt, der an einem Ende an ein Kästchen mit der Aufschrift Anpassglied geführt wird; dieses Anpassglied liegt zwischen der Koaxialbuchse und Erde. Genau diese Speisung am Drahtende über ein Anpassglied gegen Erde heißt endgespeiste Antenne. Die Längenangabe λ/2 bezieht sich dabei auf den Draht, nicht auf eine Mittelpunktspeisung.\n\nFallstricke: Bei einem Dipol wird der Strahler in der Mitte gespeist und hat zwei Arme. Die Groundplane-Antenne ist ein senkrechter Strahler mit Radials, die Yagi-Uda-Antenne besteht aus mehreren gestaffelten Elementen.",
     "bild_svg": "question_images/NG107.png"
   },
   {
