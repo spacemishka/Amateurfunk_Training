@@ -5750,13 +5750,13 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "0,000 42 A entspricht ...",
     "antworten": [
-      "420 ⋅106 A.",
-      "42 ⋅10−6 A.",
-      "420 ⋅10−6 A.",
-      "420 ⋅10−5 A."
+      "420 · 10⁶ A.",
+      "42 · 10⁻⁶ A.",
+      "420 · 10⁻⁶ A.",
+      "420 · 10⁻⁵ A."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 0,00042 A = 4,2·10⁻⁴ A = 420 · 10−6 A = 420 µA. Der Schritt von 10⁻⁴ auf 10⁻⁶ sind zwei Zehnerpotenzen; damit der Wert gleich bleibt, muss die Mantisse um zwei Stellen wachsen, aus 4,2 wird 420.\n\n1 mA sind 10⁻³ A, 1 µA sind 10⁻⁶ A. 0,00042 A ist also etwas weniger als ein halbes Milliampere, nämlich 0,42 mA oder 420 µA. Beide Schreibweisen beschreiben denselben Strom und unterscheiden sich nur in der Zehnerpotenz.\n\nFallstricke: „420 ⋅106 A“ setzt den Exponenten positiv und bedeutet 420 Megampere, „42 ⋅10−6 A“ verschiebt das Komma nur um eine Stelle und ergibt 42 µA, „420 ⋅10−5 A“ landet um eine Zehnerpotenz zu hoch bei 4,2 mA. Nur „420 ⋅10−6 A“ trifft den Wert 0,00042 A.",
+    "erklaerung": "Rechnung: 0,00042 A = 4,2·10⁻⁴ A = 420 · 10⁻⁶ A = 420 µA. Der Schritt von 10⁻⁴ auf 10⁻⁶ sind zwei Zehnerpotenzen; damit der Wert gleich bleibt, muss die Mantisse um zwei Stellen wachsen, aus 4,2 wird 420.\n\n1 mA sind 10⁻³ A, 1 µA sind 10⁻⁶ A. 0,00042 A ist also etwas weniger als ein halbes Milliampere, nämlich 0,42 mA oder 420 µA. Beide Schreibweisen beschreiben denselben Strom und unterscheiden sich nur in der Zehnerpotenz.\n\nFallstricke: „420 · 10⁶ A“ setzt den Exponenten positiv und bedeutet 420 Megampere, „42 · 10⁻⁶ A“ verschiebt das Komma nur um eine Stelle und ergibt 42 µA, „420 · 10⁻⁵ A“ landet um eine Zehnerpotenz zu hoch bei 4,2 mA. Nur „420 · 10⁻⁶ A“ trifft den Wert 0,00042 A.",
     "bild_svg": null
   },
   {
@@ -5765,13 +5765,13 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "0,042 A entspricht ...",
     "antworten": [
-      "42 ⋅103 A.",
-      "42 ⋅10−2 A.",
-      "42 ⋅10−1 A.",
-      "42 ⋅10−3 A."
+      "42 · 10³ A.",
+      "42 · 10⁻² A.",
+      "42 · 10⁻¹ A.",
+      "42 · 10⁻³ A."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,042 A = 4,2·10⁻² A = 42 · 10−3 A = 42 mA. Wird der Exponent um eins kleiner, wächst die Mantisse um eine Stelle: Aus 4,2·10⁻² A werden 42·10⁻³ A.\n\nDie Vorsilbe Milli steht für 10⁻³. 42 mA heißt also 42 Tausendstel Ampere, was 0,042 A entspricht. Beim Wechsel von Ampere auf Milliampere rückt das Komma um drei Stellen nach rechts.\n\nFallstricke: „42 ⋅103 A“ setzt den Exponenten positiv und ergibt 42 kA, „42 ⋅10−2 A“ wäre 0,42 A und damit zehnmal zu groß, „42 ⋅10−1 A“ sogar 4,2 A. Der häufige Fehler ist, das Komma nur um eine oder zwei Stellen zu verschieben statt um drei.",
+    "erklaerung": "Rechnung: 0,042 A = 4,2·10⁻² A = 42 · 10⁻³ A = 42 mA. Wird der Exponent um eins kleiner, wächst die Mantisse um eine Stelle: Aus 4,2·10⁻² A werden 42·10⁻³ A.\n\nDie Vorsilbe Milli steht für 10⁻³. 42 mA heißt also 42 Tausendstel Ampere, was 0,042 A entspricht. Beim Wechsel von Ampere auf Milliampere rückt das Komma um drei Stellen nach rechts.\n\nFallstricke: „42 · 10³ A“ setzt den Exponenten positiv und ergibt 42 kA, „42 · 10⁻² A“ wäre 0,42 A und damit zehnmal zu groß, „42 · 10⁻¹ A“ sogar 4,2 A. Der häufige Fehler ist, das Komma nur um eine oder zwei Stellen zu verschieben statt um drei.",
     "bild_svg": null
   },
   {
@@ -5780,13 +5780,13 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "4 200 000 Hz entspricht ...",
     "antworten": [
-      "42 ⋅10−5 Hz.",
-      "4, 2 ⋅105 Hz.",
-      "4, 2 ⋅106 Hz.",
-      "42 ⋅106 Hz."
+      "42 · 10⁻⁵ Hz.",
+      "4,2 · 10⁵ Hz.",
+      "4,2 · 10⁶ Hz.",
+      "42 · 10⁶ Hz."
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: 4 200 000 Hz = 4,2 · 106 Hz = 4,2 MHz. Die Mantisse 4,2 bleibt gleich, der Exponent 6 zählt die Stellen, um die das Komma nach links gewandert ist.\n\nDie Vorsilbe Mega steht für den Faktor 10⁶, also eine Million. In der Schreibweise mit Zehnerpotenz steht eine Zahl zwischen 1 und 10 vor der Hochzahl; bei 4 200 000 Hz liegt das Komma nach der 4, bis zur letzten Stelle sind es sechs Schritte.\n\nFallstricke: „4, 2 ⋅105 Hz“ hat eine Null zu wenig und ergibt 420 kHz, „42 ⋅106 Hz“ verschiebt das Komma und macht 42 MHz daraus, „42 ⋅10−5 Hz“ kombiniert den falschen Exponenten mit einer negativen Hochzahl. Richtig ist „4, 2 ⋅106 Hz“, also 4,2 MHz.",
+    "erklaerung": "Rechnung: 4 200 000 Hz = 4,2 · 10⁶ Hz = 4,2 MHz. Die Mantisse 4,2 bleibt gleich, der Exponent 6 zählt die Stellen, um die das Komma nach links gewandert ist.\n\nDie Vorsilbe Mega steht für den Faktor 10⁶, also eine Million. In der Schreibweise mit Zehnerpotenz steht eine Zahl zwischen 1 und 10 vor der Hochzahl; bei 4 200 000 Hz liegt das Komma nach der 4, bis zur letzten Stelle sind es sechs Schritte.\n\nFallstricke: „4,2 · 10⁵ Hz“ hat eine Null zu wenig und ergibt 420 kHz, „42 · 10⁶ Hz“ verschiebt das Komma und macht 42 MHz daraus, „42 · 10⁻⁵ Hz“ kombiniert den falschen Exponenten mit einer negativen Hochzahl. Richtig ist „4,2 · 10⁶ Hz“, also 4,2 MHz.",
     "bild_svg": null
   },
   {
@@ -5795,13 +5795,13 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "0,01 mV entspricht ...",
     "antworten": [
-      "10 ⋅10−5 V.",
-      "1 ⋅10−7 V.",
-      "0,01 ⋅103 V.",
-      "10 ⋅10−6 V."
+      "10 · 10⁻⁵ V.",
+      "1 · 10⁻⁷ V.",
+      "0,01 · 10³ V.",
+      "10 · 10⁻⁶ V."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 1 mV = 10⁻³ V, also 0,01 mV = 0,01·10⁻³ V = 10⁻⁵ V = 10 · 10−6 V = 10 µV. Die Angabe 0,01 mV ist ein Hundertstel Millivolt und damit zehn Mikrovolt.\n\nDie Vorsilben stehen in Tausenderschritten: 1 mV sind 1000 µV, 1 µV sind 1000 nV. Zwischen Milli und Mikro liegt deshalb der Faktor 1000, und 0,01 mV sind 10 µV.\n\nFallstricke: „10 ⋅10−5 V“ wäre 100 µV und damit zehnmal zu groß, „1 ⋅10−7 V“ ergibt 0,1 µV, „0,01 ⋅103 V“ lässt die Vorsilbe Milli fallen und ergibt 10 V. Der typische Fehler ist, 0,01 mV mit 0,01 V gleichzusetzen.",
+    "erklaerung": "Rechnung: 1 mV = 10⁻³ V, also 0,01 mV = 0,01·10⁻³ V = 10⁻⁵ V = 10 · 10⁻⁶ V = 10 µV. Die Angabe 0,01 mV ist ein Hundertstel Millivolt und damit zehn Mikrovolt.\n\nDie Vorsilben stehen in Tausenderschritten: 1 mV sind 1000 µV, 1 µV sind 1000 nV. Zwischen Milli und Mikro liegt deshalb der Faktor 1000, und 0,01 mV sind 10 µV.\n\nFallstricke: „10 · 10⁻⁵ V“ wäre 100 µV und damit zehnmal zu groß, „1 · 10⁻⁷ V“ ergibt 0,1 µV, „0,01 · 10³ V“ lässt die Vorsilbe Milli fallen und ergibt 10 V. Der typische Fehler ist, 0,01 mV mit 0,01 V gleichzusetzen.",
     "bild_svg": null
   },
   {
@@ -5810,20 +5810,20 @@
     "topic_id": "top_technik_ea1",
     "frage_text": "0,002 MΩ entspricht ...",
     "antworten": [
-      "2 ⋅102Ω.",
-      "20 ⋅103Ω.",
-      "2000 ⋅102Ω.",
-      "2 ⋅103Ω."
+      "2 · 10² Ω.",
+      "20 · 10³ Ω.",
+      "2000 · 10² Ω.",
+      "2 · 10³ Ω."
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: 0,002 MΩ = 0,002·10⁶ Ω = 2000 Ω = 2 · 103 Ω = 2 kΩ. Der Faktor 10⁶ der Vorsilbe Mega wird ausgeschrieben, und 2000 Ω lassen sich als 2 kΩ lesen.\n\nMega steht für 10⁶, Kilo für 10³; der Unterschied beträgt genau drei Zehnerpotenzen. Ein Tausendstel Megaohm ist deshalb ein Kiloohm, und 0,002 MΩ sind 2 kΩ oder 2000 Ω.\n\nFallstricke: „2 ⋅102Ω“ wären 200 Ω, „20 ⋅103Ω“ ergibt 20 kΩ, „2000 ⋅102Ω“ kommt auf 200 kΩ. Alle drei entstehen, wenn man Mega mit 10³ verwechselt oder die Kommastellen nicht mitzählt; richtig bleibt „2 ⋅103Ω“.",
+    "erklaerung": "Rechnung: 0,002 MΩ = 0,002·10⁶ Ω = 2000 Ω = 2 · 10³ Ω = 2 kΩ. Der Faktor 10⁶ der Vorsilbe Mega wird ausgeschrieben, und 2000 Ω lassen sich als 2 kΩ lesen.\n\nMega steht für 10⁶, Kilo für 10³; der Unterschied beträgt genau drei Zehnerpotenzen. Ein Tausendstel Megaohm ist deshalb ein Kiloohm, und 0,002 MΩ sind 2 kΩ oder 2000 Ω.\n\nFallstricke: „2 · 10² Ω“ wären 200 Ω, „20 · 10³ Ω“ ergibt 20 kΩ, „2000 · 10² Ω“ kommt auf 200 kΩ. Alle drei entstehen, wenn man Mega mit 10³ verwechselt oder die Kommastellen nicht mitzählt; richtig bleibt „2 · 10³ Ω“.",
     "bild_svg": null
   },
   {
     "id": "EA113",
     "kategorie": "Technik",
     "topic_id": "top_technik_ea1",
-    "frage_text": "2 ⋅10−7 W entspricht ...",
+    "frage_text": "2 · 10⁻⁷ W entspricht ...",
     "antworten": [
       "2 µW.",
       "200 µW.",
@@ -5838,7 +5838,7 @@
     "id": "EA114",
     "kategorie": "Technik",
     "topic_id": "top_technik_ea1",
-    "frage_text": "5 ⋅10−1 W entspricht ...",
+    "frage_text": "5 · 10⁻¹ W entspricht ...",
     "antworten": [
       "500 mW.",
       "−500 mW.",
