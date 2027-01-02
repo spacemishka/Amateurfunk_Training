@@ -6536,7 +6536,7 @@
       "8,33 MHz"
     ],
     "richtige_antwort": 2,
-    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 3 µs/Div gilt: T = 4 · 3 µs = 12 µs. Damit f = 1/T = 1 / 12 µs ≈ 83,3 kHz.\n\nDie Frequenz folgt aus der am Oszillogramm abgelesenen Periodendauer: Teilungen mal Zeit pro Teilung, dann der Kehrwert.\n\nFallstricke: 833 kHz / 83,3 MHz / 8,33 MHz sind Zehnerpotenz-Fehler (µs ↔ ms, kHz ↔ MHz).",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 3 µs/Div gilt: T = 4 · 3 µs = 12 µs. Damit f = 1/T = 1 / (12·10⁻⁶ s) = 0,0833·10⁶ 1/s = 0,0833 MHz = 83,3 kHz. Der Kehrwert von 12 µs ist 0,0833 · 1/µs, und 1/µs ist dasselbe wie 1 MHz — deshalb 0,0833 MHz, also 83,3 kHz.\n\nDie Frequenz folgt aus der am Oszillogramm abgelesenen Periodendauer: Teilungen mal Zeit pro Teilung, dann der Kehrwert.\n\nFallstricke: 833 kHz / 83,3 MHz / 8,33 MHz sind Zehnerpotenz-Fehler (µs ↔ ms, kHz ↔ MHz).",
     "bild_svg": "question_images/EB409.png"
   },
   {
@@ -6551,7 +6551,7 @@
       "20 Hz"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 5 ms/Div gilt: T = 4 · 5 ms = 20 ms. Damit f = 1/T = 1 / 20 ms = 50 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man als Teilungen mal Zeit pro Teilung am Oszillogramm ab.\n\nFallstricke: 100 Hz / 500 Hz / 20 Hz entstehen durch ms ↔ s bzw. Hz ↔ kHz Verwechslungen.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 5 ms/Div gilt: T = 4 · 5 ms = 20 ms. Damit f = 1/T = 1 / (20·10⁻³ s) = 0,05·10³ 1/s = 0,05 kHz = 50 Hz. Der Kehrwert von 20 ms ist 0,05 · 1/ms, und 1/ms ist dasselbe wie 1 kHz — deshalb 0,05 kHz, also 50 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man als Teilungen mal Zeit pro Teilung am Oszillogramm ab.\n\nFallstricke: 100 Hz / 500 Hz / 20 Hz entstehen durch ms ↔ s bzw. Hz ↔ kHz Verwechslungen.",
     "bild_svg": "question_images/EB410.png"
   },
   {
@@ -6566,7 +6566,7 @@
       "8,33 MHz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 0,03 µs/Div gilt: T = 4 · 0,03 µs = 0,12 µs. Damit f = 1/T = 1 / 0,12 µs ≈ 8,33 MHz.\n\nSo liest man das Schirmbild ab: Das Raster ist in Teilungen (Div) geteilt. Eine volle Periode liegt zwischen zwei benachbarten Hochpunkten (oder zwei Tiefpunkten bzw. zwei Nulldurchgängen in gleicher Richtung) — hier liegt der erste Hochpunkt bei der 1. Teilung, der nächste bei der 5., also 4 Teilungen. Die horizontale Angabe 0,03 µs/Div ist die Zeit pro Teilung; Teilungen mal Zeit pro Teilung ergibt T, die Frequenz ist der Kehrwert. Die vertikale Angabe 10 mV/Div ist der Ablenkfaktor für die Amplitude und für die Frequenz bedeutungslos.\n\nFallstricke: 8,33 kHz / 833 kHz / 83,3 MHz sind Zehnerpotenz-Fehler — 0,12 µs sind 0,00000012 s, der Kehrwert liegt deshalb im MHz-Bereich.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 4 horizontale Teilungen; bei 0,03 µs/Div gilt: T = 4 · 0,03 µs = 0,12 µs. Damit f = 1/T = 1 / (0,12·10⁻⁶ s) = 8,33·10⁶ 1/s = 8,33 MHz. Der Kehrwert von 0,12 µs ist 8,33 · 1/µs, und 1/µs ist dasselbe wie 1 MHz — deshalb 8,33 MHz.\n\nSo liest man das Schirmbild ab: Das Raster ist in Teilungen (Div) geteilt. Eine volle Periode liegt zwischen zwei benachbarten Hochpunkten (oder zwei Tiefpunkten bzw. zwei Nulldurchgängen in gleicher Richtung) — hier liegt der erste Hochpunkt bei der 1. Teilung, der nächste bei der 5., also 4 Teilungen. Die horizontale Angabe 0,03 µs/Div ist die Zeit pro Teilung; Teilungen mal Zeit pro Teilung ergibt T, die Frequenz ist der Kehrwert. Die vertikale Angabe 10 mV/Div ist der Ablenkfaktor für die Amplitude und für die Frequenz bedeutungslos.\n\nFallstricke: 8,33 kHz / 833 kHz / 83,3 MHz sind Zehnerpotenz-Fehler — 0,12 µs sind 0,00000012 s, der Kehrwert liegt deshalb im MHz-Bereich.",
     "bild_svg": "question_images/EB411.png"
   },
   {
@@ -11486,7 +11486,7 @@
       "250 Hz"
     ],
     "richtige_antwort": 3,
-    "erklaerung": "Rechnung: Eine Periode überstreicht 8 horizontale Teilungen; bei 0,5 ms/Div gilt: T = 8 · 0,5 ms = 4 ms. Damit f = 1/T = 1 / 4 ms = 250 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man am Oszillogramm als Teilungen pro Periode mal Zeit pro Teilung ab.\n\nFallstricke: 50 Hz / 500 Hz / 2 kHz entstehen aus ms ↔ s bzw. Teilungs-Fehlern.",
+    "erklaerung": "Rechnung: Eine Periode überstreicht 8 horizontale Teilungen; bei 0,5 ms/Div gilt: T = 8 · 0,5 ms = 4 ms. Damit f = 1/T = 1 / (4·10⁻³ s) = 0,25·10³ 1/s = 0,25 kHz = 250 Hz. Der Kehrwert von 4 ms ist 0,25 · 1/ms, und 1/ms ist dasselbe wie 1 kHz — deshalb 0,25 kHz, also 250 Hz.\n\nDie Frequenz ist der Kehrwert der Periodendauer; diese liest man am Oszillogramm als Teilungen pro Periode mal Zeit pro Teilung ab.\n\nFallstricke: 50 Hz / 500 Hz / 2 kHz entstehen aus ms ↔ s bzw. Teilungs-Fehlern.",
     "bild_svg": "question_images/EI302.png"
   },
   {
