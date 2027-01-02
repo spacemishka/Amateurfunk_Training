@@ -26,6 +26,17 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.18",
+            title = "Rechenaufgaben nachschlagen & eindeutige Formeln",
+            features = listOf(
+                "Neue Karte „Berechnungs-Erklärungen“ auf der Startseite: Sie öffnet die Fragensuche gleich gefiltert auf die 167 Rechenaufgaben. Dort klappst du eine Frage auf und liest die Lösung mit vorgerechneter Rechnung und Fallstricken in Ruhe nach — und startest von dort mit einem Tipp das Quiz. Denselben Filter findest du als Chip „🧮 Rechenaufgaben“ in der normalen Fragensuche.",
+                "Formel-Antworten sind jetzt eindeutig: Bei acht Fragen (EB504–EB506, ED101, ED102, NB501–NB503) hatten Bruchstriche und Wurzelzeichen den PDF-Import nicht überstanden — dort steht jetzt „I = √(P / R); U = √(P · R)“ statt „I= P⋅R √ √ P R“.",
+                "Zehnerpotenzen stehen jetzt hochgestellt („42 · 10⁻³ A“ statt „42 · 10-3 A“), und die mathematischen Sonderzeichen 𝑅, 𝜆, 𝐼 sind normale Buchstaben mit klarem Index (R1, U_BE, P_EIRP). Solche Fragen sind dadurch auch durchsuchbar.",
+                "Fehlende Bauteilwerte ergänzt: Bei ED121 und ED123 fehlten im Fragetext die Angaben für C1, C2 und C3 — im Bild stand nur ein Textfetzen. Die Schaltbilder sind neu gerendert, und die Rechnung bei ED123 nennt jetzt die konkreten Werte.",
+                "Erklärungen rechnen zu Ende: Bei den Oszillogramm-Fragen EB409, EB410, EB411 und EI302 steht der Einheitenschritt (1 / 12 µs = 0,0833 MHz = 83,3 kHz), und EK108 erklärt, woher die 30 in s = √(30 · EIRP) / E kommt."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.17",
             title = "Update-Prüfung ohne Falsch-Alarm",
             features = listOf(
