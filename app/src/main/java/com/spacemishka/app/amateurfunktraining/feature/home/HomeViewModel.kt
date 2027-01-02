@@ -29,6 +29,8 @@ data class HomeUiState(
     val dueLeitnerCount: Int = 0,
     val bookmarkCount: Int = 0,
     val problemCount: Int = 0,
+    /** Anzahl echter Rechenaufgaben (erklaerung enthaelt "Rechnung:"). */
+    val calculationCount: Int = 0,
     val examReadiness: ExamReadiness? = null,
     val lastExamEntry: ExamHistoryEntry? = null,
     val latestExamMistakeIds: List<String> = emptyList(),
@@ -87,6 +89,7 @@ class HomeViewModel(
                 val dueCount = progressRepository.getDueLeitnerQuestionIds().size
                 val bookmarkCount = progressRepository.getBookmarkedQuestionIds().size
                 val problemCount = progressRepository.getProblemQuestionIds().size
+                val calculationCount = questionRepository.getAllQuestions().count { it.isCalculationProblem }
                 val readiness = examRepository?.getReadiness()
                 val recentHistory = examRepository?.getRecentExamResults(1)
                 val mistakes = examRepository?.getLatestWrongQuestionIds(50) ?: emptyList()
@@ -99,6 +102,7 @@ class HomeViewModel(
                         dueLeitnerCount = dueCount,
                         bookmarkCount = bookmarkCount,
                         problemCount = problemCount,
+                        calculationCount = calculationCount,
                         examReadiness = readiness,
                         lastExamEntry = recentHistory?.firstOrNull(),
                         latestExamMistakeIds = mistakes,

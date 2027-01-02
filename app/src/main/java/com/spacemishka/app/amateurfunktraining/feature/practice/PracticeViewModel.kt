@@ -62,6 +62,9 @@ class PracticeViewModel(
                     is PracticeMode.TopicQuestions -> {
                         questionRepository.getQuestionsByTopic(mode.topicId)
                     }
+                    is PracticeMode.CalculationProblems -> {
+                        allQuestions.filter { it.isCalculationProblem }
+                    }
                     is PracticeMode.SearchResults -> {
                         val questionsMap = allQuestions.associateBy { it.id }
                         val ordered = mode.questionIds.mapNotNull { questionsMap[it] }

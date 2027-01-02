@@ -17,6 +17,7 @@ sealed interface PracticeMode {
             is DueLeitner -> "DUE_LEITNER"
             is Bookmarks -> "BOOKMARKS"
             is ProblemQuestions -> "PROBLEM_QUESTIONS"
+            is CalculationProblems -> "CALCULATION_PROBLEMS"
             is ExamMistakes -> "EXAM_MISTAKES:${questionIds.hashCode()}"
             is TopicQuestions -> "TOPIC:$topicId"
             is SearchResults -> "SEARCH:$query"
@@ -36,6 +37,15 @@ sealed interface PracticeMode {
 
     data object ProblemQuestions : PracticeMode {
         override val title: String = "Problemfragen"
+    }
+
+    /**
+     * Berechnungstraining: bündelt alle echten Rechenaufgaben
+     * (Question.isCalculationProblem) für gezieltes Üben mit
+     * Schritt-für-Schritt-Erklärungen.
+     */
+    data object CalculationProblems : PracticeMode {
+        override val title: String = "Berechnungstraining"
     }
 
     data class ExamMistakes(

@@ -268,6 +268,14 @@ fun HomeScreen(
                                 )
                             }
 
+                            // Berechnungstraining: alle Rechenaufgaben gebündelt
+                            item {
+                                CalculationTrainingCard(
+                                    calculationCount = state.calculationCount,
+                                    onStart = { onSelectPracticeMode(PracticeMode.CalculationProblems) }
+                                )
+                            }
+
                             item {
                                 Spacer(modifier = Modifier.height(16.dp))
                             }
@@ -388,6 +396,14 @@ fun HomeScreen(
                             problemCount = state.problemCount,
                             onSelectBookmarks = { onSelectPracticeMode(PracticeMode.Bookmarks) },
                             onSelectProblems = { onSelectPracticeMode(PracticeMode.ProblemQuestions) }
+                        )
+                    }
+
+                    // Berechnungstraining: alle Rechenaufgaben gebündelt
+                    item {
+                        CalculationTrainingCard(
+                            calculationCount = state.calculationCount,
+                            onStart = { onSelectPracticeMode(PracticeMode.CalculationProblems) }
                         )
                     }
 
@@ -817,6 +833,75 @@ private fun SpecialTrainingRow(
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun CalculationTrainingCard(
+    calculationCount: Int,
+    onStart: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .clickable(onClick = onStart)
+            .semantics {
+                contentDescription = "Berechnungstraining: $calculationCount Rechenaufgaben üben"
+            },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.3f)
+        )
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(CircleShape)
+                    .background(RadioBlue.copy(alpha = 0.15f)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Calculate,
+                    contentDescription = null,
+                    tint = RadioBlue,
+                    modifier = Modifier.size(24.dp)
+                )
+            }
+
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    text = "Berechnungstraining",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                )
+                Text(
+                    text = if (calculationCount > 0) {
+                        "$calculationCount Rechenaufgaben mit Schritt-für-Schritt-Lösung"
+                    } else {
+                        "Rechenaufgaben gezielt üben"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(20.dp)
+            )
         }
     }
 }

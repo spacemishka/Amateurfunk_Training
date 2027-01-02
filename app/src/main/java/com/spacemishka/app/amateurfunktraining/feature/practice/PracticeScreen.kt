@@ -560,6 +560,7 @@ private fun EmptyPracticeView(
     val (title, description) = when (mode) {
         is PracticeMode.Bookmarks -> Pair("Keine Lesezeichen gemerkt", "Markiere Fragen während der Übung mit dem Lesezeichen-Symbol, um sie hier gezielt zu wiederholen.")
         is PracticeMode.ProblemQuestions -> Pair("Keine Problemfragen vorhanden", "Fragen, die du 2-mal oder öfter falsch beantwortest, landen automatisch in dieser Liste.")
+        is PracticeMode.CalculationProblems -> Pair("Keine Rechenaufgaben gefunden", "Für das Berechnungstraining sind aktuell keine Fragen verfügbar.")
         is PracticeMode.DueLeitner -> Pair("Keine fälligen Fragen heute", "Großartig! Du hast alle heute fälligen Leitner-Wiederholungen bereits abgeschlossen.")
         is PracticeMode.CategoryMode -> Pair("Keine Fragen gefunden", "Für dieses Fach sind aktuell keine Fragen verfügbar.")
         is PracticeMode.ExamMistakes -> Pair("Keine Fehlfragen vorhanden", "In der letzten Prüfungssimulation gab es keine Fehlfragen oder alle wurden gemeistert.")

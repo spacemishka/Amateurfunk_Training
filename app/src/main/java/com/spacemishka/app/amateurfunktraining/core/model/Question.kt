@@ -55,6 +55,13 @@ data class Question(
         get() = explanation.isNotBlank() &&
             !explanation.startsWith(PLACEHOLDER_EXPLANATION_PREFIX)
 
+    /**
+     * True fuer echte Rechenaufgaben. Diese tragen im Feld erklaerung einen
+     * "Rechnung:"-Abschnitt mit der durchgerechneten Loesung samt Fallstricken.
+     */
+    val isCalculationProblem: Boolean
+        get() = explanation.contains("Rechnung:")
+
     companion object {
         const val PLACEHOLDER_EXPLANATION_PREFIX = "Offizielle BNetzA-Prüfungsfrage"
     }
