@@ -532,7 +532,7 @@
     "kategorie": "ANTENNEN_EMV",
     "titel": "Feldstärke im Fernfeld",
     "formel": "E = √(30 · P · G) / d",
-    "beschreibung": "E = Feldstärke, P = in die Antenne eingekoppelte Leistung (W), G = Antennengewinn (Bezug Halbwellendipol), d = Entfernung (m). Gilt für die Freiraumausbreitung im Fernfeld ab d > λ/(2π).",
+    "beschreibung": "E = Feldstärke (V/m), P = in die Antenne eingekoppelte Leistung (W), G = Antennengewinn als Faktor bezogen auf den Kugelstrahler (isotrop), also 10^(G[dBi]/10) — ein Dipol hat 2,15 dBi = Faktor 1,64; P · G ist die EIRP. d = Entfernung (m). Gilt für die Freiraumausbreitung im Fernfeld ab d > λ/(2π). Die 30 ist 120π / 4π: Leistungsdichte EIRP / (4π · d²) gleichgesetzt mit E² / (120π Ω).",
     "variablen": [
       {
         "symbol": "E",
@@ -546,7 +546,7 @@
       },
       {
         "symbol": "G",
-        "name": "Antennengewinn",
+        "name": "Antennengewinn (Faktor, Bezug isotrop)",
         "einheit": "–"
       },
       {
@@ -560,6 +560,6 @@
       "d = √(30 · P · G) / E"
     ],
     "beispiel": "P = 100 W, G = 1,64, d = 1 km: E = √(30 · 100 · 1,64) / 1000 = √4920 / 1000 ≈ 70 mV/m.",
-    "pruefungs_tipp": "Im Fernfeld fällt die Feldstärke umgekehrt proportional mit der Entfernung (1/d) – Verdopplung der Entfernung halbiert E."
+    "pruefungs_tipp": "Im Fernfeld fällt die Feldstärke umgekehrt proportional mit der Entfernung (1/d) – Verdopplung der Entfernung halbiert E. Die 30 in der Formel ist 120π / 4π und gilt für die EIRP (Gewinn in dBi); mit ERP (Bezug Dipol) wäre der Faktor 30 · 1,64 ≈ 49,2."
   }
 ]

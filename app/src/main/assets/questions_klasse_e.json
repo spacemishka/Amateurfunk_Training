@@ -10758,7 +10758,7 @@
     "id": "EG506",
     "kategorie": "Technik",
     "topic_id": "top_technik_eg5",
-    "frage_text": "Ein Sender mit 75 W Ausgangsleistung ist über eine Antennenleitung, die 2,15 dB (Faktor 1, 64) Kabelverluste hat, an eine Dipol-Antenne angeschlossen. Welche EIRP wird von der Antenne maximal abgestrahlt?",
+    "frage_text": "Ein Sender mit 75 W Ausgangsleistung ist über eine Antennenleitung, die 2,15 dB (Faktor 1,64) Kabelverluste hat, an eine Dipol-Antenne angeschlossen. Welche EIRP wird von der Antenne maximal abgestrahlt?",
     "antworten": [
       "45,7 W",
       "60,6 W",
@@ -12408,7 +12408,7 @@
     "id": "EK108",
     "kategorie": "Technik",
     "topic_id": "top_technik_ek1",
-    "frage_text": "Sie möchten den Personenschutz-Sicherheitsabstand für die Antenne Ihrer Amateurfunkstelle für das 10 m-Band und das Modulationsverfahren FM berechnen. Der Grenzwert im Fall des Personenschutzes beträgt 28 V/m. Sie betreiben eine Yagi-Uda-Antenne mit einem Gewinn von 7, 5 dBd. Die Antenne wird von einem Sender mit einer Leistung von 100 W über ein langes Koaxialkabel gespeist. Die Kabeldämpfung beträgt 1,5 dB. Wie groß muss der Sicherheitsabstand sein?",
+    "frage_text": "Sie möchten den Personenschutz-Sicherheitsabstand für die Antenne Ihrer Amateurfunkstelle für das 10 m-Band und das Modulationsverfahren FM berechnen. Der Grenzwert im Fall des Personenschutzes beträgt 28 V/m. Sie betreiben eine Yagi-Uda-Antenne mit einem Gewinn von 7,5 dBd. Die Antenne wird von einem Sender mit einer Leistung von 100 W über ein langes Koaxialkabel gespeist. Die Kabeldämpfung beträgt 1,5 dB. Wie groß muss der Sicherheitsabstand sein?",
     "antworten": [
       "5,0 m",
       "2,5 m",
@@ -12416,7 +12416,7 @@
       "20,7 m"
     ],
     "richtige_antwort": 0,
-    "erklaerung": "Rechnung: Zuerst die Leistung am Antennenfußpunkt: 100 W abzüglich 1,5 dB Kabeldämpfung → 100 W / 10^(1,5/10) = 100 / 1,41 ≈ 70,8 W. Der Antennengewinn von 7,5 dBd entspricht 7,5 + 2,15 = 9,65 dBi → 10^(9,65/10) ≈ 9,2-fach, also EIRP = 70,8 W · 9,2 ≈ 652 W. Damit: s = √(30 · EIRP) / E = √(30 · 652) / 28 = √19560 / 28 ≈ 139,9 / 28 ≈ 5,0 m.\n\nIm Fernfeld fällt die Feldstärke mit 1/r ab; der Sicherheitsabstand ist der Abstand, in dem der Grenzwert 28 V/m erreicht wird. Kabelverluste vor der Antenne verringern die abgestrahlte Leistung, der Antennengewinn erhöht sie.\n\nFallstricke: 3,9 m entsteht, wenn man 7,5 dBd als dBi einsetzt (2,15 dB zu wenig); 2,5 m und 20,7 m sind Faktor- bzw. Zehnerpotenzfehler.",
+    "erklaerung": "Rechnung: Zuerst die Leistung am Antennenfußpunkt: 100 W abzüglich 1,5 dB Kabeldämpfung → 100 W / 10^(1,5/10) = 100 / 1,41 ≈ 70,8 W. Der Antennengewinn von 7,5 dBd entspricht 7,5 + 2,15 = 9,65 dBi → 10^(9,65/10) ≈ 9,2-fach, also EIRP = 70,8 W · 9,2 ≈ 652 W. Damit: s = √(30 · EIRP) / E = √(30 · 652) / 28 = √19560 / 28 ≈ 139,9 / 28 ≈ 5,0 m.\n\nWoher die 30 kommt: Im Abstand s verteilt sich die Leistung EIRP gleichmäßig auf eine Kugeloberfläche von 4π · s², die Leistungsdichte ist also S = EIRP / (4π · s²). In einer ebenen Welle hängen Leistungsdichte und Feldstärke über S = E² / (120π Ω) zusammen, mit 120π Ω ≈ 377 Ω als Wellenwiderstand des Freiraums. Gleichsetzen: E² / (120π Ω) = EIRP / (4π · s²)  →  E² = (120π / 4π) · EIRP / s² = 30 · EIRP / s². Die 30 ist also der Quotient 120π / 4π; nach s umgestellt bleibt s = √(30 · EIRP) / E. Wichtig: Die 30 gilt für die EIRP, also für den Gewinn in dBi. Mit ERP (Bezug Dipol) lautet der Faktor 30 · 1,64 ≈ 49,2.\n\nIm Fernfeld fällt die Feldstärke mit 1/r ab; der Sicherheitsabstand ist der Abstand, in dem der Grenzwert 28 V/m erreicht wird. Kabelverluste vor der Antenne verringern die abgestrahlte Leistung, der Antennengewinn erhöht sie.\n\nFallstricke: 3,9 m entsteht, wenn man 7,5 dBd als dBi einsetzt (2,15 dB zu wenig); 2,5 m und 20,7 m sind Faktor- bzw. Zehnerpotenzfehler.",
     "bild_svg": null
   },
   {
