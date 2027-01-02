@@ -8163,7 +8163,7 @@
     "id": "ED121",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Welche Gesamtkapazität hat die folgende Schaltung?",
+    "frage_text": "Welche Gesamtkapazität hat die folgende Schaltung? Gegeben: C1 = 10 nF; C2 = 10 nF; C3 = 5 nF",
     "antworten": [
       "25 nF",
       "5 nF",
@@ -8193,7 +8193,7 @@
     "id": "ED123",
     "kategorie": "Technik",
     "topic_id": "top_technik_ed1",
-    "frage_text": "Welche Gesamtkapazität hat die folgende Schaltung?",
+    "frage_text": "Welche Gesamtkapazität hat die folgende Schaltung? Gegeben: C1 = 8 nF; C2 = 4 nF; C3 = 4 nF",
     "antworten": [
       "1 nF",
       "4 nF",
@@ -8201,7 +8201,7 @@
       "9 nF"
     ],
     "richtige_antwort": 1,
-    "erklaerung": "Rechnung: C2 parallel C3: C23 = C2 + C3; diese Parallelschaltung in Serie mit C1: 1/Cges = 1/C1 + 1/C23. Mit den im Bild gegebenen Werten ergibt sich Cges = 4 nF.\n\nMerksatz: Kondensatoren parallel addieren sich, in Serie verhalten sie sich wie Parallelwiderstände — der Gesamtwert wird kleiner.\n\nFallstricke: 16 nF addiert alle drei Kondensatoren; 9 nF / 1 nF verlesen die Topologie.",
+    "erklaerung": "Rechnung: C2 und C3 liegen parallel: C23 = C2 + C3 = 4 nF + 4 nF = 8 nF. Diese Parallelschaltung liegt in Serie mit C1 = 8 nF: 1/Cges = 1/C1 + 1/C23 = 1/8 + 1/8 = 1/4 → Cges = 4 nF.\n\nMerksatz: Kondensatoren parallel addieren sich, in Serie verhalten sie sich wie Parallelwiderstände — der Gesamtwert wird kleiner.\n\nFallstricke: 16 nF addiert alle drei Kondensatoren; 9 nF / 1 nF verlesen die Topologie.",
     "bild_svg": "question_images/ED123.png"
   },
   {
