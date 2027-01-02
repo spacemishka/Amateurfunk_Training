@@ -26,6 +26,15 @@ object AppChangelog {
     /** Neuester Eintrag zuerst. */
     val entries: List<ChangelogEntry> = listOf(
         ChangelogEntry(
+            version = "1.0.17",
+            title = "Update-Prüfung ohne Falsch-Alarm",
+            features = listOf(
+                "Der Hinweis auf eine neue Version erscheint nicht mehr, wenn du bereits die aktuelle Version installiert hast: Die Update-Prüfung prüft ihren Zwischenspeicher jetzt neu, statt einen veralteten Eintrag als frisches Update zu melden.",
+                "Der Update-Hinweis bietet jetzt einen direkten APK-Download: Der Knopf lädt die Datei sofort vom Release herunter, ohne Umweg über die Release-Seite.",
+                "Der Download liefert immer das passende APK für deine installierte Variante (Standard oder Vollversion). Der Link zur Release-Seite funktioniert wieder; zuvor konnte dort ein 404 erscheinen."
+            )
+        ),
+        ChangelogEntry(
             version = "1.0.16",
             title = "Grafiken zoomen, Q-Gruppen auf einen Blick",
             features = listOf(
